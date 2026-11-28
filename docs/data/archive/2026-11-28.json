@@ -1,252 +1,15 @@
 {
-  "genere_le": "2026-11-28T15:22:53.585105+00:00",
+  "genere_le": "2026-11-28T18:35:45.448100+00:00",
   "fenetre_jours": 3,
   "stats": {
     "urgentes": 0,
     "alertes_certfr": 0,
     "avis_certfr": 3,
-    "kev": 3,
+    "kev": 0,
     "cve_critiques": 24,
-    "attaques": 41
+    "attaques": 40
   },
   "priorites": [
-    {
-      "cle": "CVE-2026-132165",
-      "cve": "CVE-2026-132165",
-      "cves": [],
-      "titre": "Drupal Warns of New Highly Critical Site Takeover Vulnerability Under Active Exploitation",
-      "resume": "Missing Authentication for Critical Function vulnerability in Drupal Drupal core allows Exploiting Incorrectly Configured Access Control Security Levels. This issue affects Drupal core versions: from 0.0.0 to 10.6.22, from 11.0.0 to 11.3.22, from 11.4.0 to 11.4.13.",
-      "editeur": null,
-      "produit": null,
-      "score": 63,
-      "raisons": [
-        {
-          "code": "kev",
-          "label": "Exploitée activement"
-        },
-        {
-          "code": "cvss",
-          "label": "CVSS 9.8"
-        },
-        {
-          "code": "epss",
-          "label": "EPSS 14 %"
-        },
-        {
-          "code": "medias",
-          "label": "Citée par 1 média"
-        }
-      ],
-      "cvss": 9.8,
-      "epss": 0.1398,
-      "epss_percentile": 0.9722,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-132165"
-        },
-        {
-          "nom": "The Hacker News",
-          "lien": "https://thehackernews.com/2026/11/drupal-warns-of-new-highly-critical.html"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-132165",
-      "date": "2026-11-26T07:02:34+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-136716",
-      "cve": "CVE-2026-136716",
-      "cves": [],
-      "titre": "Vulnérabilité dans Drupal (26 novembre 2026)",
-      "resume": "Une vulnérabilité a été découverte dans Drupal. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité. Drupal indique que la vulnérabilité CVE-2026-136716 est activement exploitée.",
-      "editeur": "Drupal",
-      "produit": "Core",
-      "score": 54,
-      "raisons": [
-        {
-          "code": "kev",
-          "label": "Exploitée activement"
-        },
-        {
-          "code": "avis",
-          "label": "Avis CERT-FR"
-        },
-        {
-          "code": "epss",
-          "label": "EPSS 5 %"
-        },
-        {
-          "code": "medias",
-          "label": "Citée par 2 médias"
-        }
-      ],
-      "cvss": null,
-      "epss": 0.0546,
-      "epss_percentile": 0.9353,
-      "sources": [
-        {
-          "nom": "CISA KEV",
-          "lien": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
-        },
-        {
-          "nom": "CERT-FR",
-          "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1623/"
-        },
-        {
-          "nom": "IT-Connect",
-          "lien": "https://www.it-connect.fr/drupal-fail2install-cve-2026-136716-faille-exploitee/"
-        },
-        {
-          "nom": "The Hacker News",
-          "lien": "https://thehackernews.com/2026/11/drupal-warns-of-new-highly-critical.html"
-        }
-      ],
-      "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1623/",
-      "date": "2026-11-27T07:52:44+00:00",
-      "origines": [
-        "fr",
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-103406",
-      "cve": "CVE-2026-103406",
-      "cves": [],
-      "titre": "Critical Juniper Session Smart Conductor Flaw Exploited in Attacks",
-      "resume": "",
-      "editeur": null,
-      "produit": null,
-      "score": 50,
-      "raisons": [
-        {
-          "code": "kev",
-          "label": "Exploitée activement"
-        },
-        {
-          "code": "repandu",
-          "label": "Produit très répandu"
-        },
-        {
-          "code": "medias",
-          "label": "Citée par 1 média"
-        }
-      ],
-      "cvss": null,
-      "epss": 0.0154,
-      "epss_percentile": 0.7519,
-      "sources": [
-        {
-          "nom": "SecurityWeek",
-          "lien": "https://www.securityweek.com/critical-juniper-session-smart-conductor-flaw-exploited-in-attacks/"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-103406",
-      "date": "2026-11-26T13:04:06+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-133275",
-      "cve": "CVE-2026-133275",
-      "cves": [],
-      "titre": "Hackers Exploit 10 Vulnerabilities Across Mitel, Juniper, Vates, and Danfoss Products",
-      "resume": "",
-      "editeur": null,
-      "produit": null,
-      "score": 50,
-      "raisons": [
-        {
-          "code": "kev",
-          "label": "Exploitée activement"
-        },
-        {
-          "code": "repandu",
-          "label": "Produit très répandu"
-        },
-        {
-          "code": "medias",
-          "label": "Citée par 1 média"
-        }
-      ],
-      "cvss": null,
-      "epss": 0.009,
-      "epss_percentile": 0.5782,
-      "sources": [
-        {
-          "nom": "The Hacker News",
-          "lien": "https://thehackernews.com/2026/11/hackers-exploit-10-vulnerabilities.html"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-133275",
-      "date": "2026-11-26T06:44:46+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-120705",
-      "cve": "CVE-2026-120705",
-      "cves": [],
-      "titre": "OSGeo GeoServer XML Injection Vulnerability",
-      "resume": "OsGeo GeoServer contains an XML injection vulnerability that allows an unauthenticated remote attacker to cause the server to read local text files accessible to the GeoServer process or fetch attacker-specified HTTP or HTTPS URLs via a crafted ID parameter in the WFS 2.0 GetFeatureById stored quer…",
-      "editeur": "OSGeo",
-      "produit": "GeoServer",
-      "score": 35,
-      "raisons": [
-        {
-          "code": "kev",
-          "label": "Exploitée activement"
-        }
-      ],
-      "cvss": null,
-      "epss": null,
-      "epss_percentile": null,
-      "sources": [
-        {
-          "nom": "CISA KEV",
-          "lien": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-120705",
-      "date": "2026-11-27T00:00:00+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-129243",
-      "cve": "CVE-2026-129243",
-      "cves": [],
-      "titre": "OSGeo GeoServer Incorrect Authorization Vulnerability",
-      "resume": "GeoServer contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to bypass service-level role checks and invoke operations protected solely by those checks via a request with a prefixed service parameter. This vulnerability can be chained with CVE-2026-1292…",
-      "editeur": "OSGeo",
-      "produit": "GeoServer",
-      "score": 35,
-      "raisons": [
-        {
-          "code": "kev",
-          "label": "Exploitée activement"
-        }
-      ],
-      "cvss": null,
-      "epss": null,
-      "epss_percentile": null,
-      "sources": [
-        {
-          "nom": "CISA KEV",
-          "lien": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-129243",
-      "date": "2026-11-27T00:00:00+00:00",
-      "origines": [
-        "int"
-      ]
-    },
     {
       "cle": "CVE-2026-137706",
       "cve": "CVE-2026-137706",
@@ -311,6 +74,48 @@
       ],
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-137536",
       "date": "2026-11-26T16:18:06.410000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-132165",
+      "cve": "CVE-2026-132165",
+      "cves": [],
+      "titre": "Drupal Warns of New Highly Critical Site Takeover Vulnerability Under Active Exploitation",
+      "resume": "Missing Authentication for Critical Function vulnerability in Drupal Drupal core allows Exploiting Incorrectly Configured Access Control Security Levels. This issue affects Drupal core versions: from 0.0.0 to 10.6.22, from 11.0.0 to 11.3.22, from 11.4.0 to 11.4.13.",
+      "editeur": null,
+      "produit": null,
+      "score": 28,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.8"
+        },
+        {
+          "code": "epss",
+          "label": "EPSS 14 %"
+        },
+        {
+          "code": "medias",
+          "label": "Citée par 1 média"
+        }
+      ],
+      "cvss": 9.8,
+      "epss": 0.1398,
+      "epss_percentile": 0.9722,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-132165"
+        },
+        {
+          "nom": "The Hacker News",
+          "lien": "https://thehackernews.com/2026/11/drupal-warns-of-new-highly-critical.html"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-132165",
+      "date": "2026-11-26T07:02:34+00:00",
       "origines": [
         "int"
       ]
@@ -946,6 +751,53 @@
       ]
     },
     {
+      "cle": "CVE-2026-136716",
+      "cve": "CVE-2026-136716",
+      "cves": [],
+      "titre": "Vulnérabilité dans Drupal (26 novembre 2026)",
+      "resume": "Une vulnérabilité a été découverte dans Drupal. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité. Drupal indique que la vulnérabilité CVE-2026-136716 est activement exploitée.",
+      "editeur": null,
+      "produit": null,
+      "score": 19,
+      "raisons": [
+        {
+          "code": "avis",
+          "label": "Avis CERT-FR"
+        },
+        {
+          "code": "epss",
+          "label": "EPSS 5 %"
+        },
+        {
+          "code": "medias",
+          "label": "Citée par 2 médias"
+        }
+      ],
+      "cvss": null,
+      "epss": 0.0546,
+      "epss_percentile": 0.9353,
+      "sources": [
+        {
+          "nom": "CERT-FR",
+          "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1623/"
+        },
+        {
+          "nom": "IT-Connect",
+          "lien": "https://www.it-connect.fr/drupal-fail2install-cve-2026-136716-faille-exploitee/"
+        },
+        {
+          "nom": "The Hacker News",
+          "lien": "https://thehackernews.com/2026/11/drupal-warns-of-new-highly-critical.html"
+        }
+      ],
+      "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1623/",
+      "date": "2026-11-27T07:52:44+00:00",
+      "origines": [
+        "fr",
+        "int"
+      ]
+    },
+    {
       "cle": "CVE-2026-99362",
       "cve": "CVE-2026-99362",
       "cves": [],
@@ -975,6 +827,74 @@
       ],
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-99362",
       "date": "2026-11-27T08:06:58+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-103406",
+      "cve": "CVE-2026-103406",
+      "cves": [],
+      "titre": "Critical Juniper Session Smart Conductor Flaw Exploited in Attacks",
+      "resume": "",
+      "editeur": null,
+      "produit": null,
+      "score": 15,
+      "raisons": [
+        {
+          "code": "repandu",
+          "label": "Produit très répandu"
+        },
+        {
+          "code": "medias",
+          "label": "Citée par 1 média"
+        }
+      ],
+      "cvss": null,
+      "epss": 0.0154,
+      "epss_percentile": 0.7519,
+      "sources": [
+        {
+          "nom": "SecurityWeek",
+          "lien": "https://www.securityweek.com/critical-juniper-session-smart-conductor-flaw-exploited-in-attacks/"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-103406",
+      "date": "2026-11-26T13:04:06+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-133275",
+      "cve": "CVE-2026-133275",
+      "cves": [],
+      "titre": "Hackers Exploit 10 Vulnerabilities Across Mitel, Juniper, Vates, and Danfoss Products",
+      "resume": "",
+      "editeur": null,
+      "produit": null,
+      "score": 15,
+      "raisons": [
+        {
+          "code": "repandu",
+          "label": "Produit très répandu"
+        },
+        {
+          "code": "medias",
+          "label": "Citée par 1 média"
+        }
+      ],
+      "cvss": null,
+      "epss": 0.009,
+      "epss_percentile": 0.5782,
+      "sources": [
+        {
+          "nom": "The Hacker News",
+          "lien": "https://thehackernews.com/2026/11/hackers-exploit-10-vulnerabilities.html"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-133275",
+      "date": "2026-11-26T06:44:46+00:00",
       "origines": [
         "int"
       ]
@@ -1014,47 +934,7 @@
       "cves": []
     }
   ],
-  "kev": [
-    {
-      "source": "CISA KEV",
-      "origine": "int",
-      "cve": "CVE-2026-120705",
-      "titre": "OSGeo GeoServer XML Injection Vulnerability",
-      "editeur": "OSGeo",
-      "produit": "GeoServer",
-      "resume": "OsGeo GeoServer contains an XML injection vulnerability that allows an unauthenticated remote attacker to cause the server to read local text files accessible to the GeoServer process or fetch attacker-specified HTTP or HTTPS URLs via a crafted ID parameter in the WFS 2.0 GetFeatureById stored quer…",
-      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triag…",
-      "date": "2026-11-27T00:00:00+00:00",
-      "ransomware": false,
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-120705"
-    },
-    {
-      "source": "CISA KEV",
-      "origine": "int",
-      "cve": "CVE-2026-129243",
-      "titre": "OSGeo GeoServer Incorrect Authorization Vulnerability",
-      "editeur": "OSGeo",
-      "produit": "GeoServer",
-      "resume": "GeoServer contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to bypass service-level role checks and invoke operations protected solely by those checks via a request with a prefixed service parameter. This vulnerability can be chained with CVE-2026-1292…",
-      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triag…",
-      "date": "2026-11-27T00:00:00+00:00",
-      "ransomware": false,
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-129243"
-    },
-    {
-      "source": "CISA KEV",
-      "origine": "int",
-      "cve": "CVE-2026-136716",
-      "titre": "Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability",
-      "editeur": "Drupal",
-      "produit": "Core",
-      "resume": "Drupal Core contains an improper check for unusual or exceptional conditions vulnerability that allows an unauthenticated remote attacker to take over a site via the exposed Drupal installer when the site is in one of the affected unusual or incomplete installation states.",
-      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triag…",
-      "date": "2026-11-27T00:00:00+00:00",
-      "ransomware": false,
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-136716"
-    }
-  ],
+  "kev": [],
   "nvd": [
     {
       "source": "NVD",
@@ -1298,6 +1178,26 @@
     }
   ],
   "presse": [
+    {
+      "source": "BleepingComputer",
+      "origine": "int",
+      "titre": "College Board confirms data breach after unauthorized password changes",
+      "lien": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+      "date": "2026-11-28T17:45:59+00:00",
+      "resume": "College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and financial aid application systems. [...]",
+      "attaque": true,
+      "cves": []
+    },
+    {
+      "source": "BleepingComputer",
+      "origine": "int",
+      "titre": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
+      "lien": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
+      "date": "2026-11-28T15:32:49+00:00",
+      "resume": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware. [...]",
+      "attaque": true,
+      "cves": []
+    },
     {
       "source": "The Hacker News",
       "origine": "int",
@@ -1653,16 +1553,6 @@
       "cves": []
     },
     {
-      "source": "BleepingComputer",
-      "origine": "int",
-      "titre": "Fake paid expert interviews impersonate brands to steal Google logins",
-      "lien": "https://www.bleepingcomputer.com/news/apple/fake-paid-expert-interviews-impersonate-brands-to-steal-google-logins/",
-      "date": "2026-11-26T17:15:27+00:00",
-      "resume": "An ongoing phishing campaign dubbed \"GoodGuys\" impersonates major brands, including Google, Nvidia, Accenture, and SpaceX, to steal corporate Google and Okta credentials using fake invitations to paid expert interviews and webinars. [...]",
-      "attaque": true,
-      "cves": []
-    },
-    {
       "source": "SecurityWeek",
       "origine": "int",
       "titre": "FIFA Says It Has Been Victim of a Cyberattack Accessing ‘Personal and Business Information’",
@@ -1689,16 +1579,6 @@
       "lien": "https://www.it-connect.fr/navires-pirates-iran-fortigate/",
       "date": "2026-11-26T16:14:00+00:00",
       "resume": "Pétroliers, méthanier : jusqu'à 50 navires auraient subi une cyberattaque via des pare-feu FortiGate non patchés. Washington soupçonne l'Iran. Le post Jusqu’à 50 navires piratés via des failles FortiGate : l’Iran soupçonné par les États-Unis a été publié sur IT-Connect .",
-      "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "origine": "int",
-      "titre": "Remus malware steals Gmail messages via fake Google Sheets extension",
-      "lien": "https://www.bleepingcomputer.com/news/security/remus-malware-steals-gmail-messages-via-fake-google-sheets-extension/",
-      "date": "2026-11-26T15:23:28+00:00",
-      "resume": "The Remus infostealer is stealing Gmail messages through a stealthy malicious Chrome extension, a capability the malware operators marketed as a zero-day exploit in Google's email service. [...]",
       "attaque": true,
       "cves": []
     },
@@ -1888,27 +1768,9 @@
       "resume": "Cybersecurity researchers have discovered 13 malicious NuGet packages that are designed to target Windows .NET developers under the guise of a fake take-home job assessment. \"Most of the packages pose as WinUI 3 and WPF [Windows Presentation Foundation] button controls,\" Socket security researcher…",
       "attaque": true,
       "cves": []
-    },
-    {
-      "source": "Le Monde Informatique",
-      "origine": "fr",
-      "titre": "Black Friday : les cybermenaces dopées à l'IA mettent les distributeurs sous pression",
-      "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/black-friday-les-cybermenaces-dopees-a-l-ia-mettent-les-distributeurs-sous-pression",
-      "date": "2026-11-25T15:40:12+00:00",
-      "resume": "À l'approche du Black Friday, les enseignes doivent se préparer à une hausse des attaques visant leurs sites, leurs comptes clients et leurs infrastructures de paiement. L'IA accélère les capacités des attaquants, tandis qu'une part importante des petits et moyens distributeurs reste dépourvue d'as…",
-      "attaque": false,
-      "cves": []
-    },
-    {
-      "source": "SecurityWeek",
-      "origine": "int",
-      "titre": "Two Newly Disclosed GeoServer Vulnerabilities Under Attack",
-      "lien": "https://www.securityweek.com/two-newly-disclosed-geoserver-vulnerabilities-under-attack/",
-      "date": "2026-11-25T15:27:36+00:00",
-      "resume": "Attackers are probing GeoServer instances for two high-severity flaws that can be chained with other bugs for unauthenticated RCE. The post Two Newly Disclosed GeoServer Vulnerabilities Under Attack appeared first on SecurityWeek .",
-      "attaque": true,
-      "cves": []
     }
   ],
-  "erreurs": []
+  "erreurs": [
+    "CISA KEV : HTTP Error 403: Forbidden"
+  ]
 }
