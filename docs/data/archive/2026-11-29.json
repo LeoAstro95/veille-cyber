@@ -1,13 +1,13 @@
 {
-  "genere_le": "2026-11-29T15:24:47.349776+00:00",
+  "genere_le": "2026-11-29T18:56:54.817155+00:00",
   "fenetre_jours": 3,
   "stats": {
     "urgentes": 0,
     "alertes_certfr": 0,
     "avis_certfr": 0,
     "kev": 3,
-    "cve_critiques": 29,
-    "attaques": 28
+    "cve_critiques": 28,
+    "attaques": 26
   },
   "priorites": [
     {
@@ -143,40 +143,6 @@
       ],
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-137706",
       "date": "2026-11-27T03:17:04.263000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-137536",
-      "cve": "CVE-2026-137536",
-      "cves": [],
-      "titre": "CVE-2026-137536",
-      "resume": "ToolJet before 3.21.94-beta contains an authentication bypass in its server OAuth SSO sign-in module, which resolves Google and Git SSO logins solely by the provider-asserted email without checking email_verified or binding the SSO subject. Unauthenticated attackers can submit a trusted-issuer toke…",
-      "editeur": null,
-      "produit": null,
-      "score": 30,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 9.8"
-        },
-        {
-          "code": "repandu",
-          "label": "Produit très répandu"
-        }
-      ],
-      "cvss": 9.8,
-      "epss": 0.0067,
-      "epss_percentile": 0.4683,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-137536"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-137536",
-      "date": "2026-11-26T16:18:06.410000+00:00",
       "origines": [
         "int"
       ]
@@ -357,6 +323,186 @@
       ],
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-138004",
       "date": "2026-11-27T23:16:36.390000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-138290",
+      "cve": "CVE-2026-138290",
+      "cves": [],
+      "titre": "CVE-2026-138290",
+      "resume": "A vulnerability was determined in D-Link DSL-2640B 3.0.6.0.41. Affected is the function scoutflt/scinflt of the component IP Filter. Executing a manipulation of the argument srcAddr can lead to os command injection. The attack may be launched remotely. The exploit has been publicly disclosed and ma…",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 10.0"
+        }
+      ],
+      "cvss": 10.0,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-138290"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-138290",
+      "date": "2026-11-29T18:17:07.420000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-138289",
+      "cve": "CVE-2026-138289",
+      "cves": [],
+      "titre": "CVE-2026-138289",
+      "resume": "A vulnerability was found in D-Link DSL-2640B 3.0.6.0.41. This impacts the function SecCfgMngr::setDmzHost of the component DMZ Host Handler. Performing a manipulation of the argument address results in os command injection. The attack may be initiated remotely. The exploit has been made public and…",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.9"
+        }
+      ],
+      "cvss": 9.9,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-138289"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-138289",
+      "date": "2026-11-29T17:17:28.667000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-138288",
+      "cve": "CVE-2026-138288",
+      "cves": [],
+      "titre": "CVE-2026-138288",
+      "resume": "A vulnerability has been found in D-Link DSL-2640B 3.0.6.0.41. This affects the function cgiWanCfg of the file /wancfg.cmd. Such manipulation of the argument ifname leads to os command injection. The attack can be launched remotely. The exploit has been disclosed to the public and may be used.",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 10.0"
+        }
+      ],
+      "cvss": 10.0,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-138288"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-138288",
+      "date": "2026-11-29T17:17:28.480000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-138287",
+      "cve": "CVE-2026-138287",
+      "cves": [],
+      "titre": "CVE-2026-138287",
+      "resume": "A flaw has been found in D-Link DSL-2640B 3.0.6.0.41. The impacted element is the function cgiPortMapQrySwitch of the file portmapcfg.cmd of the component Endpoint. This manipulation of the argument pmapCfgName causes os command injection. The attack can be initiated remotely. The exploit has been…",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 10.0"
+        }
+      ],
+      "cvss": 10.0,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-138287"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-138287",
+      "date": "2026-11-29T17:17:28.297000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-138286",
+      "cve": "CVE-2026-138286",
+      "cves": [],
+      "titre": "CVE-2026-138286",
+      "resume": "A vulnerability was detected in ComputerUseAgent AutoCua up to 0.1.9. The affected element is the function _is_owner_chat of the file AutoCua/mac/remote_connection/telegram/service.py of the component Telegram Remote-Control Service. The manipulation results in improper authentication. It is possib…",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 10.0"
+        }
+      ],
+      "cvss": 10.0,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-138286"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-138286",
+      "date": "2026-11-29T17:17:27.180000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2017-20292",
+      "cve": "CVE-2017-20292",
+      "cves": [],
+      "titre": "CVE-2017-20292",
+      "resume": "Cerio DT-300N CenOS 3.0 firmware through 1.1.12 contains an undocumented operator web account with hard-coded default password 1234 that allows unauthenticated attackers to log in. Attackers can authenticate to the web management interface as operator and reach functions including Save.cgi to gain…",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.8"
+        }
+      ],
+      "cvss": 9.8,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2017-20292"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2017-20292",
+      "date": "2026-11-29T16:17:51.280000+00:00",
       "origines": [
         "int"
       ]
@@ -780,156 +926,6 @@
       "origines": [
         "int"
       ]
-    },
-    {
-      "cle": "CVE-2026-106125",
-      "cve": "CVE-2026-106125",
-      "cves": [],
-      "titre": "CVE-2026-106125",
-      "resume": "The Sneeit Framework plugin for WordPress is vulnerable to Remote Code Execution in versions up to, and including, 8.7 via the 'callback' parameter of the sneeit_compact_menu_mega_content AJAX action. The handler sneeit_compact_menu_mega_content_callback() is registered on the wp_ajax_nopriv_ hook…",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 9.8"
-        }
-      ],
-      "cvss": 9.8,
-      "epss": 0.0124,
-      "epss_percentile": 0.6912,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-106125"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-106125",
-      "date": "2026-11-27T02:16:43.460000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-137550",
-      "cve": "CVE-2026-137550",
-      "cves": [],
-      "titre": "CVE-2026-137550",
-      "resume": "Frappe Framework before 15.122.0 and 16.x before 16.50.0 contains a missing authorization vulnerability in Document.update() that fails to validate whether the caller is permitted to submit or modify the target document. Attackers can invoke document update operations to submit or alter documents t…",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 9.8"
-        }
-      ],
-      "cvss": 9.8,
-      "epss": 0.005,
-      "epss_percentile": 0.3585,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-137550"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-137550",
-      "date": "2026-11-26T16:18:08.660000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-137544",
-      "cve": "CVE-2026-137544",
-      "cves": [],
-      "titre": "CVE-2026-137544",
-      "resume": "LaraDashboard before 1.5.0 contains a path traversal vulnerability in module.json providers and composer.json psr-4 namespace parsing that derives destination folder names without excluding traversal characters. Attackers with module.create permission can upload a crafted module ZIP to write PHP fi…",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 9.1"
-        }
-      ],
-      "cvss": 9.1,
-      "epss": 0.0146,
-      "epss_percentile": 0.7389,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-137544"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-137544",
-      "date": "2026-11-26T16:18:07.603000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-137499",
-      "cve": "CVE-2026-137499",
-      "cves": [],
-      "titre": "CVE-2026-137499",
-      "resume": "Budibase from 3.41.0 before 4.0.0 contains an authentication bypass vulnerability that allows unauthenticated attackers to take over password-less global Builder accounts via unverified-email OIDC/SSO account linking. Attackers can assert a victim's email with email_verified=false at a trusted IdP,…",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 9.8"
-        }
-      ],
-      "cvss": 9.8,
-      "epss": 0.0119,
-      "epss_percentile": 0.6786,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-137499"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-137499",
-      "date": "2026-11-26T16:18:01.160000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-137498",
-      "cve": "CVE-2026-137498",
-      "cves": [],
-      "titre": "CVE-2026-137498",
-      "resume": "Budibase Server from 3.39.18 before 4.0.0 contains a prototype pollution vulnerability that allows unauthenticated attackers to erase MongoDB query filters by supplying __proto__ as a dynamic JSON key in PUBLIC queries. Attackers can send a single request to the query execution endpoint, reducing t…",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 10.0"
-        }
-      ],
-      "cvss": 10.0,
-      "epss": 0.011,
-      "epss_percentile": 0.6518,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-137498"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-137498",
-      "date": "2026-11-26T16:18:01+00:00",
-      "origines": [
-        "int"
-      ]
     }
   ],
   "certfr": [],
@@ -975,16 +971,6 @@
     }
   ],
   "nvd": [
-    {
-      "source": "NVD",
-      "origine": "int",
-      "cve": "CVE-2026-137498",
-      "resume": "Budibase Server from 3.39.18 before 4.0.0 contains a prototype pollution vulnerability that allows unauthenticated attackers to erase MongoDB query filters by supplying __proto__ as a dynamic JSON key in PUBLIC queries. Attackers can send a single request to the query execution endpoint, reducing t…",
-      "score": 10.0,
-      "severite": "CRITICAL",
-      "date": "2026-11-26T16:18:01+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-137498"
-    },
     {
       "source": "NVD",
       "origine": "int",
@@ -1128,12 +1114,42 @@
     {
       "source": "NVD",
       "origine": "int",
-      "cve": "CVE-2026-137494",
-      "resume": "Budibase before 4.0.0 contains a broken object-level authorization vulnerability that allows authenticated users with table write access to reference other tenants' files by supplying arbitrary attachment keys on row save. Attackers can inject a victim app's attachment key into a row, then update o…",
-      "score": 9.9,
+      "cve": "CVE-2026-138286",
+      "resume": "A vulnerability was detected in ComputerUseAgent AutoCua up to 0.1.9. The affected element is the function _is_owner_chat of the file AutoCua/mac/remote_connection/telegram/service.py of the component Telegram Remote-Control Service. The manipulation results in improper authentication. It is possib…",
+      "score": 10.0,
       "severite": "CRITICAL",
-      "date": "2026-11-26T16:17:59.980000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-137494"
+      "date": "2026-11-29T17:17:27.180000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-138286"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-138287",
+      "resume": "A flaw has been found in D-Link DSL-2640B 3.0.6.0.41. The impacted element is the function cgiPortMapQrySwitch of the file portmapcfg.cmd of the component Endpoint. This manipulation of the argument pmapCfgName causes os command injection. The attack can be initiated remotely. The exploit has been…",
+      "score": 10.0,
+      "severite": "CRITICAL",
+      "date": "2026-11-29T17:17:28.297000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-138287"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-138288",
+      "resume": "A vulnerability has been found in D-Link DSL-2640B 3.0.6.0.41. This affects the function cgiWanCfg of the file /wancfg.cmd. Such manipulation of the argument ifname leads to os command injection. The attack can be launched remotely. The exploit has been disclosed to the public and may be used.",
+      "score": 10.0,
+      "severite": "CRITICAL",
+      "date": "2026-11-29T17:17:28.480000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-138288"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-138290",
+      "resume": "A vulnerability was determined in D-Link DSL-2640B 3.0.6.0.41. Affected is the function scoutflt/scinflt of the component IP Filter. Executing a manipulation of the argument srcAddr can lead to os command injection. The attack may be launched remotely. The exploit has been publicly disclosed and ma…",
+      "score": 10.0,
+      "severite": "CRITICAL",
+      "date": "2026-11-29T18:17:07.420000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-138290"
     },
     {
       "source": "NVD",
@@ -1178,32 +1194,12 @@
     {
       "source": "NVD",
       "origine": "int",
-      "cve": "CVE-2026-137499",
-      "resume": "Budibase from 3.41.0 before 4.0.0 contains an authentication bypass vulnerability that allows unauthenticated attackers to take over password-less global Builder accounts via unverified-email OIDC/SSO account linking. Attackers can assert a victim's email with email_verified=false at a trusted IdP,…",
-      "score": 9.8,
+      "cve": "CVE-2026-138289",
+      "resume": "A vulnerability was found in D-Link DSL-2640B 3.0.6.0.41. This impacts the function SecCfgMngr::setDmzHost of the component DMZ Host Handler. Performing a manipulation of the argument address results in os command injection. The attack may be initiated remotely. The exploit has been made public and…",
+      "score": 9.9,
       "severite": "CRITICAL",
-      "date": "2026-11-26T16:18:01.160000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-137499"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
-      "cve": "CVE-2026-137536",
-      "resume": "ToolJet before 3.21.94-beta contains an authentication bypass in its server OAuth SSO sign-in module, which resolves Google and Git SSO logins solely by the provider-asserted email without checking email_verified or binding the SSO subject. Unauthenticated attackers can submit a trusted-issuer toke…",
-      "score": 9.8,
-      "severite": "CRITICAL",
-      "date": "2026-11-26T16:18:06.410000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-137536"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
-      "cve": "CVE-2026-137550",
-      "resume": "Frappe Framework before 15.122.0 and 16.x before 16.50.0 contains a missing authorization vulnerability in Document.update() that fails to validate whether the caller is permitted to submit or modify the target document. Attackers can invoke document update operations to submit or alter documents t…",
-      "score": 9.8,
-      "severite": "CRITICAL",
-      "date": "2026-11-26T16:18:08.660000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-137550"
+      "date": "2026-11-29T17:17:28.667000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-138289"
     },
     {
       "source": "NVD",
@@ -1238,22 +1234,12 @@
     {
       "source": "NVD",
       "origine": "int",
-      "cve": "CVE-2026-137481",
-      "resume": "Traefik before 2.11.62, 3.x before 3.7.18, and 3.8.0-rc.1 contain an authorization bypass because the sanitizePath entry point option leaves dot-segments carrying path parameters, such as /..;x/, unresolved when matching routers and applying middlewares. Unauthenticated attackers can send requests…",
-      "score": 9.3,
+      "cve": "CVE-2017-20292",
+      "resume": "Cerio DT-300N CenOS 3.0 firmware through 1.1.12 contains an undocumented operator web account with hard-coded default password 1234 that allows unauthenticated attackers to log in. Attackers can authenticate to the web management interface as operator and reach functions including Save.cgi to gain…",
+      "score": 9.8,
       "severite": "CRITICAL",
-      "date": "2026-11-26T16:17:57.673000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-137481"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
-      "cve": "CVE-2026-137544",
-      "resume": "LaraDashboard before 1.5.0 contains a path traversal vulnerability in module.json providers and composer.json psr-4 namespace parsing that derives destination folder names without excluding traversal characters. Attackers with module.create permission can upload a crafted module ZIP to write PHP fi…",
-      "score": 9.1,
-      "severite": "CRITICAL",
-      "date": "2026-11-26T16:18:07.603000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-137544"
+      "date": "2026-11-29T16:17:51.280000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2017-20292"
     },
     {
       "source": "NVD",
@@ -1658,36 +1644,6 @@
       "lien": "https://thehackernews.com/2026/11/threatsday-250-rogue-extensions-10m.html",
       "date": "2026-11-26T19:39:57+00:00",
       "resume": "A website can look perfectly fine to the person running it. Log out, visit the same page, and things might look different. Something similar is happening with browser extensions, where even the way you find and install one can change what it does. Checking whether software works as expected only te…",
-      "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "SecurityWeek",
-      "origine": "int",
-      "titre": "FIFA Says It Has Been Victim of a Cyberattack Accessing ‘Personal and Business Information’",
-      "lien": "https://www.securityweek.com/fifa-says-it-has-been-victim-of-a-cyberattack-accessing-personal-and-business-information/",
-      "date": "2026-11-26T17:06:55+00:00",
-      "resume": "FIFA didn’t say when the cyberattack took place, or the precise nature of the hacked information. The post FIFA Says It Has Been Victim of a Cyberattack Accessing ‘Personal and Business Information’ appeared first on SecurityWeek .",
-      "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "Le Monde Informatique",
-      "origine": "fr",
-      "titre": "Les lunettes Meta dans le viseur de la justice néerlandaise",
-      "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/les-lunettes-meta-dans-le-viseur-de-la-justice-neerlandaise",
-      "date": "2026-11-26T16:18:59+00:00",
-      "resume": "Deux associations néerlandaises demandent à la justice de suspendre la commercialisation des lunettes connectées de Meta et Ray-Ban. Elles dénoncent un dispositif qui permet de filmer des personnes à leur insu, en contradiction avec les règles européennes sur la protection de la vie privée.",
-      "attaque": false,
-      "cves": []
-    },
-    {
-      "source": "IT-Connect",
-      "origine": "fr",
-      "titre": "Jusqu’à 50 navires piratés via des failles FortiGate : l’Iran soupçonné par les États-Unis",
-      "lien": "https://www.it-connect.fr/navires-pirates-iran-fortigate/",
-      "date": "2026-11-26T16:14:00+00:00",
-      "resume": "Pétroliers, méthanier : jusqu'à 50 navires auraient subi une cyberattaque via des pare-feu FortiGate non patchés. Washington soupçonne l'Iran. Le post Jusqu’à 50 navires piratés via des failles FortiGate : l’Iran soupçonné par les États-Unis a été publié sur IT-Connect .",
       "attaque": true,
       "cves": []
     }
