@@ -1,41 +1,71 @@
 {
-  "genere_le": "2026-11-30T18:56:24.469836+00:00",
+  "genere_le": "2026-11-30T23:49:21.678546+00:00",
   "fenetre_jours": 3,
   "stats": {
     "urgentes": 0,
     "alertes_certfr": 0,
     "avis_certfr": 0,
-    "kev": 0,
-    "cve_critiques": 23,
-    "attaques": 31
+    "kev": 2,
+    "cve_critiques": 18,
+    "attaques": 32
   },
   "priorites": [
     {
-      "cle": "CVE-2026-138356",
-      "cve": "CVE-2026-138356",
+      "cle": "CVE-2026-61500",
+      "cve": "CVE-2026-61500",
       "cves": [],
-      "titre": "CVE-2026-138356",
-      "resume": "A vulnerability was found in D-Link DMS-3130 and DXS-3130 1.20.P006. Affected is an unknown function of the file application/webroot/lua/DataStore/369_copyfile.lua. The manipulation of the argument http_src_file results in os command injection. The attack may be performed from remote. The exploit h…",
-      "editeur": null,
-      "produit": null,
-      "score": 21,
+      "titre": "Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability",
+      "resume": "Rejetto HTTP File Server (HFS) contains a use of cryptographically weak pseudo-random number generator vulnerability that allows an unauthenticated remote attacker to recover the session-cookie signing key from predictable values in login responses, forge an administrator session cookie, and execut…",
+      "editeur": "Rejetto",
+      "produit": "HTTP File Server (HFS)",
+      "score": 36,
       "raisons": [
         {
-          "code": "cvss",
-          "label": "CVSS 9.1"
+          "code": "kev",
+          "label": "Exploitée activement"
         }
       ],
-      "cvss": 9.1,
-      "epss": 0.0296,
-      "epss_percentile": 0.8795,
+      "cvss": null,
+      "epss": 0.0227,
+      "epss_percentile": 0.8382,
       "sources": [
         {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-138356"
+          "nom": "CISA KEV",
+          "lien": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
         }
       ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-138356",
-      "date": "2026-11-30T02:17:48.737000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-61500",
+      "date": "2026-11-30T00:00:00+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-125160",
+      "cve": "CVE-2026-125160",
+      "cves": [],
+      "titre": "TYPO3 CMS Information Disclosure Vulnerability",
+      "resume": "TYPO3 CMS contains a generation of error message containing sensitive information vulnerability that could allow an unauthenticated remote attacker to disclose upload storage paths and determine the public URL of attacker-uploaded files, potentially enabling cross-site scripting under affected conf…",
+      "editeur": "TYPO3",
+      "produit": "TYPO3 CMS",
+      "score": 35,
+      "raisons": [
+        {
+          "code": "kev",
+          "label": "Exploitée activement"
+        }
+      ],
+      "cvss": null,
+      "epss": 0.0052,
+      "epss_percentile": 0.3783,
+      "sources": [
+        {
+          "nom": "CISA KEV",
+          "lien": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-125160",
+      "date": "2026-11-30T00:00:00+00:00",
       "origines": [
         "int"
       ]
@@ -96,66 +126,6 @@
       ],
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-138290",
       "date": "2026-11-29T18:17:07.420000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-138287",
-      "cve": "CVE-2026-138287",
-      "cves": [],
-      "titre": "CVE-2026-138287",
-      "resume": "A flaw has been found in D-Link DSL-2640B 3.0.6.0.41. The impacted element is the function cgiPortMapQrySwitch of the file portmapcfg.cmd of the component Endpoint. This manipulation of the argument pmapCfgName causes os command injection. The attack can be initiated remotely. The exploit has been…",
-      "editeur": null,
-      "produit": null,
-      "score": 21,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 10.0"
-        }
-      ],
-      "cvss": 10.0,
-      "epss": 0.0303,
-      "epss_percentile": 0.8825,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-138287"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-138287",
-      "date": "2026-11-29T17:17:28.297000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-138279",
-      "cve": "CVE-2026-138279",
-      "cves": [],
-      "titre": "CVE-2026-138279",
-      "resume": "A vulnerability has been found in D-Link DIR-X1860Z 1.0.7.260821.161908. Affected is an unknown function of the file /www/cgi-bin/telnet. The manipulation of the argument x leads to os command injection. The attack may be initiated remotely. The exploit has been disclosed to the public and may be u…",
-      "editeur": null,
-      "produit": null,
-      "score": 21,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 10.0"
-        }
-      ],
-      "cvss": 10.0,
-      "epss": 0.0247,
-      "epss_percentile": 0.8523,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-138279"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-138279",
-      "date": "2026-11-29T15:16:58.010000+00:00",
       "origines": [
         "int"
       ]
@@ -251,31 +221,151 @@
       ]
     },
     {
-      "cle": "CVE-2026-138004",
-      "cve": "CVE-2026-138004",
+      "cle": "CVE-2026-90958",
+      "cve": "CVE-2026-90958",
       "cves": [],
-      "titre": "CVE-2026-138004",
-      "resume": "A security vulnerability has been detected in TRENDnet TEW-751DR and TEW-733GR 1.03B01. Affected is the function soapcgi_main of the file /soap.cgi of the component UPnP Igd Control Endpoint. Such manipulation of the argument service leads to os command injection. The attack may be performed from r…",
+      "titre": "CVE-2026-90958",
+      "resume": "A flaw was found in FreeIPA. When AD-trust/SMB support is enabled, SMB/NTLM authentication does not increment the account-lockout failure counter used by Kerberos authentication, allowing an attacker to make unlimited password-guessing attempts against an account over SMB without triggering the con…",
       "editeur": null,
       "produit": null,
-      "score": 21,
+      "score": 20,
       "raisons": [
         {
           "code": "cvss",
-          "label": "CVSS 10.0"
+          "label": "CVSS 9.1"
         }
       ],
-      "cvss": 10.0,
-      "epss": 0.0214,
-      "epss_percentile": 0.8276,
+      "cvss": 9.1,
+      "epss": null,
+      "epss_percentile": null,
       "sources": [
         {
           "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-138004"
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-90958"
         }
       ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-138004",
-      "date": "2026-11-27T23:16:36.390000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-90958",
+      "date": "2026-11-30T23:17:27.523000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-115422",
+      "cve": "CVE-2026-115422",
+      "cves": [],
+      "titre": "CVE-2026-115422",
+      "resume": "A flaw was found in 389 Directory Server. The Virtual List View (VLV) candidate-list construction evaluates LDAP search filters without enforcing attribute access controls, then publishes the resulting candidate count in the VLV response control. A client permitted to issue VLV requests can submit…",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.8"
+        }
+      ],
+      "cvss": 9.8,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-115422"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-115422",
+      "date": "2026-11-30T23:17:22.990000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-108122",
+      "cve": "CVE-2026-108122",
+      "cves": [],
+      "titre": "CVE-2026-108122",
+      "resume": "A flaw was found in FreeIPA. When NT hash generation is disabled, the `ipaNTHash` attribute written on the next password change is a predictable all-zero value instead of being left unset. FreeIPA's Samba passdb backend accepts this value without validating its contents, allowing a remote attacker…",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.8"
+        }
+      ],
+      "cvss": 9.8,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-108122"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-108122",
+      "date": "2026-11-30T23:17:22.700000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-107934",
+      "cve": "CVE-2026-107934",
+      "cves": [],
+      "titre": "CVE-2026-107934",
+      "resume": "A privilege escalation from host to domain admin vulnerability was found in the FreeIPA project. The krbPrincipalMatch matching rule used to enforce Kerberos principal name uniqueness does not perform RFC 4517 insignificant-space normalization, allowing a user who controls a service principal (such…",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.1"
+        }
+      ],
+      "cvss": 9.1,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-107934"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-107934",
+      "date": "2026-11-30T23:17:22.543000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2023-54425",
+      "cve": "CVE-2023-54425",
+      "cves": [],
+      "titre": "CVE-2023-54425",
+      "resume": "Kedacom Phoenix surveillance platform streaming media server through 1R2SP8Fix5L contains an unrestricted file upload vulnerability in the /pmc-bin/upload_fcgi endpoint that allows unauthenticated attackers to write arbitrary files outside the intended upload directory. Attackers can send a multipa…",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.8"
+        }
+      ],
+      "cvss": 9.8,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2023-54425"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2023-54425",
+      "date": "2026-11-30T19:17:42.600000+00:00",
       "origines": [
         "int"
       ]
@@ -401,36 +491,6 @@
       ]
     },
     {
-      "cle": "CVE-2026-138392",
-      "cve": "CVE-2026-138392",
-      "cves": [],
-      "titre": "CVE-2026-138392",
-      "resume": "A vulnerability was found in Tenda CP3 Pro 27.5.52.101. This affects the function CNetApp::OnConfigNetwork of the file /bin/Kylin. The manipulation results in command injection. The attack may be launched remotely.",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 9.9"
-        }
-      ],
-      "cvss": 9.9,
-      "epss": 0.0178,
-      "epss_percentile": 0.7877,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-138392"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-138392",
-      "date": "2026-11-30T07:16:46.450000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
       "cle": "CVE-2026-138391",
       "cve": "CVE-2026-138391",
       "cves": [],
@@ -491,36 +551,6 @@
       ]
     },
     {
-      "cle": "CVE-2017-20292",
-      "cve": "CVE-2017-20292",
-      "cves": [],
-      "titre": "CVE-2017-20292",
-      "resume": "Cerio DT-300N CenOS 3.0 firmware through 1.1.12 contains an undocumented operator web account with hard-coded default password 1234 that allows unauthenticated attackers to log in. Attackers can authenticate to the web management interface as operator and reach functions including Save.cgi to gain…",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 9.8"
-        }
-      ],
-      "cvss": 9.8,
-      "epss": 0.0066,
-      "epss_percentile": 0.467,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2017-20292"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2017-20292",
-      "date": "2026-11-29T16:17:51.280000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
       "cle": "CVE-2026-138278",
       "cve": "CVE-2026-138278",
       "cves": [],
@@ -551,36 +581,6 @@
       ]
     },
     {
-      "cle": "CVE-2026-138274",
-      "cve": "CVE-2026-138274",
-      "cves": [],
-      "titre": "CVE-2026-138274",
-      "resume": "A weakness has been identified in Tenda W12 3.0.0.7. The affected element is the function loginCheck of the file /bin/httpd of the component Web Management Interface. This manipulation causes improper authentication. It is possible to initiate the attack remotely. The exploit has been made availabl…",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 10.0"
-        }
-      ],
-      "cvss": 10.0,
-      "epss": 0.0095,
-      "epss_percentile": 0.5975,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-138274"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-138274",
-      "date": "2026-11-29T14:17:02.080000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
       "cle": "CVE-2026-138223",
       "cve": "CVE-2026-138223",
       "cves": [],
@@ -606,96 +606,6 @@
       ],
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-138223",
       "date": "2026-11-29T13:17:04.543000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-138199",
-      "cve": "CVE-2026-138199",
-      "cves": [],
-      "titre": "CVE-2026-138199",
-      "resume": "A vulnerability was found in D-Link DIR-629 1.03.B01 CN. This affects the function dhcps4start of the file /etc/services/DHCPS/dhcpserver.php of the component DHCP Server. The manipulation of the argument domain results in os command injection. The attack may be performed from remote. The exploit h…",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 9.9"
-        }
-      ],
-      "cvss": 9.9,
-      "epss": 0.0187,
-      "epss_percentile": 0.7997,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-138199"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-138199",
-      "date": "2026-11-29T06:17:52.367000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-138091",
-      "cve": "CVE-2026-138091",
-      "cves": [],
-      "titre": "CVE-2026-138091",
-      "resume": "A vulnerability was identified in Tenda AC10U 15.03.06.48. This affects the function TendaTelnet of the file /goform/telnet of the component Web UI. The manipulation leads to missing authentication. The attack is possible to be carried out remotely. The exploit is publicly available and might be us…",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 10.0"
-        }
-      ],
-      "cvss": 10.0,
-      "epss": 0.014,
-      "epss_percentile": 0.7267,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-138091"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-138091",
-      "date": "2026-11-28T23:16:57.900000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-138003",
-      "cve": "CVE-2026-138003",
-      "cves": [],
-      "titre": "CVE-2026-138003",
-      "resume": "A weakness has been identified in TRENDnet TEW-751DR 1.03B01. This impacts the function FUN_0040ed90 of the file wfadev.cgi of the component UPnP/WFA. This manipulation of the argument SOAPAction causes stack-based buffer overflow. The attack is possible to be carried out remotely. A high degree of…",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 9.0"
-        }
-      ],
-      "cvss": 9.0,
-      "epss": 0.0066,
-      "epss_percentile": 0.4653,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-138003"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-138003",
-      "date": "2026-11-27T22:17:54.837000+00:00",
       "origines": [
         "int"
       ]
@@ -767,18 +677,35 @@
     }
   ],
   "certfr": [],
-  "kev": [],
-  "nvd": [
+  "kev": [
     {
-      "source": "NVD",
+      "source": "CISA KEV",
       "origine": "int",
-      "cve": "CVE-2026-138004",
-      "resume": "A security vulnerability has been detected in TRENDnet TEW-751DR and TEW-733GR 1.03B01. Affected is the function soapcgi_main of the file /soap.cgi of the component UPnP Igd Control Endpoint. Such manipulation of the argument service leads to os command injection. The attack may be performed from r…",
-      "score": 10.0,
-      "severite": "CRITICAL",
-      "date": "2026-11-27T23:16:36.390000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-138004"
+      "cve": "CVE-2026-125160",
+      "titre": "TYPO3 CMS Information Disclosure Vulnerability",
+      "editeur": "TYPO3",
+      "produit": "TYPO3 CMS",
+      "resume": "TYPO3 CMS contains a generation of error message containing sensitive information vulnerability that could allow an unauthenticated remote attacker to disclose upload storage paths and determine the public URL of attacker-uploaded files, potentially enabling cross-site scripting under affected conf…",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triag…",
+      "date": "2026-11-30T00:00:00+00:00",
+      "ransomware": false,
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-125160"
     },
+    {
+      "source": "CISA KEV",
+      "origine": "int",
+      "cve": "CVE-2026-61500",
+      "titre": "Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability",
+      "editeur": "Rejetto",
+      "produit": "HTTP File Server (HFS)",
+      "resume": "Rejetto HTTP File Server (HFS) contains a use of cryptographically weak pseudo-random number generator vulnerability that allows an unauthenticated remote attacker to recover the session-cookie signing key from predictable values in login responses, forge an administrator session cookie, and execut…",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triag…",
+      "date": "2026-11-30T00:00:00+00:00",
+      "ransomware": false,
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-61500"
+    }
+  ],
+  "nvd": [
     {
       "source": "NVD",
       "origine": "int",
@@ -798,16 +725,6 @@
       "severite": "CRITICAL",
       "date": "2026-11-28T23:16:57.713000+00:00",
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-138090"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
-      "cve": "CVE-2026-138091",
-      "resume": "A vulnerability was identified in Tenda AC10U 15.03.06.48. This affects the function TendaTelnet of the file /goform/telnet of the component Web UI. The manipulation leads to missing authentication. The attack is possible to be carried out remotely. The exploit is publicly available and might be us…",
-      "score": 10.0,
-      "severite": "CRITICAL",
-      "date": "2026-11-28T23:16:57.900000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-138091"
     },
     {
       "source": "NVD",
@@ -832,16 +749,6 @@
     {
       "source": "NVD",
       "origine": "int",
-      "cve": "CVE-2026-138274",
-      "resume": "A weakness has been identified in Tenda W12 3.0.0.7. The affected element is the function loginCheck of the file /bin/httpd of the component Web Management Interface. This manipulation causes improper authentication. It is possible to initiate the attack remotely. The exploit has been made availabl…",
-      "score": 10.0,
-      "severite": "CRITICAL",
-      "date": "2026-11-29T14:17:02.080000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-138274"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
       "cve": "CVE-2026-138278",
       "resume": "A flaw has been found in D-Link DIR-X1860Z 1.0.7.260821.161908. This impacts the function hexString2bin of the file liblubus.so of the component routerd. Executing a manipulation of the argument key_index can lead to stack-based buffer overflow. The attack can be launched remotely. The exploit has…",
       "score": 10.0,
@@ -852,32 +759,12 @@
     {
       "source": "NVD",
       "origine": "int",
-      "cve": "CVE-2026-138279",
-      "resume": "A vulnerability has been found in D-Link DIR-X1860Z 1.0.7.260821.161908. Affected is an unknown function of the file /www/cgi-bin/telnet. The manipulation of the argument x leads to os command injection. The attack may be initiated remotely. The exploit has been disclosed to the public and may be u…",
-      "score": 10.0,
-      "severite": "CRITICAL",
-      "date": "2026-11-29T15:16:58.010000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-138279"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
       "cve": "CVE-2026-138286",
       "resume": "A vulnerability was detected in ComputerUseAgent AutoCua up to 0.1.9. The affected element is the function _is_owner_chat of the file AutoCua/mac/remote_connection/telegram/service.py of the component Telegram Remote-Control Service. The manipulation results in improper authentication. It is possib…",
       "score": 10.0,
       "severite": "CRITICAL",
       "date": "2026-11-29T17:17:27.180000+00:00",
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-138286"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
-      "cve": "CVE-2026-138287",
-      "resume": "A flaw has been found in D-Link DSL-2640B 3.0.6.0.41. The impacted element is the function cgiPortMapQrySwitch of the file portmapcfg.cmd of the component Endpoint. This manipulation of the argument pmapCfgName causes os command injection. The attack can be initiated remotely. The exploit has been…",
-      "score": 10.0,
-      "severite": "CRITICAL",
-      "date": "2026-11-29T17:17:28.297000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-138287"
     },
     {
       "source": "NVD",
@@ -922,36 +809,6 @@
     {
       "source": "NVD",
       "origine": "int",
-      "cve": "CVE-2026-138199",
-      "resume": "A vulnerability was found in D-Link DIR-629 1.03.B01 CN. This affects the function dhcps4start of the file /etc/services/DHCPS/dhcpserver.php of the component DHCP Server. The manipulation of the argument domain results in os command injection. The attack may be performed from remote. The exploit h…",
-      "score": 9.9,
-      "severite": "CRITICAL",
-      "date": "2026-11-29T06:17:52.367000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-138199"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
-      "cve": "CVE-2026-138392",
-      "resume": "A vulnerability was found in Tenda CP3 Pro 27.5.52.101. This affects the function CNetApp::OnConfigNetwork of the file /bin/Kylin. The manipulation results in command injection. The attack may be launched remotely.",
-      "score": 9.9,
-      "severite": "CRITICAL",
-      "date": "2026-11-30T07:16:46.450000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-138392"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
-      "cve": "CVE-2017-20292",
-      "resume": "Cerio DT-300N CenOS 3.0 firmware through 1.1.12 contains an undocumented operator web account with hard-coded default password 1234 that allows unauthenticated attackers to log in. Attackers can authenticate to the web management interface as operator and reach functions including Save.cgi to gain…",
-      "score": 9.8,
-      "severite": "CRITICAL",
-      "date": "2026-11-29T16:17:51.280000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2017-20292"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
       "cve": "CVE-2026-127148",
       "resume": "The CmpChannelMgr and CmpChannelMgrEmbedded components of the CODESYS Control runtime system performs improper length checking when handling online service packets, resulting in an out-of-bounds write. By sending a specially crafted packet, an unauthenticated remote attacker can exploit this flaw t…",
       "score": 9.8,
@@ -982,25 +839,115 @@
     {
       "source": "NVD",
       "origine": "int",
-      "cve": "CVE-2026-138356",
-      "resume": "A vulnerability was found in D-Link DMS-3130 and DXS-3130 1.20.P006. Affected is an unknown function of the file application/webroot/lua/DataStore/369_copyfile.lua. The manipulation of the argument http_src_file results in os command injection. The attack may be performed from remote. The exploit h…",
-      "score": 9.1,
+      "cve": "CVE-2023-54425",
+      "resume": "Kedacom Phoenix surveillance platform streaming media server through 1R2SP8Fix5L contains an unrestricted file upload vulnerability in the /pmc-bin/upload_fcgi endpoint that allows unauthenticated attackers to write arbitrary files outside the intended upload directory. Attackers can send a multipa…",
+      "score": 9.8,
       "severite": "CRITICAL",
-      "date": "2026-11-30T02:17:48.737000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-138356"
+      "date": "2026-11-30T19:17:42.600000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2023-54425"
     },
     {
       "source": "NVD",
       "origine": "int",
-      "cve": "CVE-2026-138003",
-      "resume": "A weakness has been identified in TRENDnet TEW-751DR 1.03B01. This impacts the function FUN_0040ed90 of the file wfadev.cgi of the component UPnP/WFA. This manipulation of the argument SOAPAction causes stack-based buffer overflow. The attack is possible to be carried out remotely. A high degree of…",
-      "score": 9.0,
+      "cve": "CVE-2026-108122",
+      "resume": "A flaw was found in FreeIPA. When NT hash generation is disabled, the `ipaNTHash` attribute written on the next password change is a predictable all-zero value instead of being left unset. FreeIPA's Samba passdb backend accepts this value without validating its contents, allowing a remote attacker…",
+      "score": 9.8,
       "severite": "CRITICAL",
-      "date": "2026-11-27T22:17:54.837000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-138003"
+      "date": "2026-11-30T23:17:22.700000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-108122"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-115422",
+      "resume": "A flaw was found in 389 Directory Server. The Virtual List View (VLV) candidate-list construction evaluates LDAP search filters without enforcing attribute access controls, then publishes the resulting candidate count in the VLV response control. A client permitted to issue VLV requests can submit…",
+      "score": 9.8,
+      "severite": "CRITICAL",
+      "date": "2026-11-30T23:17:22.990000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-115422"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-107934",
+      "resume": "A privilege escalation from host to domain admin vulnerability was found in the FreeIPA project. The krbPrincipalMatch matching rule used to enforce Kerberos principal name uniqueness does not perform RFC 4517 insignificant-space normalization, allowing a user who controls a service principal (such…",
+      "score": 9.1,
+      "severite": "CRITICAL",
+      "date": "2026-11-30T23:17:22.543000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-107934"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-90958",
+      "resume": "A flaw was found in FreeIPA. When AD-trust/SMB support is enabled, SMB/NTLM authentication does not increment the account-lockout failure counter used by Kerberos authentication, allowing an attacker to make unlimited password-guessing attempts against an account over SMB without triggering the con…",
+      "score": 9.1,
+      "severite": "CRITICAL",
+      "date": "2026-11-30T23:17:27.523000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-90958"
     }
   ],
   "presse": [
+    {
+      "source": "BleepingComputer",
+      "origine": "int",
+      "titre": "New Google Authenticator update locks iOS 27 users out of accounts",
+      "lien": "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/",
+      "date": "2026-11-30T23:16:29+00:00",
+      "resume": "A new Google Authenticator update released today is causing the app to crash immediately upon launch on iPhones running iOS 27, preventing users from accessing their two-factor authentication (2FA) codes and locking some out of their online accounts. [...]",
+      "attaque": false,
+      "cves": []
+    },
+    {
+      "source": "BleepingComputer",
+      "origine": "int",
+      "titre": "Turnitin confirms student data exposed in education platform breach",
+      "lien": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/",
+      "date": "2026-11-30T21:26:26+00:00",
+      "resume": "Education technology company Turnitin has issued an update on last week's cyberattack, confirming that threat actors gained unauthorized access to certain systems between October 1 and November 23. [...]",
+      "attaque": true,
+      "cves": []
+    },
+    {
+      "source": "BleepingComputer",
+      "origine": "int",
+      "titre": "German drugstore dm discloses Bazaarvoice customer data breach",
+      "lien": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/",
+      "date": "2026-11-30T20:18:59+00:00",
+      "resume": "German drugstore retailer dm informed customers that their personal information were exposed in a data breach at Bazaarvoice, a third-party service it uses to collect and manage product reviews. [...]",
+      "attaque": true,
+      "cves": []
+    },
+    {
+      "source": "ZATAZ",
+      "origine": "fr",
+      "titre": "Grenoble : un accès à un pare-feu Fortinet mis en vente",
+      "lien": "https://www.zataz.com/grenoble-un-acces-a-un-pare-feu-fortinet-mis-en-vente/",
+      "date": "2026-11-30T19:43:35+00:00",
+      "resume": "Un pirate informatique vend des accès Fortinet et revendique plusieurs intrusions, dont deux entreprises françaises.",
+      "attaque": false,
+      "cves": []
+    },
+    {
+      "source": "ZATAZ",
+      "origine": "fr",
+      "titre": "Cyberattaque en Tchéquie : trois services publics suspendus",
+      "lien": "https://www.zataz.com/cyberattaque-en-tchequie-trois-services-publics-suspendus/",
+      "date": "2026-11-30T19:07:09+00:00",
+      "resume": "Cyberattaque : trois services publics suspendus et une mystérieuse revendication signée Gothic Panda.",
+      "attaque": true,
+      "cves": []
+    },
+    {
+      "source": "SecurityWeek",
+      "origine": "int",
+      "titre": "pCloud Says Hackers Accessed Encrypted Password Manager Data",
+      "lien": "https://www.securityweek.com/pcloud-says-hackers-accessed-encrypted-password-manager-data/",
+      "date": "2026-11-30T18:55:41+00:00",
+      "resume": "pCloud says attackers could see user emails and an encrypted copy of pCloud Pass data but not the master passwords protecting it. The post pCloud Says Hackers Accessed Encrypted Password Manager Data appeared first on SecurityWeek .",
+      "attaque": true,
+      "cves": []
+    },
     {
       "source": "ZATAZ",
       "origine": "fr",
@@ -1424,36 +1371,6 @@
       "lien": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
       "date": "2026-11-28T08:08:11+00:00",
       "resume": "Cross-platform password manager pCloud Pass has confirmed it was targeted by a cyber attack after users reported seeing unknown devices being connected to their accounts. \"A cyber attack targeting pCloud Pass occurred, which was promptly contained by the pCloud team,\" the Swiss company said in resp…",
-      "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "IT-Connect",
-      "origine": "fr",
-      "titre": "VMware ESXi et Proxmox VE : des ransomwares déployés avec des identifiants mal protégés",
-      "lien": "https://www.it-connect.fr/blacknevas-ransomware-vmware-esxi-vcenter/",
-      "date": "2026-11-27T19:45:50+00:00",
-      "resume": "BlackNevas et The Gentlemen ont frappé des hyperviseurs VMware ESXi et Proxmox VE avec de simples identifiants volés ou stockés au mauvais endroit. Le post VMware ESXi et Proxmox VE : des ransomwares déployés avec des identifiants mal protégés a été publié sur IT-Connect .",
-      "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "origine": "int",
-      "titre": "pCloud confirms password manager hack after suspicious login alerts",
-      "lien": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/",
-      "date": "2026-11-27T19:26:04+00:00",
-      "resume": "The pCloud Pass password manager suffered a cyberattack, with users reporting that unknown devices had connected to their accounts even with two-factor authentication (2FA) enabled. [...]",
-      "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "origine": "int",
-      "titre": "New Boston Scientific data breach exposes personal, medical info",
-      "lien": "https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/",
-      "date": "2026-11-27T18:57:42+00:00",
-      "resume": "Medical technology company Boston Scientific is sending data breach notices to individuals affected by a cyberattack on the firm. [...]",
       "attaque": true,
       "cves": []
     }
