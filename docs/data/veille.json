@@ -1,13 +1,13 @@
 {
-  "genere_le": "2026-11-30T23:49:21.678546+00:00",
+  "genere_le": "2026-12-01T07:30:33.821521+00:00",
   "fenetre_jours": 3,
   "stats": {
     "urgentes": 0,
     "alertes_certfr": 0,
     "avis_certfr": 0,
     "kev": 2,
-    "cve_critiques": 18,
-    "attaques": 32
+    "cve_critiques": 21,
+    "attaques": 37
   },
   "priorites": [
     {
@@ -18,11 +18,15 @@
       "resume": "Rejetto HTTP File Server (HFS) contains a use of cryptographically weak pseudo-random number generator vulnerability that allows an unauthenticated remote attacker to recover the session-cookie signing key from predictable values in login responses, forge an administrator session cookie, and execut…",
       "editeur": "Rejetto",
       "produit": "HTTP File Server (HFS)",
-      "score": 36,
+      "score": 41,
       "raisons": [
         {
           "code": "kev",
           "label": "Exploitée activement"
+        },
+        {
+          "code": "medias",
+          "label": "Citée par 1 média"
         }
       ],
       "cvss": null,
@@ -32,10 +36,14 @@
         {
           "nom": "CISA KEV",
           "lien": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "nom": "The Hacker News",
+          "lien": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html"
         }
       ],
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-61500",
-      "date": "2026-11-30T00:00:00+00:00",
+      "date": "2026-12-01T05:10:24+00:00",
       "origines": [
         "int"
       ]
@@ -221,6 +229,126 @@
       ]
     },
     {
+      "cle": "CVE-2026-124997",
+      "cve": "CVE-2026-124997",
+      "cves": [],
+      "titre": "CVE-2026-124997",
+      "resume": "The WP Remote Users Sync plugin for WordPress is vulnerable to Privilege Escalation via Account Takeover in versions up to, and including, 2.3.0. The `handle_notification()` function in the Password sync action resolves the target user exclusively by login string via `get_user_by('login', $data['us…",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.8"
+        }
+      ],
+      "cvss": 9.8,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-124997"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-124997",
+      "date": "2026-12-01T06:17:23.540000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-140042",
+      "cve": "CVE-2026-140042",
+      "cves": [],
+      "titre": "CVE-2026-140042",
+      "resume": "A vulnerability has been found in WAVLINK WL-WN530BE1-A M30BE1_V251117. This affects the function FUN_0001f94c of the file /protocol.csp of the component ioos. The manipulation of the argument device_name leads to stack-based buffer overflow. The attack is possible to be carried out remotely. The e…",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.9"
+        }
+      ],
+      "cvss": 9.9,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-140042"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-140042",
+      "date": "2026-12-01T05:18:40.367000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-140040",
+      "cve": "CVE-2026-140040",
+      "cves": [],
+      "titre": "CVE-2026-140040",
+      "resume": "A vulnerability was detected in WAVLINK WL-WN530BE1-A M30BE1_V251117. The affected element is the function port_forward of the file /protocol.csp of the component ioos. Performing a manipulation of the argument Name results in os command injection. Remote exploitation of the attack is possible. The…",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.9"
+        }
+      ],
+      "cvss": 9.9,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-140040"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-140040",
+      "date": "2026-12-01T04:17:20.420000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-140094",
+      "cve": "CVE-2026-140094",
+      "cves": [],
+      "titre": "CVE-2026-140094",
+      "resume": "A flaw was found in openshift-apiserver. Incomplete authorization checks in the TemplateInstance instantiation mechanism allow requests to specify arbitrary group memberships without proper validation. An authenticated attacker with standard template creation permissions (such as the default self-p…",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.9"
+        }
+      ],
+      "cvss": 9.9,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-140094"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-140094",
+      "date": "2026-12-01T02:18:04.507000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
       "cle": "CVE-2026-90958",
       "cve": "CVE-2026-90958",
       "cves": [],
@@ -246,36 +374,6 @@
       ],
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-90958",
       "date": "2026-11-30T23:17:27.523000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-115422",
-      "cve": "CVE-2026-115422",
-      "cves": [],
-      "titre": "CVE-2026-115422",
-      "resume": "A flaw was found in 389 Directory Server. The Virtual List View (VLV) candidate-list construction evaluates LDAP search filters without enforcing attribute access controls, then publishes the resulting candidate count in the VLV response control. A client permitted to issue VLV requests can submit…",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 9.8"
-        }
-      ],
-      "cvss": 9.8,
-      "epss": null,
-      "epss_percentile": null,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-115422"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-115422",
-      "date": "2026-11-30T23:17:22.990000+00:00",
       "origines": [
         "int"
       ]
@@ -614,21 +712,25 @@
       "cle": "CVE-2026-125812",
       "cve": "CVE-2026-125812",
       "cves": [],
-      "titre": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
+      "titre": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution",
       "resume": "",
       "editeur": null,
       "produit": null,
-      "score": 10,
+      "score": 15,
       "raisons": [
         {
           "code": "medias",
-          "label": "Citée par 2 médias"
+          "label": "Citée par 3 médias"
         }
       ],
       "cvss": null,
       "epss": 0.0131,
       "epss_percentile": 0.7068,
       "sources": [
+        {
+          "nom": "The Hacker News",
+          "lien": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html"
+        },
         {
           "nom": "BleepingComputer",
           "lien": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/"
@@ -639,7 +741,7 @@
         }
       ],
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-125812",
-      "date": "2026-11-30T16:20:14+00:00",
+      "date": "2026-12-01T06:20:22+00:00",
       "origines": [
         "fr",
         "int"
@@ -809,6 +911,36 @@
     {
       "source": "NVD",
       "origine": "int",
+      "cve": "CVE-2026-140094",
+      "resume": "A flaw was found in openshift-apiserver. Incomplete authorization checks in the TemplateInstance instantiation mechanism allow requests to specify arbitrary group memberships without proper validation. An authenticated attacker with standard template creation permissions (such as the default self-p…",
+      "score": 9.9,
+      "severite": "CRITICAL",
+      "date": "2026-12-01T02:18:04.507000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-140094"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-140040",
+      "resume": "A vulnerability was detected in WAVLINK WL-WN530BE1-A M30BE1_V251117. The affected element is the function port_forward of the file /protocol.csp of the component ioos. Performing a manipulation of the argument Name results in os command injection. Remote exploitation of the attack is possible. The…",
+      "score": 9.9,
+      "severite": "CRITICAL",
+      "date": "2026-12-01T04:17:20.420000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-140040"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-140042",
+      "resume": "A vulnerability has been found in WAVLINK WL-WN530BE1-A M30BE1_V251117. This affects the function FUN_0001f94c of the file /protocol.csp of the component ioos. The manipulation of the argument device_name leads to stack-based buffer overflow. The attack is possible to be carried out remotely. The e…",
+      "score": 9.9,
+      "severite": "CRITICAL",
+      "date": "2026-12-01T05:18:40.367000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-140042"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
       "cve": "CVE-2026-127148",
       "resume": "The CmpChannelMgr and CmpChannelMgrEmbedded components of the CODESYS Control runtime system performs improper length checking when handling online service packets, resulting in an out-of-bounds write. By sending a specially crafted packet, an unauthenticated remote attacker can exploit this flaw t…",
       "score": 9.8,
@@ -859,12 +991,12 @@
     {
       "source": "NVD",
       "origine": "int",
-      "cve": "CVE-2026-115422",
-      "resume": "A flaw was found in 389 Directory Server. The Virtual List View (VLV) candidate-list construction evaluates LDAP search filters without enforcing attribute access controls, then publishes the resulting candidate count in the VLV response control. A client permitted to issue VLV requests can submit…",
+      "cve": "CVE-2026-124997",
+      "resume": "The WP Remote Users Sync plugin for WordPress is vulnerable to Privilege Escalation via Account Takeover in versions up to, and including, 2.3.0. The `handle_notification()` function in the Password sync action resolves the target user exclusively by login string via `get_user_by('login', $data['us…",
       "score": 9.8,
       "severite": "CRITICAL",
-      "date": "2026-11-30T23:17:22.990000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-115422"
+      "date": "2026-12-01T06:17:23.540000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-124997"
     },
     {
       "source": "NVD",
@@ -888,6 +1020,90 @@
     }
   ],
   "presse": [
+    {
+      "source": "BleepingComputer",
+      "origine": "int",
+      "titre": "Xerox replacing UK printer QR labels after old domain serves porn",
+      "lien": "https://www.bleepingcomputer.com/news/security/xerox-replacing-uk-printer-qr-labels-after-old-domain-serves-porn/",
+      "date": "2026-12-01T07:00:00+00:00",
+      "resume": "Xerox is replacing printer service labels in the UK after QR codes linked to an expired legacy domain now displaying adult content. The company says certain devices are affected and is advising customers not to use the QR codes while replacement labels are rolled out. [...]",
+      "attaque": false,
+      "cves": []
+    },
+    {
+      "source": "SecurityWeek",
+      "origine": "int",
+      "titre": "Anthropic Delays the Training of Its Latest AI Model Over Safety Concerns",
+      "lien": "https://www.securityweek.com/anthropic-delays-the-training-of-its-latest-ai-model-over-safety-concerns/",
+      "date": "2026-12-01T06:56:20+00:00",
+      "resume": "Anthropic is delaying the training of its latest artificial intelligence model by at least six weeks to make sure it meets safety standards. The post Anthropic Delays the Training of Its Latest AI Model Over Safety Concerns appeared first on SecurityWeek .",
+      "attaque": false,
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "origine": "int",
+      "titre": "Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack",
+      "lien": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html",
+      "date": "2026-12-01T06:26:48+00:00",
+      "resume": "A breach of Canada's online system for military and strategic export permits was uncovered last Wednesday, during weeks of unauthorized activity on federal networks that the government suspects involved AI-enabled tools. Global Affairs Canada, the country's foreign ministry, took the system, New Ex…",
+      "attaque": true,
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "origine": "int",
+      "titre": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution",
+      "lien": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html",
+      "date": "2026-12-01T06:20:22+00:00",
+      "resume": "Threat actors are actively exploiting a newly patched critical security flaw in the WP Rocket caching plugin for WordPress. The vulnerability, tracked as CVE-2026-125812, is rated 9.8 on the CVSS scoring system. It affects all versions of the plugin prior to version 3.24.2, which was released on No…",
+      "attaque": true,
+      "cves": [
+        "CVE-2026-125812"
+      ]
+    },
+    {
+      "source": "IT-Connect",
+      "origine": "fr",
+      "titre": "React2Keys : une campagne automatisée exploite React2Shell pour voler plus de 50 000 secrets",
+      "lien": "https://www.it-connect.fr/react2keys-react2shell-vol-secrets/",
+      "date": "2026-12-01T05:57:43+00:00",
+      "resume": "La campagne React2Keys exploite la faille React2Shell dans Next.js : plus de 50 000 clés cloud, d'IA et de bases de données volées. Voici l'essentiel à savoir. Le post React2Keys : une campagne automatisée exploite React2Shell pour voler plus de 50 000 secrets a été publié sur IT-Connect .",
+      "attaque": true,
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "origine": "int",
+      "titre": "Google to Let Users Stop AI Training on Their Data Without Losing Search History",
+      "lien": "https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html",
+      "date": "2026-12-01T05:27:31+00:00",
+      "resume": "Google on Monday said it's introducing a new granular setting that gives users more control of their data, allowing them to opt out of their data being used to train artificial intelligence (AI) models while keeping their search history enabled. \"With this update, you can keep your Search Services…",
+      "attaque": false,
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "origine": "int",
+      "titre": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
+      "lien": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html",
+      "date": "2026-12-01T05:10:24+00:00",
+      "resume": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added two security flaws impacting Rejetto HTTP File Server (HFS) and TYPO3 to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below - CVE-2026-61500…",
+      "attaque": true,
+      "cves": [
+        "CVE-2026-61500"
+      ]
+    },
+    {
+      "source": "The Hacker News",
+      "origine": "int",
+      "titre": "Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From Practical",
+      "lien": "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html",
+      "date": "2026-12-01T02:29:47+00:00",
+      "resume": "A quantum algorithm found by Anthropic's unreleased Claude models can, in theory, solve some of the math problems behind ML-KEM and ML-DSA faster than any previously known method as key sizes grow, the company said yesterday. The two schemes are the standards meant to keep data safe from future qua…",
+      "attaque": true,
+      "cves": []
+    },
     {
       "source": "BleepingComputer",
       "origine": "int",
