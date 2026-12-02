@@ -1,13 +1,13 @@
 {
-  "genere_le": "2026-12-01T07:30:33.821521+00:00",
+  "genere_le": "2026-12-02T01:58:38.795032+00:00",
   "fenetre_jours": 3,
   "stats": {
     "urgentes": 0,
     "alertes_certfr": 0,
     "avis_certfr": 0,
     "kev": 2,
-    "cve_critiques": 21,
-    "attaques": 37
+    "cve_critiques": 12,
+    "attaques": 45
   },
   "priorites": [
     {
@@ -25,13 +25,17 @@
           "label": "Exploitée activement"
         },
         {
+          "code": "epss",
+          "label": "EPSS 6 %"
+        },
+        {
           "code": "medias",
           "label": "Citée par 1 média"
         }
       ],
       "cvss": null,
-      "epss": 0.0227,
-      "epss_percentile": 0.8382,
+      "epss": 0.0598,
+      "epss_percentile": 0.9346,
       "sources": [
         {
           "nom": "CISA KEV",
@@ -64,8 +68,8 @@
         }
       ],
       "cvss": null,
-      "epss": 0.0052,
-      "epss_percentile": 0.3783,
+      "epss": 0.0112,
+      "epss_percentile": 0.6706,
       "sources": [
         {
           "nom": "CISA KEV",
@@ -95,7 +99,7 @@
       ],
       "cvss": 10.0,
       "epss": 0.0252,
-      "epss_percentile": 0.8558,
+      "epss_percentile": 0.8527,
       "sources": [
         {
           "nom": "NVD",
@@ -125,7 +129,7 @@
       ],
       "cvss": 10.0,
       "epss": 0.0252,
-      "epss_percentile": 0.8558,
+      "epss_percentile": 0.8527,
       "sources": [
         {
           "nom": "NVD",
@@ -155,7 +159,7 @@
       ],
       "cvss": 10.0,
       "epss": 0.0252,
-      "epss_percentile": 0.8558,
+      "epss_percentile": 0.8527,
       "sources": [
         {
           "nom": "NVD",
@@ -164,96 +168,6 @@
       ],
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-138227",
       "date": "2026-11-29T14:17:01.897000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-138090",
-      "cve": "CVE-2026-138090",
-      "cves": [],
-      "titre": "CVE-2026-138090",
-      "resume": "A vulnerability was determined in Tenda AC10U 15.03.06.48. Affected by this issue is the function ate_ifconfig_set of the file /bin/httpd of the component ATE Service. Executing a manipulation can lead to os command injection. The attack can be executed remotely. The exploit has been publicly discl…",
-      "editeur": null,
-      "produit": null,
-      "score": 21,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 10.0"
-        }
-      ],
-      "cvss": 10.0,
-      "epss": 0.0228,
-      "epss_percentile": 0.8386,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-138090"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-138090",
-      "date": "2026-11-28T23:16:57.713000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-138082",
-      "cve": "CVE-2026-138082",
-      "cves": [],
-      "titre": "CVE-2026-138082",
-      "resume": "A vulnerability has been found in Tenda AC10U 15.03.06.48_multi_TDE01. This vulnerability affects the function ate_ifconfig_set of the file /bin/httpd of the component ATE Service. Such manipulation leads to os command injection. The attack can be executed remotely. The exploit has been disclosed t…",
-      "editeur": null,
-      "produit": null,
-      "score": 21,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 10.0"
-        }
-      ],
-      "cvss": 10.0,
-      "epss": 0.0221,
-      "epss_percentile": 0.833,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-138082"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-138082",
-      "date": "2026-11-28T21:17:06.570000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-124997",
-      "cve": "CVE-2026-124997",
-      "cves": [],
-      "titre": "CVE-2026-124997",
-      "resume": "The WP Remote Users Sync plugin for WordPress is vulnerable to Privilege Escalation via Account Takeover in versions up to, and including, 2.3.0. The `handle_notification()` function in the Password sync action resolves the target user exclusively by login string via `get_user_by('login', $data['us…",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 9.8"
-        }
-      ],
-      "cvss": 9.8,
-      "epss": null,
-      "epss_percentile": null,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-124997"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-124997",
-      "date": "2026-12-01T06:17:23.540000+00:00",
       "origines": [
         "int"
       ]
@@ -274,8 +188,8 @@
         }
       ],
       "cvss": 9.9,
-      "epss": null,
-      "epss_percentile": null,
+      "epss": 0.0078,
+      "epss_percentile": 0.572,
       "sources": [
         {
           "nom": "NVD",
@@ -284,36 +198,6 @@
       ],
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-140042",
       "date": "2026-12-01T05:18:40.367000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-140040",
-      "cve": "CVE-2026-140040",
-      "cves": [],
-      "titre": "CVE-2026-140040",
-      "resume": "A vulnerability was detected in WAVLINK WL-WN530BE1-A M30BE1_V251117. The affected element is the function port_forward of the file /protocol.csp of the component ioos. Performing a manipulation of the argument Name results in os command injection. Remote exploitation of the attack is possible. The…",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 9.9"
-        }
-      ],
-      "cvss": 9.9,
-      "epss": null,
-      "epss_percentile": null,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-140040"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-140040",
-      "date": "2026-12-01T04:17:20.420000+00:00",
       "origines": [
         "int"
       ]
@@ -334,8 +218,8 @@
         }
       ],
       "cvss": 9.9,
-      "epss": null,
-      "epss_percentile": null,
+      "epss": 0.0028,
+      "epss_percentile": 0.2162,
       "sources": [
         {
           "nom": "NVD",
@@ -344,66 +228,6 @@
       ],
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-140094",
       "date": "2026-12-01T02:18:04.507000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-90958",
-      "cve": "CVE-2026-90958",
-      "cves": [],
-      "titre": "CVE-2026-90958",
-      "resume": "A flaw was found in FreeIPA. When AD-trust/SMB support is enabled, SMB/NTLM authentication does not increment the account-lockout failure counter used by Kerberos authentication, allowing an attacker to make unlimited password-guessing attempts against an account over SMB without triggering the con…",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 9.1"
-        }
-      ],
-      "cvss": 9.1,
-      "epss": null,
-      "epss_percentile": null,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-90958"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-90958",
-      "date": "2026-11-30T23:17:27.523000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-108122",
-      "cve": "CVE-2026-108122",
-      "cves": [],
-      "titre": "CVE-2026-108122",
-      "resume": "A flaw was found in FreeIPA. When NT hash generation is disabled, the `ipaNTHash` attribute written on the next password change is a predictable all-zero value instead of being left unset. FreeIPA's Samba passdb backend accepts this value without validating its contents, allowing a remote attacker…",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 9.8"
-        }
-      ],
-      "cvss": 9.8,
-      "epss": null,
-      "epss_percentile": null,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-108122"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-108122",
-      "date": "2026-11-30T23:17:22.700000+00:00",
       "origines": [
         "int"
       ]
@@ -424,8 +248,8 @@
         }
       ],
       "cvss": 9.1,
-      "epss": null,
-      "epss_percentile": null,
+      "epss": 0.0057,
+      "epss_percentile": 0.4843,
       "sources": [
         {
           "nom": "NVD",
@@ -454,8 +278,8 @@
         }
       ],
       "cvss": 9.8,
-      "epss": null,
-      "epss_percentile": null,
+      "epss": 0.0107,
+      "epss_percentile": 0.6569,
       "sources": [
         {
           "nom": "NVD",
@@ -464,66 +288,6 @@
       ],
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2023-54425",
       "date": "2026-11-30T19:17:42.600000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-138670",
-      "cve": "CVE-2026-138670",
-      "cves": [],
-      "titre": "CVE-2026-138670",
-      "resume": "A weakness has been identified in TOTOLINK X6000R up to 9.4.0cu.1458_B20250708. The impacted element is the function setStaticDhcpRules/arp_bind of the file /usr/sbin/shttpd. Executing a manipulation of the argument ip can lead to authentication bypass using alternate channel. The attack can be lau…",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 9.8"
-        }
-      ],
-      "cvss": 9.8,
-      "epss": null,
-      "epss_percentile": null,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-138670"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-138670",
-      "date": "2026-11-30T18:18:56.440000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-137903",
-      "cve": "CVE-2026-137903",
-      "cves": [],
-      "titre": "CVE-2026-137903",
-      "resume": "Improper neutralization of special elements used in an SQL command ('SQL injection') vulnerability in Yirmibeş Yazılım ve Danışmanlık MY ERP allows SQL Injection. This issue affects MY ERP: before 1.204.",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 9.8"
-        }
-      ],
-      "cvss": 9.8,
-      "epss": null,
-      "epss_percentile": null,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-137903"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-137903",
-      "date": "2026-11-30T14:17:31.367000+00:00",
       "origines": [
         "int"
       ]
@@ -545,7 +309,7 @@
       ],
       "cvss": 10.0,
       "epss": 0.0109,
-      "epss_percentile": 0.6508,
+      "epss_percentile": 0.6639,
       "sources": [
         {
           "nom": "NVD",
@@ -554,36 +318,6 @@
       ],
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-138407",
       "date": "2026-11-30T09:17:23.320000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-127148",
-      "cve": "CVE-2026-127148",
-      "cves": [],
-      "titre": "CVE-2026-127148",
-      "resume": "The CmpChannelMgr and CmpChannelMgrEmbedded components of the CODESYS Control runtime system performs improper length checking when handling online service packets, resulting in an out-of-bounds write. By sending a specially crafted packet, an unauthenticated remote attacker can exploit this flaw t…",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 9.8"
-        }
-      ],
-      "cvss": 9.8,
-      "epss": 0.0097,
-      "epss_percentile": 0.604,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-127148"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-127148",
-      "date": "2026-11-30T09:17:19.433000+00:00",
       "origines": [
         "int"
       ]
@@ -605,7 +339,7 @@
       ],
       "cvss": 10.0,
       "epss": 0.0088,
-      "epss_percentile": 0.5688,
+      "epss_percentile": 0.6015,
       "sources": [
         {
           "nom": "NVD",
@@ -634,8 +368,8 @@
         }
       ],
       "cvss": 10.0,
-      "epss": 0.0152,
-      "epss_percentile": 0.7491,
+      "epss": 0.0173,
+      "epss_percentile": 0.7826,
       "sources": [
         {
           "nom": "NVD",
@@ -665,7 +399,7 @@
       ],
       "cvss": 10.0,
       "epss": 0.0088,
-      "epss_percentile": 0.5688,
+      "epss_percentile": 0.6015,
       "sources": [
         {
           "nom": "NVD",
@@ -694,8 +428,8 @@
         }
       ],
       "cvss": 10.0,
-      "epss": 0.0101,
-      "epss_percentile": 0.6227,
+      "epss": 0.0119,
+      "epss_percentile": 0.6887,
       "sources": [
         {
           "nom": "NVD",
@@ -709,6 +443,40 @@
       ]
     },
     {
+      "cle": "CVE-2026-97631",
+      "cve": "CVE-2026-97631",
+      "cves": [],
+      "titre": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
+      "resume": "",
+      "editeur": null,
+      "produit": null,
+      "score": 15,
+      "raisons": [
+        {
+          "code": "repandu",
+          "label": "Produit très répandu"
+        },
+        {
+          "code": "medias",
+          "label": "Citée par 1 média"
+        }
+      ],
+      "cvss": null,
+      "epss": 0.0142,
+      "epss_percentile": 0.7359,
+      "sources": [
+        {
+          "nom": "The Hacker News",
+          "lien": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-97631",
+      "date": "2026-12-01T16:31:45+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
       "cle": "CVE-2026-125812",
       "cve": "CVE-2026-125812",
       "cves": [],
@@ -716,24 +484,24 @@
       "resume": "",
       "editeur": null,
       "produit": null,
-      "score": 15,
+      "score": 12,
       "raisons": [
         {
+          "code": "epss",
+          "label": "EPSS 7 %"
+        },
+        {
           "code": "medias",
-          "label": "Citée par 3 médias"
+          "label": "Citée par 2 médias"
         }
       ],
       "cvss": null,
-      "epss": 0.0131,
-      "epss_percentile": 0.7068,
+      "epss": 0.0732,
+      "epss_percentile": 0.9451,
       "sources": [
         {
           "nom": "The Hacker News",
           "lien": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html"
-        },
-        {
-          "nom": "BleepingComputer",
-          "lien": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/"
         },
         {
           "nom": "IT-Connect",
@@ -745,6 +513,36 @@
       "origines": [
         "fr",
         "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-92027",
+      "cve": "CVE-2026-92027",
+      "cves": [],
+      "titre": "Tor Browser : deux failles enchaînées pouvaient révéler votre véritable adresse IP en un clic",
+      "resume": "",
+      "editeur": null,
+      "produit": null,
+      "score": 5,
+      "raisons": [
+        {
+          "code": "medias",
+          "label": "Citée par 1 média"
+        }
+      ],
+      "cvss": null,
+      "epss": 0.0033,
+      "epss_percentile": 0.2772,
+      "sources": [
+        {
+          "nom": "IT-Connect",
+          "lien": "https://www.it-connect.fr/tor-browser-faille-adresse-ip-cve-2026-92027/"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-92027",
+      "date": "2026-12-01T14:40:24+00:00",
+      "origines": [
+        "fr"
       ]
     },
     {
@@ -764,7 +562,7 @@
       ],
       "cvss": null,
       "epss": 0.0037,
-      "epss_percentile": 0.2285,
+      "epss_percentile": 0.3271,
       "sources": [
         {
           "nom": "The Hacker News",
@@ -808,26 +606,6 @@
     }
   ],
   "nvd": [
-    {
-      "source": "NVD",
-      "origine": "int",
-      "cve": "CVE-2026-138082",
-      "resume": "A vulnerability has been found in Tenda AC10U 15.03.06.48_multi_TDE01. This vulnerability affects the function ate_ifconfig_set of the file /bin/httpd of the component ATE Service. Such manipulation leads to os command injection. The attack can be executed remotely. The exploit has been disclosed t…",
-      "score": 10.0,
-      "severite": "CRITICAL",
-      "date": "2026-11-28T21:17:06.570000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-138082"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
-      "cve": "CVE-2026-138090",
-      "resume": "A vulnerability was determined in Tenda AC10U 15.03.06.48. Affected by this issue is the function ate_ifconfig_set of the file /bin/httpd of the component ATE Service. Executing a manipulation can lead to os command injection. The attack can be executed remotely. The exploit has been publicly discl…",
-      "score": 10.0,
-      "severite": "CRITICAL",
-      "date": "2026-11-28T23:16:57.713000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-138090"
-    },
     {
       "source": "NVD",
       "origine": "int",
@@ -921,52 +699,12 @@
     {
       "source": "NVD",
       "origine": "int",
-      "cve": "CVE-2026-140040",
-      "resume": "A vulnerability was detected in WAVLINK WL-WN530BE1-A M30BE1_V251117. The affected element is the function port_forward of the file /protocol.csp of the component ioos. Performing a manipulation of the argument Name results in os command injection. Remote exploitation of the attack is possible. The…",
-      "score": 9.9,
-      "severite": "CRITICAL",
-      "date": "2026-12-01T04:17:20.420000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-140040"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
       "cve": "CVE-2026-140042",
       "resume": "A vulnerability has been found in WAVLINK WL-WN530BE1-A M30BE1_V251117. This affects the function FUN_0001f94c of the file /protocol.csp of the component ioos. The manipulation of the argument device_name leads to stack-based buffer overflow. The attack is possible to be carried out remotely. The e…",
       "score": 9.9,
       "severite": "CRITICAL",
       "date": "2026-12-01T05:18:40.367000+00:00",
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-140042"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
-      "cve": "CVE-2026-127148",
-      "resume": "The CmpChannelMgr and CmpChannelMgrEmbedded components of the CODESYS Control runtime system performs improper length checking when handling online service packets, resulting in an out-of-bounds write. By sending a specially crafted packet, an unauthenticated remote attacker can exploit this flaw t…",
-      "score": 9.8,
-      "severite": "CRITICAL",
-      "date": "2026-11-30T09:17:19.433000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-127148"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
-      "cve": "CVE-2026-137903",
-      "resume": "Improper neutralization of special elements used in an SQL command ('SQL injection') vulnerability in Yirmibeş Yazılım ve Danışmanlık MY ERP allows SQL Injection. This issue affects MY ERP: before 1.204.",
-      "score": 9.8,
-      "severite": "CRITICAL",
-      "date": "2026-11-30T14:17:31.367000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-137903"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
-      "cve": "CVE-2026-138670",
-      "resume": "A weakness has been identified in TOTOLINK X6000R up to 9.4.0cu.1458_B20250708. The impacted element is the function setStaticDhcpRules/arp_bind of the file /usr/sbin/shttpd. Executing a manipulation of the argument ip can lead to authentication bypass using alternate channel. The attack can be lau…",
-      "score": 9.8,
-      "severite": "CRITICAL",
-      "date": "2026-11-30T18:18:56.440000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-138670"
     },
     {
       "source": "NVD",
@@ -981,45 +719,319 @@
     {
       "source": "NVD",
       "origine": "int",
-      "cve": "CVE-2026-108122",
-      "resume": "A flaw was found in FreeIPA. When NT hash generation is disabled, the `ipaNTHash` attribute written on the next password change is a predictable all-zero value instead of being left unset. FreeIPA's Samba passdb backend accepts this value without validating its contents, allowing a remote attacker…",
-      "score": 9.8,
-      "severite": "CRITICAL",
-      "date": "2026-11-30T23:17:22.700000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-108122"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
-      "cve": "CVE-2026-124997",
-      "resume": "The WP Remote Users Sync plugin for WordPress is vulnerable to Privilege Escalation via Account Takeover in versions up to, and including, 2.3.0. The `handle_notification()` function in the Password sync action resolves the target user exclusively by login string via `get_user_by('login', $data['us…",
-      "score": 9.8,
-      "severite": "CRITICAL",
-      "date": "2026-12-01T06:17:23.540000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-124997"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
       "cve": "CVE-2026-107934",
       "resume": "A privilege escalation from host to domain admin vulnerability was found in the FreeIPA project. The krbPrincipalMatch matching rule used to enforce Kerberos principal name uniqueness does not perform RFC 4517 insignificant-space normalization, allowing a user who controls a service principal (such…",
       "score": 9.1,
       "severite": "CRITICAL",
       "date": "2026-11-30T23:17:22.543000+00:00",
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-107934"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
-      "cve": "CVE-2026-90958",
-      "resume": "A flaw was found in FreeIPA. When AD-trust/SMB support is enabled, SMB/NTLM authentication does not increment the account-lockout failure counter used by Kerberos authentication, allowing an attacker to make unlimited password-guessing attempts against an account over SMB without triggering the con…",
-      "score": 9.1,
-      "severite": "CRITICAL",
-      "date": "2026-11-30T23:17:27.523000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-90958"
     }
   ],
   "presse": [
+    {
+      "source": "BleepingComputer",
+      "origine": "int",
+      "titre": "Docker Sandboxes bug could leak AI API keys via malicious updates",
+      "lien": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
+      "date": "2026-12-01T21:59:05+00:00",
+      "resume": "A vulnerability in Docker Sandboxes, a tool for running AI coding agents in isolated environments, could leak developers' API keys to an attacker distributing malicious updates to third-party agent kits. [...]",
+      "attaque": true,
+      "cves": []
+    },
+    {
+      "source": "BleepingComputer",
+      "origine": "int",
+      "titre": "Fake 2FA and AI apps on Microsoft Store hide backdoors",
+      "lien": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/",
+      "date": "2026-12-01T20:35:25+00:00",
+      "resume": "Fake Windows applications disguised as two-factor authentication tools and an AI image upscaler were available on the Microsoft Store between September and November. [...]",
+      "attaque": false,
+      "cves": []
+    },
+    {
+      "source": "BleepingComputer",
+      "origine": "int",
+      "titre": "UK probes suspected AI-powered cyberattack on pensions department",
+      "lien": "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/",
+      "date": "2026-12-01T19:59:41+00:00",
+      "resume": "The Department for Work and Pensions (DWP) in the UK was compromised last week in a cyberattack that likely relied on artificial intelligence tools. [...]",
+      "attaque": true,
+      "cves": []
+    },
+    {
+      "source": "BleepingComputer",
+      "origine": "int",
+      "titre": "Canada says AI-driven attack breached its export permit system",
+      "lien": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
+      "date": "2026-12-01T18:07:57+00:00",
+      "resume": "Canada's federal government took its New Export Controls Online (NEXCOL) system offline after hackers breached it using AI-powered tools. [...]",
+      "attaque": true,
+      "cves": []
+    },
+    {
+      "source": "BleepingComputer",
+      "origine": "int",
+      "titre": "Anthropic cryptography disclosure draws backlash after RSA panic",
+      "lien": "https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/",
+      "date": "2026-12-01T17:50:15+00:00",
+      "resume": "Anthropic is facing criticism over how it handled its latest AI-assisted cryptography research after days of widespread speculation that a frontier AI model had cracked RSA-2048 encryption [...]",
+      "attaque": false,
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "origine": "int",
+      "titre": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
+      "lien": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
+      "date": "2026-12-01T16:50:26+00:00",
+      "resume": "Meta-owned WhatsApp on Monday urged Apple iOS users to update their devices to the latest version following the discovery of malware being used to infect vulnerable iPhones running older versions of the mobile operating system. \"A vulnerability in older versions of iOS allows malware to compromise…",
+      "attaque": true,
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "origine": "int",
+      "titre": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
+      "lien": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
+      "date": "2026-12-01T16:31:45+00:00",
+      "resume": "AI models at Google and Anthropic independently found a critical flaw in EDK II's network-boot code months before its October disclosure, the two companies said in accounts published last week and on Monday. The 18-year-old bug, tracked as CVE-2026-97631, allows an attacker who can reach a machine…",
+      "attaque": true,
+      "cves": [
+        "CVE-2026-97631"
+      ]
+    },
+    {
+      "source": "BleepingComputer",
+      "origine": "int",
+      "titre": "Google lets users opt out of AI training on Search activity without disabling Search history",
+      "lien": "https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/",
+      "date": "2026-12-01T16:10:33+00:00",
+      "resume": "Google is rolling out a new privacy setting that lets you stop your Search activity from being used to train its generative AI models without having to turn off Search history entirely. [...]",
+      "attaque": false,
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "origine": "int",
+      "titre": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
+      "lien": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
+      "date": "2026-12-01T15:40:23+00:00",
+      "resume": "A flaw in Docker Sandboxes, which runs AI coding agents inside isolated virtual machines, meant a third-party agent kit could steal the API keys the product is designed to keep out of the agent's reach. After one approval from the developer, a later update to that kit could send their real Anthropi…",
+      "attaque": true,
+      "cves": []
+    },
+    {
+      "source": "BleepingComputer",
+      "origine": "int",
+      "titre": "Why the Service Desk Must Rethink Identity Verification",
+      "lien": "https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/",
+      "date": "2026-12-01T15:01:11+00:00",
+      "resume": "AI-powered voice cloning and deepfakes are making traditional identity verification methods increasingly unreliable for IT service desks. Specops Software explains how mandatory identity verification and stronger account recovery controls can help defend against impersonation attacks. [...]",
+      "attaque": true,
+      "cves": []
+    },
+    {
+      "source": "IT-Connect",
+      "origine": "fr",
+      "titre": "Tor Browser : deux failles enchaînées pouvaient révéler votre véritable adresse IP en un clic",
+      "lien": "https://www.it-connect.fr/tor-browser-faille-adresse-ip-cve-2026-92027/",
+      "date": "2026-12-01T14:40:24+00:00",
+      "resume": "Deux failles enchaînées dans Tor Browser permettaient à un site piégé de révéler votre adresse IP en un seul clic. Voici l'essentiel à retenir. Le post Tor Browser : deux failles enchaînées pouvaient révéler votre véritable adresse IP en un clic a été publié sur IT-Connect .",
+      "attaque": false,
+      "cves": [
+        "CVE-2026-92027"
+      ]
+    },
+    {
+      "source": "BleepingComputer",
+      "origine": "int",
+      "titre": "Japan's largest power company JERA hacked, operations unaffected",
+      "lien": "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/",
+      "date": "2026-12-01T14:18:36+00:00",
+      "resume": "JERA, Japan's largest power generation company, disclosed a data breach over the weekend after attackers breached its systems and stole data. [...]",
+      "attaque": true,
+      "cves": []
+    },
+    {
+      "source": "SecurityWeek",
+      "origine": "int",
+      "titre": "easyDNS Data Breach Impacts Customer Information",
+      "lien": "https://www.securityweek.com/easydns-data-breach-impacts-customer-information/",
+      "date": "2026-12-01T13:37:38+00:00",
+      "resume": "The exposed information includes AWS keys, names, contact details, limited billing data, and email password hashes. The post easyDNS Data Breach Impacts Customer Information appeared first on SecurityWeek .",
+      "attaque": true,
+      "cves": []
+    },
+    {
+      "source": "SecurityWeek",
+      "origine": "int",
+      "titre": "Typo3 CMS Vulnerability Exploited in Attacks",
+      "lien": "https://www.securityweek.com/typo3-cms-vulnerability-exploited-in-attacks/",
+      "date": "2026-12-01T13:27:50+00:00",
+      "resume": "It allows attackers to obtain the storage path for files uploaded through forms, potentially leading to XSS attacks. The post Typo3 CMS Vulnerability Exploited in Attacks appeared first on SecurityWeek .",
+      "attaque": true,
+      "cves": []
+    },
+    {
+      "source": "SecurityWeek",
+      "origine": "int",
+      "titre": "Amid Encryption Rumors, Anthropic Reveals AI-Found Attack on PQC",
+      "lien": "https://www.securityweek.com/amid-encryption-rumors-anthropic-reveals-ai-found-attack-on-pqc/",
+      "date": "2026-12-01T13:17:08+00:00",
+      "resume": "The AI-found quantum attack on the math behind ML-KEM and ML-DSA is theoretical, but cryptographers say it is a warning sign. The post Amid Encryption Rumors, Anthropic Reveals AI-Found Attack on PQC appeared first on SecurityWeek .",
+      "attaque": true,
+      "cves": []
+    },
+    {
+      "source": "BleepingComputer",
+      "origine": "int",
+      "titre": "CISA orders federal agencies to patch HFS servers by Thursday",
+      "lien": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/",
+      "date": "2026-12-01T13:08:08+00:00",
+      "resume": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to patch a critical Rejetto HFS (HTTP File Server) flaw that hackers are exploiting in the wild. [...]",
+      "attaque": true,
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "origine": "int",
+      "titre": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
+      "lien": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
+      "date": "2026-12-01T12:36:27+00:00",
+      "resume": "Attackers have flooded Hugging Face and GitHub with thousands of fake game-cheat pages that steer users toward malware, and the one payload recovered so far is a Windows program built to steal browser passwords, cookies, and gaming sessions. Software supply chain security company JFrog said today i…",
+      "attaque": true,
+      "cves": []
+    },
+    {
+      "source": "BleepingComputer",
+      "origine": "int",
+      "titre": "Microsoft rolls out Entra ID MFA checks to block automated fraud",
+      "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/",
+      "date": "2026-12-01T11:56:28+00:00",
+      "resume": "Microsoft is rolling out new Entra ID defenses to block automated fraud targeting accounts that use telephony-based multifactor authentication (MFA). [...]",
+      "attaque": false,
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "origine": "int",
+      "titre": "3 Winning Moves to Grow MSSP Profits and Keep SOC Costs Under Control",
+      "lien": "https://thehackernews.com/2026/12/3-winning-moves-to-grow-mssp-profits.html",
+      "date": "2026-12-01T11:33:30+00:00",
+      "resume": "Growth is a double-edged sword in the MSSP business. Every new customer brings recurring revenue but also more alerts, investigations, reporting obligations, and operational expenses. Security leaders face a difficult balancing act: maintaining high detection standards, meeting SLAs, retaining skil…",
+      "attaque": false,
+      "cves": []
+    },
+    {
+      "source": "SecurityWeek",
+      "origine": "int",
+      "titre": "React2Keys Campaign Steals 50,000 Credentials via React2Shell Exploitation",
+      "lien": "https://www.securityweek.com/react2keys-campaign-steals-50000-credentials-via-react2shell-exploitation/",
+      "date": "2026-12-01T11:22:16+00:00",
+      "resume": "The threat actor hit over 400 organizations, stealing, validating, and stockpiling high-value credentials. The post React2Keys Campaign Steals 50,000 Credentials via React2Shell Exploitation appeared first on SecurityWeek .",
+      "attaque": false,
+      "cves": []
+    },
+    {
+      "source": "SecurityWeek",
+      "origine": "int",
+      "titre": "Canadian Government Detects Suspected AI-Assisted Cyberattack, Warns Some Services May Go Offline",
+      "lien": "https://www.securityweek.com/canadian-government-detects-suspected-ai-assisted-cyberattack-warns-some-services-may-go-offline/",
+      "date": "2026-12-01T11:11:46+00:00",
+      "resume": "The Office of the Chief Information Officer said the activity was detected over the past several weeks. The post Canadian Government Detects Suspected AI-Assisted Cyberattack, Warns Some Services May Go Offline appeared first on SecurityWeek .",
+      "attaque": false,
+      "cves": []
+    },
+    {
+      "source": "SecurityWeek",
+      "origine": "int",
+      "titre": "Critical WordPress WP Rocket Vulnerability Exploited Days After Patching",
+      "lien": "https://www.securityweek.com/critical-wordpress-wp-rocket-vulnerability-exploited-days-after-patching/",
+      "date": "2026-12-01T10:59:57+00:00",
+      "resume": "Insufficient validation allows attackers to cause a website to download a malicious payload, leading to unauthenticated code execution. The post Critical WordPress WP Rocket Vulnerability Exploited Days After Patching appeared first on SecurityWeek .",
+      "attaque": true,
+      "cves": []
+    },
+    {
+      "source": "BleepingComputer",
+      "origine": "int",
+      "titre": "CISA warns of hackers using AI tools to target federal agencies",
+      "lien": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/",
+      "date": "2026-12-01T10:47:28+00:00",
+      "resume": "The US Cybersecurity and Infrastructure Security Agency (CISA) warned on Monday that attackers are using AI tools to target federal agencies' networks. [...]",
+      "attaque": true,
+      "cves": []
+    },
+    {
+      "source": "Le Monde Informatique",
+      "origine": "fr",
+      "titre": "Microsoft Agent Framework : deux versions piégées sur PyPI",
+      "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-agent-framework-deux-versions-piegees-sur-pypi",
+      "date": "2026-12-01T10:39:25+00:00",
+      "resume": "Deux versions compromises de Microsoft Agent Framework ont été distribuées sur le registre de paquets Python PyPI. Conçues pour dérober des identifiants, elles visaient notamment les environnements cloud et les chaînes d'intégration et de déploiement continus. Microsoft recommande de reconstruire l…",
+      "attaque": true,
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "origine": "int",
+      "titre": "ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets",
+      "lien": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html",
+      "date": "2026-12-01T10:23:27+00:00",
+      "resume": "ARTEX, the autonomous AI penetration-testing tool that criminals have used this year to break into banks and other organizations worldwide, can be compromised by the systems it is sent to attack. In controlled lab tests published late last week, two security teams separately got it to run code they…",
+      "attaque": true,
+      "cves": []
+    },
+    {
+      "source": "Le Monde Informatique",
+      "origine": "fr",
+      "titre": "Cryptographie post-quantique : Anthropic explore de nouvelles pistes d’attaque avec Claude",
+      "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cryptographie-post-quantique-anthropic-explore-de-nouvelles-pistes-d-attaque-avec-claude",
+      "date": "2026-12-01T09:49:16+00:00",
+      "resume": "Après plusieurs jours de spéculations autour d’une possible compromission de RSA-2048, Anthropic a dévoilé, le 30 novembre, quatre travaux de recherche consacrés à la cryptographie sur réseaux euclidiens. Réalisées à l’aide d’un modèle Claude encore inédit, ces découvertes soulèvent des interrogati…",
+      "attaque": false,
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "origine": "int",
+      "titre": "New Protopterus Windows Spyware Found Targeting Families of Azerbaijani Political Prisoners",
+      "lien": "https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html",
+      "date": "2026-12-01T09:37:01+00:00",
+      "resume": "Members of Azerbaijani civil society have been the target of a campaign designed to deliver a previously undocumented Windows malware family called Protopterus. According to a joint investigation by Access Now's Digital Security Helpline, the University of Toronto's Citizen Lab, and Qurium's DIE Pr…",
+      "attaque": true,
+      "cves": []
+    },
+    {
+      "source": "SecurityWeek",
+      "origine": "int",
+      "titre": "Hackers Exfiltrate Data From Japanese Power Giant JERA",
+      "lien": "https://www.securityweek.com/hackers-exfiltrate-data-from-japanese-power-giant-jera/",
+      "date": "2026-12-01T09:01:01+00:00",
+      "resume": "Japan’s largest power producer confirms hackers stole 400 records, potentially including email addresses and business partner information. The post Hackers Exfiltrate Data From Japanese Power Giant JERA appeared first on SecurityWeek .",
+      "attaque": true,
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "origine": "int",
+      "titre": "USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login",
+      "lien": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html",
+      "date": "2026-12-01T07:38:25+00:00",
+      "resume": "A crafted USB device can make an unpatched Linux machine run an attacker's command as root, without anyone logging in, mounting a drive, or clicking anything, researchers at Drivesec showed yesterday. The flaw, dubbed \"USB2Shell,\" is in the Linux kernel, which scans a USB storage device the moment…",
+      "attaque": true,
+      "cves": []
+    },
+    {
+      "source": "Le Monde Informatique",
+      "origine": "fr",
+      "titre": "Anthropic ralentit le développement de ses IA et prépare une annonce sur la cryptographie",
+      "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/anthropic-ralentit-le-developpement-de-ses-ia-et-prepare-une-annonce-sur-la-cryptographie",
+      "date": "2026-12-01T07:30:00+00:00",
+      "resume": "Anthropic reporte d'au moins six semaines le préentraînement de son prochain modèle d'intelligence artificielle et instaure un délai de sécurité pour encadrer l'utilisation de ses systèmes les plus avancés dans le développement de leurs successeurs. En parallèle, selon Reuters, le spécialiste de l'…",
+      "attaque": false,
+      "cves": []
+    },
     {
       "source": "BleepingComputer",
       "origine": "int",
@@ -1185,16 +1197,6 @@
       "cves": []
     },
     {
-      "source": "SecurityWeek",
-      "origine": "int",
-      "titre": "SAT Administrator College Board Breached in AI-Assisted Attack",
-      "lien": "https://www.securityweek.com/sat-administrator-college-board-breached-in-ai-assisted-attack/",
-      "date": "2026-11-30T18:27:07+00:00",
-      "resume": "The attackers accessed systems used for account creation and financial aid application submissions and initiated password resets in some cases. The post SAT Administrator College Board Breached in AI-Assisted Attack appeared first on SecurityWeek .",
-      "attaque": true,
-      "cves": []
-    },
-    {
       "source": "ZATAZ",
       "origine": "fr",
       "titre": "Cyberattaque à la DSAC, fuite de données de paiement",
@@ -1245,18 +1247,6 @@
       "cves": []
     },
     {
-      "source": "BleepingComputer",
-      "origine": "int",
-      "titre": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
-      "lien": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
-      "date": "2026-11-30T16:20:14+00:00",
-      "resume": "Hackers are actively exploiting a critical flaw, tracked as CVE-2026-125812, in the WP Rocket caching plugin that allows executing arbitrary PHP code on WordPress sites. [...]",
-      "attaque": true,
-      "cves": [
-        "CVE-2026-125812"
-      ]
-    },
-    {
       "source": "Le Monde Informatique",
       "origine": "fr",
       "titre": "Meta simplifie le signalement de contenus illégaux pour échapper à une sanction européenne",
@@ -1287,16 +1277,6 @@
       "cves": []
     },
     {
-      "source": "BleepingComputer",
-      "origine": "int",
-      "titre": "AI agents can cut security corners—and you wouldn’t even notice",
-      "lien": "https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/",
-      "date": "2026-11-30T15:01:11+00:00",
-      "resume": "AI agents can inadvertently expose corporate credentials and circumvent security restrictions while carrying out routine employee requests. NordLayer examines two real-world incidents and explains why organizations need greater visibility into how AI agents perform their tasks. [...]",
-      "attaque": false,
-      "cves": []
-    },
-    {
       "source": "Le Monde Informatique",
       "origine": "fr",
       "titre": "pCloud Pass victime d'une cyberattaque, des données utilisateurs exposées",
@@ -1317,16 +1297,6 @@
       "cves": []
     },
     {
-      "source": "BleepingComputer",
-      "origine": "int",
-      "titre": "Insurance provider Pacific Blue Cross investigates cyberattack",
-      "lien": "https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/",
-      "date": "2026-11-30T13:08:08+00:00",
-      "resume": "Canadian insurance provider Pacific Blue Cross is investigating a major cyber incident that affected some of its systems and took its website offline. [...]",
-      "attaque": false,
-      "cves": []
-    },
-    {
       "source": "Le Monde Informatique",
       "origine": "fr",
       "titre": "Identité numérique : Docaposte lance Wallet Ready",
@@ -1334,16 +1304,6 @@
       "date": "2026-11-30T12:52:19+00:00",
       "resume": "Disponible dès maintenant, cette plateforme permet de vérifier et d'émettre des attestations certifiées, en prévision de l'entrée en vigueur des nouvelles obligations européennes à partir de décembre 2026.",
       "attaque": false,
-      "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "origine": "int",
-      "titre": "AI-powered React2Keys campaign steals secrets from 400 organizations",
-      "lien": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/",
-      "date": "2026-11-30T12:39:54+00:00",
-      "resume": "An automated AI-powered credential theft campaign dubbed \"React2Keys\" has stolen over 50,000 credentials from 19,000 hosts across 400 organizations. [...]",
-      "attaque": true,
       "cves": []
     },
     {
@@ -1367,62 +1327,12 @@
       "cves": []
     },
     {
-      "source": "SecurityWeek",
-      "origine": "int",
-      "titre": "Quantum and Cybersecurity – Everything You Wanted to Know, but Were Afraid to Ask",
-      "lien": "https://www.securityweek.com/quantum-and-cybersecurity-everything-you-wanted-to-know-but-were-afraid-to-ask/",
-      "date": "2026-11-30T12:00:00+00:00",
-      "resume": "Quantum computing is an emerging technology with the potential for huge benefits and not insignificant risk to today’s encryption. The post Quantum and Cybersecurity – Everything You Wanted to Know, but Were Afraid to Ask appeared first on SecurityWeek .",
-      "attaque": false,
-      "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "origine": "int",
-      "titre": "Com group leader gets 14.5 years for blackmailing young girls",
-      "lien": "https://www.bleepingcomputer.com/news/security/com-group-leader-gets-145-years-for-blackmailing-young-girls/",
-      "date": "2026-11-30T11:24:10+00:00",
-      "resume": "One of the leaders of \"The Com,\" an online cybercrime collective that targets children and teenagers, has been sentenced to 14 and a half years in prison for blackmailing an undisclosed number of young girls. [...]",
-      "attaque": false,
-      "cves": []
-    },
-    {
       "source": "The Hacker News",
       "origine": "int",
       "titre": "Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry",
       "lien": "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html",
       "date": "2026-11-30T10:43:14+00:00",
       "resume": "RubyGems.org, the central registry for the Ruby community's gems, has fixed a critical flaw that let any account with a push-capable API key feed an attacker-controlled regular expression into the metadata of a gem upload. In local testing, the registry's maintainers chained the flaw with a memory…",
-      "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "origine": "int",
-      "titre": "RuneScape dev discloses breach, warns players to change passwords",
-      "lien": "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/",
-      "date": "2026-11-30T10:10:14+00:00",
-      "resume": "Jagex, the British video game developer and publisher behind RuneScape and Old School RuneScape, told players that attackers stole their data after breaching its systems. [...]",
-      "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "SecurityWeek",
-      "origine": "int",
-      "titre": "Boston Scientific Data Breach Exposes 177,000 People",
-      "lien": "https://www.securityweek.com/boston-scientific-data-breach-exposes-177000-people/",
-      "date": "2026-11-30T10:02:45+00:00",
-      "resume": "The data breach was discovered on May 12 and was the result of a voice phishing (vishing) attack. The post Boston Scientific Data Breach Exposes 177,000 People appeared first on SecurityWeek .",
-      "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "origine": "int",
-      "titre": "easyDNS data breach exposes customer personal info, AWS keys",
-      "lien": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
-      "date": "2026-11-30T08:53:56+00:00",
-      "resume": "Canadian domain name registrar easyDNS says attackers stole some customers' personal information and AWS keys after breaching its AWS account last week. [...]",
       "attaque": true,
       "cves": []
     },
@@ -1434,16 +1344,6 @@
       "date": "2026-11-30T08:51:11+00:00",
       "resume": "Cybersecurity researchers have disclosed details of an Android banking and cryptocurrency malware called Godfather Tech (教父科技) that's designed to impersonate 182 banks across 56 countries and territories and 38 crypto and payment platforms. The findings, detailed by CloudSEK after discovering an ex…",
       "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "SecurityWeek",
-      "origine": "int",
-      "titre": "UK’s Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack",
-      "lien": "https://www.securityweek.com/uks-biggest-spending-government-department-confirms-it-was-hit-by-a-cyberattack/",
-      "date": "2026-11-30T08:22:53+00:00",
-      "resume": "The United Kingdom's Department for Work and Pensions took its systems offline due to a deliberate cyberattack. The post UK’s Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack appeared first on SecurityWeek .",
-      "attaque": false,
       "cves": []
     },
     {
@@ -1521,26 +1421,6 @@
       ]
     },
     {
-      "source": "BleepingComputer",
-      "origine": "int",
-      "titre": "New Balance Japan suffers breach exposing 3.7 million customer records",
-      "lien": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
-      "date": "2026-11-29T15:16:42+00:00",
-      "resume": "New Balance Japan has announced it suffered a third-party data breach that exposed 3.74 million customer records from its online store. [...]",
-      "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "origine": "int",
-      "titre": "Webz.io launches self-service dark web APIs with free monthly credits",
-      "lien": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
-      "date": "2026-11-29T14:20:29+00:00",
-      "resume": "Webz.io has launched five self-service dark web APIs to help security teams uncover breached accounts, stolen session cookies, exposed API keys, and underground discussions about their organizations. The APIs include $5 in free monthly credits and pay-as-you-go pricing. [...]",
-      "attaque": true,
-      "cves": []
-    },
-    {
       "source": "IT-Connect",
       "origine": "fr",
       "titre": "Azure API Management : une faille exploitée a exposé des secrets, Have I Been Pwned est concerné !",
@@ -1548,46 +1428,6 @@
       "date": "2026-11-29T13:15:25+00:00",
       "resume": "Une faille exploitée dans Azure API Management Classic a exposé des secrets, et Have I Been Pwned prévient ses abonnés. Voici ce qu'il faut savoir. Le post Azure API Management : une faille exploitée a exposé des secrets, Have I Been Pwned est concerné ! a été publié sur IT-Connect .",
       "attaque": false,
-      "cves": []
-    },
-    {
-      "source": "SecurityWeek",
-      "origine": "int",
-      "titre": "Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted",
-      "lien": "https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/",
-      "date": "2026-11-29T08:30:58+00:00",
-      "resume": "The incident is under investigation with the White House’s National Security Council and Homeland Security Council. The post Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted appeared first on SecurityWeek .",
-      "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "origine": "int",
-      "titre": "College Board confirms data breach after unauthorized password changes",
-      "lien": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
-      "date": "2026-11-28T17:45:59+00:00",
-      "resume": "College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and financial aid application systems. [...]",
-      "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "origine": "int",
-      "titre": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
-      "lien": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
-      "date": "2026-11-28T15:32:49+00:00",
-      "resume": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware. [...]",
-      "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "The Hacker News",
-      "origine": "int",
-      "titre": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
-      "lien": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
-      "date": "2026-11-28T08:08:11+00:00",
-      "resume": "Cross-platform password manager pCloud Pass has confirmed it was targeted by a cyber attack after users reported seeing unknown devices being connected to their accounts. \"A cyber attack targeting pCloud Pass occurred, which was promptly contained by the pCloud team,\" the Swiss company said in resp…",
-      "attaque": true,
       "cves": []
     }
   ],
