@@ -1,13 +1,13 @@
 {
-  "genere_le": "2026-12-02T08:22:15.419118+00:00",
+  "genere_le": "2026-12-02T14:18:27.653664+00:00",
   "fenetre_jours": 3,
   "stats": {
     "urgentes": 0,
     "alertes_certfr": 0,
     "avis_certfr": 0,
     "kev": 2,
-    "cve_critiques": 12,
-    "attaques": 46
+    "cve_critiques": 15,
+    "attaques": 49
   },
   "priorites": [
     {
@@ -143,31 +143,151 @@
       ]
     },
     {
-      "cle": "CVE-2026-138227",
-      "cve": "CVE-2026-138227",
+      "cle": "CVE-2026-104695",
+      "cve": "CVE-2026-104695",
       "cves": [],
-      "titre": "CVE-2026-138227",
-      "resume": "A vulnerability was found in D-Link R95 1.04B04Beta. This affects the function SetTimeSettings of the file /bin/ssi of the component DHMAPI. Performing a manipulation of the argument TZLocation results in os command injection. Remote exploitation of the attack is possible. The exploit has been made…",
+      "titre": "CVE-2026-104695",
+      "resume": "Improper neutralization of special elements used in an SQL command ('SQL injection') vulnerability in 3K Yazılım ve Bilişim Sistemleri Smart Mite Web Konsol allows SQL Injection. This issue affects Smart Mite Web Konsol: before v1.1.0.",
       "editeur": null,
       "produit": null,
-      "score": 21,
+      "score": 20,
       "raisons": [
         {
           "code": "cvss",
-          "label": "CVSS 10.0"
+          "label": "CVSS 9.8"
         }
       ],
-      "cvss": 10.0,
-      "epss": 0.0252,
-      "epss_percentile": 0.8527,
+      "cvss": 9.8,
+      "epss": null,
+      "epss_percentile": null,
       "sources": [
         {
           "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-138227"
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-104695"
         }
       ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-138227",
-      "date": "2026-11-29T14:17:01.897000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-104695",
+      "date": "2026-12-02T14:17:09.957000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-142097",
+      "cve": "CVE-2026-142097",
+      "cves": [],
+      "titre": "CVE-2026-142097",
+      "resume": "Swoole before 6.1.14 and 6.2.x before 6.2.7 contains an out-of-bounds read in onAccept() of swoole_http_server_coro.cc that mishandles requests prefixed with CRLFCRLF. Remote unauthenticated attackers can make getContent() return up to 64 KB of heap memory, leaking other connections' Authorization…",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.1"
+        }
+      ],
+      "cvss": 9.1,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-142097"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-142097",
+      "date": "2026-12-02T13:17:15.237000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-142096",
+      "cve": "CVE-2026-142096",
+      "cves": [],
+      "titre": "CVE-2026-142096",
+      "resume": "Swoole before 6.1.14 and 6.2.x before 6.2.7 contains an out-of-bounds read in php_swoole_redis_server_onReceive() that trusts unchecked RESP bulk string lengths. Unauthenticated clients can announce oversized lengths to leak adjacent worker heap memory in responses, or negative lengths to crash wor…",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.1"
+        }
+      ],
+      "cvss": 9.1,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-142096"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-142096",
+      "date": "2026-12-02T13:17:15.090000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-126756",
+      "cve": "CVE-2026-126756",
+      "cves": [],
+      "titre": "CVE-2026-126756",
+      "resume": "The Listdom: AI-powered Business Directory with Classifieds Ads Listings plugin for WordPress is vulnerable to Deserialization of Untrusted Data in all versions up to, and including, 6.4.0 via the `args[atts][lsd_display][ ][style]` parameter of the unauthenticated `lsd_ajax_search` AJAX handler. T…",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.8"
+        }
+      ],
+      "cvss": 9.8,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-126756"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-126756",
+      "date": "2026-12-02T12:17:18.453000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-119231",
+      "cve": "CVE-2026-119231",
+      "cves": [],
+      "titre": "CVE-2026-119231",
+      "resume": "The 3D Print Pricing Calculator plugin for WordPress is vulnerable to limited file deletion due to insufficient file path validation in the ppc3d_handle_file_upload function in all versions up to, and including, 1.4.8.9. This makes it possible for unauthenticated attackers to delete arbitrary files…",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.1"
+        }
+      ],
+      "cvss": 9.1,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-119231"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-119231",
+      "date": "2026-12-02T10:17:12.220000+00:00",
       "origines": [
         "int"
       ]
@@ -413,36 +533,6 @@
       ]
     },
     {
-      "cle": "CVE-2026-138223",
-      "cve": "CVE-2026-138223",
-      "cves": [],
-      "titre": "CVE-2026-138223",
-      "resume": "A security vulnerability has been detected in David-Crty Databasement up to 1.7.12. This impacts the function toast of the file app/Traits/Toast.php of the component Toast Notification Helper. The manipulation of the argument icon leads to improper neutralization of special elements used in a templ…",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 10.0"
-        }
-      ],
-      "cvss": 10.0,
-      "epss": 0.0119,
-      "epss_percentile": 0.6887,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-138223"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-138223",
-      "date": "2026-11-29T13:17:04.543000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
       "cle": "CVE-2026-99362",
       "cve": "CVE-2026-99362",
       "cves": [],
@@ -472,6 +562,40 @@
       ],
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-99362",
       "date": "2026-12-02T06:38:39+00:00",
+      "origines": [
+        "fr"
+      ]
+    },
+    {
+      "cle": "CVE-2026-98232",
+      "cve": "CVE-2026-98232",
+      "cves": [],
+      "titre": "USB2Shell (CVE-2026-98232) : une clé USB piégée suffit pour devenir root sur Linux",
+      "resume": "",
+      "editeur": null,
+      "produit": null,
+      "score": 15,
+      "raisons": [
+        {
+          "code": "repandu",
+          "label": "Produit très répandu"
+        },
+        {
+          "code": "medias",
+          "label": "Citée par 1 média"
+        }
+      ],
+      "cvss": null,
+      "epss": 0.0021,
+      "epss_percentile": 0.1234,
+      "sources": [
+        {
+          "nom": "IT-Connect",
+          "lien": "https://www.it-connect.fr/usb2shell-cve-2026-98232-faille-noyau-linux-usb-root/"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-98232",
+      "date": "2026-12-02T12:26:47+00:00",
       "origines": [
         "fr"
       ]
@@ -643,26 +767,6 @@
     {
       "source": "NVD",
       "origine": "int",
-      "cve": "CVE-2026-138223",
-      "resume": "A security vulnerability has been detected in David-Crty Databasement up to 1.7.12. This impacts the function toast of the file app/Traits/Toast.php of the component Toast Notification Helper. The manipulation of the argument icon leads to improper neutralization of special elements used in a templ…",
-      "score": 10.0,
-      "severite": "CRITICAL",
-      "date": "2026-11-29T13:17:04.543000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-138223"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
-      "cve": "CVE-2026-138227",
-      "resume": "A vulnerability was found in D-Link R95 1.04B04Beta. This affects the function SetTimeSettings of the file /bin/ssi of the component DHMAPI. Performing a manipulation of the argument TZLocation results in os command injection. Remote exploitation of the attack is possible. The exploit has been made…",
-      "score": 10.0,
-      "severite": "CRITICAL",
-      "date": "2026-11-29T14:17:01.897000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-138227"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
       "cve": "CVE-2026-138278",
       "resume": "A flaw has been found in D-Link DIR-X1860Z 1.0.7.260821.161908. This impacts the function hexString2bin of the file liblubus.so of the component routerd. Executing a manipulation of the argument key_index can lead to stack-based buffer overflow. The attack can be launched remotely. The exploit has…",
       "score": 10.0,
@@ -753,15 +857,217 @@
     {
       "source": "NVD",
       "origine": "int",
+      "cve": "CVE-2026-126756",
+      "resume": "The Listdom: AI-powered Business Directory with Classifieds Ads Listings plugin for WordPress is vulnerable to Deserialization of Untrusted Data in all versions up to, and including, 6.4.0 via the `args[atts][lsd_display][ ][style]` parameter of the unauthenticated `lsd_ajax_search` AJAX handler. T…",
+      "score": 9.8,
+      "severite": "CRITICAL",
+      "date": "2026-12-02T12:17:18.453000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-126756"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-104695",
+      "resume": "Improper neutralization of special elements used in an SQL command ('SQL injection') vulnerability in 3K Yazılım ve Bilişim Sistemleri Smart Mite Web Konsol allows SQL Injection. This issue affects Smart Mite Web Konsol: before v1.1.0.",
+      "score": 9.8,
+      "severite": "CRITICAL",
+      "date": "2026-12-02T14:17:09.957000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-104695"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
       "cve": "CVE-2026-107934",
       "resume": "A privilege escalation from host to domain admin vulnerability was found in the FreeIPA project. The krbPrincipalMatch matching rule used to enforce Kerberos principal name uniqueness does not perform RFC 4517 insignificant-space normalization, allowing a user who controls a service principal (such…",
       "score": 9.1,
       "severite": "CRITICAL",
       "date": "2026-11-30T23:17:22.543000+00:00",
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-107934"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-119231",
+      "resume": "The 3D Print Pricing Calculator plugin for WordPress is vulnerable to limited file deletion due to insufficient file path validation in the ppc3d_handle_file_upload function in all versions up to, and including, 1.4.8.9. This makes it possible for unauthenticated attackers to delete arbitrary files…",
+      "score": 9.1,
+      "severite": "CRITICAL",
+      "date": "2026-12-02T10:17:12.220000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-119231"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-142096",
+      "resume": "Swoole before 6.1.14 and 6.2.x before 6.2.7 contains an out-of-bounds read in php_swoole_redis_server_onReceive() that trusts unchecked RESP bulk string lengths. Unauthenticated clients can announce oversized lengths to leak adjacent worker heap memory in responses, or negative lengths to crash wor…",
+      "score": 9.1,
+      "severite": "CRITICAL",
+      "date": "2026-12-02T13:17:15.090000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-142096"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-142097",
+      "resume": "Swoole before 6.1.14 and 6.2.x before 6.2.7 contains an out-of-bounds read in onAccept() of swoole_http_server_coro.cc that mishandles requests prefixed with CRLFCRLF. Remote unauthenticated attackers can make getContent() return up to 64 KB of heap memory, leaking other connections' Authorization…",
+      "score": 9.1,
+      "severite": "CRITICAL",
+      "date": "2026-12-02T13:17:15.237000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-142097"
     }
   ],
   "presse": [
+    {
+      "source": "SecurityWeek",
+      "origine": "int",
+      "titre": "2026 CISO Salary Report: Company Size Matters More Than AI",
+      "lien": "https://www.securityweek.com/2026-ciso-salary-report-company-size-matters-more-than-ai/",
+      "date": "2026-12-02T14:00:00+00:00",
+      "resume": "Only 30% of routine pay increases topped 5%, while broader AI responsibilities were linked to a greater chance of a double-digit raise. The post 2026 CISO Salary Report: Company Size Matters More Than AI appeared first on SecurityWeek .",
+      "attaque": false,
+      "cves": []
+    },
+    {
+      "source": "SecurityWeek",
+      "origine": "int",
+      "titre": "Chrome 158 Update Patches 229 Vulnerabilities",
+      "lien": "https://www.securityweek.com/chrome-158-update-patches-229-vulnerabilities/",
+      "date": "2026-12-02T13:59:24+00:00",
+      "resume": "Use-after-free was the most common type of bug, and the update patched 101 of them, including 14 rated ‘critical’. The post Chrome 158 Update Patches 229 Vulnerabilities appeared first on SecurityWeek .",
+      "attaque": false,
+      "cves": []
+    },
+    {
+      "source": "SecurityWeek",
+      "origine": "int",
+      "titre": "Proliance Surgeons, Omni Insurance Data Breaches Each Affect Over 1 Million",
+      "lien": "https://www.securityweek.com/proliance-surgeons-omni-insurance-data-breaches-each-affect-over-1-million/",
+      "date": "2026-12-02T13:11:38+00:00",
+      "resume": "A breach at Proliance Surgeons claimed by Payouts King affects 1.69 million people, and Omni Insurance reports 1.49 million impacted. The post Proliance Surgeons, Omni Insurance Data Breaches Each Affect Over 1 Million appeared first on SecurityWeek .",
+      "attaque": true,
+      "cves": []
+    },
+    {
+      "source": "BleepingComputer",
+      "origine": "int",
+      "titre": "WhatsApp blocks logins on iPhones running older iOS versions",
+      "lien": "https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions/",
+      "date": "2026-12-02T13:05:42+00:00",
+      "resume": "WhatsApp is logging out all users on outdated iPhones to protect them from malware attacks that could compromise their devices [...]",
+      "attaque": true,
+      "cves": []
+    },
+    {
+      "source": "IT-Connect",
+      "origine": "fr",
+      "titre": "USB2Shell (CVE-2026-98232) : une clé USB piégée suffit pour devenir root sur Linux",
+      "lien": "https://www.it-connect.fr/usb2shell-cve-2026-98232-faille-noyau-linux-usb-root/",
+      "date": "2026-12-02T12:26:47+00:00",
+      "resume": "USB2Shell (CVE-2026-98232) : une faille du noyau Linux 6.5+ permet à un périphérique USB piégé d'obtenir un accès root, même sur une machine verrouillée. Le post USB2Shell (CVE-2026-98232) : une clé USB piégée suffit pour devenir root sur Linux a été publié sur IT-Connect .",
+      "attaque": false,
+      "cves": [
+        "CVE-2026-98232"
+      ]
+    },
+    {
+      "source": "SecurityWeek",
+      "origine": "int",
+      "titre": "Telegram, WhatsApp Urge Users to Immediately Update Older iPhones",
+      "lien": "https://www.securityweek.com/telegram-whatsapp-urge-users-to-immediately-update-older-iphones/",
+      "date": "2026-12-02T11:50:57+00:00",
+      "resume": "Citing a surge in malware infections, WhatsApp will require all users running vulnerable iOS versions to update. The post Telegram, WhatsApp Urge Users to Immediately Update Older iPhones appeared first on SecurityWeek .",
+      "attaque": true,
+      "cves": []
+    },
+    {
+      "source": "SecurityWeek",
+      "origine": "int",
+      "titre": "Canada Confirms Government Data Stolen in Cyberattack as Carney Warns of AI Threat",
+      "lien": "https://www.securityweek.com/canada-confirms-government-data-stolen-in-cyberattack-as-carney-warns-of-ai-threat/",
+      "date": "2026-12-02T11:33:56+00:00",
+      "resume": "Foreign Affairs Minister Anita Anand said about 125,000 documents were affected in a breach. The post Canada Confirms Government Data Stolen in Cyberattack as Carney Warns of AI Threat appeared first on SecurityWeek .",
+      "attaque": true,
+      "cves": []
+    },
+    {
+      "source": "BleepingComputer",
+      "origine": "int",
+      "titre": "HPE warns of hardcoded credentials in Networking COP platform",
+      "lien": "https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/",
+      "date": "2026-12-02T11:31:04+00:00",
+      "resume": "Hewlett Packard Enterprise (HPE) released security updates to patch 21 vulnerabilities in its Networking Central On-Premises (COP) management platform, including two maximum-severity hardcoded credentials flaws. [...]",
+      "attaque": false,
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "origine": "int",
+      "titre": "Foundational Doesn't Mean Easy: The Security Questions Business Leaders Should Ask About AI",
+      "lien": "https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html",
+      "date": "2026-12-02T11:30:00+00:00",
+      "resume": "Almost every time I talk with people about AI, it's being pushed from the top down. Leadership decides the company needs it, and people in HR, finance, legal, and business development are expected to start using new tools. It rarely starts from the bottom up, and that gap shapes how those teams thi…",
+      "attaque": false,
+      "cves": []
+    },
+    {
+      "source": "SecurityWeek",
+      "origine": "int",
+      "titre": "Federal Agencies Targeted in AI-Assisted Attacks as CISA, FBI Release Guidance",
+      "lien": "https://www.securityweek.com/federal-agencies-targeted-in-ai-assisted-attacks-as-cisa-fbi-release-guidance/",
+      "date": "2026-12-02T10:55:11+00:00",
+      "resume": "AI frameworks help attackers increase attack speed and scale, and some don’t follow rules of engagement. The post Federal Agencies Targeted in AI-Assisted Attacks as CISA, FBI Release Guidance appeared first on SecurityWeek .",
+      "attaque": true,
+      "cves": []
+    },
+    {
+      "source": "SecurityWeek",
+      "origine": "int",
+      "titre": "UK’s Hardest AI Hacking Test Doesn’t Survive Its First Round",
+      "lien": "https://www.securityweek.com/uks-hardest-ai-hacking-test-doesnt-survive-its-first-round/",
+      "date": "2026-12-02T10:47:13+00:00",
+      "resume": "OpenAI’s GPT-6 and GPT-6.2 Astra models beat the most difficult cyber range built by the UK’s AI Security Institute (AISI). The post UK’s Hardest AI Hacking Test Doesn’t Survive Its First Round appeared first on SecurityWeek .",
+      "attaque": true,
+      "cves": []
+    },
+    {
+      "source": "BleepingComputer",
+      "origine": "int",
+      "titre": "FBI warns of scammers impersonating European venture capitalists",
+      "lien": "https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/",
+      "date": "2026-12-02T10:16:28+00:00",
+      "resume": "The FBI warned technology startups across the United States that criminals are targeting them by posing as European venture capitalists. [...]",
+      "attaque": false,
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "origine": "int",
+      "titre": "New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens",
+      "lien": "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html",
+      "date": "2026-12-02T09:26:17+00:00",
+      "resume": "Cybersecurity researchers have disclosed details of a new Android malware family called TZRat that's capable of taking control of infected devices and streaming the victim's screen to a remote server. Campaigns distributing the malware have targeted Android device users in Romania and the U.A.E. to…",
+      "attaque": true,
+      "cves": []
+    },
+    {
+      "source": "BleepingComputer",
+      "origine": "int",
+      "titre": "Google upgrades Android security and scam protection features",
+      "lien": "https://www.bleepingcomputer.com/news/google/google-upgrades-android-security-and-scam-protection-features/",
+      "date": "2026-12-02T08:54:02+00:00",
+      "resume": "Google has announced new Android security and privacy improvements to protect users against online scams, suspicious calls, and social engineering attacks. [...]",
+      "attaque": true,
+      "cves": []
+    },
+    {
+      "source": "IT-Connect",
+      "origine": "fr",
+      "titre": "Fuite de données ARTE : 577 000 adresses e-mail exposées, vérifiez si vous êtes concerné",
+      "lien": "https://www.it-connect.fr/arte-fuite-donnees-educarte-have-i-been-pwned/",
+      "date": "2026-12-02T08:54:00+00:00",
+      "resume": "Près de 577 000 adresses e-mail d'Educ'ARTE, ARTE VOD et de la Médiathèque Numérique figurent désormais dans Have I Been Pwned. Voici ce que l'on sait. Le post Fuite de données ARTE : 577 000 adresses e-mail exposées, vérifiez si vous êtes concerné a été publié sur IT-Connect .",
+      "attaque": true,
+      "cves": []
+    },
     {
       "source": "SecurityWeek",
       "origine": "int",
@@ -939,16 +1245,6 @@
       "cves": []
     },
     {
-      "source": "SecurityWeek",
-      "origine": "int",
-      "titre": "Amid Encryption Rumors, Anthropic Reveals AI-Found Attack on PQC",
-      "lien": "https://www.securityweek.com/amid-encryption-rumors-anthropic-reveals-ai-found-attack-on-pqc/",
-      "date": "2026-12-01T13:17:08+00:00",
-      "resume": "The AI-found quantum attack on the math behind ML-KEM and ML-DSA is theoretical, but cryptographers say it is a warning sign. The post Amid Encryption Rumors, Anthropic Reveals AI-Found Attack on PQC appeared first on SecurityWeek .",
-      "attaque": true,
-      "cves": []
-    },
-    {
       "source": "BleepingComputer",
       "origine": "int",
       "titre": "CISA orders federal agencies to patch HFS servers by Thursday",
@@ -986,36 +1282,6 @@
       "date": "2026-12-01T11:33:30+00:00",
       "resume": "Growth is a double-edged sword in the MSSP business. Every new customer brings recurring revenue but also more alerts, investigations, reporting obligations, and operational expenses. Security leaders face a difficult balancing act: maintaining high detection standards, meeting SLAs, retaining skil…",
       "attaque": false,
-      "cves": []
-    },
-    {
-      "source": "SecurityWeek",
-      "origine": "int",
-      "titre": "React2Keys Campaign Steals 50,000 Credentials via React2Shell Exploitation",
-      "lien": "https://www.securityweek.com/react2keys-campaign-steals-50000-credentials-via-react2shell-exploitation/",
-      "date": "2026-12-01T11:22:16+00:00",
-      "resume": "The threat actor hit over 400 organizations, stealing, validating, and stockpiling high-value credentials. The post React2Keys Campaign Steals 50,000 Credentials via React2Shell Exploitation appeared first on SecurityWeek .",
-      "attaque": false,
-      "cves": []
-    },
-    {
-      "source": "SecurityWeek",
-      "origine": "int",
-      "titre": "Canadian Government Detects Suspected AI-Assisted Cyberattack, Warns Some Services May Go Offline",
-      "lien": "https://www.securityweek.com/canadian-government-detects-suspected-ai-assisted-cyberattack-warns-some-services-may-go-offline/",
-      "date": "2026-12-01T11:11:46+00:00",
-      "resume": "The Office of the Chief Information Officer said the activity was detected over the past several weeks. The post Canadian Government Detects Suspected AI-Assisted Cyberattack, Warns Some Services May Go Offline appeared first on SecurityWeek .",
-      "attaque": false,
-      "cves": []
-    },
-    {
-      "source": "SecurityWeek",
-      "origine": "int",
-      "titre": "Critical WordPress WP Rocket Vulnerability Exploited Days After Patching",
-      "lien": "https://www.securityweek.com/critical-wordpress-wp-rocket-vulnerability-exploited-days-after-patching/",
-      "date": "2026-12-01T10:59:57+00:00",
-      "resume": "Insufficient validation allows attackers to cause a website to download a malicious payload, leading to unauthenticated code execution. The post Critical WordPress WP Rocket Vulnerability Exploited Days After Patching appeared first on SecurityWeek .",
-      "attaque": true,
       "cves": []
     },
     {
@@ -1069,16 +1335,6 @@
       "cves": []
     },
     {
-      "source": "SecurityWeek",
-      "origine": "int",
-      "titre": "Hackers Exfiltrate Data From Japanese Power Giant JERA",
-      "lien": "https://www.securityweek.com/hackers-exfiltrate-data-from-japanese-power-giant-jera/",
-      "date": "2026-12-01T09:01:01+00:00",
-      "resume": "Japan’s largest power producer confirms hackers stole 400 records, potentially including email addresses and business partner information. The post Hackers Exfiltrate Data From Japanese Power Giant JERA appeared first on SecurityWeek .",
-      "attaque": true,
-      "cves": []
-    },
-    {
       "source": "The Hacker News",
       "origine": "int",
       "titre": "USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login",
@@ -1095,26 +1351,6 @@
       "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/anthropic-ralentit-le-developpement-de-ses-ia-et-prepare-une-annonce-sur-la-cryptographie",
       "date": "2026-12-01T07:30:00+00:00",
       "resume": "Anthropic reporte d'au moins six semaines le préentraînement de son prochain modèle d'intelligence artificielle et instaure un délai de sécurité pour encadrer l'utilisation de ses systèmes les plus avancés dans le développement de leurs successeurs. En parallèle, selon Reuters, le spécialiste de l'…",
-      "attaque": false,
-      "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "origine": "int",
-      "titre": "Xerox replacing UK printer QR labels after old domain serves porn",
-      "lien": "https://www.bleepingcomputer.com/news/security/xerox-replacing-uk-printer-qr-labels-after-old-domain-serves-porn/",
-      "date": "2026-12-01T07:00:00+00:00",
-      "resume": "Xerox is replacing printer service labels in the UK after QR codes linked to an expired legacy domain now displaying adult content. The company says certain devices are affected and is advising customers not to use the QR codes while replacement labels are rolled out. [...]",
-      "attaque": false,
-      "cves": []
-    },
-    {
-      "source": "SecurityWeek",
-      "origine": "int",
-      "titre": "Anthropic Delays the Training of Its Latest AI Model Over Safety Concerns",
-      "lien": "https://www.securityweek.com/anthropic-delays-the-training-of-its-latest-ai-model-over-safety-concerns/",
-      "date": "2026-12-01T06:56:20+00:00",
-      "resume": "Anthropic is delaying the training of its latest artificial intelligence model by at least six weeks to make sure it meets safety standards. The post Anthropic Delays the Training of Its Latest AI Model Over Safety Concerns appeared first on SecurityWeek .",
       "attaque": false,
       "cves": []
     },
@@ -1183,36 +1419,6 @@
       "cves": []
     },
     {
-      "source": "BleepingComputer",
-      "origine": "int",
-      "titre": "New Google Authenticator update locks iOS 27 users out of accounts",
-      "lien": "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/",
-      "date": "2026-11-30T23:16:29+00:00",
-      "resume": "A new Google Authenticator update released today is causing the app to crash immediately upon launch on iPhones running iOS 27, preventing users from accessing their two-factor authentication (2FA) codes and locking some out of their online accounts. [...]",
-      "attaque": false,
-      "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "origine": "int",
-      "titre": "Turnitin confirms student data exposed in education platform breach",
-      "lien": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/",
-      "date": "2026-11-30T21:26:26+00:00",
-      "resume": "Education technology company Turnitin has issued an update on last week's cyberattack, confirming that threat actors gained unauthorized access to certain systems between October 1 and November 23. [...]",
-      "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "origine": "int",
-      "titre": "German drugstore dm discloses Bazaarvoice customer data breach",
-      "lien": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/",
-      "date": "2026-11-30T20:18:59+00:00",
-      "resume": "German drugstore retailer dm informed customers that their personal information were exposed in a data breach at Bazaarvoice, a third-party service it uses to collect and manage product reviews. [...]",
-      "attaque": true,
-      "cves": []
-    },
-    {
       "source": "ZATAZ",
       "origine": "fr",
       "titre": "Grenoble : un accès à un pare-feu Fortinet mis en vente",
@@ -1229,16 +1435,6 @@
       "lien": "https://www.zataz.com/cyberattaque-en-tchequie-trois-services-publics-suspendus/",
       "date": "2026-11-30T19:07:09+00:00",
       "resume": "Cyberattaque : trois services publics suspendus et une mystérieuse revendication signée Gothic Panda.",
-      "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "SecurityWeek",
-      "origine": "int",
-      "titre": "pCloud Says Hackers Accessed Encrypted Password Manager Data",
-      "lien": "https://www.securityweek.com/pcloud-says-hackers-accessed-encrypted-password-manager-data/",
-      "date": "2026-11-30T18:55:41+00:00",
-      "resume": "pCloud says attackers could see user emails and an encrypted copy of pCloud Pass data but not the master passwords protecting it. The post pCloud Says Hackers Accessed Encrypted Password Manager Data appeared first on SecurityWeek .",
       "attaque": true,
       "cves": []
     },
@@ -1475,16 +1671,6 @@
       "cves": [
         "CVE-2026-124286"
       ]
-    },
-    {
-      "source": "IT-Connect",
-      "origine": "fr",
-      "titre": "Azure API Management : une faille exploitée a exposé des secrets, Have I Been Pwned est concerné !",
-      "lien": "https://www.it-connect.fr/azure-api-management-classic-faille-secrets-hibp/",
-      "date": "2026-11-29T13:15:25+00:00",
-      "resume": "Une faille exploitée dans Azure API Management Classic a exposé des secrets, et Have I Been Pwned prévient ses abonnés. Voici ce qu'il faut savoir. Le post Azure API Management : une faille exploitée a exposé des secrets, Have I Been Pwned est concerné ! a été publié sur IT-Connect .",
-      "attaque": false,
-      "cves": []
     }
   ],
   "erreurs": []
