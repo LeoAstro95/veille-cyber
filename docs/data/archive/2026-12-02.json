@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-02T01:58:38.795032+00:00",
+  "genere_le": "2026-12-02T08:22:15.419118+00:00",
   "fenetre_jours": 3,
   "stats": {
     "urgentes": 0,
@@ -7,7 +7,7 @@
     "avis_certfr": 0,
     "kev": 2,
     "cve_critiques": 12,
-    "attaques": 45
+    "attaques": 46
   },
   "priorites": [
     {
@@ -443,6 +443,40 @@
       ]
     },
     {
+      "cle": "CVE-2026-99362",
+      "cve": "CVE-2026-99362",
+      "cves": [],
+      "titre": "NFS2ROOT (CVE-2026-99362) : cette faille du noyau Linux vieille de 12 ans offre un accès root à distance",
+      "resume": "",
+      "editeur": null,
+      "produit": null,
+      "score": 16,
+      "raisons": [
+        {
+          "code": "repandu",
+          "label": "Produit très répandu"
+        },
+        {
+          "code": "medias",
+          "label": "Citée par 1 média"
+        }
+      ],
+      "cvss": null,
+      "epss": 0.0482,
+      "epss_percentile": 0.9217,
+      "sources": [
+        {
+          "nom": "IT-Connect",
+          "lien": "https://www.it-connect.fr/nfs2root-cve-2026-99362-faille-noyau-linux-root-distance/"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-99362",
+      "date": "2026-12-02T06:38:39+00:00",
+      "origines": [
+        "fr"
+      ]
+    },
+    {
       "cle": "CVE-2026-97631",
       "cve": "CVE-2026-97631",
       "cves": [],
@@ -728,6 +762,38 @@
     }
   ],
   "presse": [
+    {
+      "source": "SecurityWeek",
+      "origine": "int",
+      "titre": "Osaic Wealth Data Breach Affects 3.3 Million Individuals",
+      "lien": "https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/",
+      "date": "2026-12-02T08:15:56+00:00",
+      "resume": "The wealth management company said hackers accessed names, SSNs, account numbers, and other information. The post Osaic Wealth Data Breach Affects 3.3 Million Individuals appeared first on SecurityWeek .",
+      "attaque": true,
+      "cves": []
+    },
+    {
+      "source": "IT-Connect",
+      "origine": "fr",
+      "titre": "NFS2ROOT (CVE-2026-99362) : cette faille du noyau Linux vieille de 12 ans offre un accès root à distance",
+      "lien": "https://www.it-connect.fr/nfs2root-cve-2026-99362-faille-noyau-linux-root-distance/",
+      "date": "2026-12-02T06:38:39+00:00",
+      "resume": "NFS2ROOT (CVE-2026-99362) : une faille dans le serveur NFS du noyau Linux permet de devenir root à distance, sans authentification. Voici ce qu'il faut savoir. Le post NFS2ROOT (CVE-2026-99362) : cette faille du noyau Linux vieille de 12 ans offre un accès root à distance a été publié sur IT-Connec…",
+      "attaque": false,
+      "cves": [
+        "CVE-2026-99362"
+      ]
+    },
+    {
+      "source": "The Hacker News",
+      "origine": "int",
+      "titre": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
+      "lien": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
+      "date": "2026-12-02T06:22:12+00:00",
+      "resume": "Microsoft has disclosed details of a \"rapid, adaptive intrusion\" at an unspecified internet service provider (ISP) that involved the use of an artificial intelligence (AI)-native security testing platform called CyberStrikeAI. \"The techniques were largely familiar, but the operation placed PHP shel…",
+      "attaque": true,
+      "cves": []
+    },
     {
       "source": "BleepingComputer",
       "origine": "int",
@@ -1183,16 +1249,6 @@
       "lien": "https://www.zataz.com/chu-de-bordeaux-le-pirate-diffuse-les-donnees-volees/",
       "date": "2026-11-30T18:39:56+00:00",
       "resume": "ScarlettGroup annonce la divulgation des données dérobées au CHU de Bordeaux. Le pirate revendique près de quatre millions de fiches patients et conteste le bilan officiel. La cyberattaque contre le Centre hospitalier universitaire de Bordeaux prend une nouvelle dimension ce 30 novembre 2026. Alors…",
-      "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "SecurityWeek",
-      "origine": "int",
-      "titre": "‘4HTTP2SHELL’ Cacti Vulnerability Exploited in Attacks",
-      "lien": "https://www.securityweek.com/4http2shell-cacti-vulnerability-exploited-in-attacks/",
-      "date": "2026-11-30T18:38:45+00:00",
-      "resume": "The SQL injection bug could allow unauthenticated users to execute commands on the Cacti server. The post ‘4HTTP2SHELL’ Cacti Vulnerability Exploited in Attacks appeared first on SecurityWeek .",
       "attaque": true,
       "cves": []
     },
