@@ -1,13 +1,13 @@
 {
-  "genere_le": "2026-12-03T06:54:39.134418+00:00",
+  "genere_le": "2026-12-03T13:00:44.749341+00:00",
   "fenetre_jours": 3,
   "stats": {
     "urgentes": 0,
     "alertes_certfr": 0,
     "avis_certfr": 0,
     "kev": 0,
-    "cve_critiques": 18,
-    "attaques": 46
+    "cve_critiques": 26,
+    "attaques": 41
   },
   "priorites": [
     {
@@ -44,6 +44,314 @@
       ],
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-61500",
       "date": "2026-12-01T05:10:24+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-137330",
+      "cve": "CVE-2026-137330",
+      "cves": [],
+      "titre": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
+      "resume": "vBulletin before 6.2.2 Patch Level 1, 6.2.3 Patch Level 1 and 6.2.4 Patch Level 1 contains a PHP object injection vulnerability in BBCode attachment settings parsed via the contententry_editor render endpoint. Unauthenticated attackers can send an [ATTACH=CONFIG] tag with a serialized object chain…",
+      "editeur": null,
+      "produit": null,
+      "score": 25,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.8"
+        },
+        {
+          "code": "medias",
+          "label": "Citée par 1 média"
+        }
+      ],
+      "cvss": 9.8,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-137330"
+        },
+        {
+          "nom": "The Hacker News",
+          "lien": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-137330",
+      "date": "2026-12-03T09:33:45+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-60051",
+      "cve": "CVE-2026-60051",
+      "cves": [],
+      "titre": "CVE-2026-60051",
+      "resume": "An unauthenticated remote attacker can use static login data for the devices MQTT service allowing changing arbitrary device configs. This can result in a total loss of confidentiality, integrity and availability.",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.8"
+        }
+      ],
+      "cvss": 9.8,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-60051"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-60051",
+      "date": "2026-12-03T08:17:40.670000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-142709",
+      "cve": "CVE-2026-142709",
+      "cves": [],
+      "titre": "CVE-2026-142709",
+      "resume": "A vulnerability has been found in TRENDnet TEW-821DAP 1.12B01. The impacted element is an unknown function of the file /www/cgi/ssi of the component Configuration Backup Export. The manipulation of the argument encrypt_pass leads to os command injection. Remote exploitation of the attack is possibl…",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.1"
+        }
+      ],
+      "cvss": 9.1,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-142709"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-142709",
+      "date": "2026-12-03T08:17:36.843000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-142708",
+      "cve": "CVE-2026-142708",
+      "cves": [],
+      "titre": "CVE-2026-142708",
+      "resume": "A flaw has been found in TRENDnet TEW-821DAP 1.12B01. The affected element is the function icp_upload_img of the file /icp_upload_img.cgi of the component Internal Captive Portal. Executing a manipulation of the argument filename can lead to os command injection. The attack may be launched remotely…",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.1"
+        }
+      ],
+      "cvss": 9.1,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-142708"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-142708",
+      "date": "2026-12-03T08:17:36.653000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-19216",
+      "cve": "CVE-2026-19216",
+      "cves": [],
+      "titre": "CVE-2026-19216",
+      "resume": "An improper neutralization of special elements used in an SQL command vulnerability in Central Management System package in DSM before 2.1.5-0744, 3.1.2-1025, and 3.2.1-1259 allows remote authenticated users to read or write arbitrary files and conduct denial-of-service attacks in DSM.",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.9"
+        }
+      ],
+      "cvss": 9.9,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-19216"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-19216",
+      "date": "2026-12-03T07:17:29.120000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-19215",
+      "cve": "CVE-2026-19215",
+      "cves": [],
+      "titre": "CVE-2026-19215",
+      "resume": "An improper neutralization of special elements used in an SQL command vulnerability in Central Management System package in DSM before 2.1.5-0744, 3.1.2-1025, and 3.2.1-1259 allows remote authenticated users to read or write arbitrary files and conduct denial-of-service attacks in DSM.",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.9"
+        }
+      ],
+      "cvss": 9.9,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-19215"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-19215",
+      "date": "2026-12-03T07:17:28.940000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-19214",
+      "cve": "CVE-2026-19214",
+      "cves": [],
+      "titre": "CVE-2026-19214",
+      "resume": "An improper neutralization of special elements used in an SQL command vulnerability in Central Management System package in DSM before 2.1.5-0744, 3.1.2-1025, and 3.2.1-1259 allows remote authenticated users to read or write arbitrary files and conduct denial-of-service attacks in DSM.",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.9"
+        }
+      ],
+      "cvss": 9.9,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-19214"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-19214",
+      "date": "2026-12-03T07:17:28.730000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-18919",
+      "cve": "CVE-2026-18919",
+      "cves": [],
+      "titre": "CVE-2026-18919",
+      "resume": "An improper neutralization of special elements used in an SQL command vulnerability in Central Management System package in DSM before 2.1.5-0744, 3.1.2-1025, and 3.2.1-1259 allows remote authenticated users to read or write arbitrary files and conduct denial-of-service attacks in DSM.",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.9"
+        }
+      ],
+      "cvss": 9.9,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-18919"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-18919",
+      "date": "2026-12-03T07:17:28.533000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-141455",
+      "cve": "CVE-2026-141455",
+      "cves": [],
+      "titre": "CVE-2026-141455",
+      "resume": "The WP Event Aggregator: Import Eventbrite events, Meetup events, social events and any iCal Events into Event Calendar plugin for WordPress is vulnerable to Remote Code Execution in all versions up to, and including, 1.9.5 via the 'atts' parameter parameter. This is due to insufficient sanitizatio…",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.8"
+        }
+      ],
+      "cvss": 9.8,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-141455"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-141455",
+      "date": "2026-12-03T07:17:24.770000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-13660",
+      "cve": "CVE-2026-13660",
+      "cves": [],
+      "titre": "CVE-2026-13660",
+      "resume": "A missing authorization vulnerability in Central Management System package in DSM before 3.2.0-1257 allows remote authenticated users to write arbitrary files and conduct denial-of-service attacks in DSM.",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.6"
+        }
+      ],
+      "cvss": 9.6,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-13660"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-13660",
+      "date": "2026-12-03T07:17:23.807000+00:00",
       "origines": [
         "int"
       ]
@@ -379,36 +687,6 @@
       ]
     },
     {
-      "cle": "CVE-2026-137330",
-      "cve": "CVE-2026-137330",
-      "cves": [],
-      "titre": "CVE-2026-137330",
-      "resume": "vBulletin before 6.2.2 Patch Level 1, 6.2.3 Patch Level 1 and 6.2.4 Patch Level 1 contains a PHP object injection vulnerability in BBCode attachment settings parsed via the contententry_editor render endpoint. Unauthenticated attackers can send an [ATTACH=CONFIG] tag with a serialized object chain…",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 9.8"
-        }
-      ],
-      "cvss": 9.8,
-      "epss": null,
-      "epss_percentile": null,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-137330"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-137330",
-      "date": "2026-12-02T17:17:25.510000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
       "cle": "CVE-2026-104695",
       "cve": "CVE-2026-104695",
       "cves": [],
@@ -494,36 +772,6 @@
       ],
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-140042",
       "date": "2026-12-01T05:18:40.367000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-140094",
-      "cve": "CVE-2026-140094",
-      "cves": [],
-      "titre": "CVE-2026-140094",
-      "resume": "A flaw was found in openshift-apiserver. Incomplete authorization checks in the TemplateInstance instantiation mechanism allow requests to specify arbitrary group memberships without proper validation. An authenticated attacker with standard template creation permissions (such as the default self-p…",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 9.9"
-        }
-      ],
-      "cvss": 9.9,
-      "epss": 0.0028,
-      "epss_percentile": 0.2159,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-140094"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-140094",
-      "date": "2026-12-01T02:18:04.507000+00:00",
       "origines": [
         "int"
       ]
@@ -689,130 +937,6 @@
       "origines": [
         "int"
       ]
-    },
-    {
-      "cle": "CVE-2026-125812",
-      "cve": "CVE-2026-125812",
-      "cves": [],
-      "titre": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution",
-      "resume": "",
-      "editeur": null,
-      "produit": null,
-      "score": 7,
-      "raisons": [
-        {
-          "code": "epss",
-          "label": "EPSS 7 %"
-        },
-        {
-          "code": "medias",
-          "label": "Citée par 1 média"
-        }
-      ],
-      "cvss": null,
-      "epss": 0.0732,
-      "epss_percentile": 0.9452,
-      "sources": [
-        {
-          "nom": "The Hacker News",
-          "lien": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-125812",
-      "date": "2026-12-01T06:20:22+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-137285",
-      "cve": "CVE-2026-137285",
-      "cves": [],
-      "titre": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access",
-      "resume": "",
-      "editeur": null,
-      "produit": null,
-      "score": 5,
-      "raisons": [
-        {
-          "code": "medias",
-          "label": "Citée par 1 média"
-        }
-      ],
-      "cvss": null,
-      "epss": 0.0061,
-      "epss_percentile": 0.5044,
-      "sources": [
-        {
-          "nom": "The Hacker News",
-          "lien": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-137285",
-      "date": "2026-12-02T14:57:04+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-124827",
-      "cve": "CVE-2026-124827",
-      "cves": [],
-      "titre": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
-      "resume": "",
-      "editeur": null,
-      "produit": null,
-      "score": 5,
-      "raisons": [
-        {
-          "code": "medias",
-          "label": "Citée par 1 média"
-        }
-      ],
-      "cvss": null,
-      "epss": null,
-      "epss_percentile": null,
-      "sources": [
-        {
-          "nom": "The Hacker News",
-          "lien": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-124827",
-      "date": "2026-12-02T13:30:23+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-92027",
-      "cve": "CVE-2026-92027",
-      "cves": [],
-      "titre": "Tor Browser : deux failles enchaînées pouvaient révéler votre véritable adresse IP en un clic",
-      "resume": "",
-      "editeur": null,
-      "produit": null,
-      "score": 5,
-      "raisons": [
-        {
-          "code": "medias",
-          "label": "Citée par 1 média"
-        }
-      ],
-      "cvss": null,
-      "epss": 0.0033,
-      "epss_percentile": 0.2769,
-      "sources": [
-        {
-          "nom": "IT-Connect",
-          "lien": "https://www.it-connect.fr/tor-browser-faille-adresse-ip-cve-2026-92027/"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-92027",
-      "date": "2026-12-01T14:40:24+00:00",
-      "origines": [
-        "fr"
-      ]
     }
   ],
   "certfr": [],
@@ -827,16 +951,6 @@
       "severite": "CRITICAL",
       "date": "2026-12-03T02:18:53.950000+00:00",
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-13136"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
-      "cve": "CVE-2026-140094",
-      "resume": "A flaw was found in openshift-apiserver. Incomplete authorization checks in the TemplateInstance instantiation mechanism allow requests to specify arbitrary group memberships without proper validation. An authenticated attacker with standard template creation permissions (such as the default self-p…",
-      "score": 9.9,
-      "severite": "CRITICAL",
-      "date": "2026-12-01T02:18:04.507000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-140094"
     },
     {
       "source": "NVD",
@@ -877,6 +991,46 @@
       "severite": "CRITICAL",
       "date": "2026-12-03T03:18:39.747000+00:00",
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-115555"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-18919",
+      "resume": "An improper neutralization of special elements used in an SQL command vulnerability in Central Management System package in DSM before 2.1.5-0744, 3.1.2-1025, and 3.2.1-1259 allows remote authenticated users to read or write arbitrary files and conduct denial-of-service attacks in DSM.",
+      "score": 9.9,
+      "severite": "CRITICAL",
+      "date": "2026-12-03T07:17:28.533000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-18919"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-19214",
+      "resume": "An improper neutralization of special elements used in an SQL command vulnerability in Central Management System package in DSM before 2.1.5-0744, 3.1.2-1025, and 3.2.1-1259 allows remote authenticated users to read or write arbitrary files and conduct denial-of-service attacks in DSM.",
+      "score": 9.9,
+      "severite": "CRITICAL",
+      "date": "2026-12-03T07:17:28.730000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-19214"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-19215",
+      "resume": "An improper neutralization of special elements used in an SQL command vulnerability in Central Management System package in DSM before 2.1.5-0744, 3.1.2-1025, and 3.2.1-1259 allows remote authenticated users to read or write arbitrary files and conduct denial-of-service attacks in DSM.",
+      "score": 9.9,
+      "severite": "CRITICAL",
+      "date": "2026-12-03T07:17:28.940000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-19215"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-19216",
+      "resume": "An improper neutralization of special elements used in an SQL command vulnerability in Central Management System package in DSM before 2.1.5-0744, 3.1.2-1025, and 3.2.1-1259 allows remote authenticated users to read or write arbitrary files and conduct denial-of-service attacks in DSM.",
+      "score": 9.9,
+      "severite": "CRITICAL",
+      "date": "2026-12-03T07:17:29.120000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-19216"
     },
     {
       "source": "NVD",
@@ -961,12 +1115,42 @@
     {
       "source": "NVD",
       "origine": "int",
+      "cve": "CVE-2026-141455",
+      "resume": "The WP Event Aggregator: Import Eventbrite events, Meetup events, social events and any iCal Events into Event Calendar plugin for WordPress is vulnerable to Remote Code Execution in all versions up to, and including, 1.9.5 via the 'atts' parameter parameter. This is due to insufficient sanitizatio…",
+      "score": 9.8,
+      "severite": "CRITICAL",
+      "date": "2026-12-03T07:17:24.770000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-141455"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-60051",
+      "resume": "An unauthenticated remote attacker can use static login data for the devices MQTT service allowing changing arbitrary device configs. This can result in a total loss of confidentiality, integrity and availability.",
+      "score": 9.8,
+      "severite": "CRITICAL",
+      "date": "2026-12-03T08:17:40.670000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-60051"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
       "cve": "CVE-2025-15660",
       "resume": "A use of cryptographically weak pseudo-random number generator (PRNG) in the redis of Synology MailPlus Server before 4.0.0-21657 and 4.0.0-31657 allows adjacent attackers to read or write arbitrary files and conduct denial-of-service attacks in DSM.",
       "score": 9.6,
       "severite": "CRITICAL",
       "date": "2026-12-03T02:18:49.883000+00:00",
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2025-15660"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-13660",
+      "resume": "A missing authorization vulnerability in Central Management System package in DSM before 3.2.0-1257 allows remote authenticated users to write arbitrary files and conduct denial-of-service attacks in DSM.",
+      "score": 9.6,
+      "severite": "CRITICAL",
+      "date": "2026-12-03T07:17:23.807000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-13660"
     },
     {
       "source": "NVD",
@@ -997,9 +1181,203 @@
       "severite": "CRITICAL",
       "date": "2026-12-03T03:18:40.310000+00:00",
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-119356"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-142708",
+      "resume": "A flaw has been found in TRENDnet TEW-821DAP 1.12B01. The affected element is the function icp_upload_img of the file /icp_upload_img.cgi of the component Internal Captive Portal. Executing a manipulation of the argument filename can lead to os command injection. The attack may be launched remotely…",
+      "score": 9.1,
+      "severite": "CRITICAL",
+      "date": "2026-12-03T08:17:36.653000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-142708"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-142709",
+      "resume": "A vulnerability has been found in TRENDnet TEW-821DAP 1.12B01. The impacted element is an unknown function of the file /www/cgi/ssi of the component Configuration Backup Export. The manipulation of the argument encrypt_pass leads to os command injection. Remote exploitation of the attack is possibl…",
+      "score": 9.1,
+      "severite": "CRITICAL",
+      "date": "2026-12-03T08:17:36.843000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-142709"
     }
   ],
   "presse": [
+    {
+      "source": "SecurityWeek",
+      "origine": "int",
+      "titre": "CISO Conversations: Pascal Andrei – Why Airbus Has a CSO and Not a CISO",
+      "lien": "https://www.securityweek.com/ciso-conversations-pascal-andrei-why-airbus-has-a-cso-and-not-a-ciso/",
+      "date": "2026-12-03T12:23:15+00:00",
+      "resume": "Three decades securing Airbus taught Pascal Andrei that cyber alone no longer covers the threat. Hence CSO, not CISO. The post CISO Conversations: Pascal Andrei – Why Airbus Has a CSO and Not a CISO appeared first on SecurityWeek .",
+      "attaque": false,
+      "cves": []
+    },
+    {
+      "source": "SecurityWeek",
+      "origine": "int",
+      "titre": "Django Patches ‘Django4Shell’ Flaw Leading to RCE",
+      "lien": "https://www.securityweek.com/django-patches-django4shell-flaw-leading-to-rce/",
+      "date": "2026-12-03T12:13:50+00:00",
+      "resume": "Users should patch immediately, as proof-of-concept (PoC) exploit details are publicly available. The post Django Patches ‘Django4Shell’ Flaw Leading to RCE appeared first on SecurityWeek .",
+      "attaque": false,
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "origine": "int",
+      "titre": "Patches Take Weeks, Here's What to Do Until Then",
+      "lien": "https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html",
+      "date": "2026-12-03T12:03:32+00:00",
+      "resume": "When a new vulnerability comes out, most teams wait for the patch. The problem is that’s usually still weeks away, and exposure starts long before then. Today, that waiting time matters more and more, because attackers are increasingly breaking in through vulnerabilities. Verizon's 2026 Data Breach…",
+      "attaque": true,
+      "cves": []
+    },
+    {
+      "source": "SecurityWeek",
+      "origine": "int",
+      "titre": "Accenture Responds to INC Ransomware Group’s Data Theft Claims",
+      "lien": "https://www.securityweek.com/accenture-responds-to-inc-ransomware-groups-data-theft-claims/",
+      "date": "2026-12-03T12:01:49+00:00",
+      "resume": "Accenture says the incident is limited to a service delivery environment for one client after INC claimed to steal 35 GB of data. The post Accenture Responds to INC Ransomware Group’s Data Theft Claims appeared first on SecurityWeek .",
+      "attaque": true,
+      "cves": []
+    },
+    {
+      "source": "BleepingComputer",
+      "origine": "int",
+      "titre": "UK announces ransomware payment ban for public sector orgs",
+      "lien": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/",
+      "date": "2026-12-03T11:33:14+00:00",
+      "resume": "The United Kingdom has announced that public sector organizations and critical national infrastructure providers will be banned from paying ransoms following ransomware attacks. [...]",
+      "attaque": true,
+      "cves": []
+    },
+    {
+      "source": "SecurityWeek",
+      "origine": "int",
+      "titre": "HPE Patches Critical Flaws in Central On-Premises Platform",
+      "lien": "https://www.securityweek.com/hpe-patches-critical-flaws-in-central-on-premises-platform/",
+      "date": "2026-12-03T10:54:19+00:00",
+      "resume": "Hardcoded credentials in the management platform could allow unauthenticated attackers to log in over SSH or obtain and/or modify sensitive information. The post HPE Patches Critical Flaws in Central On-Premises Platform appeared first on SecurityWeek .",
+      "attaque": true,
+      "cves": []
+    },
+    {
+      "source": "SecurityWeek",
+      "origine": "int",
+      "titre": "Android’s December 2026 Updates Patch Vulnerabilities, Improve Protections",
+      "lien": "https://www.securityweek.com/androids-december-2026-updates-patch-vulnerabilities-improve-protections/",
+      "date": "2026-12-03T10:32:11+00:00",
+      "resume": "Google rolled out enhanced security and privacy features and improved scam protections for more Android users. The post Android’s December 2026 Updates Patch Vulnerabilities, Improve Protections appeared first on SecurityWeek .",
+      "attaque": false,
+      "cves": []
+    },
+    {
+      "source": "BleepingComputer",
+      "origine": "int",
+      "titre": "Microsoft: November Windows updates break Autodesk cloud sync",
+      "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-november-windows-11-updates-break-autodesk-cloud-sync/",
+      "date": "2026-12-03T10:20:08+00:00",
+      "resume": "Microsoft says Autodesk users are experiencing cloud sync errors after installing the November 2026 Windows 11 security update (KB5132061) or hotpatch (KB5132043). [...]",
+      "attaque": false,
+      "cves": []
+    },
+    {
+      "source": "Le Monde Informatique",
+      "origine": "fr",
+      "titre": "Stratégie électronique : la France veut reprendre la main sur les composants électroniques stratégiques",
+      "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/strategie-electronique-la-france-veut-reprendre-la-main-sur-les-composants-electroniques-strategiques",
+      "date": "2026-12-03T09:50:45+00:00",
+      "resume": "Présentée le 1er décembre 2026, la stratégie électronique française à horizon 2035 vise à consolider la place du pays dans l'industrie mondiale des semi-conducteurs. Elle mise notamment sur les composants dédiés à l'IA et la sécurisation des approvisionnements.",
+      "attaque": false,
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "origine": "int",
+      "titre": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
+      "lien": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
+      "date": "2026-12-03T09:33:45+00:00",
+      "resume": "A proof-of-concept exploit is now public for a critical flaw in vBulletin that allows anyone without an account to run operating system commands on a self-hosted forum server. The flaw, tracked as CVE-2026-137330 and named vBulletin2Shell, was fixed in a November 19 update, and security researcher…",
+      "attaque": true,
+      "cves": [
+        "CVE-2026-137330"
+      ]
+    },
+    {
+      "source": "SecurityWeek",
+      "origine": "int",
+      "titre": "Aikido Security’s Valuation Climbs to $4B With $370M Funding Round",
+      "lien": "https://www.securityweek.com/aikido-securitys-valuation-climbs-to-4b-with-370m-funding-round/",
+      "date": "2026-12-03T09:29:48+00:00",
+      "resume": "The Belgian company’s new funding comes less than a year after it reached unicorn status with a $60 million Series B. The post Aikido Security’s Valuation Climbs to $4B With $370M Funding Round appeared first on SecurityWeek .",
+      "attaque": false,
+      "cves": []
+    },
+    {
+      "source": "BleepingComputer",
+      "origine": "int",
+      "titre": "Port of Rotterdam Authority discloses data breach after cyberattack",
+      "lien": "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/",
+      "date": "2026-12-03T09:08:34+00:00",
+      "resume": "The Port of Rotterdam Authority says that threat actors have gained access to employees' personal information in a recent cyberattack. [...]",
+      "attaque": true,
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "origine": "int",
+      "titre": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
+      "lien": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
+      "date": "2026-12-03T08:56:46+00:00",
+      "resume": "Artificial intelligence (AI) company Perplexity has disclosed that its infrastructure was the target of an unsuccessful attack conducted by an autonomous large language model (LLM)-driven agent in late October and early November 2026 with an aim to harvest cloud and AI-service credentials. \"In atte…",
+      "attaque": true,
+      "cves": []
+    },
+    {
+      "source": "IT-Connect",
+      "origine": "fr",
+      "titre": "Chiffrement : alertée par des labos d’IA, la NSA demande d’accélérer le passage au post-quantique",
+      "lien": "https://www.it-connect.fr/nsa-post-quantique-ia-decouvertes-chiffrement/",
+      "date": "2026-12-03T08:21:51+00:00",
+      "resume": "Alertée par des découvertes de labos d'IA sur le chiffrement actuel, la NSA demande d'accélérer le passage au post-quantique. Voici ce qu'il faut savoir. Le post Chiffrement : alertée par des labos d’IA, la NSA demande d’accélérer le passage au post-quantique a été publié sur IT-Connect .",
+      "attaque": false,
+      "cves": []
+    },
+    {
+      "source": "BleepingComputer",
+      "origine": "int",
+      "titre": "Microsoft: Recent Windows updates cause boot issues on some PCs",
+      "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs/",
+      "date": "2026-12-03T07:25:58+00:00",
+      "resume": "Microsoft has confirmed that Windows 11 updates released since October 2026 are causing boot issues on systems with outdated PxHlpa64.sys drivers. [...]",
+      "attaque": false,
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "origine": "int",
+      "titre": "NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries",
+      "lien": "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html",
+      "date": "2026-12-03T07:03:36+00:00",
+      "resume": "The U.S. National Security Agency yesterday told the owners, operators, and vendors of National Security Systems (NSS) to accelerate their transition to post-quantum cryptography immediately. Frontier AI companies have privately disclosed discoveries that affect the security of some cryptographic s…",
+      "attaque": false,
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "origine": "int",
+      "titre": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication",
+      "lien": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html",
+      "date": "2026-12-03T06:44:42+00:00",
+      "resume": "JetBrains on Wednesday disclosed a critical security flaw impacting on-premises versions of TeamCity that could be exploited to bypass authentication and take over authorized build agents. The vulnerability, tracked as CVE-2026-136858, carries a CVSS score of 9.1 out of a maximum of 10.0. \"If explo…",
+      "attaque": true,
+      "cves": [
+        "CVE-2026-136858"
+      ]
+    },
     {
       "source": "The Hacker News",
       "origine": "int",
@@ -1275,16 +1653,6 @@
       ]
     },
     {
-      "source": "SecurityWeek",
-      "origine": "int",
-      "titre": "Proliance Surgeons, Omni Insurance Data Breaches Each Affect Over 1 Million",
-      "lien": "https://www.securityweek.com/proliance-surgeons-omni-insurance-data-breaches-each-affect-over-1-million/",
-      "date": "2026-12-02T13:11:38+00:00",
-      "resume": "A breach at Proliance Surgeons claimed by Payouts King affects 1.69 million people, and Omni Insurance reports 1.49 million impacted. The post Proliance Surgeons, Omni Insurance Data Breaches Each Affect Over 1 Million appeared first on SecurityWeek .",
-      "attaque": true,
-      "cves": []
-    },
-    {
       "source": "BleepingComputer",
       "origine": "int",
       "titre": "WhatsApp blocks logins on iPhones running older iOS versions",
@@ -1307,26 +1675,6 @@
       ]
     },
     {
-      "source": "SecurityWeek",
-      "origine": "int",
-      "titre": "Telegram, WhatsApp Urge Users to Immediately Update Older iPhones",
-      "lien": "https://www.securityweek.com/telegram-whatsapp-urge-users-to-immediately-update-older-iphones/",
-      "date": "2026-12-02T11:50:57+00:00",
-      "resume": "Citing a surge in malware infections, WhatsApp will require all users running vulnerable iOS versions to update. The post Telegram, WhatsApp Urge Users to Immediately Update Older iPhones appeared first on SecurityWeek .",
-      "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "SecurityWeek",
-      "origine": "int",
-      "titre": "Canada Confirms Government Data Stolen in Cyberattack as Carney Warns of AI Threat",
-      "lien": "https://www.securityweek.com/canada-confirms-government-data-stolen-in-cyberattack-as-carney-warns-of-ai-threat/",
-      "date": "2026-12-02T11:33:56+00:00",
-      "resume": "Foreign Affairs Minister Anita Anand said about 125,000 documents were affected in a breach. The post Canada Confirms Government Data Stolen in Cyberattack as Carney Warns of AI Threat appeared first on SecurityWeek .",
-      "attaque": true,
-      "cves": []
-    },
-    {
       "source": "BleepingComputer",
       "origine": "int",
       "titre": "HPE warns of hardcoded credentials in Networking COP platform",
@@ -1344,26 +1692,6 @@
       "date": "2026-12-02T11:30:00+00:00",
       "resume": "Almost every time I talk with people about AI, it's being pushed from the top down. Leadership decides the company needs it, and people in HR, finance, legal, and business development are expected to start using new tools. It rarely starts from the bottom up, and that gap shapes how those teams thi…",
       "attaque": false,
-      "cves": []
-    },
-    {
-      "source": "SecurityWeek",
-      "origine": "int",
-      "titre": "Federal Agencies Targeted in AI-Assisted Attacks as CISA, FBI Release Guidance",
-      "lien": "https://www.securityweek.com/federal-agencies-targeted-in-ai-assisted-attacks-as-cisa-fbi-release-guidance/",
-      "date": "2026-12-02T10:55:11+00:00",
-      "resume": "AI frameworks help attackers increase attack speed and scale, and some don’t follow rules of engagement. The post Federal Agencies Targeted in AI-Assisted Attacks as CISA, FBI Release Guidance appeared first on SecurityWeek .",
-      "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "SecurityWeek",
-      "origine": "int",
-      "titre": "UK’s Hardest AI Hacking Test Doesn’t Survive Its First Round",
-      "lien": "https://www.securityweek.com/uks-hardest-ai-hacking-test-doesnt-survive-its-first-round/",
-      "date": "2026-12-02T10:47:13+00:00",
-      "resume": "OpenAI’s GPT-6 and GPT-6.2 Astra models beat the most difficult cyber range built by the UK’s AI Security Institute (AISI). The post UK’s Hardest AI Hacking Test Doesn’t Survive Its First Round appeared first on SecurityWeek .",
-      "attaque": true,
       "cves": []
     },
     {
@@ -1407,16 +1735,6 @@
       "cves": []
     },
     {
-      "source": "SecurityWeek",
-      "origine": "int",
-      "titre": "Osaic Wealth Data Breach Affects 3.3 Million Individuals",
-      "lien": "https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/",
-      "date": "2026-12-02T08:15:56+00:00",
-      "resume": "The wealth management company said hackers accessed names, SSNs, account numbers, and other information. The post Osaic Wealth Data Breach Affects 3.3 Million Individuals appeared first on SecurityWeek .",
-      "attaque": true,
-      "cves": []
-    },
-    {
       "source": "IT-Connect",
       "origine": "fr",
       "titre": "NFS2ROOT (CVE-2026-99362) : cette faille du noyau Linux vieille de 12 ans offre un accès root à distance",
@@ -1435,46 +1753,6 @@
       "lien": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
       "date": "2026-12-02T06:22:12+00:00",
       "resume": "Microsoft has disclosed details of a \"rapid, adaptive intrusion\" at an unspecified internet service provider (ISP) that involved the use of an artificial intelligence (AI)-native security testing platform called CyberStrikeAI. \"The techniques were largely familiar, but the operation placed PHP shel…",
-      "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "origine": "int",
-      "titre": "Docker Sandboxes bug could leak AI API keys via malicious updates",
-      "lien": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
-      "date": "2026-12-01T21:59:05+00:00",
-      "resume": "A vulnerability in Docker Sandboxes, a tool for running AI coding agents in isolated environments, could leak developers' API keys to an attacker distributing malicious updates to third-party agent kits. [...]",
-      "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "origine": "int",
-      "titre": "Fake 2FA and AI apps on Microsoft Store hide backdoors",
-      "lien": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/",
-      "date": "2026-12-01T20:35:25+00:00",
-      "resume": "Fake Windows applications disguised as two-factor authentication tools and an AI image upscaler were available on the Microsoft Store between September and November. [...]",
-      "attaque": false,
-      "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "origine": "int",
-      "titre": "UK probes suspected AI-powered cyberattack on pensions department",
-      "lien": "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/",
-      "date": "2026-12-01T19:59:41+00:00",
-      "resume": "The Department for Work and Pensions (DWP) in the UK was compromised last week in a cyberattack that likely relied on artificial intelligence tools. [...]",
-      "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "origine": "int",
-      "titre": "Canada says AI-driven attack breached its export permit system",
-      "lien": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
-      "date": "2026-12-01T18:07:57+00:00",
-      "resume": "Canada's federal government took its New Export Controls Online (NEXCOL) system offline after hackers breached it using AI-powered tools. [...]",
       "attaque": true,
       "cves": []
     },
@@ -1677,26 +1955,6 @@
       "cves": []
     },
     {
-      "source": "The Hacker News",
-      "origine": "int",
-      "titre": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware",
-      "lien": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html",
-      "date": "2026-11-30T17:53:41+00:00",
-      "resume": "Cybersecurity researchers have disclosed details of a technique called Weight2Shell that causes two machines running the same artificial intelligence (AI) model and loading identical weights to produce different behavior. The demonstration, detailed by CertiK, aims to subvert the assumption that tw…",
-      "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "The Hacker News",
-      "origine": "int",
-      "titre": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps",
-      "lien": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html",
-      "date": "2026-11-30T16:38:52+00:00",
-      "resume": "A botnet called GreedyRat has spent years hijacking cheap Android TV boxes and selling their owners' internet bandwidth, XLab, the threat research team of Chinese cybersecurity company QiAnXin, said today. A typical infected box quietly runs 6 to 8 bandwidth-sharing programs from legitimate platfor…",
-      "attaque": true,
-      "cves": []
-    },
-    {
       "source": "Le Monde Informatique",
       "origine": "fr",
       "titre": "Meta simplifie le signalement de contenus illégaux pour échapper à une sanction européenne",
@@ -1704,26 +1962,6 @@
       "date": "2026-11-30T16:06:08+00:00",
       "resume": "Facebook et Instagram vont réduire à deux clics l'accès aux outils de signalement de contenus illicites dans l'Union européenne. Meta s'engage également à améliorer les recours contre les décisions de modération, après des manquements relevés par Bruxelles au titre du Digital Services Act.",
       "attaque": false,
-      "cves": []
-    },
-    {
-      "source": "The Hacker News",
-      "origine": "int",
-      "titre": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported",
-      "lien": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
-      "date": "2026-11-30T16:02:56+00:00",
-      "resume": "A breach at easyDNS has exposed the AWS keys customers stored with the Canadian domain registrar and DNS provider, along with customer contact data and password hashes from its easyMail service. The company said it found an unauthorized login to its own AWS account last Wednesday morning, the same…",
-      "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "The Hacker News",
-      "origine": "int",
-      "titre": "⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
-      "lien": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
-      "date": "2026-11-30T15:16:38+00:00",
-      "resume": "A job interview, a payment email, a software update. It's getting harder to tell which parts of a normal workday need a second look. Even a real login page can be part of a scam, and a trusted developer account can become a way into production systems. Some of this week's security holes have been a…",
-      "attaque": true,
       "cves": []
     },
     {
@@ -1744,66 +1982,6 @@
       "date": "2026-11-30T14:09:17+00:00",
       "resume": "Le CHU de Bordeaux a été victime d'une intrusion informatique détectée le 23 novembre. Selon les premières investigations, près de 30 Go de données ont été consultés et exfiltrés, dont une partie provient du dossier patient informatisé.",
       "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "Le Monde Informatique",
-      "origine": "fr",
-      "titre": "Identité numérique : Docaposte lance Wallet Ready",
-      "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/identite-numerique-docaposte-lance-wallet-ready",
-      "date": "2026-11-30T12:52:19+00:00",
-      "resume": "Disponible dès maintenant, cette plateforme permet de vérifier et d'émettre des attestations certifiées, en prévision de l'entrée en vigueur des nouvelles obligations européennes à partir de décembre 2026.",
-      "attaque": false,
-      "cves": []
-    },
-    {
-      "source": "The Hacker News",
-      "origine": "int",
-      "titre": "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials",
-      "lien": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
-      "date": "2026-11-30T12:23:02+00:00",
-      "resume": "A critical vulnerability in the RabbitMQ message broker allows anyone who can reach the management port to mint privileged access tokens without credentials on deployments that use the management plugin's OAuth2 login. The maintainers disclosed the flaw late last week, and fixed releases 4.4.1 and…",
-      "attaque": false,
-      "cves": []
-    },
-    {
-      "source": "Le Monde Informatique",
-      "origine": "fr",
-      "titre": "Cybersecurity Act : l’UE renoncerait à classer la Chine parmi les pays à risque",
-      "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurity-act-l-ue-renoncerait-a-classer-la-chine-parmi-les-pays-a-risque",
-      "date": "2026-11-30T08:00:00+00:00",
-      "resume": "Les États membres de l’Union européenne auraient renoncé à désigner des pays tiers présentant un risque pour la cybersécurité dans le cadre de la révision du Cybersecurity Act. Les équipementiers chinois, dont Huawei, resteraient toutefois exposés à des restrictions sur les infrastructures critique…",
-      "attaque": false,
-      "cves": []
-    },
-    {
-      "source": "IT-Connect",
-      "origine": "fr",
-      "titre": "Cryptographie vs IA : 21 experts s’organisent face à d’éventuelles attaques contre le chiffrement",
-      "lien": "https://www.it-connect.fr/rsa-casse-ia-rumeurs-cirg-cryptographie/",
-      "date": "2026-11-30T07:44:14+00:00",
-      "resume": "RSA cassé par l'IA ? 21 cryptographes lancent un groupe chargé de conseiller sur la divulgation d'informations en cas de cassage d'un algorithme de chiffrement. Le post Cryptographie vs IA : 21 experts s’organisent face à d’éventuelles attaques contre le chiffrement a été publié sur IT-Connect .",
-      "attaque": false,
-      "cves": []
-    },
-    {
-      "source": "Le Monde Informatique",
-      "origine": "fr",
-      "titre": "Artex : 8 choses à savoir sur l'IA agentique qui accélère les cyberattaques",
-      "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/artex-8-choses-a-savoir-sur-l-ia-agentique-qui-accelere-les-cyberattaques",
-      "date": "2026-11-30T07:30:00+00:00",
-      "resume": "Moins de trois heures pour obtenir des privilèges élevés, jusqu'à 1 500 dollars de frais d'IA pour certaines campagnes : le framework open source Artex accélère les opérations offensives. Initialement conçu pour les tests d'intrusion, il est désormais utilisé par plusieurs groupes de cyberattaquant…",
-      "attaque": false,
-      "cves": []
-    },
-    {
-      "source": "IT-Connect",
-      "origine": "fr",
-      "titre": "4HTTP2SHELL : une faille zero-day dans Cacti permet d’exécuter des commandes sans authentification",
-      "lien": "https://www.it-connect.fr/4http2shell-cacti-faille-zero-day/",
-      "date": "2026-11-30T07:20:04+00:00",
-      "resume": "Une faille zero-day surnommée 4HTTP2SHELL permet d'exécuter des commandes sur un serveur Cacti via le compte invité, sans authentification. Voici l'essentiel. Le post 4HTTP2SHELL : une faille zero-day dans Cacti permet d’exécuter des commandes sans authentification a été publié sur IT-Connect .",
-      "attaque": false,
       "cves": []
     }
   ],
