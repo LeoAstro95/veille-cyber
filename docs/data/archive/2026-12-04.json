@@ -1,15 +1,53 @@
 {
-  "genere_le": "2026-12-04T19:31:14.269006+00:00",
+  "genere_le": "2026-12-04T23:38:08.636508+00:00",
   "fenetre_jours": 3,
   "stats": {
     "urgentes": 0,
     "alertes_certfr": 0,
     "avis_certfr": 13,
     "kev": 4,
-    "cve_critiques": 20,
+    "cve_critiques": 18,
     "attaques": 43
   },
   "priorites": [
+    {
+      "cle": "CVE-2026-80325",
+      "cve": "CVE-2026-80325",
+      "cves": [],
+      "titre": "Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
+      "resume": "Ping Identity PingIDM contains an incorrect permission assignment for critical resource vulnerability that allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthorized control over the application.",
+      "editeur": "Ping Identity",
+      "produit": "PingIDM",
+      "score": 55,
+      "raisons": [
+        {
+          "code": "kev",
+          "label": "Exploitée activement"
+        },
+        {
+          "code": "cvss",
+          "label": "CVSS 9.9"
+        }
+      ],
+      "cvss": 9.9,
+      "epss": 0.007,
+      "epss_percentile": 0.5443,
+      "sources": [
+        {
+          "nom": "CISA KEV",
+          "lien": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-80325"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-80325",
+      "date": "2026-12-04T00:00:00+00:00",
+      "origines": [
+        "int"
+      ]
+    },
     {
       "cle": "CVE-2026-139934",
       "cve": "CVE-2026-139934",
@@ -83,36 +121,6 @@
       ]
     },
     {
-      "cle": "CVE-2026-80325",
-      "cve": "CVE-2026-80325",
-      "cves": [],
-      "titre": "Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
-      "resume": "Ping Identity PingIDM contains an incorrect permission assignment for critical resource vulnerability that allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthorized control over the application.",
-      "editeur": "Ping Identity",
-      "produit": "PingIDM",
-      "score": 35,
-      "raisons": [
-        {
-          "code": "kev",
-          "label": "Exploitée activement"
-        }
-      ],
-      "cvss": null,
-      "epss": 0.007,
-      "epss_percentile": 0.5443,
-      "sources": [
-        {
-          "nom": "CISA KEV",
-          "lien": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-80325",
-      "date": "2026-12-04T00:00:00+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
       "cle": "CVE-2026-80326",
       "cve": "CVE-2026-80326",
       "cves": [],
@@ -138,40 +146,6 @@
       ],
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-80326",
       "date": "2026-12-04T00:00:00+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-133300",
-      "cve": "CVE-2026-133300",
-      "cves": [],
-      "titre": "CVE-2026-133300",
-      "resume": "Incorrect authorization in Azure Center for SAP Solutions allows an unauthorized attacker to execute code over a network.",
-      "editeur": null,
-      "produit": null,
-      "score": 30,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 10.0"
-        },
-        {
-          "code": "repandu",
-          "label": "Produit très répandu"
-        }
-      ],
-      "cvss": 10.0,
-      "epss": 0.0139,
-      "epss_percentile": 0.7328,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-133300"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-133300",
-      "date": "2026-12-04T00:19:11.157000+00:00",
       "origines": [
         "int"
       ]
@@ -262,6 +236,36 @@
       ],
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-142709",
       "date": "2026-12-03T08:17:36.843000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-144884",
+      "cve": "CVE-2026-144884",
+      "cves": [],
+      "titre": "CVE-2026-144884",
+      "resume": "A vulnerability was determined in D-Link DIR-505 1.10B02. The affected element is the function get_input_entries of the file webfile_cgi.cgi of the component Web UI. Executing a manipulation can lead to stack-based buffer overflow. The attack can be executed remotely. The exploit has been publicly…",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 10.0"
+        }
+      ],
+      "cvss": 10.0,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-144884"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-144884",
+      "date": "2026-12-04T21:17:56.150000+00:00",
       "origines": [
         "int"
       ]
@@ -382,96 +386,6 @@
       ],
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-145040",
       "date": "2026-12-04T17:19:29.580000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-145039",
-      "cve": "CVE-2026-145039",
-      "cves": [],
-      "titre": "CVE-2026-145039",
-      "resume": "SiYuan before 3.8.11 contains a stored cross-site scripting vulnerability in the protyle asset picker's renderAssetList, which inserts unescaped asset filenames via innerHTML. Attackers can supply a .sy.zip import with a malicious filename that runs script when the victim opens the asset picker, re…",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 9.0"
-        }
-      ],
-      "cvss": 9.0,
-      "epss": null,
-      "epss_percentile": null,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-145039"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-145039",
-      "date": "2026-12-04T17:19:29.193000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-145025",
-      "cve": "CVE-2026-145025",
-      "cves": [],
-      "titre": "CVE-2026-145025",
-      "resume": "Grav API plugin before 1.1.21 validates the client-supplied admin_base_url or Origin header with PHP parse_url() but places the raw string in password reset links, so a backslash-containing URL passes the host check while browsers resolve it to an attacker host. An unauthenticated attacker who know…",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 9.6"
-        }
-      ],
-      "cvss": 9.6,
-      "epss": null,
-      "epss_percentile": null,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-145025"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-145025",
-      "date": "2026-12-04T17:19:26.177000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-130609",
-      "cve": "CVE-2026-130609",
-      "cves": [],
-      "titre": "CVE-2026-130609",
-      "resume": "Deserialization of untrusted data vulnerability in DİA Yazılım Sanayi ve Ticaret A.Ş. DİA ERP allows Cross Frame Scripting (XFS). This issue affects DİA ERP: before e300928f495bdcd09298d641f008d713584a024a.",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 10.0"
-        }
-      ],
-      "cvss": 10.0,
-      "epss": null,
-      "epss_percentile": null,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-130609"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-130609",
-      "date": "2026-12-04T12:18:32.770000+00:00",
       "origines": [
         "int"
       ]
@@ -950,6 +864,36 @@
       "origines": [
         "int"
       ]
+    },
+    {
+      "cle": "CVE-2026-137285",
+      "cve": "CVE-2026-137285",
+      "cves": [],
+      "titre": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access",
+      "resume": "",
+      "editeur": null,
+      "produit": null,
+      "score": 5,
+      "raisons": [
+        {
+          "code": "medias",
+          "label": "Citée par 1 média"
+        }
+      ],
+      "cvss": null,
+      "epss": 0.0074,
+      "epss_percentile": 0.561,
+      "sources": [
+        {
+          "nom": "The Hacker News",
+          "lien": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-137285",
+      "date": "2026-12-02T14:57:04+00:00",
+      "origines": [
+        "int"
+      ]
     }
   ],
   "certfr": [
@@ -1152,22 +1096,22 @@
     {
       "source": "NVD",
       "origine": "int",
-      "cve": "CVE-2026-133300",
-      "resume": "Incorrect authorization in Azure Center for SAP Solutions allows an unauthorized attacker to execute code over a network.",
+      "cve": "CVE-2026-144884",
+      "resume": "A vulnerability was determined in D-Link DIR-505 1.10B02. The affected element is the function get_input_entries of the file webfile_cgi.cgi of the component Web UI. Executing a manipulation can lead to stack-based buffer overflow. The attack can be executed remotely. The exploit has been publicly…",
       "score": 10.0,
       "severite": "CRITICAL",
-      "date": "2026-12-04T00:19:11.157000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-133300"
+      "date": "2026-12-04T21:17:56.150000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-144884"
     },
     {
       "source": "NVD",
       "origine": "int",
-      "cve": "CVE-2026-130609",
-      "resume": "Deserialization of untrusted data vulnerability in DİA Yazılım Sanayi ve Ticaret A.Ş. DİA ERP allows Cross Frame Scripting (XFS). This issue affects DİA ERP: before e300928f495bdcd09298d641f008d713584a024a.",
-      "score": 10.0,
+      "cve": "CVE-2026-80325",
+      "resume": "Incorrect Permission Assignment for Critical Resource vulnerability in PingIDM allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthorized control over the application. New installations of versions 8.1.2,…",
+      "score": 9.9,
       "severite": "CRITICAL",
-      "date": "2026-12-04T12:18:32.770000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-130609"
+      "date": "2026-12-02T21:18:17.430000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-80325"
     },
     {
       "source": "NVD",
@@ -1272,16 +1216,6 @@
     {
       "source": "NVD",
       "origine": "int",
-      "cve": "CVE-2026-145025",
-      "resume": "Grav API plugin before 1.1.21 validates the client-supplied admin_base_url or Origin header with PHP parse_url() but places the raw string in password reset links, so a backslash-containing URL passes the host check while browsers resolve it to an attacker host. An unauthenticated attacker who know…",
-      "score": 9.6,
-      "severite": "CRITICAL",
-      "date": "2026-12-04T17:19:26.177000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-145025"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
       "cve": "CVE-2026-144337",
       "resume": "osTicket before 1.17.9 and 1.18.0 before 1.18.5 contains an unauthenticated stored cross-site scripting vulnerability in email-derived collaborator display names. User::fromVars() applies Format::htmldecode() after Format::sanitize(), so a double-encoded HTML payload in a To or Cc display name surv…",
       "score": 9.3,
@@ -1328,19 +1262,19 @@
       "severite": "CRITICAL",
       "date": "2026-12-03T21:18:04.990000+00:00",
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-143935"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
-      "cve": "CVE-2026-145039",
-      "resume": "SiYuan before 3.8.11 contains a stored cross-site scripting vulnerability in the protyle asset picker's renderAssetList, which inserts unescaped asset filenames via innerHTML. Attackers can supply a .sy.zip import with a malicious filename that runs script when the victim opens the asset picker, re…",
-      "score": 9.0,
-      "severite": "CRITICAL",
-      "date": "2026-12-04T17:19:29.193000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-145039"
     }
   ],
   "presse": [
+    {
+      "source": "BleepingComputer",
+      "origine": "int",
+      "titre": "G.SKILL website hacked to distribute malware in software downloads",
+      "lien": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+      "date": "2026-12-04T21:56:42+00:00",
+      "resume": "The official website of computer accessory manufacturer G.SKILL has been hacked, and threat actors have modified software download links to distribute malware that acts as a backdoor on Windows devices. [...]",
+      "attaque": true,
+      "cves": []
+    },
     {
       "source": "BleepingComputer",
       "origine": "int",
@@ -1879,16 +1813,6 @@
       "date": "2026-12-03T15:33:37+00:00",
       "resume": "pCloud reconnaît que les pirates ont pu accéder à une copie chiffrée des coffres-forts de pCloud Pass. Risques et mesures à prendre : voici l'essentiel. Le post pCloud Pass : les pirates ont bien accédé aux coffres-forts chiffrés des utilisateurs a été publié sur IT-Connect .",
       "attaque": false,
-      "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "origine": "int",
-      "titre": "How Attackers Are Adapting ClickFix Into Longer Attack Chains",
-      "lien": "https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/",
-      "date": "2026-12-03T15:01:11+00:00",
-      "resume": "ClickFix is no longer just a script download. See how attackers use it for malvertising lures, lateral movement, and RATS, and how to break the chain. [...]",
-      "attaque": true,
       "cves": []
     },
     {
