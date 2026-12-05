@@ -1,12 +1,12 @@
 {
-  "genere_le": "2026-12-05T15:28:07.902523+00:00",
+  "genere_le": "2026-12-05T19:00:10.559854+00:00",
   "fenetre_jours": 3,
   "stats": {
     "urgentes": 1,
     "alertes_certfr": 0,
     "avis_certfr": 6,
     "kev": 4,
-    "cve_critiques": 19,
+    "cve_critiques": 24,
     "attaques": 42
   },
   "priorites": [
@@ -248,6 +248,156 @@
       ],
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-142709",
       "date": "2026-12-03T08:17:36.843000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-144994",
+      "cve": "CVE-2026-144994",
+      "cves": [],
+      "titre": "CVE-2026-144994",
+      "resume": "A security flaw has been discovered in TOTOLINK CA1200-PoE 5.9c.3994_B20190326. Affected by this issue is some unknown functionality of the file web_cste/cgi-bin/downloadFlile.cgi. Performing a manipulation of the argument QUERY_STRING results in os command injection. It is possible to initiate the…",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 10.0"
+        }
+      ],
+      "cvss": 10.0,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-144994"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-144994",
+      "date": "2026-12-05T18:17:13.453000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-144993",
+      "cve": "CVE-2026-144993",
+      "cves": [],
+      "titre": "CVE-2026-144993",
+      "resume": "A vulnerability was identified in TOTOLINK CA1200-PoE 5.9c.3994_B20190326. Affected by this vulnerability is the function setUpgradeFW in the library lib/cste_modules/upgrade.so of the component Web Management Interface. Such manipulation of the argument FileName leads to os command injection. The…",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.9"
+        }
+      ],
+      "cvss": 9.9,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-144993"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-144993",
+      "date": "2026-12-05T17:17:25.827000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-144991",
+      "cve": "CVE-2026-144991",
+      "cves": [],
+      "titre": "CVE-2026-144991",
+      "resume": "A vulnerability was determined in TOTOLINK CA1200-PoE 5.9c.3994_B20190326. Affected is the function recvUpgradeNewFw in the library lib/cste_modules/ap.so. This manipulation of the argument fwUrl/magicid causes os command injection. The attack is possible to be carried out remotely. The exploit has…",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.9"
+        }
+      ],
+      "cvss": 9.9,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-144991"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-144991",
+      "date": "2026-12-05T17:17:25.487000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-144990",
+      "cve": "CVE-2026-144990",
+      "cves": [],
+      "titre": "CVE-2026-144990",
+      "resume": "A vulnerability was found in TOTOLINK CA1200-PoE 5.9c.3994_B20190326. This impacts the function NTPSyncWithHost in the library lib/cste_modules/system.so. The manipulation of the argument hostTime results in os command injection. The attack can be executed remotely. The exploit has been made public…",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 10.0"
+        }
+      ],
+      "cvss": 10.0,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-144990"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-144990",
+      "date": "2026-12-05T16:18:28.053000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-144988",
+      "cve": "CVE-2026-144988",
+      "cves": [],
+      "titre": "CVE-2026-144988",
+      "resume": "A vulnerability has been found in TOTOLINK CA1200-PoE 5.9c.3994_B20190326. This affects the function Form_Login of the file /bin/lighttpd. The manipulation of the argument authCode leads to improper authentication. Remote exploitation of the attack is possible. The exploit has been disclosed to the…",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 10.0"
+        }
+      ],
+      "cvss": 10.0,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-144988"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-144988",
+      "date": "2026-12-05T16:18:27.787000+00:00",
       "origines": [
         "int"
       ]
@@ -808,36 +958,6 @@
       "origines": [
         "int"
       ]
-    },
-    {
-      "cle": "CVE-2026-137330",
-      "cve": "CVE-2026-137330",
-      "cves": [],
-      "titre": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
-      "resume": "",
-      "editeur": null,
-      "produit": null,
-      "score": 5,
-      "raisons": [
-        {
-          "code": "medias",
-          "label": "Citée par 1 média"
-        }
-      ],
-      "cvss": null,
-      "epss": 0.0191,
-      "epss_percentile": 0.8054,
-      "sources": [
-        {
-          "nom": "The Hacker News",
-          "lien": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-137330",
-      "date": "2026-12-03T09:33:45+00:00",
-      "origines": [
-        "int"
-      ]
     }
   ],
   "certfr": [
@@ -980,6 +1100,36 @@
     {
       "source": "NVD",
       "origine": "int",
+      "cve": "CVE-2026-144988",
+      "resume": "A vulnerability has been found in TOTOLINK CA1200-PoE 5.9c.3994_B20190326. This affects the function Form_Login of the file /bin/lighttpd. The manipulation of the argument authCode leads to improper authentication. Remote exploitation of the attack is possible. The exploit has been disclosed to the…",
+      "score": 10.0,
+      "severite": "CRITICAL",
+      "date": "2026-12-05T16:18:27.787000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-144988"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-144990",
+      "resume": "A vulnerability was found in TOTOLINK CA1200-PoE 5.9c.3994_B20190326. This impacts the function NTPSyncWithHost in the library lib/cste_modules/system.so. The manipulation of the argument hostTime results in os command injection. The attack can be executed remotely. The exploit has been made public…",
+      "score": 10.0,
+      "severite": "CRITICAL",
+      "date": "2026-12-05T16:18:28.053000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-144990"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-144994",
+      "resume": "A security flaw has been discovered in TOTOLINK CA1200-PoE 5.9c.3994_B20190326. Affected by this issue is some unknown functionality of the file web_cste/cgi-bin/downloadFlile.cgi. Performing a manipulation of the argument QUERY_STRING results in os command injection. It is possible to initiate the…",
+      "score": 10.0,
+      "severite": "CRITICAL",
+      "date": "2026-12-05T18:17:13.453000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-144994"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
       "cve": "CVE-2026-80325",
       "resume": "Incorrect Permission Assignment for Critical Resource vulnerability in PingIDM allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthorized control over the application. New installations of versions 8.1.2,…",
       "score": 9.9,
@@ -1006,6 +1156,26 @@
       "severite": "CRITICAL",
       "date": "2026-12-05T15:17:33.103000+00:00",
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-144937"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-144991",
+      "resume": "A vulnerability was determined in TOTOLINK CA1200-PoE 5.9c.3994_B20190326. Affected is the function recvUpgradeNewFw in the library lib/cste_modules/ap.so. This manipulation of the argument fwUrl/magicid causes os command injection. The attack is possible to be carried out remotely. The exploit has…",
+      "score": 9.9,
+      "severite": "CRITICAL",
+      "date": "2026-12-05T17:17:25.487000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-144991"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-144993",
+      "resume": "A vulnerability was identified in TOTOLINK CA1200-PoE 5.9c.3994_B20190326. Affected by this vulnerability is the function setUpgradeFW in the library lib/cste_modules/upgrade.so of the component Web Management Interface. Such manipulation of the argument FileName leads to os command injection. The…",
+      "score": 9.9,
+      "severite": "CRITICAL",
+      "date": "2026-12-05T17:17:25.827000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-144993"
     },
     {
       "source": "NVD",
@@ -1149,6 +1319,26 @@
     }
   ],
   "presse": [
+    {
+      "source": "SecurityWeek",
+      "origine": "int",
+      "titre": "British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead",
+      "lien": "https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/",
+      "date": "2026-12-05T18:48:22+00:00",
+      "resume": "She urged developers to open their labs and technologies to testing and keep humans involved in all key decisions. The post British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead appeared first on SecurityWeek .",
+      "attaque": false,
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "origine": "int",
+      "titre": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+      "lien": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+      "date": "2026-12-05T17:28:53+00:00",
+      "resume": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today. The campaigns have been running since at least October. The tools auto…",
+      "attaque": true,
+      "cves": []
+    },
     {
       "source": "BleepingComputer",
       "origine": "int",
@@ -1744,16 +1934,6 @@
       "cves": []
     },
     {
-      "source": "SecurityWeek",
-      "origine": "int",
-      "titre": "GitHub History Exposes Two Years of Chinese Espionage Orders",
-      "lien": "https://www.securityweek.com/github-history-exposes-two-years-of-chinese-espionage-orders/",
-      "date": "2026-12-03T16:04:12+00:00",
-      "resume": "The threat actor managed implants from public repositories, targeting victims in 23 countries with the GitDoor and GraphDoor backdoors. The post GitHub History Exposes Two Years of Chinese Espionage Orders appeared first on SecurityWeek .",
-      "attaque": false,
-      "cves": []
-    },
-    {
       "source": "IT-Connect",
       "origine": "fr",
       "titre": "pCloud Pass : les pirates ont bien accédé aux coffres-forts chiffrés des utilisateurs",
@@ -1856,16 +2036,6 @@
       "cves": [
         "CVE-2026-136858"
       ]
-    },
-    {
-      "source": "The Hacker News",
-      "origine": "int",
-      "titre": "Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems",
-      "lien": "https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html",
-      "date": "2026-12-03T05:44:47+00:00",
-      "resume": "A pro-Iranian group has been linked to a \"sustained campaign\" targeting internet-exposed industrial control systems (ICS) spanning water, wastewater, and energy organizations in the U.S. and the U.K. The activity has been attributed to a temporary state-backed threat cluster Palo Alto Networks Unit…",
-      "attaque": true,
-      "cves": []
     },
     {
       "source": "ZATAZ",
