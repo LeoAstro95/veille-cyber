@@ -1,13 +1,13 @@
 {
-  "genere_le": "2026-12-04T23:38:08.636508+00:00",
+  "genere_le": "2026-12-05T15:28:07.902523+00:00",
   "fenetre_jours": 3,
   "stats": {
-    "urgentes": 0,
+    "urgentes": 1,
     "alertes_certfr": 0,
-    "avis_certfr": 13,
+    "avis_certfr": 6,
     "kev": 4,
-    "cve_critiques": 18,
-    "attaques": 43
+    "cve_critiques": 19,
+    "attaques": 42
   },
   "priorites": [
     {
@@ -18,7 +18,7 @@
       "resume": "Ping Identity PingIDM contains an incorrect permission assignment for critical resource vulnerability that allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthorized control over the application.",
       "editeur": "Ping Identity",
       "produit": "PingIDM",
-      "score": 55,
+      "score": 70,
       "raisons": [
         {
           "code": "kev",
@@ -27,6 +27,14 @@
         {
           "code": "cvss",
           "label": "CVSS 9.9"
+        },
+        {
+          "code": "repandu",
+          "label": "Produit très répandu"
+        },
+        {
+          "code": "medias",
+          "label": "Citée par 1 média"
         }
       ],
       "cvss": 9.9,
@@ -40,10 +48,14 @@
         {
           "nom": "NVD",
           "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-80325"
+        },
+        {
+          "nom": "The Hacker News",
+          "lien": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html"
         }
       ],
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-80325",
-      "date": "2026-12-04T00:00:00+00:00",
+      "date": "2026-12-05T05:51:09+00:00",
       "origines": [
         "int"
       ]
@@ -236,6 +248,96 @@
       ],
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-142709",
       "date": "2026-12-03T08:17:36.843000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-144937",
+      "cve": "CVE-2026-144937",
+      "cves": [],
+      "titre": "CVE-2026-144937",
+      "resume": "A vulnerability has been found in Tenda AC5 03.03.14.11. Affected is the function app_set_ucloud_info_manage_en of the component ucloud. Such manipulation leads to stack-based buffer overflow. The attack can be executed remotely.",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.9"
+        }
+      ],
+      "cvss": 9.9,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-144937"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-144937",
+      "date": "2026-12-05T15:17:33.103000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-142685",
+      "cve": "CVE-2026-142685",
+      "cves": [],
+      "titre": "CVE-2026-142685",
+      "resume": "The Essential Widgets plugin for WordPress is vulnerable to Privilege Escalation via Administrator Account Takeover in all versions up to, and including, 3.2.1 This is due to the `ew_tags_render_shortcode()` function in `includes/ew-block/blocks/ew-tags/index.php` copying the attacker-supplied `top…",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.8"
+        }
+      ],
+      "cvss": 9.8,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-142685"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-142685",
+      "date": "2026-12-05T10:17:34.993000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-142640",
+      "cve": "CVE-2026-142640",
+      "cves": [],
+      "titre": "CVE-2026-142640",
+      "resume": "The FireBox – WooCommerce Popup Builder, Exit Intent Popup, Email Optin & Cart Abandonment plugin for WordPress is vulnerable to Privilege Escalation via Administrator Account Takeover in all versions up to, and including, 3.1.17 This is due to the `[fboxNavigationMenu]` and `[firebox.navigationMen…",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.8"
+        }
+      ],
+      "cvss": 9.8,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-142640"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-142640",
+      "date": "2026-12-05T10:17:34.797000+00:00",
       "origines": [
         "int"
       ]
@@ -640,100 +742,6 @@
       ]
     },
     {
-      "cle": "CVE-2026-142475",
-      "cve": "CVE-2026-142475",
-      "cves": [],
-      "titre": "CVE-2026-142475",
-      "resume": "A vulnerability was determined in Shenzhen Hugsun Technology HS86Pro14 E1010.667.FE. This affects an unknown part of the file /vendor/etc/init/hw/init.rk30board.rc of the component flash_img vendor_init Service. Executing a manipulation can lead to improper privilege management. The attack can be l…",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 9.9"
-        }
-      ],
-      "cvss": 9.9,
-      "epss": 0.0044,
-      "epss_percentile": 0.4044,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-142475"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-142475",
-      "date": "2026-12-03T01:17:53.490000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-142097",
-      "cve": "CVE-2026-142097",
-      "cves": [],
-      "titre": "CVE-2026-142097",
-      "resume": "Swoole before 6.1.14 and 6.2.x before 6.2.7 contains an out-of-bounds read in onAccept() of swoole_http_server_coro.cc that mishandles requests prefixed with CRLFCRLF. Remote unauthenticated attackers can make getContent() return up to 64 KB of heap memory, leaking other connections' Authorization…",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 9.1"
-        }
-      ],
-      "cvss": 9.1,
-      "epss": 0.0088,
-      "epss_percentile": 0.6037,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-142097"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-142097",
-      "date": "2026-12-02T13:17:15.237000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-99362",
-      "cve": "CVE-2026-99362",
-      "cves": [],
-      "titre": "NFS2ROOT (CVE-2026-99362) : cette faille du noyau Linux vieille de 12 ans offre un accès root à distance",
-      "resume": "",
-      "editeur": null,
-      "produit": null,
-      "score": 16,
-      "raisons": [
-        {
-          "code": "repandu",
-          "label": "Produit très répandu"
-        },
-        {
-          "code": "medias",
-          "label": "Citée par 1 média"
-        }
-      ],
-      "cvss": null,
-      "epss": 0.0482,
-      "epss_percentile": 0.9222,
-      "sources": [
-        {
-          "nom": "IT-Connect",
-          "lien": "https://www.it-connect.fr/nfs2root-cve-2026-99362-faille-noyau-linux-root-distance/"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-99362",
-      "date": "2026-12-02T06:38:39+00:00",
-      "origines": [
-        "fr"
-      ]
-    },
-    {
       "cle": "CVE-2026-136858",
       "cve": "CVE-2026-136858",
       "cves": [],
@@ -772,48 +780,14 @@
       ]
     },
     {
-      "cle": "CVE-2026-98232",
-      "cve": "CVE-2026-98232",
+      "cle": "CVE-2026-58072",
+      "cve": "CVE-2026-58072",
       "cves": [],
-      "titre": "USB2Shell (CVE-2026-98232) : une clé USB piégée suffit pour devenir root sur Linux",
+      "titre": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
       "resume": "",
       "editeur": null,
       "produit": null,
-      "score": 15,
-      "raisons": [
-        {
-          "code": "repandu",
-          "label": "Produit très répandu"
-        },
-        {
-          "code": "medias",
-          "label": "Citée par 1 média"
-        }
-      ],
-      "cvss": null,
-      "epss": 0.0048,
-      "epss_percentile": 0.4299,
-      "sources": [
-        {
-          "nom": "IT-Connect",
-          "lien": "https://www.it-connect.fr/usb2shell-cve-2026-98232-faille-noyau-linux-usb-root/"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-98232",
-      "date": "2026-12-02T12:26:47+00:00",
-      "origines": [
-        "fr"
-      ]
-    },
-    {
-      "cle": "CVE-2026-124827",
-      "cve": "CVE-2026-124827",
-      "cves": [],
-      "titre": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
-      "resume": "",
-      "editeur": null,
-      "produit": null,
-      "score": 6,
+      "score": 5,
       "raisons": [
         {
           "code": "medias",
@@ -821,16 +795,16 @@
         }
       ],
       "cvss": null,
-      "epss": 0.0335,
-      "epss_percentile": 0.8907,
+      "epss": 0.0047,
+      "epss_percentile": 0.4259,
       "sources": [
         {
           "nom": "The Hacker News",
-          "lien": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html"
+          "lien": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html"
         }
       ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-124827",
-      "date": "2026-12-02T13:30:23+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-58072",
+      "date": "2026-12-05T11:04:59+00:00",
       "origines": [
         "int"
       ]
@@ -861,36 +835,6 @@
       ],
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-137330",
       "date": "2026-12-03T09:33:45+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-137285",
-      "cve": "CVE-2026-137285",
-      "cves": [],
-      "titre": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access",
-      "resume": "",
-      "editeur": null,
-      "produit": null,
-      "score": 5,
-      "raisons": [
-        {
-          "code": "medias",
-          "label": "Citée par 1 média"
-        }
-      ],
-      "cvss": null,
-      "epss": 0.0074,
-      "epss_percentile": 0.561,
-      "sources": [
-        {
-          "nom": "The Hacker News",
-          "lien": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-137285",
-      "date": "2026-12-02T14:57:04+00:00",
       "origines": [
         "int"
       ]
@@ -955,76 +899,6 @@
       "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1665/",
       "date": "2026-12-03T00:00:00+00:00",
       "resume": "Une vulnérabilité a été découverte dans FreeBSD. Elle permet à un attaquant de provoquer une élévation de privilèges.",
-      "cves": []
-    },
-    {
-      "source": "CERT-FR",
-      "origine": "fr",
-      "categorie": "avis",
-      "titre": "Vulnérabilité dans les produits Atlassian (02 décembre 2026)",
-      "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1652/",
-      "date": "2026-12-02T00:00:00+00:00",
-      "resume": "Une vulnérabilité a été découverte dans les produits Atlassian. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
-      "cves": []
-    },
-    {
-      "source": "CERT-FR",
-      "origine": "fr",
-      "categorie": "avis",
-      "titre": "Multiples vulnérabilités dans Google Chrome (02 décembre 2026)",
-      "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1653/",
-      "date": "2026-12-02T00:00:00+00:00",
-      "resume": "De multiples vulnérabilités ont été découvertes dans Google Chrome. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur.",
-      "cves": []
-    },
-    {
-      "source": "CERT-FR",
-      "origine": "fr",
-      "categorie": "avis",
-      "titre": "Vulnérabilité dans OpenOffice (02 décembre 2026)",
-      "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1654/",
-      "date": "2026-12-02T00:00:00+00:00",
-      "resume": "Une vulnérabilité a été découverte dans OpenOffice. Elle permet à un attaquant de provoquer une atteinte à la confidentialité des données.",
-      "cves": []
-    },
-    {
-      "source": "CERT-FR",
-      "origine": "fr",
-      "categorie": "avis",
-      "titre": "Multiples vulnérabilités dans OpenSSL (02 décembre 2026)",
-      "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1656/",
-      "date": "2026-12-02T00:00:00+00:00",
-      "resume": "De multiples vulnérabilités ont été découvertes dans OpenSSL. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à l'intégrité des données et un contournement de la politique de sécurité.",
-      "cves": []
-    },
-    {
-      "source": "CERT-FR",
-      "origine": "fr",
-      "categorie": "avis",
-      "titre": "Multiples vulnérabilités dans Mattermost Server (02 décembre 2026)",
-      "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1657/",
-      "date": "2026-12-02T00:00:00+00:00",
-      "resume": "De multiples vulnérabilités ont été découvertes dans Mattermost Server. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur.",
-      "cves": []
-    },
-    {
-      "source": "CERT-FR",
-      "origine": "fr",
-      "categorie": "avis",
-      "titre": "Multiples vulnérabilités dans Laravel (02 décembre 2026)",
-      "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1658/",
-      "date": "2026-12-02T00:00:00+00:00",
-      "resume": "De multiples vulnérabilités ont été découvertes dans Laravel. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données.",
-      "cves": []
-    },
-    {
-      "source": "CERT-FR",
-      "origine": "fr",
-      "categorie": "avis",
-      "titre": "Multiples vulnérabilités dans les produits Elastic (02 décembre 2026)",
-      "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1659/",
-      "date": "2026-12-02T00:00:00+00:00",
-      "resume": "De multiples vulnérabilités ont été découvertes dans les produits Elastic. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données.",
       "cves": []
     }
   ],
@@ -1116,22 +990,22 @@
     {
       "source": "NVD",
       "origine": "int",
-      "cve": "CVE-2026-142475",
-      "resume": "A vulnerability was determined in Shenzhen Hugsun Technology HS86Pro14 E1010.667.FE. This affects an unknown part of the file /vendor/etc/init/hw/init.rk30board.rc of the component flash_img vendor_init Service. Executing a manipulation can lead to improper privilege management. The attack can be l…",
-      "score": 9.9,
-      "severite": "CRITICAL",
-      "date": "2026-12-03T01:17:53.490000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-142475"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
       "cve": "CVE-2026-18919",
       "resume": "An improper neutralization of special elements used in an SQL command vulnerability in Central Management System package in DSM before 2.1.5-0744, 3.1.2-1025, and 3.2.1-1259 allows remote authenticated users to read or write arbitrary files and conduct denial-of-service attacks in DSM.",
       "score": 9.9,
       "severite": "CRITICAL",
       "date": "2026-12-03T07:17:28.533000+00:00",
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-18919"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-144937",
+      "resume": "A vulnerability has been found in Tenda AC5 03.03.14.11. Affected is the function app_set_ucloud_info_manage_en of the component ucloud. Such manipulation leads to stack-based buffer overflow. The attack can be executed remotely.",
+      "score": 9.9,
+      "severite": "CRITICAL",
+      "date": "2026-12-05T15:17:33.103000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-144937"
     },
     {
       "source": "NVD",
@@ -1186,6 +1060,26 @@
     {
       "source": "NVD",
       "origine": "int",
+      "cve": "CVE-2026-142640",
+      "resume": "The FireBox – WooCommerce Popup Builder, Exit Intent Popup, Email Optin & Cart Abandonment plugin for WordPress is vulnerable to Privilege Escalation via Administrator Account Takeover in all versions up to, and including, 3.1.17 This is due to the `[fboxNavigationMenu]` and `[firebox.navigationMen…",
+      "score": 9.8,
+      "severite": "CRITICAL",
+      "date": "2026-12-05T10:17:34.797000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-142640"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-142685",
+      "resume": "The Essential Widgets plugin for WordPress is vulnerable to Privilege Escalation via Administrator Account Takeover in all versions up to, and including, 3.2.1 This is due to the `ew_tags_render_shortcode()` function in `includes/ew-block/blocks/ew-tags/index.php` copying the attacker-supplied `top…",
+      "score": 9.8,
+      "severite": "CRITICAL",
+      "date": "2026-12-05T10:17:34.993000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-142685"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
       "cve": "CVE-2025-15660",
       "resume": "A use of cryptographically weak pseudo-random number generator (PRNG) in the redis of Synology MailPlus Server before 4.0.0-21657 and 4.0.0-31657 allows adjacent attackers to read or write arbitrary files and conduct denial-of-service attacks in DSM.",
       "score": 9.6,
@@ -1226,16 +1120,6 @@
     {
       "source": "NVD",
       "origine": "int",
-      "cve": "CVE-2026-142097",
-      "resume": "Swoole before 6.1.14 and 6.2.x before 6.2.7 contains an out-of-bounds read in onAccept() of swoole_http_server_coro.cc that mishandles requests prefixed with CRLFCRLF. Remote unauthenticated attackers can make getContent() return up to 64 KB of heap memory, leaking other connections' Authorization…",
-      "score": 9.1,
-      "severite": "CRITICAL",
-      "date": "2026-12-02T13:17:15.237000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-142097"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
       "cve": "CVE-2026-142709",
       "resume": "A vulnerability has been found in TRENDnet TEW-821DAP 1.12B01. The impacted element is an unknown function of the file /www/cgi/ssi of the component Configuration Backup Export. The manipulation of the argument encrypt_pass leads to os command injection. Remote exploitation of the attack is possibl…",
       "score": 9.1,
@@ -1265,6 +1149,100 @@
     }
   ],
   "presse": [
+    {
+      "source": "BleepingComputer",
+      "origine": "int",
+      "titre": "GL.iNet admits using reverse shells on routers during breach response",
+      "lien": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+      "date": "2026-12-05T15:05:15+00:00",
+      "resume": "GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had previously flagged as suspicious. [...]",
+      "attaque": true,
+      "cves": []
+    },
+    {
+      "source": "BleepingComputer",
+      "origine": "int",
+      "titre": "CTM360: Fake Google Play and App Store pages push casino scams",
+      "lien": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
+      "date": "2026-12-05T14:10:19+00:00",
+      "resume": "[...]",
+      "attaque": false,
+      "cves": []
+    },
+    {
+      "source": "ZATAZ",
+      "origine": "fr",
+      "titre": "Opération Lotus, anatomie d’une fausse fuite de données",
+      "lien": "https://www.zataz.com/operation-lotus-anatomie-dune-fausse-fuite-de-donnees/",
+      "date": "2026-12-05T12:28:06+00:00",
+      "resume": "Opération Lotus de ZATAZ révèle comment une fausse fuite de données passe des forums pirates aux alertes sur X.",
+      "attaque": true,
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "origine": "int",
+      "titre": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+      "lien": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+      "date": "2026-12-05T11:17:01+00:00",
+      "resume": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027. From that date, under the plan Google announced yesterday, visitors to an affected site will s…",
+      "attaque": false,
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "origine": "int",
+      "titre": "The State of Cybersecurity in the Age of AI",
+      "lien": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
+      "date": "2026-12-05T11:16:48+00:00",
+      "resume": "Insights and innovations from the companies shaping what comes next Featuring: Cybersecurity is entering a period of rapid change. Cloud environments, interconnected applications, digital assets, and AI systems are expanding the attack surface, while attackers are using more sophisticated methods t…",
+      "attaque": true,
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "origine": "int",
+      "titre": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+      "lien": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+      "date": "2026-12-05T11:04:59+00:00",
+      "resume": "The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild. The vulnerabilities, which were patched by Veeam in August 2026 in version 9.3.0.35057, are listed below - CVE-2026-58072 (CV…",
+      "attaque": true,
+      "cves": [
+        "CVE-2026-58072"
+      ]
+    },
+    {
+      "source": "ZATAZ",
+      "origine": "fr",
+      "titre": "BrixHub, trois mises en examen pour des données volées",
+      "lien": "https://www.zataz.com/brixhub-trois-mises-en-examen-pour-des-donnees-volees/",
+      "date": "2026-12-05T08:56:13+00:00",
+      "resume": "Affaire BrixHub : trois mises en examen. Les enquêtes de ZATAZ éclairent les usages des lookups et le risque de doxxing.",
+      "attaque": true,
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "origine": "int",
+      "titre": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
+      "lien": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
+      "date": "2026-12-05T05:55:22+00:00",
+      "resume": "A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetected for six months, according to new findings from Italian digital rights group Osservatorio Nessuno. The spyware, dubbed UltraMob, was available on t…",
+      "attaque": false,
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "origine": "int",
+      "titre": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+      "lien": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+      "date": "2026-12-05T05:51:09+00:00",
+      "resume": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploited Vulnerabilities (KEV) catalog, giving federal agencies time till December 7…",
+      "attaque": false,
+      "cves": [
+        "CVE-2026-80325"
+      ]
+    },
     {
       "source": "BleepingComputer",
       "origine": "int",
@@ -1572,16 +1550,6 @@
       ]
     },
     {
-      "source": "The Hacker News",
-      "origine": "int",
-      "titre": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
-      "lien": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
-      "date": "2026-12-04T09:56:39+00:00",
-      "resume": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027. From that date, under the plan Google announced yesterday, visitors to an affected site will s…",
-      "attaque": false,
-      "cves": []
-    },
-    {
       "source": "BleepingComputer",
       "origine": "int",
       "titre": "Meta faces massive EU fine over Facebook, Instagram scam ads",
@@ -1701,26 +1669,6 @@
       "date": "2026-12-03T21:39:06+00:00",
       "resume": "The American Bar Association (ABA) has taken its website offline in response to what it describes as AI-powered malicious activity, with the disruption now lasting more than a week. [...]",
       "attaque": false,
-      "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "origine": "int",
-      "titre": "Critical vBulletin flaw lets attackers run commands without logging in",
-      "lien": "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/",
-      "date": "2026-12-03T21:04:26+00:00",
-      "resume": "A critical remote code execution flaw in the vBulletin forum software allows unauthenticated attackers to run PHP functions or OS commands with a single request to the vulnerable server. [...]",
-      "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "origine": "int",
-      "titre": "Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules",
-      "lien": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
-      "date": "2026-12-03T19:21:39+00:00",
-      "resume": "A critical Linux kernel vulnerability dating back nearly 21 years could let remote attackers bypass firewall rules using specially crafted IPv6 packets. [...]",
-      "attaque": true,
       "cves": []
     },
     {
@@ -1968,114 +1916,6 @@
       "resume": "Shadow a coupé ses services après une cyberattaque visant ses GPU, attribuée à des agents IA. Données, retour du service : voici ce que l'on sait. Le post Shadow à l’arrêt depuis dimanche : une attaque attribuée à des agents IA visait ses GPU a été publié sur IT-Connect .",
       "attaque": true,
       "cves": []
-    },
-    {
-      "source": "ZATAZ",
-      "origine": "fr",
-      "titre": "Paramount : des pirates pakistanais revendiquent un vol de données",
-      "lien": "https://www.zataz.com/paramount-des-pirates-pakistanais-revendiquent-un-vol-de-donnees/",
-      "date": "2026-12-02T17:58:25+00:00",
-      "resume": "Des pirates pakistanais revendiquent le vol de 20 Go de données de Paramount et ciblent des entreprises françaises.",
-      "attaque": false,
-      "cves": []
-    },
-    {
-      "source": "ZATAZ",
-      "origine": "fr",
-      "titre": "Supermarchés : les pirates s’entraînent sur les frigos ?",
-      "lien": "https://www.zataz.com/supermarches-les-pirates-sentrainent-sur-les-frigos/",
-      "date": "2026-12-02T17:48:38+00:00",
-      "resume": "Des pirates communiquent sur des équipements connectés des supermarchés. Faut-il craindre de nouveaux sabotages ?",
-      "attaque": false,
-      "cves": []
-    },
-    {
-      "source": "The Hacker News",
-      "origine": "int",
-      "titre": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
-      "lien": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
-      "date": "2026-12-02T15:30:43+00:00",
-      "resume": "Three security flaws fixed in Android 17 QPR2 could let an attacker run code on a device without any action from its user, according to the CVE descriptions Google wrote for them. They sit among 85 flaws the company disclosed yesterday in the quarterly release's security notes, and a device is prot…",
-      "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "Krebs on Security",
-      "origine": "int",
-      "titre": "Lawmakers Probe Data Security at ID Verification Firms",
-      "lien": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
-      "date": "2026-12-02T15:17:48+00:00",
-      "resume": "Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the recent data breach at IDScan.net that exposed digital scans of more than 153 million drivers licenses from people in the United States and Canada. Meanwhil…",
-      "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "The Hacker News",
-      "origine": "int",
-      "titre": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access",
-      "lien": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html",
-      "date": "2026-12-02T14:57:04+00:00",
-      "resume": "Hewlett Packard Enterprise (HPE) has shipped security updates for two maximum-severity security flaws in Networking Central On-Premises (COP) that, if successfully exploited, could allow an attacker to seize control of affected devices and access sensitive information. The vulnerabilities are liste…",
-      "attaque": true,
-      "cves": [
-        "CVE-2026-137285"
-      ]
-    },
-    {
-      "source": "The Hacker News",
-      "origine": "int",
-      "titre": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
-      "lien": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
-      "date": "2026-12-02T13:30:23+00:00",
-      "resume": "The maintainers of Django have released versions 6.1.4, 6.0.11, and 5.2.20 to address seven security vulnerabilities, including a critical security flaw that could potentially enable remote code execution. The vulnerability, tracked as CVE-2026-124827 (CVSS score: 9.0), has been codenamed Django4sh…",
-      "attaque": false,
-      "cves": [
-        "CVE-2026-124827"
-      ]
-    },
-    {
-      "source": "IT-Connect",
-      "origine": "fr",
-      "titre": "USB2Shell (CVE-2026-98232) : une clé USB piégée suffit pour devenir root sur Linux",
-      "lien": "https://www.it-connect.fr/usb2shell-cve-2026-98232-faille-noyau-linux-usb-root/",
-      "date": "2026-12-02T12:26:47+00:00",
-      "resume": "USB2Shell (CVE-2026-98232) : une faille du noyau Linux 6.5+ permet à un périphérique USB piégé d'obtenir un accès root, même sur une machine verrouillée. Le post USB2Shell (CVE-2026-98232) : une clé USB piégée suffit pour devenir root sur Linux a été publié sur IT-Connect .",
-      "attaque": false,
-      "cves": [
-        "CVE-2026-98232"
-      ]
-    },
-    {
-      "source": "The Hacker News",
-      "origine": "int",
-      "titre": "Foundational Doesn't Mean Easy: The Security Questions Business Leaders Should Ask About AI",
-      "lien": "https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html",
-      "date": "2026-12-02T11:30:00+00:00",
-      "resume": "Almost every time I talk with people about AI, it's being pushed from the top down. Leadership decides the company needs it, and people in HR, finance, legal, and business development are expected to start using new tools. It rarely starts from the bottom up, and that gap shapes how those teams thi…",
-      "attaque": false,
-      "cves": []
-    },
-    {
-      "source": "IT-Connect",
-      "origine": "fr",
-      "titre": "Fuite de données ARTE : 577 000 adresses e-mail exposées, vérifiez si vous êtes concerné",
-      "lien": "https://www.it-connect.fr/arte-fuite-donnees-educarte-have-i-been-pwned/",
-      "date": "2026-12-02T08:54:00+00:00",
-      "resume": "Près de 577 000 adresses e-mail d'Educ'ARTE, ARTE VOD et de la Médiathèque Numérique figurent désormais dans Have I Been Pwned. Voici ce que l'on sait. Le post Fuite de données ARTE : 577 000 adresses e-mail exposées, vérifiez si vous êtes concerné a été publié sur IT-Connect .",
-      "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "IT-Connect",
-      "origine": "fr",
-      "titre": "NFS2ROOT (CVE-2026-99362) : cette faille du noyau Linux vieille de 12 ans offre un accès root à distance",
-      "lien": "https://www.it-connect.fr/nfs2root-cve-2026-99362-faille-noyau-linux-root-distance/",
-      "date": "2026-12-02T06:38:39+00:00",
-      "resume": "NFS2ROOT (CVE-2026-99362) : une faille dans le serveur NFS du noyau Linux permet de devenir root à distance, sans authentification. Voici ce qu'il faut savoir. Le post NFS2ROOT (CVE-2026-99362) : cette faille du noyau Linux vieille de 12 ans offre un accès root à distance a été publié sur IT-Connec…",
-      "attaque": false,
-      "cves": [
-        "CVE-2026-99362"
-      ]
     }
   ],
   "erreurs": []
