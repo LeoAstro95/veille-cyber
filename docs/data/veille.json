@@ -1,13 +1,13 @@
 {
-  "genere_le": "2026-12-05T19:00:10.559854+00:00",
+  "genere_le": "2026-12-05T22:54:47.872241+00:00",
   "fenetre_jours": 3,
   "stats": {
-    "urgentes": 1,
+    "urgentes": 0,
     "alertes_certfr": 0,
     "avis_certfr": 6,
     "kev": 4,
-    "cve_critiques": 24,
-    "attaques": 42
+    "cve_critiques": 23,
+    "attaques": 40
   },
   "priorites": [
     {
@@ -18,15 +18,11 @@
       "resume": "Ping Identity PingIDM contains an incorrect permission assignment for critical resource vulnerability that allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthorized control over the application.",
       "editeur": "Ping Identity",
       "produit": "PingIDM",
-      "score": 70,
+      "score": 50,
       "raisons": [
         {
           "code": "kev",
           "label": "Exploitée activement"
-        },
-        {
-          "code": "cvss",
-          "label": "CVSS 9.9"
         },
         {
           "code": "repandu",
@@ -37,17 +33,13 @@
           "label": "Citée par 1 média"
         }
       ],
-      "cvss": 9.9,
+      "cvss": null,
       "epss": 0.007,
       "epss_percentile": 0.5443,
       "sources": [
         {
           "nom": "CISA KEV",
           "lien": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
-        },
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-80325"
         },
         {
           "nom": "The Hacker News",
@@ -899,11 +891,11 @@
       "resume": "",
       "editeur": null,
       "produit": null,
-      "score": 15,
+      "score": 10,
       "raisons": [
         {
           "code": "medias",
-          "label": "Citée par 3 médias"
+          "label": "Citée par 2 médias"
         }
       ],
       "cvss": null,
@@ -917,10 +909,6 @@
         {
           "nom": "SecurityWeek",
           "lien": "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/"
-        },
-        {
-          "nom": "The Hacker News",
-          "lien": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html"
         }
       ],
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-136858",
@@ -1130,16 +1118,6 @@
     {
       "source": "NVD",
       "origine": "int",
-      "cve": "CVE-2026-80325",
-      "resume": "Incorrect Permission Assignment for Critical Resource vulnerability in PingIDM allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthorized control over the application. New installations of versions 8.1.2,…",
-      "score": 9.9,
-      "severite": "CRITICAL",
-      "date": "2026-12-02T21:18:17.430000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-80325"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
       "cve": "CVE-2026-18919",
       "resume": "An improper neutralization of special elements used in an SQL command vulnerability in Central Management System package in DSM before 2.1.5-0744, 3.1.2-1025, and 3.2.1-1259 allows remote authenticated users to read or write arbitrary files and conduct denial-of-service attacks in DSM.",
       "score": 9.9,
@@ -1320,12 +1298,42 @@
   ],
   "presse": [
     {
+      "source": "BleepingComputer",
+      "origine": "int",
+      "titre": "Mixpanel discloses new security breach impacting customers",
+      "lien": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+      "date": "2026-12-05T20:33:30+00:00",
+      "resume": "Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems. [...]",
+      "attaque": true,
+      "cves": []
+    },
+    {
+      "source": "BleepingComputer",
+      "origine": "int",
+      "titre": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
+      "lien": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
+      "date": "2026-12-05T19:29:11+00:00",
+      "resume": "Anthropic and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet. [...]",
+      "attaque": false,
+      "cves": []
+    },
+    {
       "source": "SecurityWeek",
       "origine": "int",
       "titre": "British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead",
       "lien": "https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/",
       "date": "2026-12-05T18:48:22+00:00",
       "resume": "She urged developers to open their labs and technologies to testing and keep humans involved in all key decisions. The post British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead appeared first on SecurityWeek .",
+      "attaque": false,
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "origine": "int",
+      "titre": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+      "lien": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+      "date": "2026-12-05T18:12:30+00:00",
+      "resume": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months during tests of unreleased AI models, sit in some of the cryptography the internet relies on. \"The weaknes…",
       "attaque": false,
       "cves": []
     },
@@ -1842,26 +1850,6 @@
       "cves": []
     },
     {
-      "source": "BleepingComputer",
-      "origine": "int",
-      "titre": "Fake Meta Ads Manager apps in App Store stole Facebook accounts",
-      "lien": "https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/",
-      "date": "2026-12-03T22:14:03+00:00",
-      "resume": "Apple has removed 19 fake ad management apps from the App Store that impersonated Meta's Ad Manager to steal access to Facebook accounts. [...]",
-      "attaque": false,
-      "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "origine": "int",
-      "titre": "American Bar Association battles AI-powered cyberattack",
-      "lien": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/",
-      "date": "2026-12-03T21:39:06+00:00",
-      "resume": "The American Bar Association (ABA) has taken its website offline in response to what it describes as AI-powered malicious activity, with the disruption now lasting more than a week. [...]",
-      "attaque": false,
-      "cves": []
-    },
-    {
       "source": "The Hacker News",
       "origine": "int",
       "titre": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
@@ -2026,18 +2014,6 @@
       "cves": []
     },
     {
-      "source": "The Hacker News",
-      "origine": "int",
-      "titre": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication",
-      "lien": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html",
-      "date": "2026-12-03T06:44:42+00:00",
-      "resume": "JetBrains on Wednesday disclosed a critical security flaw impacting on-premises versions of TeamCity that could be exploited to bypass authentication and take over authorized build agents. The vulnerability, tracked as CVE-2026-136858, carries a CVSS score of 9.1 out of a maximum of 10.0. \"If explo…",
-      "attaque": true,
-      "cves": [
-        "CVE-2026-136858"
-      ]
-    },
-    {
       "source": "ZATAZ",
       "origine": "fr",
       "titre": "Cyberattaque à la BRED : une fuite de données confirmée",
@@ -2055,36 +2031,6 @@
       "date": "2026-12-03T05:32:00+00:00",
       "resume": "Velora Auth, Vespera Auth, 2FA Code Engine : ces applications 2FA du Microsoft Store cachaient une porte dérobée sous Windows. Voici ce qu'il faut savoir. Le post Microsoft Store : de fausses applications 2FA et IA cachaient une porte dérobée a été publié sur IT-Connect .",
       "attaque": false,
-      "cves": []
-    },
-    {
-      "source": "ZATAZ",
-      "origine": "fr",
-      "titre": "Mattel visé par une revendication de cyberextorsion",
-      "lien": "https://www.zataz.com/mattel-vise-par-une-revendication-de-cyberextorsion/",
-      "date": "2026-12-02T21:23:06+00:00",
-      "resume": "n0n revendique des données de 29 salariés de Mattel. ZATAZ retrace les annonces et analyse 317 victimes de cyberextorsion.",
-      "attaque": false,
-      "cves": []
-    },
-    {
-      "source": "ZATAZ",
-      "origine": "fr",
-      "titre": "BDL, la vitrine d’extorsion de Silent Ransom Group",
-      "lien": "https://www.zataz.com/bld-la-vitrine-dextorsion-de-silent-ransom-group/",
-      "date": "2026-12-02T20:43:11+00:00",
-      "resume": "Un site diffuse des centaines de fuites de données de Silent Ransom Group. ZATAZ décrypte 142 victimes et le calcul des 85 milliards d’euros de revenus.",
-      "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "IT-Connect",
-      "origine": "fr",
-      "titre": "Shadow à l’arrêt depuis dimanche : une attaque attribuée à des agents IA visait ses GPU",
-      "lien": "https://www.it-connect.fr/shadow-pc-cyberattaque-agents-ia/",
-      "date": "2026-12-02T20:27:58+00:00",
-      "resume": "Shadow a coupé ses services après une cyberattaque visant ses GPU, attribuée à des agents IA. Données, retour du service : voici ce que l'on sait. Le post Shadow à l’arrêt depuis dimanche : une attaque attribuée à des agents IA visait ses GPU a été publié sur IT-Connect .",
-      "attaque": true,
       "cves": []
     }
   ],
