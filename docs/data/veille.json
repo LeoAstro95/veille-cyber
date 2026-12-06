@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-06T18:57:47.258078+00:00",
+  "genere_le": "2026-12-06T23:04:01.298661+00:00",
   "fenetre_jours": 3,
   "stats": {
     "urgentes": 0,
@@ -7,7 +7,7 @@
     "avis_certfr": 0,
     "kev": 3,
     "cve_critiques": 19,
-    "attaques": 28
+    "attaques": 29
   },
   "priorites": [
     {
@@ -18,7 +18,7 @@
       "resume": "Ping Identity PingIDM contains an incorrect permission assignment for critical resource vulnerability that allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthorized control over the application.",
       "editeur": "Ping Identity",
       "produit": "PingIDM",
-      "score": 50,
+      "score": 51,
       "raisons": [
         {
           "code": "kev",
@@ -34,8 +34,8 @@
         }
       ],
       "cvss": null,
-      "epss": 0.007,
-      "epss_percentile": 0.5443,
+      "epss": 0.0306,
+      "epss_percentile": 0.8806,
       "sources": [
         {
           "nom": "CISA KEV",
@@ -60,7 +60,7 @@
       "resume": "Microsoft Azure API Management contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to send specially crafted requests to affected APIM Classic instances and perform unauthorized administrative operations, including secrets-management operations.",
       "editeur": "Microsoft",
       "produit": "Azure API Management (APIM)",
-      "score": 45,
+      "score": 46,
       "raisons": [
         {
           "code": "kev",
@@ -72,8 +72,8 @@
         }
       ],
       "cvss": null,
-      "epss": 0.015,
-      "epss_percentile": 0.7515,
+      "epss": 0.0283,
+      "epss_percentile": 0.8708,
       "sources": [
         {
           "nom": "CISA KEV",
@@ -107,7 +107,7 @@
       ],
       "cvss": null,
       "epss": 0.0184,
-      "epss_percentile": 0.7973,
+      "epss_percentile": 0.7978,
       "sources": [
         {
           "nom": "The Hacker News",
@@ -128,7 +128,7 @@
       "resume": "Ping Identity PingIDM contains an improper preservation of permissions vulnerability that allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to obtain elevated privileges or gain unauthorized control over the application.",
       "editeur": "Ping Identity",
       "produit": "PingIDM",
-      "score": 35,
+      "score": 36,
       "raisons": [
         {
           "code": "kev",
@@ -136,8 +136,8 @@
         }
       ],
       "cvss": null,
-      "epss": 0.006,
-      "epss_percentile": 0.5041,
+      "epss": 0.0253,
+      "epss_percentile": 0.8545,
       "sources": [
         {
           "nom": "CISA KEV",
@@ -151,44 +151,134 @@
       ]
     },
     {
-      "cle": "CVE-2026-143935",
-      "cve": "CVE-2026-143935",
+      "cle": "CVE-2026-144994",
+      "cve": "CVE-2026-144994",
       "cves": [],
-      "titre": "CVE-2026-143935",
-      "resume": "A vulnerability has been found in Edimax BR-6208AC 1.03. This affects the function formWlbasic of the file /goform/formWlbasic of the component Web-based Configuration Interface. Such manipulation of the argument rootAPmac leads to os command injection. The attack may be launched remotely. The expl…",
+      "titre": "CVE-2026-144994",
+      "resume": "A security flaw has been discovered in TOTOLINK CA1200-PoE 5.9c.3994_B20190326. Affected by this issue is some unknown functionality of the file web_cste/cgi-bin/downloadFlile.cgi. Performing a manipulation of the argument QUERY_STRING results in os command injection. It is possible to initiate the…",
       "editeur": null,
       "produit": null,
       "score": 21,
       "raisons": [
         {
           "code": "cvss",
-          "label": "CVSS 9.1"
+          "label": "CVSS 10.0"
         }
       ],
-      "cvss": 9.1,
-      "epss": 0.0382,
-      "epss_percentile": 0.9039,
+      "cvss": 10.0,
+      "epss": 0.026,
+      "epss_percentile": 0.8589,
       "sources": [
         {
           "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-143935"
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-144994"
         }
       ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-143935",
-      "date": "2026-12-03T21:18:04.990000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-144994",
+      "date": "2026-12-05T18:17:13.453000+00:00",
       "origines": [
         "int"
       ]
     },
     {
-      "cle": "CVE-2026-143883",
-      "cve": "CVE-2026-143883",
+      "cle": "CVE-2026-144993",
+      "cve": "CVE-2026-144993",
       "cves": [],
-      "titre": "CVE-2026-143883",
-      "resume": "A flaw has been found in Edimax BR-6208AC 1.03. The impacted element is the function formAccept of the file /goform/formAccept of the component Web-based Configuration Interface. This manipulation of the argument submit-url causes os command injection. The attack may be initiated remotely. The expl…",
+      "titre": "CVE-2026-144993",
+      "resume": "A vulnerability was identified in TOTOLINK CA1200-PoE 5.9c.3994_B20190326. Affected by this vulnerability is the function setUpgradeFW in the library lib/cste_modules/upgrade.so of the component Web Management Interface. Such manipulation of the argument FileName leads to os command injection. The…",
       "editeur": null,
       "produit": null,
       "score": 21,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.9"
+        }
+      ],
+      "cvss": 9.9,
+      "epss": 0.0268,
+      "epss_percentile": 0.8632,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-144993"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-144993",
+      "date": "2026-12-05T17:17:25.827000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-144991",
+      "cve": "CVE-2026-144991",
+      "cves": [],
+      "titre": "CVE-2026-144991",
+      "resume": "A vulnerability was determined in TOTOLINK CA1200-PoE 5.9c.3994_B20190326. Affected is the function recvUpgradeNewFw in the library lib/cste_modules/ap.so. This manipulation of the argument fwUrl/magicid causes os command injection. The attack is possible to be carried out remotely. The exploit has…",
+      "editeur": null,
+      "produit": null,
+      "score": 21,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.9"
+        }
+      ],
+      "cvss": 9.9,
+      "epss": 0.0229,
+      "epss_percentile": 0.8379,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-144991"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-144991",
+      "date": "2026-12-05T17:17:25.487000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-144990",
+      "cve": "CVE-2026-144990",
+      "cves": [],
+      "titre": "CVE-2026-144990",
+      "resume": "A vulnerability was found in TOTOLINK CA1200-PoE 5.9c.3994_B20190326. This impacts the function NTPSyncWithHost in the library lib/cste_modules/system.so. The manipulation of the argument hostTime results in os command injection. The attack can be executed remotely. The exploit has been made public…",
+      "editeur": null,
+      "produit": null,
+      "score": 21,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 10.0"
+        }
+      ],
+      "cvss": 10.0,
+      "epss": 0.026,
+      "epss_percentile": 0.8589,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-144990"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-144990",
+      "date": "2026-12-05T16:18:28.053000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-145831",
+      "cve": "CVE-2026-145831",
+      "cves": [],
+      "titre": "CVE-2026-145831",
+      "resume": "Tbed through 20240319 contains a path traversal vulnerability in SetFiles.changeFile_new that allows unauthenticated attackers to overwrite and delete files by supplying crafted multipart filenames. Attackers can send a POST /upload request with ../ sequences in the filename and a matching usersOri…",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
       "raisons": [
         {
           "code": "cvss",
@@ -196,16 +286,106 @@
         }
       ],
       "cvss": 9.1,
-      "epss": 0.0334,
-      "epss_percentile": 0.8905,
+      "epss": null,
+      "epss_percentile": null,
       "sources": [
         {
           "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-143883"
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-145831"
         }
       ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-143883",
-      "date": "2026-12-03T20:17:45.373000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-145831",
+      "date": "2026-12-06T19:17:01.013000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-145825",
+      "cve": "CVE-2026-145825",
+      "cves": [],
+      "titre": "CVE-2026-145825",
+      "resume": "Memphis through 1.4.4 contains a hardcoded default root password vulnerability that allows unauthenticated attackers to gain administrative access when ROOT_PASSWORD is unset. Attackers can log in as root via POST /api/usermgmt/login on the management API using the known password to control users,…",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.8"
+        }
+      ],
+      "cvss": 9.8,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-145825"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-145825",
+      "date": "2026-12-06T19:16:59.817000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-145811",
+      "cve": "CVE-2026-145811",
+      "cves": [],
+      "titre": "CVE-2026-145811",
+      "resume": "Mycodo before 8.18.0 contains a missing authentication vulnerability in the Pyro5 RPC server of mycodo_daemon.py, which listens on all interfaces on TCP port 9080. Unauthenticated remote attackers can connect with a Pyro5 proxy and call exposed methods like output_on, pid_set, and terminate_daemon…",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.4"
+        }
+      ],
+      "cvss": 9.4,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-145811"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-145811",
+      "date": "2026-12-06T19:16:57.167000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-145810",
+      "cve": "CVE-2026-145810",
+      "cves": [],
+      "titre": "CVE-2026-145810",
+      "resume": "NebulaGraph through 3.8.0 contains a missing authentication vulnerability in the metad Thrift MetaService that allows unauthenticated attackers to invoke user and role management RPCs. Attackers with network access to the metad port can list unsalted MD5 password hashes, create accounts, grant GOD…",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.8"
+        }
+      ],
+      "cvss": 9.8,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-145810"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-145810",
+      "date": "2026-12-06T19:16:56.987000+00:00",
       "origines": [
         "int"
       ]
@@ -226,8 +406,8 @@
         }
       ],
       "cvss": 10.0,
-      "epss": null,
-      "epss_percentile": null,
+      "epss": 0.0066,
+      "epss_percentile": 0.5296,
       "sources": [
         {
           "nom": "NVD",
@@ -256,8 +436,8 @@
         }
       ],
       "cvss": 9.8,
-      "epss": null,
-      "epss_percentile": null,
+      "epss": 0.0053,
+      "epss_percentile": 0.464,
       "sources": [
         {
           "nom": "NVD",
@@ -286,8 +466,8 @@
         }
       ],
       "cvss": 9.6,
-      "epss": null,
-      "epss_percentile": null,
+      "epss": 0.004,
+      "epss_percentile": 0.3605,
       "sources": [
         {
           "nom": "NVD",
@@ -316,8 +496,8 @@
         }
       ],
       "cvss": 10.0,
-      "epss": null,
-      "epss_percentile": null,
+      "epss": 0.0106,
+      "epss_percentile": 0.6571,
       "sources": [
         {
           "nom": "NVD",
@@ -326,126 +506,6 @@
       ],
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-145650",
       "date": "2026-12-06T01:18:27.100000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-144994",
-      "cve": "CVE-2026-144994",
-      "cves": [],
-      "titre": "CVE-2026-144994",
-      "resume": "A security flaw has been discovered in TOTOLINK CA1200-PoE 5.9c.3994_B20190326. Affected by this issue is some unknown functionality of the file web_cste/cgi-bin/downloadFlile.cgi. Performing a manipulation of the argument QUERY_STRING results in os command injection. It is possible to initiate the…",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 10.0"
-        }
-      ],
-      "cvss": 10.0,
-      "epss": null,
-      "epss_percentile": null,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-144994"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-144994",
-      "date": "2026-12-05T18:17:13.453000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-144993",
-      "cve": "CVE-2026-144993",
-      "cves": [],
-      "titre": "CVE-2026-144993",
-      "resume": "A vulnerability was identified in TOTOLINK CA1200-PoE 5.9c.3994_B20190326. Affected by this vulnerability is the function setUpgradeFW in the library lib/cste_modules/upgrade.so of the component Web Management Interface. Such manipulation of the argument FileName leads to os command injection. The…",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 9.9"
-        }
-      ],
-      "cvss": 9.9,
-      "epss": null,
-      "epss_percentile": null,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-144993"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-144993",
-      "date": "2026-12-05T17:17:25.827000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-144991",
-      "cve": "CVE-2026-144991",
-      "cves": [],
-      "titre": "CVE-2026-144991",
-      "resume": "A vulnerability was determined in TOTOLINK CA1200-PoE 5.9c.3994_B20190326. Affected is the function recvUpgradeNewFw in the library lib/cste_modules/ap.so. This manipulation of the argument fwUrl/magicid causes os command injection. The attack is possible to be carried out remotely. The exploit has…",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 9.9"
-        }
-      ],
-      "cvss": 9.9,
-      "epss": null,
-      "epss_percentile": null,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-144991"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-144991",
-      "date": "2026-12-05T17:17:25.487000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-144990",
-      "cve": "CVE-2026-144990",
-      "cves": [],
-      "titre": "CVE-2026-144990",
-      "resume": "A vulnerability was found in TOTOLINK CA1200-PoE 5.9c.3994_B20190326. This impacts the function NTPSyncWithHost in the library lib/cste_modules/system.so. The manipulation of the argument hostTime results in os command injection. The attack can be executed remotely. The exploit has been made public…",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 10.0"
-        }
-      ],
-      "cvss": 10.0,
-      "epss": null,
-      "epss_percentile": null,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-144990"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-144990",
-      "date": "2026-12-05T16:18:28.053000+00:00",
       "origines": [
         "int"
       ]
@@ -466,8 +526,8 @@
         }
       ],
       "cvss": 10.0,
-      "epss": null,
-      "epss_percentile": null,
+      "epss": 0.0111,
+      "epss_percentile": 0.6712,
       "sources": [
         {
           "nom": "NVD",
@@ -496,8 +556,8 @@
         }
       ],
       "cvss": 9.9,
-      "epss": null,
-      "epss_percentile": null,
+      "epss": 0.0063,
+      "epss_percentile": 0.5176,
       "sources": [
         {
           "nom": "NVD",
@@ -526,8 +586,8 @@
         }
       ],
       "cvss": 10.0,
-      "epss": null,
-      "epss_percentile": null,
+      "epss": 0.013,
+      "epss_percentile": 0.7145,
       "sources": [
         {
           "nom": "NVD",
@@ -556,8 +616,8 @@
         }
       ],
       "cvss": 9.3,
-      "epss": null,
-      "epss_percentile": null,
+      "epss": 0.0085,
+      "epss_percentile": 0.5943,
       "sources": [
         {
           "nom": "NVD",
@@ -586,8 +646,8 @@
         }
       ],
       "cvss": 9.8,
-      "epss": null,
-      "epss_percentile": null,
+      "epss": 0.0115,
+      "epss_percentile": 0.6799,
       "sources": [
         {
           "nom": "NVD",
@@ -616,8 +676,8 @@
         }
       ],
       "cvss": 9.8,
-      "epss": null,
-      "epss_percentile": null,
+      "epss": 0.0109,
+      "epss_percentile": 0.6654,
       "sources": [
         {
           "nom": "NVD",
@@ -646,8 +706,8 @@
         }
       ],
       "cvss": 9.8,
-      "epss": null,
-      "epss_percentile": null,
+      "epss": 0.0072,
+      "epss_percentile": 0.5529,
       "sources": [
         {
           "nom": "NVD",
@@ -656,66 +716,6 @@
       ],
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-145040",
       "date": "2026-12-04T17:19:29.580000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-18160",
-      "cve": "CVE-2026-18160",
-      "cves": [],
-      "titre": "CVE-2026-18160",
-      "resume": "IBM Financial Transaction Manager (FTM) 4.0.6.0 through 4.0.6.0 iFix6, 4.0.7.0, 4.0.8.0, 4.0.9.0, 4.0.10.0, and 4.0.11.0 through 4.0.11.1 could allow a remote attacker to execute arbitrary code due to missing authentication for critical functions.",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 9.6"
-        }
-      ],
-      "cvss": 9.6,
-      "epss": 0.007,
-      "epss_percentile": 0.5439,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-18160"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-18160",
-      "date": "2026-12-03T20:17:49.070000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-18155",
-      "cve": "CVE-2026-18155",
-      "cves": [],
-      "titre": "CVE-2026-18155",
-      "resume": "IBM Financial Transaction Manager (FTM) 4.0.6.0 through 4.0.6.0 iFix6, 4.0.7.0, 4.0.8.0, 4.0.9.0, 4.0.10.0, and 4.0.11.0 through 4.0.11.1 and could allow a remote attacker to execute arbitrary code due to deserialization of untrusted data.",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 9.6"
-        }
-      ],
-      "cvss": 9.6,
-      "epss": 0.0082,
-      "epss_percentile": 0.5842,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-18155"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-18155",
-      "date": "2026-12-03T20:17:48.553000+00:00",
       "origines": [
         "int"
       ]
@@ -741,7 +741,7 @@
       ],
       "cvss": null,
       "epss": 0.0171,
-      "epss_percentile": 0.7819,
+      "epss_percentile": 0.7827,
       "sources": [
         {
           "nom": "IT-Connect",
@@ -770,8 +770,8 @@
         }
       ],
       "cvss": null,
-      "epss": 0.0135,
-      "epss_percentile": 0.7251,
+      "epss": 0.0166,
+      "epss_percentile": 0.7756,
       "sources": [
         {
           "nom": "BleepingComputer",
@@ -805,7 +805,7 @@
       ],
       "cvss": null,
       "epss": 0.0047,
-      "epss_percentile": 0.4259,
+      "epss_percentile": 0.4257,
       "sources": [
         {
           "nom": "The Hacker News",
@@ -995,22 +995,22 @@
     {
       "source": "NVD",
       "origine": "int",
-      "cve": "CVE-2026-18155",
-      "resume": "IBM Financial Transaction Manager (FTM) 4.0.6.0 through 4.0.6.0 iFix6, 4.0.7.0, 4.0.8.0, 4.0.9.0, 4.0.10.0, and 4.0.11.0 through 4.0.11.1 and could allow a remote attacker to execute arbitrary code due to deserialization of untrusted data.",
-      "score": 9.6,
+      "cve": "CVE-2026-145810",
+      "resume": "NebulaGraph through 3.8.0 contains a missing authentication vulnerability in the metad Thrift MetaService that allows unauthenticated attackers to invoke user and role management RPCs. Attackers with network access to the metad port can list unsalted MD5 password hashes, create accounts, grant GOD…",
+      "score": 9.8,
       "severite": "CRITICAL",
-      "date": "2026-12-03T20:17:48.553000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-18155"
+      "date": "2026-12-06T19:16:56.987000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-145810"
     },
     {
       "source": "NVD",
       "origine": "int",
-      "cve": "CVE-2026-18160",
-      "resume": "IBM Financial Transaction Manager (FTM) 4.0.6.0 through 4.0.6.0 iFix6, 4.0.7.0, 4.0.8.0, 4.0.9.0, 4.0.10.0, and 4.0.11.0 through 4.0.11.1 could allow a remote attacker to execute arbitrary code due to missing authentication for critical functions.",
-      "score": 9.6,
+      "cve": "CVE-2026-145825",
+      "resume": "Memphis through 1.4.4 contains a hardcoded default root password vulnerability that allows unauthenticated attackers to gain administrative access when ROOT_PASSWORD is unset. Attackers can log in as root via POST /api/usermgmt/login on the management API using the known password to control users,…",
+      "score": 9.8,
       "severite": "CRITICAL",
-      "date": "2026-12-03T20:17:49.070000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-18160"
+      "date": "2026-12-06T19:16:59.817000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-145825"
     },
     {
       "source": "NVD",
@@ -1025,6 +1025,16 @@
     {
       "source": "NVD",
       "origine": "int",
+      "cve": "CVE-2026-145811",
+      "resume": "Mycodo before 8.18.0 contains a missing authentication vulnerability in the Pyro5 RPC server of mycodo_daemon.py, which listens on all interfaces on TCP port 9080. Unauthenticated remote attackers can connect with a Pyro5 proxy and call exposed methods like output_on, pid_set, and terminate_daemon…",
+      "score": 9.4,
+      "severite": "CRITICAL",
+      "date": "2026-12-06T19:16:57.167000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-145811"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
       "cve": "CVE-2026-144337",
       "resume": "osTicket before 1.17.9 and 1.18.0 before 1.18.5 contains an unauthenticated stored cross-site scripting vulnerability in email-derived collaborator display names. User::fromVars() applies Format::htmldecode() after Format::sanitize(), so a double-encoded HTML payload in a To or Cc display name surv…",
       "score": 9.3,
@@ -1035,25 +1045,35 @@
     {
       "source": "NVD",
       "origine": "int",
-      "cve": "CVE-2026-143883",
-      "resume": "A flaw has been found in Edimax BR-6208AC 1.03. The impacted element is the function formAccept of the file /goform/formAccept of the component Web-based Configuration Interface. This manipulation of the argument submit-url causes os command injection. The attack may be initiated remotely. The expl…",
+      "cve": "CVE-2026-145831",
+      "resume": "Tbed through 20240319 contains a path traversal vulnerability in SetFiles.changeFile_new that allows unauthenticated attackers to overwrite and delete files by supplying crafted multipart filenames. Attackers can send a POST /upload request with ../ sequences in the filename and a matching usersOri…",
       "score": 9.1,
       "severite": "CRITICAL",
-      "date": "2026-12-03T20:17:45.373000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-143883"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
-      "cve": "CVE-2026-143935",
-      "resume": "A vulnerability has been found in Edimax BR-6208AC 1.03. This affects the function formWlbasic of the file /goform/formWlbasic of the component Web-based Configuration Interface. Such manipulation of the argument rootAPmac leads to os command injection. The attack may be launched remotely. The expl…",
-      "score": 9.1,
-      "severite": "CRITICAL",
-      "date": "2026-12-03T21:18:04.990000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-143935"
+      "date": "2026-12-06T19:17:01.013000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-145831"
     }
   ],
   "presse": [
+    {
+      "source": "BleepingComputer",
+      "origine": "int",
+      "titre": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
+      "lien": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
+      "date": "2026-12-06T21:27:55+00:00",
+      "resume": "An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to \"hack back\" and compromise the attacker's environment. [...]",
+      "attaque": true,
+      "cves": []
+    },
+    {
+      "source": "BleepingComputer",
+      "origine": "int",
+      "titre": "Liberty Mutual investigates data breach after hackers email customers",
+      "lien": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
+      "date": "2026-12-06T21:01:30+00:00",
+      "resume": "Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their personal information. [...]",
+      "attaque": true,
+      "cves": []
+    },
     {
       "source": "BleepingComputer",
       "origine": "int",
@@ -1503,16 +1523,6 @@
       ]
     },
     {
-      "source": "BleepingComputer",
-      "origine": "int",
-      "titre": "Hackers now exploiting critical Veeam flaws patched in August",
-      "lien": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
-      "date": "2026-12-04T10:50:25+00:00",
-      "resume": "Two critical-severity Veeam vulnerabilities patched in August are now being actively exploited in attacks, according to the Canadian Centre for Cyber Security. [...]",
-      "attaque": true,
-      "cves": []
-    },
-    {
       "source": "SecurityWeek",
       "origine": "int",
       "titre": "UK Advances Targeted Ransomware Payment Ban",
@@ -1533,16 +1543,6 @@
       "cves": [
         "CVE-2026-139281"
       ]
-    },
-    {
-      "source": "BleepingComputer",
-      "origine": "int",
-      "titre": "Meta faces massive EU fine over Facebook, Instagram scam ads",
-      "lien": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/",
-      "date": "2026-12-04T09:44:22+00:00",
-      "resume": "The European Commission warned Meta on Thursday that it could face a fine of up to 6% of its total worldwide annual turnover for failing to protect Instagram and Facebook users from millions of scam advertisements with billions of impressions. [...]",
-      "attaque": false,
-      "cves": []
     },
     {
       "source": "Le Monde Informatique",
