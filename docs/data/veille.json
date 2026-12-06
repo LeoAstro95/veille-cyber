@@ -1,13 +1,13 @@
 {
-  "genere_le": "2026-12-05T22:54:47.872241+00:00",
+  "genere_le": "2026-12-06T15:30:28.198543+00:00",
   "fenetre_jours": 3,
   "stats": {
     "urgentes": 0,
     "alertes_certfr": 0,
-    "avis_certfr": 6,
-    "kev": 4,
-    "cve_critiques": 23,
-    "attaques": 40
+    "avis_certfr": 0,
+    "kev": 3,
+    "cve_critiques": 21,
+    "attaques": 34
   },
   "priorites": [
     {
@@ -90,10 +90,10 @@
       "cle": "CVE-2026-87887",
       "cve": "CVE-2026-87887",
       "cves": [],
-      "titre": "Acronis Acronis Backup Incorrect Authorization Vulnerability",
-      "resume": "Acronis Backup plugin for cPanel & WHM and Acronis Backup extension for Plesk contain an incorrect authorization vulnerability that allows for sensitive information disclosure.",
-      "editeur": "Acronis",
-      "produit": "Acronis Backup",
+      "titre": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
+      "resume": "",
+      "editeur": null,
+      "produit": null,
       "score": 40,
       "raisons": [
         {
@@ -109,10 +109,6 @@
       "epss": 0.0184,
       "epss_percentile": 0.7973,
       "sources": [
-        {
-          "nom": "CISA KEV",
-          "lien": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
-        },
         {
           "nom": "The Hacker News",
           "lien": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html"
@@ -215,31 +211,121 @@
       ]
     },
     {
-      "cle": "CVE-2026-142709",
-      "cve": "CVE-2026-142709",
+      "cle": "CVE-2026-145672",
+      "cve": "CVE-2026-145672",
       "cves": [],
-      "titre": "CVE-2026-142709",
-      "resume": "A vulnerability has been found in TRENDnet TEW-821DAP 1.12B01. The impacted element is an unknown function of the file /www/cgi/ssi of the component Configuration Backup Export. The manipulation of the argument encrypt_pass leads to os command injection. Remote exploitation of the attack is possibl…",
+      "titre": "CVE-2026-145672",
+      "resume": "BerriAI LiteLLM before 1.103.10, 1.104.x before 1.104.8, 1.105.x before 1.105.6, and 1.106.x before 1.106.5 contains an unauthenticated file read vulnerability on Enterprise-licensed proxies, where callback parameters such as gcs_path_service_account in requests to LLM routes control a local file p…",
       "editeur": null,
       "produit": null,
-      "score": 21,
+      "score": 20,
       "raisons": [
         {
           "code": "cvss",
-          "label": "CVSS 9.1"
+          "label": "CVSS 10.0"
         }
       ],
-      "cvss": 9.1,
-      "epss": 0.0328,
-      "epss_percentile": 0.8882,
+      "cvss": 10.0,
+      "epss": null,
+      "epss_percentile": null,
       "sources": [
         {
           "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-142709"
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-145672"
         }
       ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-142709",
-      "date": "2026-12-03T08:17:36.843000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-145672",
+      "date": "2026-12-06T01:18:30.943000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-145659",
+      "cve": "CVE-2026-145659",
+      "cves": [],
+      "titre": "CVE-2026-145659",
+      "resume": "ARTEX from 0.6.0 before 0.7.0 contains an IP pinning bypass vulnerability that lets proxy-routed requests skip the target gate's approved-address check. Requests routed through the recording proxy or a per-tool proxy bypass intercept.PinnedDialer, so DNS rebinding or a misdirecting proxy can reach…",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.8"
+        }
+      ],
+      "cvss": 9.8,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-145659"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-145659",
+      "date": "2026-12-06T01:18:28.877000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-145654",
+      "cve": "CVE-2026-145654",
+      "cves": [],
+      "titre": "CVE-2026-145654",
+      "resume": "Obot from 0.21.1 before 0.28.2 contains an authorization bypass vulnerability that allows authenticated users to skip MCP server access checks by renaming themselves to anonymous. Attackers who know a target MCP server ID can connect and call its tools, bypassing ownership, access rules, virtual se…",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.6"
+        }
+      ],
+      "cvss": 9.6,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-145654"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-145654",
+      "date": "2026-12-06T01:18:27.903000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-145650",
+      "cve": "CVE-2026-145650",
+      "cves": [],
+      "titre": "CVE-2026-145650",
+      "resume": "pnpm from 12.0.0 before 12.10.0 contains a path traversal vulnerability that allows malicious dependencies to write files outside the store via a crafted manifest version string. When enable-global-virtual-store is enabled, fresh or resolving installs build slot paths from the unvalidated version,…",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 10.0"
+        }
+      ],
+      "cvss": 10.0,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-145650"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-145650",
+      "date": "2026-12-06T01:18:27.100000+00:00",
       "origines": [
         "int"
       ]
@@ -734,156 +820,6 @@
       ]
     },
     {
-      "cle": "CVE-2026-60051",
-      "cve": "CVE-2026-60051",
-      "cves": [],
-      "titre": "CVE-2026-60051",
-      "resume": "An unauthenticated remote attacker can use static login data for the devices MQTT service allowing changing arbitrary device configs. This can result in a total loss of confidentiality, integrity and availability.",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 9.8"
-        }
-      ],
-      "cvss": 9.8,
-      "epss": 0.0062,
-      "epss_percentile": 0.5097,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-60051"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-60051",
-      "date": "2026-12-03T08:17:40.670000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-18919",
-      "cve": "CVE-2026-18919",
-      "cves": [],
-      "titre": "CVE-2026-18919",
-      "resume": "An improper neutralization of special elements used in an SQL command vulnerability in Central Management System package in DSM before 2.1.5-0744, 3.1.2-1025, and 3.2.1-1259 allows remote authenticated users to read or write arbitrary files and conduct denial-of-service attacks in DSM.",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 9.9"
-        }
-      ],
-      "cvss": 9.9,
-      "epss": 0.0078,
-      "epss_percentile": 0.5724,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-18919"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-18919",
-      "date": "2026-12-03T07:17:28.533000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-141455",
-      "cve": "CVE-2026-141455",
-      "cves": [],
-      "titre": "CVE-2026-141455",
-      "resume": "The WP Event Aggregator: Import Eventbrite events, Meetup events, social events and any iCal Events into Event Calendar plugin for WordPress is vulnerable to Remote Code Execution in all versions up to, and including, 1.9.5 via the 'atts' parameter parameter. This is due to insufficient sanitizatio…",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 9.8"
-        }
-      ],
-      "cvss": 9.8,
-      "epss": 0.0169,
-      "epss_percentile": 0.7787,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-141455"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-141455",
-      "date": "2026-12-03T07:17:24.770000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-13136",
-      "cve": "CVE-2026-13136",
-      "cves": [],
-      "titre": "CVE-2026-13136",
-      "resume": "An incorrect authorization in the remote service of Synology MailPlus Server before 4.0.1-21663 and 4.0.1-31663 allows remote attackers to read or write arbitrary files and conduct denial-of-service attacks in DSM.",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 10.0"
-        }
-      ],
-      "cvss": 10.0,
-      "epss": 0.0164,
-      "epss_percentile": 0.7717,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-13136"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-13136",
-      "date": "2026-12-03T02:18:53.950000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2025-15660",
-      "cve": "CVE-2025-15660",
-      "cves": [],
-      "titre": "CVE-2025-15660",
-      "resume": "A use of cryptographically weak pseudo-random number generator (PRNG) in the redis of Synology MailPlus Server before 4.0.0-21657 and 4.0.0-31657 allows adjacent attackers to read or write arbitrary files and conduct denial-of-service attacks in DSM.",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 9.6"
-        }
-      ],
-      "cvss": 9.6,
-      "epss": 0.0081,
-      "epss_percentile": 0.5826,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2025-15660"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2025-15660",
-      "date": "2026-12-03T02:18:49.883000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
       "cle": "CVE-2026-136858",
       "cve": "CVE-2026-136858",
       "cves": [],
@@ -948,68 +884,7 @@
       ]
     }
   ],
-  "certfr": [
-    {
-      "source": "CERT-FR",
-      "origine": "fr",
-      "categorie": "avis",
-      "titre": "Multiples vulnérabilités dans Synology Secure SignIn Service pour DSM (03 décembre 2026)",
-      "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1660/",
-      "date": "2026-12-03T00:00:00+00:00",
-      "resume": "De multiples vulnérabilités ont été découvertes dans Synology Secure SignIn Service pour DSM. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données.",
-      "cves": []
-    },
-    {
-      "source": "CERT-FR",
-      "origine": "fr",
-      "categorie": "avis",
-      "titre": "Vulnérabilité dans Mattermost Desktop App (03 décembre 2026)",
-      "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1661/",
-      "date": "2026-12-03T00:00:00+00:00",
-      "resume": "Une vulnérabilité a été découverte dans Mattermost Desktop App. Elle permet à un attaquant de provoquer un déni de service à distance.",
-      "cves": []
-    },
-    {
-      "source": "CERT-FR",
-      "origine": "fr",
-      "categorie": "avis",
-      "titre": "Vulnérabilité dans Splunk Observability Synthetic Monitoring (03 décembre 2026)",
-      "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1662/",
-      "date": "2026-12-03T00:00:00+00:00",
-      "resume": "Une vulnérabilité a été découverte dans Splunk Observability Synthetic Monitoring. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
-      "cves": []
-    },
-    {
-      "source": "CERT-FR",
-      "origine": "fr",
-      "categorie": "avis",
-      "titre": "Multiples vulnérabilités dans Tenable Enclave Security (03 décembre 2026)",
-      "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1663/",
-      "date": "2026-12-03T00:00:00+00:00",
-      "resume": "De multiples vulnérabilités ont été découvertes dans Tenable Enclave Security. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données.",
-      "cves": []
-    },
-    {
-      "source": "CERT-FR",
-      "origine": "fr",
-      "categorie": "avis",
-      "titre": "Multiples vulnérabilités dans les produits Shibboleth (03 décembre 2026)",
-      "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1664/",
-      "date": "2026-12-03T00:00:00+00:00",
-      "resume": "De multiples vulnérabilités ont été découvertes dans les produits Shibboleth. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire, une atteinte à la confidentialité des données et un contournement de la politique de sécurité.",
-      "cves": []
-    },
-    {
-      "source": "CERT-FR",
-      "origine": "fr",
-      "categorie": "avis",
-      "titre": "Vulnérabilité dans FreeBSD (03 décembre 2026)",
-      "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1665/",
-      "date": "2026-12-03T00:00:00+00:00",
-      "resume": "Une vulnérabilité a été découverte dans FreeBSD. Elle permet à un attaquant de provoquer une élévation de privilèges.",
-      "cves": []
-    }
-  ],
+  "certfr": [],
   "kev": [
     {
       "source": "CISA KEV",
@@ -1049,32 +924,9 @@
       "date": "2026-12-04T00:00:00+00:00",
       "ransomware": false,
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-80326"
-    },
-    {
-      "source": "CISA KEV",
-      "origine": "int",
-      "cve": "CVE-2026-87887",
-      "titre": "Acronis Acronis Backup Incorrect Authorization Vulnerability",
-      "editeur": "Acronis",
-      "produit": "Acronis Backup",
-      "resume": "Acronis Backup plugin for cPanel & WHM and Acronis Backup extension for Plesk contain an incorrect authorization vulnerability that allows for sensitive information disclosure.",
-      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triag…",
-      "date": "2026-12-03T00:00:00+00:00",
-      "ransomware": false,
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-87887"
     }
   ],
   "nvd": [
-    {
-      "source": "NVD",
-      "origine": "int",
-      "cve": "CVE-2026-13136",
-      "resume": "An incorrect authorization in the remote service of Synology MailPlus Server before 4.0.1-21663 and 4.0.1-31663 allows remote attackers to read or write arbitrary files and conduct denial-of-service attacks in DSM.",
-      "score": 10.0,
-      "severite": "CRITICAL",
-      "date": "2026-12-03T02:18:53.950000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-13136"
-    },
     {
       "source": "NVD",
       "origine": "int",
@@ -1118,12 +970,22 @@
     {
       "source": "NVD",
       "origine": "int",
-      "cve": "CVE-2026-18919",
-      "resume": "An improper neutralization of special elements used in an SQL command vulnerability in Central Management System package in DSM before 2.1.5-0744, 3.1.2-1025, and 3.2.1-1259 allows remote authenticated users to read or write arbitrary files and conduct denial-of-service attacks in DSM.",
-      "score": 9.9,
+      "cve": "CVE-2026-145650",
+      "resume": "pnpm from 12.0.0 before 12.10.0 contains a path traversal vulnerability that allows malicious dependencies to write files outside the store via a crafted manifest version string. When enable-global-virtual-store is enabled, fresh or resolving installs build slot paths from the unvalidated version,…",
+      "score": 10.0,
       "severite": "CRITICAL",
-      "date": "2026-12-03T07:17:28.533000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-18919"
+      "date": "2026-12-06T01:18:27.100000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-145650"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-145672",
+      "resume": "BerriAI LiteLLM before 1.103.10, 1.104.x before 1.104.8, 1.105.x before 1.105.6, and 1.106.x before 1.106.5 contains an unauthenticated file read vulnerability on Enterprise-licensed proxies, where callback parameters such as gcs_path_service_account in requests to LLM routes control a local file p…",
+      "score": 10.0,
+      "severite": "CRITICAL",
+      "date": "2026-12-06T01:18:30.943000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-145672"
     },
     {
       "source": "NVD",
@@ -1154,26 +1016,6 @@
       "severite": "CRITICAL",
       "date": "2026-12-05T17:17:25.827000+00:00",
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-144993"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
-      "cve": "CVE-2026-141455",
-      "resume": "The WP Event Aggregator: Import Eventbrite events, Meetup events, social events and any iCal Events into Event Calendar plugin for WordPress is vulnerable to Remote Code Execution in all versions up to, and including, 1.9.5 via the 'atts' parameter parameter. This is due to insufficient sanitizatio…",
-      "score": 9.8,
-      "severite": "CRITICAL",
-      "date": "2026-12-03T07:17:24.770000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-141455"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
-      "cve": "CVE-2026-60051",
-      "resume": "An unauthenticated remote attacker can use static login data for the devices MQTT service allowing changing arbitrary device configs. This can result in a total loss of confidentiality, integrity and availability.",
-      "score": 9.8,
-      "severite": "CRITICAL",
-      "date": "2026-12-03T08:17:40.670000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-60051"
     },
     {
       "source": "NVD",
@@ -1228,12 +1070,12 @@
     {
       "source": "NVD",
       "origine": "int",
-      "cve": "CVE-2025-15660",
-      "resume": "A use of cryptographically weak pseudo-random number generator (PRNG) in the redis of Synology MailPlus Server before 4.0.0-21657 and 4.0.0-31657 allows adjacent attackers to read or write arbitrary files and conduct denial-of-service attacks in DSM.",
-      "score": 9.6,
+      "cve": "CVE-2026-145659",
+      "resume": "ARTEX from 0.6.0 before 0.7.0 contains an IP pinning bypass vulnerability that lets proxy-routed requests skip the target gate's approved-address check. Requests routed through the recording proxy or a per-tool proxy bypass intercept.PinnedDialer, so DNS rebinding or a misdirecting proxy can reach…",
+      "score": 9.8,
       "severite": "CRITICAL",
-      "date": "2026-12-03T02:18:49.883000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2025-15660"
+      "date": "2026-12-06T01:18:28.877000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-145659"
     },
     {
       "source": "NVD",
@@ -1258,22 +1100,22 @@
     {
       "source": "NVD",
       "origine": "int",
+      "cve": "CVE-2026-145654",
+      "resume": "Obot from 0.21.1 before 0.28.2 contains an authorization bypass vulnerability that allows authenticated users to skip MCP server access checks by renaming themselves to anonymous. Attackers who know a target MCP server ID can connect and call its tools, bypassing ownership, access rules, virtual se…",
+      "score": 9.6,
+      "severite": "CRITICAL",
+      "date": "2026-12-06T01:18:27.903000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-145654"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
       "cve": "CVE-2026-144337",
       "resume": "osTicket before 1.17.9 and 1.18.0 before 1.18.5 contains an unauthenticated stored cross-site scripting vulnerability in email-derived collaborator display names. User::fromVars() applies Format::htmldecode() after Format::sanitize(), so a double-encoded HTML payload in a To or Cc display name surv…",
       "score": 9.3,
       "severite": "CRITICAL",
       "date": "2026-12-04T18:17:29.057000+00:00",
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-144337"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
-      "cve": "CVE-2026-142709",
-      "resume": "A vulnerability has been found in TRENDnet TEW-821DAP 1.12B01. The impacted element is an unknown function of the file /www/cgi/ssi of the component Configuration Backup Export. The manipulation of the argument encrypt_pass leads to os command injection. Remote exploitation of the attack is possibl…",
-      "score": 9.1,
-      "severite": "CRITICAL",
-      "date": "2026-12-03T08:17:36.843000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-142709"
     },
     {
       "source": "NVD",
@@ -1297,6 +1139,16 @@
     }
   ],
   "presse": [
+    {
+      "source": "BleepingComputer",
+      "origine": "int",
+      "titre": "Monash IVF data breach exposes fertility, patient data",
+      "lien": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
+      "date": "2026-12-06T15:13:25+00:00",
+      "resume": "Australian healthcare company Monash IVF Group said hackers breached its network and stole health and fertility treatment information about some of its patients. [...]",
+      "attaque": true,
+      "cves": []
+    },
     {
       "source": "BleepingComputer",
       "origine": "int",
@@ -1840,16 +1692,6 @@
       ]
     },
     {
-      "source": "BleepingComputer",
-      "origine": "int",
-      "titre": "DoorDash discloses data breach caused by AI-powered cyberattack",
-      "lien": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
-      "date": "2026-12-04T01:08:48+00:00",
-      "resume": "DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach the company's systems and steal customer information. [...]",
-      "attaque": true,
-      "cves": []
-    },
-    {
       "source": "The Hacker News",
       "origine": "int",
       "titre": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
@@ -1928,108 +1770,6 @@
       "lien": "https://www.it-connect.fr/pcloud-pass-coffres-forts-chiffres-pirates/",
       "date": "2026-12-03T15:33:37+00:00",
       "resume": "pCloud reconnaît que les pirates ont pu accéder à une copie chiffrée des coffres-forts de pCloud Pass. Risques et mesures à prendre : voici l'essentiel. Le post pCloud Pass : les pirates ont bien accédé aux coffres-forts chiffrés des utilisateurs a été publié sur IT-Connect .",
-      "attaque": false,
-      "cves": []
-    },
-    {
-      "source": "The Hacker News",
-      "origine": "int",
-      "titre": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
-      "lien": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
-      "date": "2026-12-03T14:13:09+00:00",
-      "resume": "Cybersecurity researchers have disclosed details of a new delivery chain that has been used to deliver an information stealer and malware-as-a-service (MaaS) platform known as Lunex in attacks targeting the hospitality sector in Europe. \"Instead of a bogus MSI installer, the infostealer now arrives…",
-      "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "Le Monde Informatique",
-      "origine": "fr",
-      "titre": "NVIDIA : INC Ransom revendique le vol de 650 Go de données",
-      "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/nvidia-inc-ransom-revendique-le-vol-de-650-go-de-donnees",
-      "date": "2026-12-03T13:17:04+00:00",
-      "resume": "Le groupe cybercriminel INC Ransom affirme avoir dérobé près de 650 Go de données appartenant à NVIDIA. Les informations revendiquées concerneraient notamment des documents de conception de puces, des logiciels propriétaires et des projets liés à la plateforme Vera Rubin.",
-      "attaque": false,
-      "cves": []
-    },
-    {
-      "source": "The Hacker News",
-      "origine": "int",
-      "titre": "How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks",
-      "lien": "https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html",
-      "date": "2026-12-03T12:34:55+00:00",
-      "resume": "Having multi-factor authentication (MFA) in place doesn't mean your organization is safe from account takeover. Attackers are using AI to create phishing kits, carry out voice phishing attacks, and trick users into giving up access to their accounts. These aren't necessarily new techniques. AI is s…",
-      "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "The Hacker News",
-      "origine": "int",
-      "titre": "Patches Take Weeks, Here's What to Do Until Then",
-      "lien": "https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html",
-      "date": "2026-12-03T12:03:32+00:00",
-      "resume": "When a new vulnerability comes out, most teams wait for the patch. The problem is that’s usually still weeks away, and exposure starts long before then. Today, that waiting time matters more and more, because attackers are increasingly breaking in through vulnerabilities. Verizon's 2026 Data Breach…",
-      "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "The Hacker News",
-      "origine": "int",
-      "titre": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
-      "lien": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
-      "date": "2026-12-03T09:33:45+00:00",
-      "resume": "A proof-of-concept exploit is now public for a critical flaw in vBulletin that allows anyone without an account to run operating system commands on a self-hosted forum server. The flaw, tracked as CVE-2026-137330 and named vBulletin2Shell, was fixed in a November 19 update, and security researcher…",
-      "attaque": true,
-      "cves": [
-        "CVE-2026-137330"
-      ]
-    },
-    {
-      "source": "The Hacker News",
-      "origine": "int",
-      "titre": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
-      "lien": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
-      "date": "2026-12-03T08:56:46+00:00",
-      "resume": "Artificial intelligence (AI) company Perplexity has disclosed that its infrastructure was the target of an unsuccessful attack conducted by an autonomous large language model (LLM)-driven agent in late October and early November 2026 with an aim to harvest cloud and AI-service credentials. \"In atte…",
-      "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "IT-Connect",
-      "origine": "fr",
-      "titre": "Chiffrement : alertée par des labos d’IA, la NSA demande d’accélérer le passage au post-quantique",
-      "lien": "https://www.it-connect.fr/nsa-post-quantique-ia-decouvertes-chiffrement/",
-      "date": "2026-12-03T08:21:51+00:00",
-      "resume": "Alertée par des découvertes de labos d'IA sur le chiffrement actuel, la NSA demande d'accélérer le passage au post-quantique. Voici ce qu'il faut savoir. Le post Chiffrement : alertée par des labos d’IA, la NSA demande d’accélérer le passage au post-quantique a été publié sur IT-Connect .",
-      "attaque": false,
-      "cves": []
-    },
-    {
-      "source": "The Hacker News",
-      "origine": "int",
-      "titre": "NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries",
-      "lien": "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html",
-      "date": "2026-12-03T07:03:36+00:00",
-      "resume": "The U.S. National Security Agency yesterday told the owners, operators, and vendors of National Security Systems (NSS) to accelerate their transition to post-quantum cryptography immediately. Frontier AI companies have privately disclosed discoveries that affect the security of some cryptographic s…",
-      "attaque": false,
-      "cves": []
-    },
-    {
-      "source": "ZATAZ",
-      "origine": "fr",
-      "titre": "Cyberattaque à la BRED : une fuite de données confirmée",
-      "lien": "https://www.zataz.com/cyberattaque-a-la-bred-une-fuite-de-donnees-confirmee/",
-      "date": "2026-12-03T05:32:25+00:00",
-      "resume": "La BRED Banque Populaire a suspendu sa banque en ligne et certaines opérations après une fuite de données. Ses premières vérifications n’ont révélé aucune transaction frauduleuse liée à l’attaque. Aprés Binance, aprés Arkéa et de nombreuses autres banques, c’est au tour de de la BRED Banque Populai…",
-      "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "IT-Connect",
-      "origine": "fr",
-      "titre": "Microsoft Store : de fausses applications 2FA et IA cachaient une porte dérobée",
-      "lien": "https://www.it-connect.fr/microsoft-store-fausses-applications-2fa-porte-derobee/",
-      "date": "2026-12-03T05:32:00+00:00",
-      "resume": "Velora Auth, Vespera Auth, 2FA Code Engine : ces applications 2FA du Microsoft Store cachaient une porte dérobée sous Windows. Voici ce qu'il faut savoir. Le post Microsoft Store : de fausses applications 2FA et IA cachaient une porte dérobée a été publié sur IT-Connect .",
       "attaque": false,
       "cves": []
     }
