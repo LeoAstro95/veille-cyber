@@ -1,13 +1,13 @@
 {
-  "genere_le": "2026-12-06T15:30:28.198543+00:00",
+  "genere_le": "2026-12-06T18:57:47.258078+00:00",
   "fenetre_jours": 3,
   "stats": {
     "urgentes": 0,
     "alertes_certfr": 0,
     "avis_certfr": 0,
     "kev": 3,
-    "cve_critiques": 21,
-    "attaques": 34
+    "cve_critiques": 19,
+    "attaques": 28
   },
   "priorites": [
     {
@@ -511,66 +511,6 @@
       ]
     },
     {
-      "cle": "CVE-2026-142685",
-      "cve": "CVE-2026-142685",
-      "cves": [],
-      "titre": "CVE-2026-142685",
-      "resume": "The Essential Widgets plugin for WordPress is vulnerable to Privilege Escalation via Administrator Account Takeover in all versions up to, and including, 3.2.1 This is due to the `ew_tags_render_shortcode()` function in `includes/ew-block/blocks/ew-tags/index.php` copying the attacker-supplied `top…",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 9.8"
-        }
-      ],
-      "cvss": 9.8,
-      "epss": null,
-      "epss_percentile": null,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-142685"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-142685",
-      "date": "2026-12-05T10:17:34.993000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-142640",
-      "cve": "CVE-2026-142640",
-      "cves": [],
-      "titre": "CVE-2026-142640",
-      "resume": "The FireBox – WooCommerce Popup Builder, Exit Intent Popup, Email Optin & Cart Abandonment plugin for WordPress is vulnerable to Privilege Escalation via Administrator Account Takeover in all versions up to, and including, 3.1.17 This is due to the `[fboxNavigationMenu]` and `[firebox.navigationMen…",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 9.8"
-        }
-      ],
-      "cvss": 9.8,
-      "epss": null,
-      "epss_percentile": null,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-142640"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-142640",
-      "date": "2026-12-05T10:17:34.797000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
       "cle": "CVE-2026-144884",
       "cve": "CVE-2026-144884",
       "cves": [],
@@ -721,45 +661,6 @@
       ]
     },
     {
-      "cle": "CVE-2026-139281",
-      "cve": "CVE-2026-139281",
-      "cves": [],
-      "titre": "CVE-2026-139281 : cette faille du noyau Linux vieille de 21 ans permet de contourner le pare-feu en IPv6",
-      "resume": "",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "repandu",
-          "label": "Produit très répandu"
-        },
-        {
-          "code": "medias",
-          "label": "Citée par 2 médias"
-        }
-      ],
-      "cvss": null,
-      "epss": 0.0171,
-      "epss_percentile": 0.7819,
-      "sources": [
-        {
-          "nom": "IT-Connect",
-          "lien": "https://www.it-connect.fr/cve-2026-139281-faille-noyau-linux-netfilter-ipv6/"
-        },
-        {
-          "nom": "The Hacker News",
-          "lien": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-139281",
-      "date": "2026-12-04T10:31:45+00:00",
-      "origines": [
-        "fr",
-        "int"
-      ]
-    },
-    {
       "cle": "CVE-2026-18160",
       "cve": "CVE-2026-18160",
       "cves": [],
@@ -817,6 +718,40 @@
       "date": "2026-12-03T20:17:48.553000+00:00",
       "origines": [
         "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-139281",
+      "cve": "CVE-2026-139281",
+      "cves": [],
+      "titre": "CVE-2026-139281 : cette faille du noyau Linux vieille de 21 ans permet de contourner le pare-feu en IPv6",
+      "resume": "",
+      "editeur": null,
+      "produit": null,
+      "score": 15,
+      "raisons": [
+        {
+          "code": "repandu",
+          "label": "Produit très répandu"
+        },
+        {
+          "code": "medias",
+          "label": "Citée par 1 média"
+        }
+      ],
+      "cvss": null,
+      "epss": 0.0171,
+      "epss_percentile": 0.7819,
+      "sources": [
+        {
+          "nom": "IT-Connect",
+          "lien": "https://www.it-connect.fr/cve-2026-139281-faille-noyau-linux-netfilter-ipv6/"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-139281",
+      "date": "2026-12-04T10:31:45+00:00",
+      "origines": [
+        "fr"
       ]
     },
     {
@@ -1050,26 +985,6 @@
     {
       "source": "NVD",
       "origine": "int",
-      "cve": "CVE-2026-142640",
-      "resume": "The FireBox – WooCommerce Popup Builder, Exit Intent Popup, Email Optin & Cart Abandonment plugin for WordPress is vulnerable to Privilege Escalation via Administrator Account Takeover in all versions up to, and including, 3.1.17 This is due to the `[fboxNavigationMenu]` and `[firebox.navigationMen…",
-      "score": 9.8,
-      "severite": "CRITICAL",
-      "date": "2026-12-05T10:17:34.797000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-142640"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
-      "cve": "CVE-2026-142685",
-      "resume": "The Essential Widgets plugin for WordPress is vulnerable to Privilege Escalation via Administrator Account Takeover in all versions up to, and including, 3.2.1 This is due to the `ew_tags_render_shortcode()` function in `includes/ew-block/blocks/ew-tags/index.php` copying the attacker-supplied `top…",
-      "score": 9.8,
-      "severite": "CRITICAL",
-      "date": "2026-12-05T10:17:34.993000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-142685"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
       "cve": "CVE-2026-145659",
       "resume": "ARTEX from 0.6.0 before 0.7.0 contains an IP pinning bypass vulnerability that lets proxy-routed requests skip the target gate's approved-address check. Requests routed through the recording proxy or a per-tool proxy bypass intercept.PinnedDialer, so DNS rebinding or a misdirecting proxy can reach…",
       "score": 9.8,
@@ -1139,6 +1054,26 @@
     }
   ],
   "presse": [
+    {
+      "source": "BleepingComputer",
+      "origine": "int",
+      "titre": "Principal Financial Group hit by cyberattack, takes systems offline",
+      "lien": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
+      "date": "2026-12-06T18:36:49+00:00",
+      "resume": "Principal Financial Group suffered a security breach that prompted the company to take all its systems offline, causing service disruptions for customers over the past several days. [...]",
+      "attaque": true,
+      "cves": []
+    },
+    {
+      "source": "BleepingComputer",
+      "origine": "int",
+      "titre": "FBI urges automated defenses against AI-powered cyberattacks",
+      "lien": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
+      "date": "2026-12-06T17:23:14+00:00",
+      "resume": "The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide, urging defenders to automate incident response to counter the speed of these attacks. [...]",
+      "attaque": true,
+      "cves": []
+    },
     {
       "source": "BleepingComputer",
       "origine": "int",
@@ -1630,32 +1565,12 @@
       "cves": []
     },
     {
-      "source": "BleepingComputer",
-      "origine": "int",
-      "titre": "Woolworths discloses data breach affecting up to 14 million Australians",
-      "lien": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
-      "date": "2026-12-04T08:38:40+00:00",
-      "resume": "Woolworths Group, the largest supermarket chain in Australia and New Zealand, said today that attackers accessed a customer database containing the personal information of up to 14 million Australians. [...]",
-      "attaque": true,
-      "cves": []
-    },
-    {
       "source": "SecurityWeek",
       "origine": "int",
       "titre": "Another Acronis Backup Plugin Zero-Day Exploited in Attacks",
       "lien": "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/",
       "date": "2026-12-04T08:02:45+00:00",
       "resume": "A high-severity improper authorization flaw in the plugin could lead to sensitive information disclosure. The post Another Acronis Backup Plugin Zero-Day Exploited in Attacks appeared first on SecurityWeek .",
-      "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "origine": "int",
-      "titre": "Hackers exploit new Acronis Backup vulnerability in the wild",
-      "lien": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
-      "date": "2026-12-04T07:37:14+00:00",
-      "resume": "Acronis has released hotfixes for an actively exploited vulnerability in its cPanel, WebHost Manager (WHM), and Plesk backup extension. [...]",
       "attaque": true,
       "cves": []
     },
@@ -1690,88 +1605,6 @@
       "cves": [
         "CVE-2026-87887"
       ]
-    },
-    {
-      "source": "The Hacker News",
-      "origine": "int",
-      "titre": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
-      "lien": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
-      "date": "2026-12-03T18:23:43+00:00",
-      "resume": "A critical flaw in the Linux kernel's Netfilter connection tracking can let a remote attacker send crafted IPv6 traffic past stateful firewall rules to services those rules are meant to block. The bug, tracked as CVE-2026-139281, is rated 9.1 out of 10 by Red Hat and requires no credentials or user…",
-      "attaque": true,
-      "cves": [
-        "CVE-2026-139281"
-      ]
-    },
-    {
-      "source": "The Hacker News",
-      "origine": "int",
-      "titre": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories",
-      "lien": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
-      "date": "2026-12-03T17:45:35+00:00",
-      "resume": "It takes months to build trust with a business. It takes a few minutes for a bot to find a vulnerable server. Criminals are making money at both speeds, and this week's stories show just how differently they go about it. Some are using AI to collect and sort stolen credentials. Others are hiding ma…",
-      "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "The Hacker News",
-      "origine": "int",
-      "titre": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
-      "lien": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
-      "date": "2026-12-03T17:43:10+00:00",
-      "resume": "A critical flaw in CODESYS Control, the runtime software used in programmable logic controllers (PLCs) from many manufacturers, allows an attacker to run code on a controller without a password and without user action. The one requirement is network access to the controller's online services, the i…",
-      "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "The Hacker News",
-      "origine": "int",
-      "titre": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
-      "lien": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
-      "date": "2026-12-03T17:24:41+00:00",
-      "resume": "An \"active and evolving\" campaign targeting the Python Package Index (PyPI) repository has been found to employ a novel technique dubbed DevGating that uses the victim's Python dependencies as a key to unlock the payload. The campaign, according to Island, has been active since September 25, 2026,…",
-      "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "The Hacker News",
-      "origine": "int",
-      "titre": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
-      "lien": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
-      "date": "2026-12-03T17:04:49+00:00",
-      "resume": "Malicious MCP servers on GitHub run a stealer and a clipboard hijacker on Windows the moment an AI coding agent starts them, the application-security firm Apiiro reported last week. The servers pose as tools for the Lighter and Aster crypto exchanges, and a user has to clone one from GitHub and poi…",
-      "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "Le Monde Informatique",
-      "origine": "fr",
-      "titre": "La NSA et huit géants de la tech pressent les entreprises de passer à la cryptographie post-quantique",
-      "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cryptographie-post-quantique-la-nsa-presse-les-organisations-d-accelerer-leur-migration",
-      "date": "2026-12-03T16:52:52+00:00",
-      "resume": "Après la divulgation de découvertes affectant la sécurité de certains systèmes cryptographiques, la NSA appelle à accélérer la transition vers la cryptographie post-quantique. L'agence américaine alerte particulièrement sur les équipements matériels difficiles à mettre à jour et demande aux fournis…",
-      "attaque": false,
-      "cves": []
-    },
-    {
-      "source": "SecurityWeek",
-      "origine": "int",
-      "titre": "Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt",
-      "lien": "https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/",
-      "date": "2026-12-03T16:51:28+00:00",
-      "resume": "The WhiteArmor ransomware group claims to have stolen recruitment and employee records from Foxconn and is demanding a ransom. The post Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt appeared first on SecurityWeek .",
-      "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "IT-Connect",
-      "origine": "fr",
-      "titre": "pCloud Pass : les pirates ont bien accédé aux coffres-forts chiffrés des utilisateurs",
-      "lien": "https://www.it-connect.fr/pcloud-pass-coffres-forts-chiffres-pirates/",
-      "date": "2026-12-03T15:33:37+00:00",
-      "resume": "pCloud reconnaît que les pirates ont pu accéder à une copie chiffrée des coffres-forts de pCloud Pass. Risques et mesures à prendre : voici l'essentiel. Le post pCloud Pass : les pirates ont bien accédé aux coffres-forts chiffrés des utilisateurs a été publié sur IT-Connect .",
-      "attaque": false,
-      "cves": []
     }
   ],
   "erreurs": []
