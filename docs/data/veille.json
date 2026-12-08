@@ -1,15 +1,66 @@
 {
-  "genere_le": "2026-12-07T18:59:38.693605+00:00",
+  "genere_le": "2026-12-08T00:10:38.571986+00:00",
   "fenetre_jours": 3,
   "stats": {
     "urgentes": 0,
     "alertes_certfr": 0,
     "avis_certfr": 0,
     "kev": 1,
-    "cve_critiques": 20,
+    "cve_critiques": 15,
     "attaques": 35
   },
   "priorites": [
+    {
+      "cle": "CVE-2026-145693",
+      "cve": "CVE-2026-145693",
+      "cves": [],
+      "titre": "Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
+      "resume": "Microsoft Exchange Server contains an improper neutralization of input during web page generation vulnerability in Outlook on the web. An unauthenticated attacker can send a specially crafted email that, when viewed by a user in OWA, can execute attacker-controlled script in the user's session, all…",
+      "editeur": "Microsoft",
+      "produit": "Exchange Server",
+      "score": 60,
+      "raisons": [
+        {
+          "code": "kev",
+          "label": "Exploitée activement"
+        },
+        {
+          "code": "repandu",
+          "label": "Produit très répandu"
+        },
+        {
+          "code": "medias",
+          "label": "Citée par 3 médias"
+        }
+      ],
+      "cvss": null,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "CISA KEV",
+          "lien": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "nom": "IT-Connect",
+          "lien": "https://www.it-connect.fr/cve-2026-145693-exchange-zero-day-owa/"
+        },
+        {
+          "nom": "Le Monde Informatique",
+          "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-exchange-une-faille-zero-day-critique-activement-exploitee"
+        },
+        {
+          "nom": "The Hacker News",
+          "lien": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-145693",
+      "date": "2026-12-07T20:45:00+00:00",
+      "origines": [
+        "fr",
+        "int"
+      ]
+    },
     {
       "cle": "CVE-2026-139934",
       "cve": "CVE-2026-139934",
@@ -49,53 +100,6 @@
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-139934",
       "date": "2026-12-07T11:03:36+00:00",
       "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-145693",
-      "cve": "CVE-2026-145693",
-      "cves": [],
-      "titre": "Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
-      "resume": "Microsoft Exchange Server contains an improper neutralization of input during web page generation vulnerability in Outlook on the web. An unauthenticated attacker can send a specially crafted email that, when viewed by a user in OWA, can execute attacker-controlled script in the user's session, all…",
-      "editeur": "Microsoft",
-      "produit": "Exchange Server",
-      "score": 55,
-      "raisons": [
-        {
-          "code": "kev",
-          "label": "Exploitée activement"
-        },
-        {
-          "code": "repandu",
-          "label": "Produit très répandu"
-        },
-        {
-          "code": "medias",
-          "label": "Citée par 2 médias"
-        }
-      ],
-      "cvss": null,
-      "epss": null,
-      "epss_percentile": null,
-      "sources": [
-        {
-          "nom": "CISA KEV",
-          "lien": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
-        },
-        {
-          "nom": "Le Monde Informatique",
-          "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-exchange-une-faille-zero-day-critique-activement-exploitee"
-        },
-        {
-          "nom": "The Hacker News",
-          "lien": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-145693",
-      "date": "2026-12-07T09:12:29+00:00",
-      "origines": [
-        "fr",
         "int"
       ]
     },
@@ -258,36 +262,6 @@
       ]
     },
     {
-      "cle": "CVE-2026-144994",
-      "cve": "CVE-2026-144994",
-      "cves": [],
-      "titre": "CVE-2026-144994",
-      "resume": "A security flaw has been discovered in TOTOLINK CA1200-PoE 5.9c.3994_B20190326. Affected by this issue is some unknown functionality of the file web_cste/cgi-bin/downloadFlile.cgi. Performing a manipulation of the argument QUERY_STRING results in os command injection. It is possible to initiate the…",
-      "editeur": null,
-      "produit": null,
-      "score": 21,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 10.0"
-        }
-      ],
-      "cvss": 10.0,
-      "epss": 0.026,
-      "epss_percentile": 0.859,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-144994"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-144994",
-      "date": "2026-12-05T18:17:13.453000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
       "cle": "CVE-2026-144993",
       "cve": "CVE-2026-144993",
       "cves": [],
@@ -343,36 +317,6 @@
       ],
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-144990",
       "date": "2026-12-05T16:18:28.053000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-146750",
-      "cve": "CVE-2026-146750",
-      "cves": [],
-      "titre": "CVE-2026-146750",
-      "resume": "GuppY before 6.00.23 contains an authentication bypass vulnerability in admin/editors/upload/upload.php that allows unauthenticated attackers to use the administrator file manager by sending any non-empty GuppYAdmPref6 cookie. Attackers can abuse the unconfined rep parameter to list directories, up…",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 9.4"
-        }
-      ],
-      "cvss": 9.4,
-      "epss": null,
-      "epss_percentile": null,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-146750"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-146750",
-      "date": "2026-12-07T18:18:03.060000+00:00",
       "origines": [
         "int"
       ]
@@ -588,36 +532,6 @@
       ]
     },
     {
-      "cle": "CVE-2026-145654",
-      "cve": "CVE-2026-145654",
-      "cves": [],
-      "titre": "CVE-2026-145654",
-      "resume": "Obot from 0.21.1 before 0.28.2 contains an authorization bypass vulnerability that allows authenticated users to skip MCP server access checks by renaming themselves to anonymous. Attackers who know a target MCP server ID can connect and call its tools, bypassing ownership, access rules, virtual se…",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 9.6"
-        }
-      ],
-      "cvss": 9.6,
-      "epss": 0.004,
-      "epss_percentile": 0.3611,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-145654"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-145654",
-      "date": "2026-12-06T01:18:27.903000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
       "cle": "CVE-2026-145650",
       "cve": "CVE-2026-145650",
       "cves": [],
@@ -648,36 +562,6 @@
       ]
     },
     {
-      "cle": "CVE-2026-144988",
-      "cve": "CVE-2026-144988",
-      "cves": [],
-      "titre": "CVE-2026-144988",
-      "resume": "A vulnerability has been found in TOTOLINK CA1200-PoE 5.9c.3994_B20190326. This affects the function Form_Login of the file /bin/lighttpd. The manipulation of the argument authCode leads to improper authentication. Remote exploitation of the attack is possible. The exploit has been disclosed to the…",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 10.0"
-        }
-      ],
-      "cvss": 10.0,
-      "epss": 0.0111,
-      "epss_percentile": 0.6715,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-144988"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-144988",
-      "date": "2026-12-05T16:18:27.787000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
       "cle": "CVE-2026-144937",
       "cve": "CVE-2026-144937",
       "cves": [],
@@ -703,36 +587,6 @@
       ],
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-144937",
       "date": "2026-12-05T15:17:33.103000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-144884",
-      "cve": "CVE-2026-144884",
-      "cves": [],
-      "titre": "CVE-2026-144884",
-      "resume": "A vulnerability was determined in D-Link DIR-505 1.10B02. The affected element is the function get_input_entries of the file webfile_cgi.cgi of the component Web UI. Executing a manipulation can lead to stack-based buffer overflow. The attack can be executed remotely. The exploit has been publicly…",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 10.0"
-        }
-      ],
-      "cvss": 10.0,
-      "epss": 0.013,
-      "epss_percentile": 0.7147,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-144884"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-144884",
-      "date": "2026-12-04T21:17:56.150000+00:00",
       "origines": [
         "int"
       ]
@@ -891,42 +745,12 @@
     {
       "source": "NVD",
       "origine": "int",
-      "cve": "CVE-2026-144884",
-      "resume": "A vulnerability was determined in D-Link DIR-505 1.10B02. The affected element is the function get_input_entries of the file webfile_cgi.cgi of the component Web UI. Executing a manipulation can lead to stack-based buffer overflow. The attack can be executed remotely. The exploit has been publicly…",
-      "score": 10.0,
-      "severite": "CRITICAL",
-      "date": "2026-12-04T21:17:56.150000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-144884"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
-      "cve": "CVE-2026-144988",
-      "resume": "A vulnerability has been found in TOTOLINK CA1200-PoE 5.9c.3994_B20190326. This affects the function Form_Login of the file /bin/lighttpd. The manipulation of the argument authCode leads to improper authentication. Remote exploitation of the attack is possible. The exploit has been disclosed to the…",
-      "score": 10.0,
-      "severite": "CRITICAL",
-      "date": "2026-12-05T16:18:27.787000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-144988"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
       "cve": "CVE-2026-144990",
       "resume": "A vulnerability was found in TOTOLINK CA1200-PoE 5.9c.3994_B20190326. This impacts the function NTPSyncWithHost in the library lib/cste_modules/system.so. The manipulation of the argument hostTime results in os command injection. The attack can be executed remotely. The exploit has been made public…",
       "score": 10.0,
       "severite": "CRITICAL",
       "date": "2026-12-05T16:18:28.053000+00:00",
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-144990"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
-      "cve": "CVE-2026-144994",
-      "resume": "A security flaw has been discovered in TOTOLINK CA1200-PoE 5.9c.3994_B20190326. Affected by this issue is some unknown functionality of the file web_cste/cgi-bin/downloadFlile.cgi. Performing a manipulation of the argument QUERY_STRING results in os command injection. It is possible to initiate the…",
-      "score": 10.0,
-      "severite": "CRITICAL",
-      "date": "2026-12-05T18:17:13.453000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-144994"
     },
     {
       "source": "NVD",
@@ -1061,26 +885,6 @@
     {
       "source": "NVD",
       "origine": "int",
-      "cve": "CVE-2026-145654",
-      "resume": "Obot from 0.21.1 before 0.28.2 contains an authorization bypass vulnerability that allows authenticated users to skip MCP server access checks by renaming themselves to anonymous. Attackers who know a target MCP server ID can connect and call its tools, bypassing ownership, access rules, virtual se…",
-      "score": 9.6,
-      "severite": "CRITICAL",
-      "date": "2026-12-06T01:18:27.903000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-145654"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
-      "cve": "CVE-2026-146750",
-      "resume": "GuppY before 6.00.23 contains an authentication bypass vulnerability in admin/editors/upload/upload.php that allows unauthenticated attackers to use the administrator file manager by sending any non-empty GuppYAdmPref6 cookie. Attackers can abuse the unconfined rep parameter to list directories, up…",
-      "score": 9.4,
-      "severite": "CRITICAL",
-      "date": "2026-12-07T18:18:03.060000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-146750"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
       "cve": "CVE-2026-145860",
       "resume": "A vulnerability was found in Edimax BR-6288ACL 1.12. This vulnerability affects the function formWlSiteSurvey of the file /goform/formWlSiteSurvey. The manipulation of the argument ifname results in buffer overflow. The attack can be launched remotely. The exploit has been made public and could be…",
       "score": 9.1,
@@ -1090,6 +894,48 @@
     }
   ],
   "presse": [
+    {
+      "source": "BleepingComputer",
+      "origine": "int",
+      "titre": "Hackers flood GitHub with fake Windows apps to spread infostealers",
+      "lien": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
+      "date": "2026-12-07T22:32:02+00:00",
+      "resume": "Threat actors are flooding GitHub with hundreds of fake repositories impersonating popular Windows applications to distribute information-stealing malware in ClickFix attacks. [...]",
+      "attaque": true,
+      "cves": []
+    },
+    {
+      "source": "BleepingComputer",
+      "origine": "int",
+      "titre": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
+      "lien": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/",
+      "date": "2026-12-07T22:15:18+00:00",
+      "resume": "Cloud computing company NHN Cloud has confirmed that hackers compromised its infrastructure by exploiting vulnerabilities in NVIDIA GPU drivers. [...]",
+      "attaque": true,
+      "cves": []
+    },
+    {
+      "source": "IT-Connect",
+      "origine": "fr",
+      "titre": "Exchange Server : cette faille zero-day dans Outlook Web Access permet de lire vos e-mails",
+      "lien": "https://www.it-connect.fr/cve-2026-145693-exchange-zero-day-owa/",
+      "date": "2026-12-07T20:45:00+00:00",
+      "resume": "La faille CVE-2026-145693 dans OWA d'Exchange Server SE est déjà exploitée et toujours sans correctif. Voici comment activer la mesure d'atténuation officielle. Le post Exchange Server : cette faille zero-day dans Outlook Web Access permet de lire vos e-mails a été publié sur IT-Connect .",
+      "attaque": false,
+      "cves": [
+        "CVE-2026-145693"
+      ]
+    },
+    {
+      "source": "BleepingComputer",
+      "origine": "int",
+      "titre": "LG Energy Solution cyberattack disrupts global production",
+      "lien": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/",
+      "date": "2026-12-07T20:30:40+00:00",
+      "resume": "LG Energy Solution Co. suspended production at all its global facilities as a precaution after detecting a cyberattack over the weekend. [...]",
+      "attaque": false,
+      "cves": []
+    },
     {
       "source": "BleepingComputer",
       "origine": "int",
@@ -1577,26 +1423,6 @@
       "cves": []
     },
     {
-      "source": "BleepingComputer",
-      "origine": "int",
-      "titre": "Mixpanel discloses new security breach impacting customers",
-      "lien": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
-      "date": "2026-12-05T20:33:30+00:00",
-      "resume": "Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems. [...]",
-      "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "origine": "int",
-      "titre": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
-      "lien": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
-      "date": "2026-12-05T19:29:11+00:00",
-      "resume": "Anthropic and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet. [...]",
-      "attaque": false,
-      "cves": []
-    },
-    {
       "source": "SecurityWeek",
       "origine": "int",
       "titre": "British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead",
@@ -1623,16 +1449,6 @@
       "lien": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
       "date": "2026-12-05T17:28:53+00:00",
       "resume": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today. The campaigns have been running since at least October. The tools auto…",
-      "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "origine": "int",
-      "titre": "GL.iNet admits using reverse shells on routers during breach response",
-      "lien": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
-      "date": "2026-12-05T15:05:15+00:00",
-      "resume": "GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had previously flagged as suspicious. [...]",
       "attaque": true,
       "cves": []
     },
