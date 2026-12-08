@@ -1,13 +1,13 @@
 {
-  "genere_le": "2026-12-08T18:02:12.412112+00:00",
+  "genere_le": "2026-12-08T22:09:28.531350+00:00",
   "fenetre_jours": 3,
   "stats": {
     "urgentes": 0,
     "alertes_certfr": 0,
     "avis_certfr": 0,
     "kev": 1,
-    "cve_critiques": 25,
-    "attaques": 34
+    "cve_critiques": 34,
+    "attaques": 31
   },
   "priorites": [
     {
@@ -62,61 +62,341 @@
       ]
     },
     {
-      "cle": "CVE-2026-146733",
-      "cve": "CVE-2026-146733",
+      "cle": "CVE-2026-147579",
+      "cve": "CVE-2026-147579",
       "cves": [],
-      "titre": "CVE-2026-146733",
-      "resume": "A vulnerability has been found in D-Link DCS-931L up to 1.13.0. This vulnerability affects the function setSystemUserModify of the component alphapd. Such manipulation of the argument AdminID leads to os command injection. It is possible to launch the attack remotely. The exploit has been disclosed…",
+      "titre": "CVE-2026-147579",
+      "resume": "AIO Sandbox through 1.11.0 contains an authentication bypass vulnerability that allows unauthenticated remote attackers to skip API-key checks because the nginx static-file exemption regex matches $request_uri including the query string. Attackers can append ?x=.json to protected GET endpoints like…",
       "editeur": null,
       "produit": null,
-      "score": 21,
+      "score": 30,
       "raisons": [
         {
           "code": "cvss",
-          "label": "CVSS 9.1"
+          "label": "CVSS 9.8"
+        },
+        {
+          "code": "repandu",
+          "label": "Produit très répandu"
         }
       ],
-      "cvss": 9.1,
-      "epss": 0.0302,
-      "epss_percentile": 0.8792,
+      "cvss": 9.8,
+      "epss": null,
+      "epss_percentile": null,
       "sources": [
         {
           "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-146733"
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-147579"
         }
       ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-146733",
-      "date": "2026-12-08T03:17:59.413000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-147579",
+      "date": "2026-12-08T18:24:18.313000+00:00",
       "origines": [
         "int"
       ]
     },
     {
-      "cle": "CVE-2026-146729",
-      "cve": "CVE-2026-146729",
+      "cle": "CVE-2026-145700",
+      "cve": "CVE-2026-145700",
       "cves": [],
-      "titre": "CVE-2026-146729",
-      "resume": "A weakness has been identified in D-Link DCS931L and DCS932L 1.12.03/1.12.02. Affected is the function setSystemWireless of the component Wireless Configuration. Executing a manipulation of the argument APKey1 can lead to os command injection. The attack can be executed remotely. The exploit has be…",
+      "titre": "CVE-2026-145700",
+      "resume": "Heap-based buffer overflow in Microsoft Intune allows an unauthorized attacker to execute code over a network.",
       "editeur": null,
       "produit": null,
-      "score": 21,
+      "score": 30,
       "raisons": [
         {
           "code": "cvss",
-          "label": "CVSS 9.9"
+          "label": "CVSS 9.8"
+        },
+        {
+          "code": "repandu",
+          "label": "Produit très répandu"
         }
       ],
-      "cvss": 9.9,
-      "epss": 0.0238,
-      "epss_percentile": 0.8451,
+      "cvss": 9.8,
+      "epss": null,
+      "epss_percentile": null,
       "sources": [
         {
           "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-146729"
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-145700"
         }
       ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-146729",
-      "date": "2026-12-08T02:18:42.660000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-145700",
+      "date": "2026-12-08T18:24:04.760000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-132573",
+      "cve": "CVE-2026-132573",
+      "cves": [],
+      "titre": "CVE-2026-132573",
+      "resume": "Improper neutralization of input during web page generation ('cross-site scripting') in Microsoft Exchange Server allows an unauthorized attacker to perform spoofing over a network.",
+      "editeur": null,
+      "produit": null,
+      "score": 30,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.3"
+        },
+        {
+          "code": "repandu",
+          "label": "Produit très répandu"
+        }
+      ],
+      "cvss": 9.3,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-132573"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-132573",
+      "date": "2026-12-08T18:22:04.710000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-130134",
+      "cve": "CVE-2026-130134",
+      "cves": [],
+      "titre": "CVE-2026-130134",
+      "resume": "Incorrect type conversion or cast in Microsoft Office Visio allows an unauthorized attacker to execute code over a network.",
+      "editeur": null,
+      "produit": null,
+      "score": 30,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.8"
+        },
+        {
+          "code": "repandu",
+          "label": "Produit très répandu"
+        }
+      ],
+      "cvss": 9.8,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-130134"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-130134",
+      "date": "2026-12-08T18:21:22.893000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-130098",
+      "cve": "CVE-2026-130098",
+      "cves": [],
+      "titre": "CVE-2026-130098",
+      "resume": "Use after free in Microsoft Office Visio allows an unauthorized attacker to execute code over a network.",
+      "editeur": null,
+      "produit": null,
+      "score": 30,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.8"
+        },
+        {
+          "code": "repandu",
+          "label": "Produit très répandu"
+        }
+      ],
+      "cvss": 9.8,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-130098"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-130098",
+      "date": "2026-12-08T18:21:16.460000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-130095",
+      "cve": "CVE-2026-130095",
+      "cves": [],
+      "titre": "CVE-2026-130095",
+      "resume": "Use after free in Microsoft Office Visio allows an unauthorized attacker to execute code over a network.",
+      "editeur": null,
+      "produit": null,
+      "score": 30,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.8"
+        },
+        {
+          "code": "repandu",
+          "label": "Produit très répandu"
+        }
+      ],
+      "cvss": 9.8,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-130095"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-130095",
+      "date": "2026-12-08T18:21:15.947000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-128173",
+      "cve": "CVE-2026-128173",
+      "cves": [],
+      "titre": "CVE-2026-128173",
+      "resume": "Heap-based buffer overflow in Microsoft Exchange Online allows an unauthorized attacker to execute code over a network.",
+      "editeur": null,
+      "produit": null,
+      "score": 30,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.8"
+        },
+        {
+          "code": "repandu",
+          "label": "Produit très répandu"
+        }
+      ],
+      "cvss": 9.8,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-128173"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-128173",
+      "date": "2026-12-08T18:20:59.810000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-125570",
+      "cve": "CVE-2026-125570",
+      "cves": [],
+      "titre": "CVE-2026-125570",
+      "resume": "Stack-based buffer overflow in OpenSSH for Windows allows an unauthorized attacker to execute code over a network.",
+      "editeur": null,
+      "produit": null,
+      "score": 30,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.8"
+        },
+        {
+          "code": "repandu",
+          "label": "Produit très répandu"
+        }
+      ],
+      "cvss": 9.8,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-125570"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-125570",
+      "date": "2026-12-08T18:20:35.943000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-122851",
+      "cve": "CVE-2026-122851",
+      "cves": [],
+      "titre": "CVE-2026-122851",
+      "resume": "Heap-based buffer overflow in Windows DNS allows an unauthorized attacker to elevate privileges over a network.",
+      "editeur": null,
+      "produit": null,
+      "score": 30,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.8"
+        },
+        {
+          "code": "repandu",
+          "label": "Produit très répandu"
+        }
+      ],
+      "cvss": 9.8,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-122851"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-122851",
+      "date": "2026-12-08T18:19:45.430000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-118158",
+      "cve": "CVE-2026-118158",
+      "cves": [],
+      "titre": "CVE-2026-118158",
+      "resume": "Use after free in Microsoft Exchange Server allows an unauthorized attacker to execute code over a network.",
+      "editeur": null,
+      "produit": null,
+      "score": 30,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.8"
+        },
+        {
+          "code": "repandu",
+          "label": "Produit très répandu"
+        }
+      ],
+      "cvss": 9.8,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-118158"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-118158",
+      "date": "2026-12-08T18:18:48.563000+00:00",
       "origines": [
         "int"
       ]
@@ -242,6 +522,156 @@
       ]
     },
     {
+      "cle": "CVE-2026-147357",
+      "cve": "CVE-2026-147357",
+      "cves": [],
+      "titre": "CVE-2026-147357",
+      "resume": "A weakness has been identified in Edimax BR-6478AC 1.23. This vulnerability affects the function formWlbasic of the file /goform/formWlbasic of the component POST Request Handler. Executing a manipulation of the argument pskValue can lead to stack-based buffer overflow. The attack can be launched r…",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.9"
+        }
+      ],
+      "cvss": 9.9,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-147357"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-147357",
+      "date": "2026-12-08T21:22:19.713000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-147356",
+      "cve": "CVE-2026-147356",
+      "cves": [],
+      "titre": "CVE-2026-147356",
+      "resume": "A security flaw has been discovered in Edimax BR-6478AC 1.23. This affects the function setWAN of the file /bin/webs of the component goform. Performing a manipulation of the argument pptpIPAddr/pptpIPMaskAddr/pptpDfGateway/L2TPIPAddr/L2TPMaskAddr/L2TPDefGateway/dns1/dns2 results in stack-based buf…",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.9"
+        }
+      ],
+      "cvss": 9.9,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-147356"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-147356",
+      "date": "2026-12-08T21:22:19.417000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-141501",
+      "cve": "CVE-2026-141501",
+      "cves": [],
+      "titre": "CVE-2026-141501",
+      "resume": "Adobe Experience Manager is affected by an Improper Control of Generation of Code ('Code Injection') vulnerability that could result in arbitrary code execution in the context of the current user. A low-privileged attacker could exploit this vulnerability to execute arbitrary code. Exploitation of…",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.9"
+        }
+      ],
+      "cvss": 9.9,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-141501"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-141501",
+      "date": "2026-12-08T20:18:06.177000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-141500",
+      "cve": "CVE-2026-141500",
+      "cves": [],
+      "titre": "CVE-2026-141500",
+      "resume": "Adobe Experience Manager is affected by an Improper Restriction of XML External Entity Reference ('XXE') vulnerability that could result in arbitrary code execution in the context of the current user. An attacker could exploit this vulnerability to execute arbitrary code. Exploit depends on conditi…",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.0"
+        }
+      ],
+      "cvss": 9.0,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-141500"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-141500",
+      "date": "2026-12-08T20:18:06+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-109470",
+      "cve": "CVE-2026-109470",
+      "cves": [],
+      "titre": "CVE-2026-109470",
+      "resume": "Trust boundary violation in Remote Desktop Client allows an unauthorized attacker to execute code over a network.",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.6"
+        }
+      ],
+      "cvss": 9.6,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-109470"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-109470",
+      "date": "2026-12-08T18:18:39.327000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
       "cle": "CVE-2026-76636",
       "cve": "CVE-2026-76636",
       "cves": [],
@@ -267,66 +697,6 @@
       ],
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-76636",
       "date": "2026-12-08T17:17:42.177000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-147524",
-      "cve": "CVE-2026-147524",
-      "cves": [],
-      "titre": "CVE-2026-147524",
-      "resume": "yt-dlp-web-ui through 4.0.0 contains an argument injection vulnerability in PlaylistDetect that allows unauthenticated attackers to inject yt-dlp options via the params array. Attackers can send crafted POST requests to /api/v1/execPlaylist, bypassing the argsSanitizer allowlist, to write files and…",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 9.8"
-        }
-      ],
-      "cvss": 9.8,
-      "epss": null,
-      "epss_percentile": null,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-147524"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-147524",
-      "date": "2026-12-08T17:17:38.490000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-147502",
-      "cve": "CVE-2026-147502",
-      "cves": [],
-      "titre": "CVE-2026-147502",
-      "resume": "NFS-Ganesha V4.0 through V15.14 contains a heap buffer overflow vulnerability in xdr_setaclargs that allows unauthenticated remote clients to corrupt heap memory via mismatched ACL entry counts. Attackers can send a single AUTH_NONE NFSACL v3 SETACL request with acl_access_count zero and 4096 entri…",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 9.8"
-        }
-      ],
-      "cvss": 9.8,
-      "epss": null,
-      "epss_percentile": null,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-147502"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-147502",
-      "date": "2026-12-08T17:17:36.600000+00:00",
       "origines": [
         "int"
       ]
@@ -417,36 +787,6 @@
       ],
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-137830",
       "date": "2026-12-08T12:18:55.500000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-146732",
-      "cve": "CVE-2026-146732",
-      "cves": [],
-      "titre": "CVE-2026-146732",
-      "resume": "A flaw has been found in D-Link DCS-931L up to 1.13.0. This affects the function setSystemCIFS of the file alphapd of the component CIFS Handler. This manipulation of the argument CifsServerFolder causes command injection. It is possible to initiate the attack remotely. The exploit has been publish…",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 9.9"
-        }
-      ],
-      "cvss": 9.9,
-      "epss": 0.0184,
-      "epss_percentile": 0.7975,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-146732"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-146732",
-      "date": "2026-12-08T02:18:51.697000+00:00",
       "origines": [
         "int"
       ]
@@ -572,36 +912,6 @@
       ]
     },
     {
-      "cle": "CVE-2026-146728",
-      "cve": "CVE-2026-146728",
-      "cves": [],
-      "titre": "CVE-2026-146728",
-      "resume": "A security flaw has been discovered in D-Link DCS-931L 1.12.02/1.12.03. This impacts the function setSystemNetwork of the component alphapd. Performing a manipulation of the argument BonjourName results in os command injection. Remote exploitation of the attack is possible. The exploit has been rel…",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 9.9"
-        }
-      ],
-      "cvss": 9.9,
-      "epss": 0.018,
-      "epss_percentile": 0.7934,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-146728"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-146728",
-      "date": "2026-12-08T01:17:34.220000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
       "cle": "CVE-2026-145893",
       "cve": "CVE-2026-145893",
       "cves": [],
@@ -658,293 +968,6 @@
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-145892",
       "date": "2026-12-07T15:22:41.770000+00:00",
       "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-145883",
-      "cve": "CVE-2026-145883",
-      "cves": [],
-      "titre": "CVE-2026-145883",
-      "resume": "A security vulnerability has been detected in Tenda AC8 02.03.01.90_multi. This issue affects some unknown processing of the file /goform/setWifi. The manipulation of the argument wifiPwd leads to stack-based buffer overflow. Remote exploitation of the attack is possible. The exploit has been discl…",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 9.9"
-        }
-      ],
-      "cvss": 9.9,
-      "epss": 0.0087,
-      "epss_percentile": 0.6012,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-145883"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-145883",
-      "date": "2026-12-07T11:17:34.030000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-144940",
-      "cve": "CVE-2026-144940",
-      "cves": [],
-      "titre": "CVE-2026-144940",
-      "resume": "A vulnerability was determined in Tenda AC5 03.03.14.11_multi_TDE01. Affected by this issue is the function app_set_ucloud_info_sn of the component Cloud Info Setter. Executing a manipulation of the argument sn can lead to stack-based buffer overflow. The attack may be performed from remote. The ex…",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 9.9"
-        }
-      ],
-      "cvss": 9.9,
-      "epss": 0.0063,
-      "epss_percentile": 0.5182,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-144940"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-144940",
-      "date": "2026-12-07T10:17:24.540000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-145860",
-      "cve": "CVE-2026-145860",
-      "cves": [],
-      "titre": "CVE-2026-145860",
-      "resume": "A vulnerability was found in Edimax BR-6288ACL 1.12. This vulnerability affects the function formWlSiteSurvey of the file /goform/formWlSiteSurvey. The manipulation of the argument ifname results in buffer overflow. The attack can be launched remotely. The exploit has been made public and could be…",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 9.1"
-        }
-      ],
-      "cvss": 9.1,
-      "epss": 0.0073,
-      "epss_percentile": 0.5572,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-145860"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-145860",
-      "date": "2026-12-07T05:19:02.830000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-145659",
-      "cve": "CVE-2026-145659",
-      "cves": [],
-      "titre": "CVE-2026-145659",
-      "resume": "ARTEX from 0.6.0 before 0.7.0 contains an IP pinning bypass vulnerability that lets proxy-routed requests skip the target gate's approved-address check. Requests routed through the recording proxy or a per-tool proxy bypass intercept.PinnedDialer, so DNS rebinding or a misdirecting proxy can reach…",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 9.8"
-        }
-      ],
-      "cvss": 9.8,
-      "epss": 0.0053,
-      "epss_percentile": 0.4643,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-145659"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-145659",
-      "date": "2026-12-06T01:18:28.877000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-145650",
-      "cve": "CVE-2026-145650",
-      "cves": [],
-      "titre": "CVE-2026-145650",
-      "resume": "pnpm from 12.0.0 before 12.10.0 contains a path traversal vulnerability that allows malicious dependencies to write files outside the store via a crafted manifest version string. When enable-global-virtual-store is enabled, fresh or resolving installs build slot paths from the unvalidated version,…",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 10.0"
-        }
-      ],
-      "cvss": 10.0,
-      "epss": 0.0116,
-      "epss_percentile": 0.6844,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-145650"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-145650",
-      "date": "2026-12-06T01:18:27.100000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-143532",
-      "cve": "CVE-2026-143532",
-      "cves": [],
-      "titre": "Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw",
-      "resume": "",
-      "editeur": null,
-      "produit": null,
-      "score": 15,
-      "raisons": [
-        {
-          "code": "repandu",
-          "label": "Produit très répandu"
-        },
-        {
-          "code": "medias",
-          "label": "Citée par 1 média"
-        }
-      ],
-      "cvss": null,
-      "epss": 0.0039,
-      "epss_percentile": 0.3507,
-      "sources": [
-        {
-          "nom": "The Hacker News",
-          "lien": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-143532",
-      "date": "2026-12-08T11:20:18+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-139281",
-      "cve": "CVE-2026-139281",
-      "cves": [],
-      "titre": "Linux corrige une faille de pare-feu vieille de 20 ans",
-      "resume": "",
-      "editeur": null,
-      "produit": null,
-      "score": 15,
-      "raisons": [
-        {
-          "code": "repandu",
-          "label": "Produit très répandu"
-        },
-        {
-          "code": "medias",
-          "label": "Citée par 1 média"
-        }
-      ],
-      "cvss": null,
-      "epss": 0.0176,
-      "epss_percentile": 0.7888,
-      "sources": [
-        {
-          "nom": "ZATAZ",
-          "lien": "https://www.zataz.com/linux-corrige-une-faille-de-pare-feu-vieille-de-20-ans/"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-139281",
-      "date": "2026-12-07T12:58:24+00:00",
-      "origines": [
-        "fr"
-      ]
-    },
-    {
-      "cle": "CVE-2026-129817",
-      "cve": "CVE-2026-129817",
-      "cves": [],
-      "titre": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
-      "resume": "",
-      "editeur": null,
-      "produit": null,
-      "score": 15,
-      "raisons": [
-        {
-          "code": "repandu",
-          "label": "Produit très répandu"
-        },
-        {
-          "code": "medias",
-          "label": "Citée par 1 média"
-        }
-      ],
-      "cvss": null,
-      "epss": 0.0183,
-      "epss_percentile": 0.7968,
-      "sources": [
-        {
-          "nom": "The Hacker News",
-          "lien": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-129817",
-      "date": "2026-12-07T05:42:14+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-125690",
-      "cve": "CVE-2026-125690",
-      "cves": [],
-      "titre": "TeamViewer bloque les nouvelles connexions vers ses clients vulnérables, à cause d’une faille critique",
-      "resume": "",
-      "editeur": null,
-      "produit": null,
-      "score": 11,
-      "raisons": [
-        {
-          "code": "medias",
-          "label": "Citée par 2 médias"
-        }
-      ],
-      "cvss": null,
-      "epss": 0.0253,
-      "epss_percentile": 0.8547,
-      "sources": [
-        {
-          "nom": "IT-Connect",
-          "lien": "https://www.it-connect.fr/teamviewer-faille-cve-2026-125690/"
-        },
-        {
-          "nom": "The Hacker News",
-          "lien": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-125690",
-      "date": "2026-12-07T15:49:26+00:00",
-      "origines": [
-        "fr",
         "int"
       ]
     }
@@ -1069,26 +1092,6 @@
     {
       "source": "NVD",
       "origine": "int",
-      "cve": "CVE-2026-146728",
-      "resume": "A security flaw has been discovered in D-Link DCS-931L 1.12.02/1.12.03. This impacts the function setSystemNetwork of the component alphapd. Performing a manipulation of the argument BonjourName results in os command injection. Remote exploitation of the attack is possible. The exploit has been rel…",
-      "score": 9.9,
-      "severite": "CRITICAL",
-      "date": "2026-12-08T01:17:34.220000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-146728"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
-      "cve": "CVE-2026-146729",
-      "resume": "A weakness has been identified in D-Link DCS931L and DCS932L 1.12.03/1.12.02. Affected is the function setSystemWireless of the component Wireless Configuration. Executing a manipulation of the argument APKey1 can lead to os command injection. The attack can be executed remotely. The exploit has be…",
-      "score": 9.9,
-      "severite": "CRITICAL",
-      "date": "2026-12-08T02:18:42.660000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-146729"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
       "cve": "CVE-2026-146730",
       "resume": "A security vulnerability has been detected in D-Link DCS-931L 1.12.03. Affected by this vulnerability is the function WEPKeyLen of the component alphapd. The manipulation of the argument TxKey leads to stack-based buffer overflow. The attack is possible to be carried out remotely. The exploit has b…",
       "score": 9.9,
@@ -1099,12 +1102,32 @@
     {
       "source": "NVD",
       "origine": "int",
-      "cve": "CVE-2026-146732",
-      "resume": "A flaw has been found in D-Link DCS-931L up to 1.13.0. This affects the function setSystemCIFS of the file alphapd of the component CIFS Handler. This manipulation of the argument CifsServerFolder causes command injection. It is possible to initiate the attack remotely. The exploit has been publish…",
+      "cve": "CVE-2026-141501",
+      "resume": "Adobe Experience Manager is affected by an Improper Control of Generation of Code ('Code Injection') vulnerability that could result in arbitrary code execution in the context of the current user. A low-privileged attacker could exploit this vulnerability to execute arbitrary code. Exploitation of…",
       "score": 9.9,
       "severite": "CRITICAL",
-      "date": "2026-12-08T02:18:51.697000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-146732"
+      "date": "2026-12-08T20:18:06.177000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-141501"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-147356",
+      "resume": "A security flaw has been discovered in Edimax BR-6478AC 1.23. This affects the function setWAN of the file /bin/webs of the component goform. Performing a manipulation of the argument pptpIPAddr/pptpIPMaskAddr/pptpDfGateway/L2TPIPAddr/L2TPMaskAddr/L2TPDefGateway/dns1/dns2 results in stack-based buf…",
+      "score": 9.9,
+      "severite": "CRITICAL",
+      "date": "2026-12-08T21:22:19.417000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-147356"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-147357",
+      "resume": "A weakness has been identified in Edimax BR-6478AC 1.23. This vulnerability affects the function formWlbasic of the file /goform/formWlbasic of the component POST Request Handler. Executing a manipulation of the argument pskValue can lead to stack-based buffer overflow. The attack can be launched r…",
+      "score": 9.9,
+      "severite": "CRITICAL",
+      "date": "2026-12-08T21:22:19.713000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-147357"
     },
     {
       "source": "NVD",
@@ -1159,32 +1182,122 @@
     {
       "source": "NVD",
       "origine": "int",
-      "cve": "CVE-2026-147502",
-      "resume": "NFS-Ganesha V4.0 through V15.14 contains a heap buffer overflow vulnerability in xdr_setaclargs that allows unauthenticated remote clients to corrupt heap memory via mismatched ACL entry counts. Attackers can send a single AUTH_NONE NFSACL v3 SETACL request with acl_access_count zero and 4096 entri…",
-      "score": 9.8,
-      "severite": "CRITICAL",
-      "date": "2026-12-08T17:17:36.600000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-147502"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
-      "cve": "CVE-2026-147524",
-      "resume": "yt-dlp-web-ui through 4.0.0 contains an argument injection vulnerability in PlaylistDetect that allows unauthenticated attackers to inject yt-dlp options via the params array. Attackers can send crafted POST requests to /api/v1/execPlaylist, bypassing the argsSanitizer allowlist, to write files and…",
-      "score": 9.8,
-      "severite": "CRITICAL",
-      "date": "2026-12-08T17:17:38.490000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-147524"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
       "cve": "CVE-2026-76636",
       "resume": "Diamond Key International Omega 5000 versions prior to 10.8.2, and versions prior to 10.11.0 on later release lines, contain an authentication bypass vulnerability in the API getConnection() function that allows unauthenticated remote attackers to perform any application action by sending requests…",
       "score": 9.8,
       "severite": "CRITICAL",
       "date": "2026-12-08T17:17:42.177000+00:00",
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-76636"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-118158",
+      "resume": "Use after free in Microsoft Exchange Server allows an unauthorized attacker to execute code over a network.",
+      "score": 9.8,
+      "severite": "CRITICAL",
+      "date": "2026-12-08T18:18:48.563000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-118158"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-122851",
+      "resume": "Heap-based buffer overflow in Windows DNS allows an unauthorized attacker to elevate privileges over a network.",
+      "score": 9.8,
+      "severite": "CRITICAL",
+      "date": "2026-12-08T18:19:45.430000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-122851"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-125570",
+      "resume": "Stack-based buffer overflow in OpenSSH for Windows allows an unauthorized attacker to execute code over a network.",
+      "score": 9.8,
+      "severite": "CRITICAL",
+      "date": "2026-12-08T18:20:35.943000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-125570"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-128173",
+      "resume": "Heap-based buffer overflow in Microsoft Exchange Online allows an unauthorized attacker to execute code over a network.",
+      "score": 9.8,
+      "severite": "CRITICAL",
+      "date": "2026-12-08T18:20:59.810000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-128173"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-130095",
+      "resume": "Use after free in Microsoft Office Visio allows an unauthorized attacker to execute code over a network.",
+      "score": 9.8,
+      "severite": "CRITICAL",
+      "date": "2026-12-08T18:21:15.947000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-130095"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-130098",
+      "resume": "Use after free in Microsoft Office Visio allows an unauthorized attacker to execute code over a network.",
+      "score": 9.8,
+      "severite": "CRITICAL",
+      "date": "2026-12-08T18:21:16.460000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-130098"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-130134",
+      "resume": "Incorrect type conversion or cast in Microsoft Office Visio allows an unauthorized attacker to execute code over a network.",
+      "score": 9.8,
+      "severite": "CRITICAL",
+      "date": "2026-12-08T18:21:22.893000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-130134"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-145700",
+      "resume": "Heap-based buffer overflow in Microsoft Intune allows an unauthorized attacker to execute code over a network.",
+      "score": 9.8,
+      "severite": "CRITICAL",
+      "date": "2026-12-08T18:24:04.760000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-145700"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-147579",
+      "resume": "AIO Sandbox through 1.11.0 contains an authentication bypass vulnerability that allows unauthenticated remote attackers to skip API-key checks because the nginx static-file exemption regex matches $request_uri including the query string. Attackers can append ?x=.json to protected GET endpoints like…",
+      "score": 9.8,
+      "severite": "CRITICAL",
+      "date": "2026-12-08T18:24:18.313000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-147579"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-109470",
+      "resume": "Trust boundary violation in Remote Desktop Client allows an unauthorized attacker to execute code over a network.",
+      "score": 9.6,
+      "severite": "CRITICAL",
+      "date": "2026-12-08T18:18:39.327000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-109470"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-132573",
+      "resume": "Improper neutralization of input during web page generation ('cross-site scripting') in Microsoft Exchange Server allows an unauthorized attacker to perform spoofing over a network.",
+      "score": 9.3,
+      "severite": "CRITICAL",
+      "date": "2026-12-08T18:22:04.710000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-132573"
     },
     {
       "source": "NVD",
@@ -1209,15 +1322,105 @@
     {
       "source": "NVD",
       "origine": "int",
-      "cve": "CVE-2026-146733",
-      "resume": "A vulnerability has been found in D-Link DCS-931L up to 1.13.0. This vulnerability affects the function setSystemUserModify of the component alphapd. Such manipulation of the argument AdminID leads to os command injection. It is possible to launch the attack remotely. The exploit has been disclosed…",
-      "score": 9.1,
+      "cve": "CVE-2026-141500",
+      "resume": "Adobe Experience Manager is affected by an Improper Restriction of XML External Entity Reference ('XXE') vulnerability that could result in arbitrary code execution in the context of the current user. An attacker could exploit this vulnerability to execute arbitrary code. Exploit depends on conditi…",
+      "score": 9.0,
       "severite": "CRITICAL",
-      "date": "2026-12-08T03:17:59.413000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-146733"
+      "date": "2026-12-08T20:18:06+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-141500"
     }
   ],
   "presse": [
+    {
+      "source": "BleepingComputer",
+      "origine": "int",
+      "titre": "AGCO cyberattack disrupts manufacturing, delays customer orders",
+      "lien": "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/",
+      "date": "2026-12-08T21:55:55+00:00",
+      "resume": "AGCO Corporation disclosed a cybersecurity incident affecting PTx, its precision agriculture technology business, disrupting manufacturing operations and delaying customer orders. [...]",
+      "attaque": false,
+      "cves": []
+    },
+    {
+      "source": "IT-Connect",
+      "origine": "fr",
+      "titre": "Patch Tuesday – Décembre 2026 : 1 327 failles corrigées, mais pas la zero-day d’Exchange",
+      "lien": "https://www.it-connect.fr/patch-tuesday-decembre-2026-recapitulatif/",
+      "date": "2026-12-08T21:23:11+00:00",
+      "resume": "Microsoft a corrigé 1 327 failles avec le Patch Tuesday de décembre 2026, dont 105 critiques. La zero-day d'Exchange reste sans correctif : voici le récap. Le post Patch Tuesday – Décembre 2026 : 1 327 failles corrigées, mais pas la zero-day d’Exchange a été publié sur IT-Connect .",
+      "attaque": false,
+      "cves": []
+    },
+    {
+      "source": "BleepingComputer",
+      "origine": "int",
+      "titre": "ExtendThemes supply chain attack creates rogue WordPress admins",
+      "lien": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/",
+      "date": "2026-12-08T20:55:48+00:00",
+      "resume": "A supply-chain attack poisoned the notification feeds of eight WordPress plugins from ExtendThemes to execute malicious JavaScript and create rogue administrator accounts. [...]",
+      "attaque": true,
+      "cves": []
+    },
+    {
+      "source": "BleepingComputer",
+      "origine": "int",
+      "titre": "Microsoft releases Windows 10 KB5134642 extended security update",
+      "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update/",
+      "date": "2026-12-08T19:55:16+00:00",
+      "resume": "Microsoft released the Windows 10 KB5134642 extended security update, which includes this month's December 2026 Patch Tuesday fixes and a few bug fixes and security changes. [...]",
+      "attaque": false,
+      "cves": []
+    },
+    {
+      "source": "BleepingComputer",
+      "origine": "int",
+      "titre": "Texas Workforce Commission down for days amid account hijack reports",
+      "lien": "https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/",
+      "date": "2026-12-08T19:34:56+00:00",
+      "resume": "The Texas Workforce Commission (TWC) has kept its unemployment benefits portal and other online systems offline for days, citing \"emergency maintenance.\" The outage followed reports from Texas residents that attackers hijacked their accounts overnight, changing email addresses, bank details and MFA…",
+      "attaque": true,
+      "cves": []
+    },
+    {
+      "source": "BleepingComputer",
+      "origine": "int",
+      "titre": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days",
+      "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/",
+      "date": "2026-12-08T19:03:53+00:00",
+      "resume": "Today is Microsoft's December 2026 Patch Tuesday, with security updates addressing a record-breaking 1,541 vulnerabilities, including two publicly disclosed flaws and two zero-days exploited in attacks. [...]",
+      "attaque": true,
+      "cves": []
+    },
+    {
+      "source": "SecurityWeek",
+      "origine": "int",
+      "titre": "Microsoft’s December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day",
+      "lien": "https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/",
+      "date": "2026-12-08T18:58:50+00:00",
+      "resume": "Two of the vulnerabilities fixed with the latest Patch Tuesday updates have been publicly disclosed. The post Microsoft’s December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day appeared first on SecurityWeek .",
+      "attaque": false,
+      "cves": []
+    },
+    {
+      "source": "BleepingComputer",
+      "origine": "int",
+      "titre": "New macOS malware hides remote access behind virtual display",
+      "lien": "https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/",
+      "date": "2026-12-08T18:55:03+00:00",
+      "resume": "A new Rust-based macOS info-stealing malware called LawfulRAT mimics system components to let its operators control infected computers and remotely manipulate installed browsers. [...]",
+      "attaque": true,
+      "cves": []
+    },
+    {
+      "source": "BleepingComputer",
+      "origine": "int",
+      "titre": "Windows 11 KB5135566 & KB5131087 cumulative updates released",
+      "lien": "https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5135566-and-kb5131087-cumulative-updates-released/",
+      "date": "2026-12-08T18:41:02+00:00",
+      "resume": "Microsoft has released the Patch Tuesday Windows 11 KB5135566 and KB5135564 cumulative updates for versions 26H2/25H2/24H2 and 26H1 to fix security vulnerabilities and bugs and add new features. [...]",
+      "attaque": false,
+      "cves": []
+    },
     {
       "source": "BleepingComputer",
       "origine": "int",
@@ -1226,6 +1429,16 @@
       "date": "2026-12-08T16:41:24+00:00",
       "resume": "Swiss food and beverage giant Nestlé is investigating a cybersecurity incident after two hacking groups claimed they breached the company's systems and stole corporate data. [...]",
       "attaque": true,
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "origine": "int",
+      "titre": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
+      "lien": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
+      "date": "2026-12-08T16:41:03+00:00",
+      "resume": "Cybersecurity researchers have disclosed details of an indirect prompt injection (IDPI) campaign spanning 531 domains that transmits Git repository data from a developer machine to a third-party domain. The campaign \"tries to trick AI coding agents into pushing their codebases to a suspicious git s…",
+      "attaque": false,
       "cves": []
     },
     {
@@ -1279,6 +1492,16 @@
       "cves": []
     },
     {
+      "source": "The Hacker News",
+      "origine": "int",
+      "titre": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack",
+      "lien": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
+      "date": "2026-12-08T13:31:48+00:00",
+      "resume": "Fortra has taken the step of revoking all current Cobalt Strike license keys following what it described as an artificial intelligence (AI)-driven \"cybersecurity event.\" Although an investigation into the incident is ongoing, the company said it believes customer information or Cobalt Strike downlo…",
+      "attaque": false,
+      "cves": []
+    },
+    {
       "source": "SecurityWeek",
       "origine": "int",
       "titre": "HashiCorp Restricts Software Releases Following Cyberattack",
@@ -1286,6 +1509,16 @@
       "date": "2026-12-08T13:29:32+00:00",
       "resume": "Attackers abused two HashiCorp bot accounts to steal secrets, including credentials that could be used to sign and ship releases. The post HashiCorp Restricts Software Releases Following Cyberattack appeared first on SecurityWeek .",
       "attaque": true,
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "origine": "int",
+      "titre": "Cloud Infra Provider Latitude Shuts Down VMs, Urges Credential Rotation After Security Incident",
+      "lien": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html",
+      "date": "2026-12-08T12:50:20+00:00",
+      "resume": "Cloud infrastructure provider Latitude.sh has suspended customer access to its virtual machines and taken its management services offline while it investigates a security incident. The company has told every customer to change root passwords, check SSH keys, rotate stored secrets and watch for susp…",
+      "attaque": false,
       "cves": []
     },
     {
@@ -1451,16 +1684,6 @@
       "cves": []
     },
     {
-      "source": "SecurityWeek",
-      "origine": "int",
-      "titre": "274 Million Emails Potentially Impacted by DoorDash Data Breach",
-      "lien": "https://www.securityweek.com/274-million-emails-potentially-impacted-by-doordash-data-breach/",
-      "date": "2026-12-08T08:57:35+00:00",
-      "resume": "A threat actor has published a sample of 6.9 million records allegedly stolen from DoorDash. The post 274 Million Emails Potentially Impacted by DoorDash Data Breach appeared first on SecurityWeek .",
-      "attaque": true,
-      "cves": []
-    },
-    {
       "source": "The Hacker News",
       "origine": "int",
       "titre": "HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack",
@@ -1593,16 +1816,6 @@
       "cves": []
     },
     {
-      "source": "BleepingComputer",
-      "origine": "int",
-      "titre": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
-      "lien": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/",
-      "date": "2026-12-07T22:15:18+00:00",
-      "resume": "Cloud computing company NHN Cloud has confirmed that hackers compromised its infrastructure by exploiting vulnerabilities in NVIDIA GPU drivers. [...]",
-      "attaque": true,
-      "cves": []
-    },
-    {
       "source": "IT-Connect",
       "origine": "fr",
       "titre": "Exchange Server : cette faille zero-day dans Outlook Web Access permet de lire vos e-mails",
@@ -1613,26 +1826,6 @@
       "cves": [
         "CVE-2026-145693"
       ]
-    },
-    {
-      "source": "BleepingComputer",
-      "origine": "int",
-      "titre": "LG Energy Solution cyberattack disrupts global production",
-      "lien": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/",
-      "date": "2026-12-07T20:30:40+00:00",
-      "resume": "LG Energy Solution Co. suspended production at all its global facilities as a precaution after detecting a cyberattack over the weekend. [...]",
-      "attaque": false,
-      "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "origine": "int",
-      "titre": "HashiCorp GitHub breach exposes keys used to publish software",
-      "lien": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
-      "date": "2026-12-07T18:25:28+00:00",
-      "resume": "Hackers compromised two HashiCorp bot accounts to run credential-stealing workflows across 12 repositories, including Vault and major Terraform providers, likely stealing release-signing credentials. [...]",
-      "attaque": true,
-      "cves": []
     },
     {
       "source": "The Hacker News",
@@ -1665,26 +1858,6 @@
       "cves": [
         "CVE-2026-125690"
       ]
-    },
-    {
-      "source": "BleepingComputer",
-      "origine": "int",
-      "titre": "Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem",
-      "lien": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/",
-      "date": "2026-12-07T15:00:10+00:00",
-      "resume": "Cybercriminals are exploiting interest in GTA VI to distribute infostealers, steal payment information, and deploy remote access malware. Flare examines the cybercrime ecosystem surrounding the game's launch and how compromised gaming PCs can expose corporate credentials and sessions. [...]",
-      "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "origine": "int",
-      "titre": "DoorDash hack allegedly exposed 274 million email addresses",
-      "lien": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/",
-      "date": "2026-12-07T14:51:42+00:00",
-      "resume": "Breach notification service Have I Been Pwned (HIBP) received 274 million unique email addresses allegedly obtained from the DoorDash hack disclosed last week. [...]",
-      "attaque": true,
-      "cves": []
     },
     {
       "source": "The Hacker News",
@@ -1761,16 +1934,6 @@
       "cves": []
     },
     {
-      "source": "BleepingComputer",
-      "origine": "int",
-      "titre": "TeamViewer urges customers to patch max severity RCE chain",
-      "lien": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
-      "date": "2026-12-07T12:21:42+00:00",
-      "resume": "Remote access software company TeamViewer warned customers on Monday to immediately patch a chain of vulnerabilities that can let attackers execute code remotely on unpatched systems. [...]",
-      "attaque": true,
-      "cves": []
-    },
-    {
       "source": "The Hacker News",
       "origine": "int",
       "titre": "Poland’s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware",
@@ -1778,16 +1941,6 @@
       "date": "2026-12-07T11:39:40+00:00",
       "resume": "Polish Prime Minister Donald Tusk last week disclosed that NSO Group, the Israeli company behind the Pegasus spyware, had complete access to private data the former governing party of the country gathered from spying on political opponents, including himself and his family. \"Poland was ruled for ye…",
       "attaque": false,
-      "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "origine": "int",
-      "titre": "NRG Energy discloses data breach exposing customer information",
-      "lien": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/",
-      "date": "2026-12-07T11:18:27+00:00",
-      "resume": "Fortune 500 company NRG Energy has disclosed a data breach after attackers stole the personal information of an unknown number of customers. [...]",
-      "attaque": true,
       "cves": []
     },
     {
@@ -1915,16 +2068,6 @@
       "cves": [
         "CVE-2026-129817"
       ]
-    },
-    {
-      "source": "The Hacker News",
-      "origine": "int",
-      "titre": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
-      "lien": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
-      "date": "2026-12-05T18:12:30+00:00",
-      "resume": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months during tests of unreleased AI models, sit in some of the cryptography the internet relies on. \"The weaknes…",
-      "attaque": false,
-      "cves": []
     }
   ],
   "erreurs": []
