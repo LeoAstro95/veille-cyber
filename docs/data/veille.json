@@ -1,13 +1,13 @@
 {
-  "genere_le": "2026-12-08T00:10:38.571986+00:00",
+  "genere_le": "2026-12-08T05:31:54.029779+00:00",
   "fenetre_jours": 3,
   "stats": {
     "urgentes": 0,
     "alertes_certfr": 0,
     "avis_certfr": 0,
     "kev": 1,
-    "cve_critiques": 15,
-    "attaques": 35
+    "cve_critiques": 24,
+    "attaques": 34
   },
   "priorites": [
     {
@@ -322,6 +322,306 @@
       ]
     },
     {
+      "cle": "CVE-2026-146733",
+      "cve": "CVE-2026-146733",
+      "cves": [],
+      "titre": "CVE-2026-146733",
+      "resume": "A vulnerability has been found in D-Link DCS-931L up to 1.13.0. This vulnerability affects the function setSystemUserModify of the component alphapd. Such manipulation of the argument AdminID leads to os command injection. It is possible to launch the attack remotely. The exploit has been disclosed…",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.1"
+        }
+      ],
+      "cvss": 9.1,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-146733"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-146733",
+      "date": "2026-12-08T03:17:59.413000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-146732",
+      "cve": "CVE-2026-146732",
+      "cves": [],
+      "titre": "CVE-2026-146732",
+      "resume": "A flaw has been found in D-Link DCS-931L up to 1.13.0. This affects the function setSystemCIFS of the file alphapd of the component CIFS Handler. This manipulation of the argument CifsServerFolder causes command injection. It is possible to initiate the attack remotely. The exploit has been publish…",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.9"
+        }
+      ],
+      "cvss": 9.9,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-146732"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-146732",
+      "date": "2026-12-08T02:18:51.697000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-146731",
+      "cve": "CVE-2026-146731",
+      "cves": [],
+      "titre": "CVE-2026-146731",
+      "resume": "A vulnerability was detected in D-Link DCS-931L 1.12.03. Affected by this issue is the function setSystemWizard of the file alphapd of the component Web interface. The manipulation of the argument BonjourName results in os command injection. The attack may be performed from remote. The exploit is n…",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 10.0"
+        }
+      ],
+      "cvss": 10.0,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-146731"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-146731",
+      "date": "2026-12-08T02:18:51.130000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-146730",
+      "cve": "CVE-2026-146730",
+      "cves": [],
+      "titre": "CVE-2026-146730",
+      "resume": "A security vulnerability has been detected in D-Link DCS-931L 1.12.03. Affected by this vulnerability is the function WEPKeyLen of the component alphapd. The manipulation of the argument TxKey leads to stack-based buffer overflow. The attack is possible to be carried out remotely. The exploit has b…",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.9"
+        }
+      ],
+      "cvss": 9.9,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-146730"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-146730",
+      "date": "2026-12-08T02:18:43.113000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-146729",
+      "cve": "CVE-2026-146729",
+      "cves": [],
+      "titre": "CVE-2026-146729",
+      "resume": "A weakness has been identified in D-Link DCS931L and DCS932L 1.12.03/1.12.02. Affected is the function setSystemWireless of the component Wireless Configuration. Executing a manipulation of the argument APKey1 can lead to os command injection. The attack can be executed remotely. The exploit has be…",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.9"
+        }
+      ],
+      "cvss": 9.9,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-146729"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-146729",
+      "date": "2026-12-08T02:18:42.660000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-146462",
+      "cve": "CVE-2026-146462",
+      "cves": [],
+      "titre": "CVE-2026-146462",
+      "resume": "The Electronic Bulletin Board System developed by Excellent Infotek has a SQL Injection vulnerability. Unauthenticated remote attackers can inject arbitrary SQL commands to read, modify, and delete database contents.",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.8"
+        }
+      ],
+      "cvss": 9.8,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-146462"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-146462",
+      "date": "2026-12-08T02:18:42.050000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-120172",
+      "cve": "CVE-2026-120172",
+      "cves": [],
+      "titre": "CVE-2026-120172",
+      "resume": "SAP HANA allows an unauthenticated attacker with access to the SQL port(s) to leverage logical errors in memory management to cause a memory corruption. An unauthenticated attacker could exploit a crafted network request, resulting in an indexserver crash and could disclose up to 256 bytes from the…",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.1"
+        }
+      ],
+      "cvss": 9.1,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-120172"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-120172",
+      "date": "2026-12-08T02:18:38.383000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-120171",
+      "cve": "CVE-2026-120171",
+      "cves": [],
+      "titre": "CVE-2026-120171",
+      "resume": "A configuration issue in affected SAP Commerce Cloud deployments resulted in unintended external access to a component within the environment. An unauthenticated attacker could use this access to perform unauthorized operations, including modifications to content, potentially resulting in a high im…",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 10.0"
+        }
+      ],
+      "cvss": 10.0,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-120171"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-120171",
+      "date": "2026-12-08T02:18:38.223000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-120166",
+      "cve": "CVE-2026-120166",
+      "cves": [],
+      "titre": "CVE-2026-120166",
+      "resume": "The SAP Cloud SDK for JavaScript OpenAPI Generator contains a code injection vulnerability when processing specially crafted OpenAPI specifications. The operation.pathPattern value is interpolated directly into a generated JavaScript string without escaping, allowing arbitrary JavaScript injection.…",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.6"
+        }
+      ],
+      "cvss": 9.6,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-120166"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-120166",
+      "date": "2026-12-08T02:18:37.567000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-146728",
+      "cve": "CVE-2026-146728",
+      "cves": [],
+      "titre": "CVE-2026-146728",
+      "resume": "A security flaw has been discovered in D-Link DCS-931L 1.12.02/1.12.03. This impacts the function setSystemNetwork of the component alphapd. Performing a manipulation of the argument BonjourName results in os command injection. Remote exploitation of the attack is possible. The exploit has been rel…",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.9"
+        }
+      ],
+      "cvss": 9.9,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-146728"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-146728",
+      "date": "2026-12-08T01:17:34.220000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
       "cle": "CVE-2026-145893",
       "cve": "CVE-2026-145893",
       "cves": [],
@@ -437,36 +737,6 @@
       ],
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-144940",
       "date": "2026-12-07T10:17:24.540000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-146463",
-      "cve": "CVE-2026-146463",
-      "cves": [],
-      "titre": "CVE-2026-146463",
-      "resume": "The Electronic Bulletin Board System developed by Excellent Infotek has an Arbitrary File Upload vulnerability. Unauthenticated remote attackers can upload and execute web shell backdoors, thereby enabling arbitrary code execution on the server.",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 9.8"
-        }
-      ],
-      "cvss": 9.8,
-      "epss": 0.0088,
-      "epss_percentile": 0.6032,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-146463"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-146463",
-      "date": "2026-12-07T09:18:53.770000+00:00",
       "origines": [
         "int"
       ]
@@ -693,36 +963,6 @@
         "fr",
         "int"
       ]
-    },
-    {
-      "cle": "CVE-2026-58072",
-      "cve": "CVE-2026-58072",
-      "cves": [],
-      "titre": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
-      "resume": "",
-      "editeur": null,
-      "produit": null,
-      "score": 5,
-      "raisons": [
-        {
-          "code": "medias",
-          "label": "Citée par 1 média"
-        }
-      ],
-      "cvss": null,
-      "epss": 0.0047,
-      "epss_percentile": 0.4262,
-      "sources": [
-        {
-          "nom": "The Hacker News",
-          "lien": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-58072",
-      "date": "2026-12-05T11:04:59+00:00",
-      "origines": [
-        "int"
-      ]
     }
   ],
   "certfr": [],
@@ -825,6 +1065,26 @@
     {
       "source": "NVD",
       "origine": "int",
+      "cve": "CVE-2026-120171",
+      "resume": "A configuration issue in affected SAP Commerce Cloud deployments resulted in unintended external access to a component within the environment. An unauthenticated attacker could use this access to perform unauthorized operations, including modifications to content, potentially resulting in a high im…",
+      "score": 10.0,
+      "severite": "CRITICAL",
+      "date": "2026-12-08T02:18:38.223000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-120171"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-146731",
+      "resume": "A vulnerability was detected in D-Link DCS-931L 1.12.03. Affected by this issue is the function setSystemWizard of the file alphapd of the component Web interface. The manipulation of the argument BonjourName results in os command injection. The attack may be performed from remote. The exploit is n…",
+      "score": 10.0,
+      "severite": "CRITICAL",
+      "date": "2026-12-08T02:18:51.130000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-146731"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
       "cve": "CVE-2026-144937",
       "resume": "A vulnerability has been found in Tenda AC5 03.03.14.11. Affected is the function app_set_ucloud_info_manage_en of the component ucloud. Such manipulation leads to stack-based buffer overflow. The attack can be executed remotely.",
       "score": 9.9,
@@ -865,6 +1125,46 @@
     {
       "source": "NVD",
       "origine": "int",
+      "cve": "CVE-2026-146728",
+      "resume": "A security flaw has been discovered in D-Link DCS-931L 1.12.02/1.12.03. This impacts the function setSystemNetwork of the component alphapd. Performing a manipulation of the argument BonjourName results in os command injection. Remote exploitation of the attack is possible. The exploit has been rel…",
+      "score": 9.9,
+      "severite": "CRITICAL",
+      "date": "2026-12-08T01:17:34.220000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-146728"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-146729",
+      "resume": "A weakness has been identified in D-Link DCS931L and DCS932L 1.12.03/1.12.02. Affected is the function setSystemWireless of the component Wireless Configuration. Executing a manipulation of the argument APKey1 can lead to os command injection. The attack can be executed remotely. The exploit has be…",
+      "score": 9.9,
+      "severite": "CRITICAL",
+      "date": "2026-12-08T02:18:42.660000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-146729"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-146730",
+      "resume": "A security vulnerability has been detected in D-Link DCS-931L 1.12.03. Affected by this vulnerability is the function WEPKeyLen of the component alphapd. The manipulation of the argument TxKey leads to stack-based buffer overflow. The attack is possible to be carried out remotely. The exploit has b…",
+      "score": 9.9,
+      "severite": "CRITICAL",
+      "date": "2026-12-08T02:18:43.113000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-146730"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-146732",
+      "resume": "A flaw has been found in D-Link DCS-931L up to 1.13.0. This affects the function setSystemCIFS of the file alphapd of the component CIFS Handler. This manipulation of the argument CifsServerFolder causes command injection. It is possible to initiate the attack remotely. The exploit has been publish…",
+      "score": 9.9,
+      "severite": "CRITICAL",
+      "date": "2026-12-08T02:18:51.697000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-146732"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
       "cve": "CVE-2026-145659",
       "resume": "ARTEX from 0.6.0 before 0.7.0 contains an IP pinning bypass vulnerability that lets proxy-routed requests skip the target gate's approved-address check. Requests routed through the recording proxy or a per-tool proxy bypass intercept.PinnedDialer, so DNS rebinding or a misdirecting proxy can reach…",
       "score": 9.8,
@@ -875,12 +1175,22 @@
     {
       "source": "NVD",
       "origine": "int",
-      "cve": "CVE-2026-146463",
-      "resume": "The Electronic Bulletin Board System developed by Excellent Infotek has an Arbitrary File Upload vulnerability. Unauthenticated remote attackers can upload and execute web shell backdoors, thereby enabling arbitrary code execution on the server.",
+      "cve": "CVE-2026-146462",
+      "resume": "The Electronic Bulletin Board System developed by Excellent Infotek has a SQL Injection vulnerability. Unauthenticated remote attackers can inject arbitrary SQL commands to read, modify, and delete database contents.",
       "score": 9.8,
       "severite": "CRITICAL",
-      "date": "2026-12-07T09:18:53.770000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-146463"
+      "date": "2026-12-08T02:18:42.050000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-146462"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-120166",
+      "resume": "The SAP Cloud SDK for JavaScript OpenAPI Generator contains a code injection vulnerability when processing specially crafted OpenAPI specifications. The operation.pathPattern value is interpolated directly into a generated JavaScript string without escaping, allowing arbitrary JavaScript injection.…",
+      "score": 9.6,
+      "severite": "CRITICAL",
+      "date": "2026-12-08T02:18:37.567000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-120166"
     },
     {
       "source": "NVD",
@@ -891,9 +1201,49 @@
       "severite": "CRITICAL",
       "date": "2026-12-07T05:19:02.830000+00:00",
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-145860"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-120172",
+      "resume": "SAP HANA allows an unauthenticated attacker with access to the SQL port(s) to leverage logical errors in memory management to cause a memory corruption. An unauthenticated attacker could exploit a crafted network request, resulting in an indexserver crash and could disclose up to 256 bytes from the…",
+      "score": 9.1,
+      "severite": "CRITICAL",
+      "date": "2026-12-08T02:18:38.383000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-120172"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-146733",
+      "resume": "A vulnerability has been found in D-Link DCS-931L up to 1.13.0. This vulnerability affects the function setSystemUserModify of the component alphapd. Such manipulation of the argument AdminID leads to os command injection. It is possible to launch the attack remotely. The exploit has been disclosed…",
+      "score": 9.1,
+      "severite": "CRITICAL",
+      "date": "2026-12-08T03:17:59.413000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-146733"
     }
   ],
   "presse": [
+    {
+      "source": "IT-Connect",
+      "origine": "fr",
+      "titre": "Telegram : un simple message vocal pouvait pirater votre appareil à cause de cette faille",
+      "lien": "https://www.it-connect.fr/telegram-faille-rce-message-vocal-ffmpeg/",
+      "date": "2026-12-08T05:20:00+00:00",
+      "resume": "Écouter un message vocal Telegram piégé suffisait pour exécuter du code sur votre appareil. Pavel Durov évoque une faille déjà patchée dans FFmpeg. Le post Telegram : un simple message vocal pouvait pirater votre appareil à cause de cette faille a été publié sur IT-Connect .",
+      "attaque": false,
+      "cves": []
+    },
+    {
+      "source": "BleepingComputer",
+      "origine": "int",
+      "titre": "AARP takes systems offline over AI-related security concerns",
+      "lien": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/",
+      "date": "2026-12-08T01:25:53+00:00",
+      "resume": "AARP has taken some of its online systems offline to strengthen security safeguards amid what it describes as rapid changes in artificial intelligence, disrupting access to member accounts and services. [...]",
+      "attaque": false,
+      "cves": []
+    },
     {
       "source": "BleepingComputer",
       "origine": "int",
@@ -1409,16 +1759,6 @@
       "lien": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
       "date": "2026-12-06T17:23:14+00:00",
       "resume": "The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide, urging defenders to automate incident response to counter the speed of these attacks. [...]",
-      "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "origine": "int",
-      "titre": "Monash IVF data breach exposes fertility, patient data",
-      "lien": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
-      "date": "2026-12-06T15:13:25+00:00",
-      "resume": "Australian healthcare company Monash IVF Group said hackers breached its network and stole health and fertility treatment information about some of its patients. [...]",
       "attaque": true,
       "cves": []
     },
