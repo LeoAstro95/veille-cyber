@@ -1,13 +1,13 @@
 {
-  "genere_le": "2026-12-08T22:09:28.531350+00:00",
+  "genere_le": "2026-12-09T02:16:51.115207+00:00",
   "fenetre_jours": 3,
   "stats": {
     "urgentes": 0,
     "alertes_certfr": 0,
     "avis_certfr": 0,
     "kev": 1,
-    "cve_critiques": 34,
-    "attaques": 31
+    "cve_critiques": 32,
+    "attaques": 32
   },
   "priorites": [
     {
@@ -164,108 +164,6 @@
       ]
     },
     {
-      "cle": "CVE-2026-130134",
-      "cve": "CVE-2026-130134",
-      "cves": [],
-      "titre": "CVE-2026-130134",
-      "resume": "Incorrect type conversion or cast in Microsoft Office Visio allows an unauthorized attacker to execute code over a network.",
-      "editeur": null,
-      "produit": null,
-      "score": 30,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 9.8"
-        },
-        {
-          "code": "repandu",
-          "label": "Produit très répandu"
-        }
-      ],
-      "cvss": 9.8,
-      "epss": null,
-      "epss_percentile": null,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-130134"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-130134",
-      "date": "2026-12-08T18:21:22.893000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-130098",
-      "cve": "CVE-2026-130098",
-      "cves": [],
-      "titre": "CVE-2026-130098",
-      "resume": "Use after free in Microsoft Office Visio allows an unauthorized attacker to execute code over a network.",
-      "editeur": null,
-      "produit": null,
-      "score": 30,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 9.8"
-        },
-        {
-          "code": "repandu",
-          "label": "Produit très répandu"
-        }
-      ],
-      "cvss": 9.8,
-      "epss": null,
-      "epss_percentile": null,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-130098"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-130098",
-      "date": "2026-12-08T18:21:16.460000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-130095",
-      "cve": "CVE-2026-130095",
-      "cves": [],
-      "titre": "CVE-2026-130095",
-      "resume": "Use after free in Microsoft Office Visio allows an unauthorized attacker to execute code over a network.",
-      "editeur": null,
-      "produit": null,
-      "score": 30,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 9.8"
-        },
-        {
-          "code": "repandu",
-          "label": "Produit très répandu"
-        }
-      ],
-      "cvss": 9.8,
-      "epss": null,
-      "epss_percentile": null,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-130095"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-130095",
-      "date": "2026-12-08T18:21:15.947000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
       "cle": "CVE-2026-128173",
       "cve": "CVE-2026-128173",
       "cves": [],
@@ -295,74 +193,6 @@
       ],
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-128173",
       "date": "2026-12-08T18:20:59.810000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-125570",
-      "cve": "CVE-2026-125570",
-      "cves": [],
-      "titre": "CVE-2026-125570",
-      "resume": "Stack-based buffer overflow in OpenSSH for Windows allows an unauthorized attacker to execute code over a network.",
-      "editeur": null,
-      "produit": null,
-      "score": 30,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 9.8"
-        },
-        {
-          "code": "repandu",
-          "label": "Produit très répandu"
-        }
-      ],
-      "cvss": 9.8,
-      "epss": null,
-      "epss_percentile": null,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-125570"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-125570",
-      "date": "2026-12-08T18:20:35.943000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-122851",
-      "cve": "CVE-2026-122851",
-      "cves": [],
-      "titre": "CVE-2026-122851",
-      "resume": "Heap-based buffer overflow in Windows DNS allows an unauthorized attacker to elevate privileges over a network.",
-      "editeur": null,
-      "produit": null,
-      "score": 30,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 9.8"
-        },
-        {
-          "code": "repandu",
-          "label": "Produit très répandu"
-        }
-      ],
-      "cvss": 9.8,
-      "epss": null,
-      "epss_percentile": null,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-122851"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-122851",
-      "date": "2026-12-08T18:19:45.430000+00:00",
       "origines": [
         "int"
       ]
@@ -517,6 +347,156 @@
       ],
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-145767",
       "date": "2026-12-07T00:18:34.550000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-132874",
+      "cve": "CVE-2026-132874",
+      "cves": [],
+      "titre": "CVE-2026-132874",
+      "resume": "Adobe Experience Manager Forms JEE is affected by a Server-Side Request Forgery (SSRF) vulnerability that could result in privilege escalation. A low-privileged attacker could exploit this vulnerability to gain unauthorized read and write access to internal resources. Exploitation of this issue doe…",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.6"
+        }
+      ],
+      "cvss": 9.6,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-132874"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-132874",
+      "date": "2026-12-08T23:18:20.900000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-147360",
+      "cve": "CVE-2026-147360",
+      "cves": [],
+      "titre": "CVE-2026-147360",
+      "resume": "A vulnerability has been found in Edimax BR-6208AC 1.03/1.32. Impacted is the function formDNSProxyrules of the file /goform/formDNSProxyrules of the component POST Request Handler. The manipulation of the argument url1 leads to stack-based buffer overflow. Remote exploitation of the attack is poss…",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.9"
+        }
+      ],
+      "cvss": 9.9,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-147360"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-147360",
+      "date": "2026-12-08T22:19:37.217000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-147358",
+      "cve": "CVE-2026-147358",
+      "cves": [],
+      "titre": "CVE-2026-147358",
+      "resume": "A security vulnerability has been detected in Edimax BR-6478AC 1.23. This issue affects the function formiNICbasic of the file /goform/formiNICbasic of the component POST Request Handler. The manipulation of the argument pskValue leads to stack-based buffer overflow. The attack may be initiated rem…",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.9"
+        }
+      ],
+      "cvss": 9.9,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-147358"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-147358",
+      "date": "2026-12-08T22:19:36.697000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-141475",
+      "cve": "CVE-2026-141475",
+      "cves": [],
+      "titre": "CVE-2026-141475",
+      "resume": "Dreamweaver Desktop is affected by an Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection') vulnerability that could result in arbitrary code execution in the context of the current user. An attacker could exploit this vulnerability to execute arbitrary code. Ex…",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.3"
+        }
+      ],
+      "cvss": 9.3,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-141475"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-141475",
+      "date": "2026-12-08T22:19:25.983000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-141165",
+      "cve": "CVE-2026-141165",
+      "cves": [],
+      "titre": "CVE-2026-141165",
+      "resume": "Dreamweaver Desktop is affected by an OS Command Injection vulnerability that could result in arbitrary code execution. An attacker could exploit this vulnerability over the network. Exploitation of this issue requires user interaction. Scope is changed.",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.6"
+        }
+      ],
+      "cvss": 9.6,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-141165"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-141165",
+      "date": "2026-12-08T22:19:24.733000+00:00",
       "origines": [
         "int"
       ]
@@ -992,16 +972,6 @@
     {
       "source": "NVD",
       "origine": "int",
-      "cve": "CVE-2026-145650",
-      "resume": "pnpm from 12.0.0 before 12.10.0 contains a path traversal vulnerability that allows malicious dependencies to write files outside the store via a crafted manifest version string. When enable-global-virtual-store is enabled, fresh or resolving installs build slot paths from the unvalidated version,…",
-      "score": 10.0,
-      "severite": "CRITICAL",
-      "date": "2026-12-06T01:18:27.100000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-145650"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
       "cve": "CVE-2026-145767",
       "resume": "A vulnerability has been found in Edimax BR-6288ACL 1.12. Impacted is the function formAccept of the file /goform/formAccept. Such manipulation of the argument submit-url leads to command injection. The attack may be performed from remote. The exploit has been disclosed to the public and may be use…",
       "score": 10.0,
@@ -1132,12 +1102,22 @@
     {
       "source": "NVD",
       "origine": "int",
-      "cve": "CVE-2026-145659",
-      "resume": "ARTEX from 0.6.0 before 0.7.0 contains an IP pinning bypass vulnerability that lets proxy-routed requests skip the target gate's approved-address check. Requests routed through the recording proxy or a per-tool proxy bypass intercept.PinnedDialer, so DNS rebinding or a misdirecting proxy can reach…",
-      "score": 9.8,
+      "cve": "CVE-2026-147358",
+      "resume": "A security vulnerability has been detected in Edimax BR-6478AC 1.23. This issue affects the function formiNICbasic of the file /goform/formiNICbasic of the component POST Request Handler. The manipulation of the argument pskValue leads to stack-based buffer overflow. The attack may be initiated rem…",
+      "score": 9.9,
       "severite": "CRITICAL",
-      "date": "2026-12-06T01:18:28.877000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-145659"
+      "date": "2026-12-08T22:19:36.697000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-147358"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-147360",
+      "resume": "A vulnerability has been found in Edimax BR-6208AC 1.03/1.32. Impacted is the function formDNSProxyrules of the file /goform/formDNSProxyrules of the component POST Request Handler. The manipulation of the argument url1 leads to stack-based buffer overflow. Remote exploitation of the attack is poss…",
+      "score": 9.9,
+      "severite": "CRITICAL",
+      "date": "2026-12-08T22:19:37.217000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-147360"
     },
     {
       "source": "NVD",
@@ -1202,62 +1182,12 @@
     {
       "source": "NVD",
       "origine": "int",
-      "cve": "CVE-2026-122851",
-      "resume": "Heap-based buffer overflow in Windows DNS allows an unauthorized attacker to elevate privileges over a network.",
-      "score": 9.8,
-      "severite": "CRITICAL",
-      "date": "2026-12-08T18:19:45.430000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-122851"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
-      "cve": "CVE-2026-125570",
-      "resume": "Stack-based buffer overflow in OpenSSH for Windows allows an unauthorized attacker to execute code over a network.",
-      "score": 9.8,
-      "severite": "CRITICAL",
-      "date": "2026-12-08T18:20:35.943000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-125570"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
       "cve": "CVE-2026-128173",
       "resume": "Heap-based buffer overflow in Microsoft Exchange Online allows an unauthorized attacker to execute code over a network.",
       "score": 9.8,
       "severite": "CRITICAL",
       "date": "2026-12-08T18:20:59.810000+00:00",
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-128173"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
-      "cve": "CVE-2026-130095",
-      "resume": "Use after free in Microsoft Office Visio allows an unauthorized attacker to execute code over a network.",
-      "score": 9.8,
-      "severite": "CRITICAL",
-      "date": "2026-12-08T18:21:15.947000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-130095"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
-      "cve": "CVE-2026-130098",
-      "resume": "Use after free in Microsoft Office Visio allows an unauthorized attacker to execute code over a network.",
-      "score": 9.8,
-      "severite": "CRITICAL",
-      "date": "2026-12-08T18:21:16.460000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-130098"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
-      "cve": "CVE-2026-130134",
-      "resume": "Incorrect type conversion or cast in Microsoft Office Visio allows an unauthorized attacker to execute code over a network.",
-      "score": 9.8,
-      "severite": "CRITICAL",
-      "date": "2026-12-08T18:21:22.893000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-130134"
     },
     {
       "source": "NVD",
@@ -1292,12 +1222,42 @@
     {
       "source": "NVD",
       "origine": "int",
+      "cve": "CVE-2026-141165",
+      "resume": "Dreamweaver Desktop is affected by an OS Command Injection vulnerability that could result in arbitrary code execution. An attacker could exploit this vulnerability over the network. Exploitation of this issue requires user interaction. Scope is changed.",
+      "score": 9.6,
+      "severite": "CRITICAL",
+      "date": "2026-12-08T22:19:24.733000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-141165"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-132874",
+      "resume": "Adobe Experience Manager Forms JEE is affected by a Server-Side Request Forgery (SSRF) vulnerability that could result in privilege escalation. A low-privileged attacker could exploit this vulnerability to gain unauthorized read and write access to internal resources. Exploitation of this issue doe…",
+      "score": 9.6,
+      "severite": "CRITICAL",
+      "date": "2026-12-08T23:18:20.900000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-132874"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
       "cve": "CVE-2026-132573",
       "resume": "Improper neutralization of input during web page generation ('cross-site scripting') in Microsoft Exchange Server allows an unauthorized attacker to perform spoofing over a network.",
       "score": 9.3,
       "severite": "CRITICAL",
       "date": "2026-12-08T18:22:04.710000+00:00",
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-132573"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-141475",
+      "resume": "Dreamweaver Desktop is affected by an Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection') vulnerability that could result in arbitrary code execution in the context of the current user. An attacker could exploit this vulnerability to execute arbitrary code. Ex…",
+      "score": 9.3,
+      "severite": "CRITICAL",
+      "date": "2026-12-08T22:19:25.983000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-141475"
     },
     {
       "source": "NVD",
@@ -1331,6 +1291,36 @@
     }
   ],
   "presse": [
+    {
+      "source": "Krebs on Security",
+      "origine": "int",
+      "titre": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+      "lien": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+      "date": "2026-12-09T00:42:14+00:00",
+      "resume": "Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attackers are exploiting a critical, as-yet unpatched bug in Outlook Web Access to read or send email from…",
+      "attaque": true,
+      "cves": []
+    },
+    {
+      "source": "BleepingComputer",
+      "origine": "int",
+      "titre": "Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness",
+      "lien": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/",
+      "date": "2026-12-08T22:56:57+00:00",
+      "resume": "Anthropic has introduced new safeguards and updated its usage policy to prevent its Claude AI models from developing new methods to break widely used cryptography, amid growing concerns over a reported weakness in elliptic curve cryptography (ECC). [...]",
+      "attaque": false,
+      "cves": []
+    },
+    {
+      "source": "BleepingComputer",
+      "origine": "int",
+      "titre": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
+      "lien": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/",
+      "date": "2026-12-08T22:26:09+00:00",
+      "resume": "A threat actor using an LLM-assisted attack framework compromised three organizations running Apereo Central Authentication Service (CAS), an open-source single sign-on (SSO) solution. [...]",
+      "attaque": true,
+      "cves": []
+    },
     {
       "source": "BleepingComputer",
       "origine": "int",
@@ -1793,26 +1783,6 @@
       "date": "2026-12-08T05:20:00+00:00",
       "resume": "Écouter un message vocal Telegram piégé suffisait pour exécuter du code sur votre appareil. Pavel Durov évoque une faille déjà patchée dans FFmpeg. Le post Telegram : un simple message vocal pouvait pirater votre appareil à cause de cette faille a été publié sur IT-Connect .",
       "attaque": false,
-      "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "origine": "int",
-      "titre": "AARP takes systems offline over AI-related security concerns",
-      "lien": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/",
-      "date": "2026-12-08T01:25:53+00:00",
-      "resume": "AARP has taken some of its online systems offline to strengthen security safeguards amid what it describes as rapid changes in artificial intelligence, disrupting access to member accounts and services. [...]",
-      "attaque": false,
-      "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "origine": "int",
-      "titre": "Hackers flood GitHub with fake Windows apps to spread infostealers",
-      "lien": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
-      "date": "2026-12-07T22:32:02+00:00",
-      "resume": "Threat actors are flooding GitHub with hundreds of fake repositories impersonating popular Windows applications to distribute information-stealing malware in ClickFix attacks. [...]",
-      "attaque": true,
       "cves": []
     },
     {
