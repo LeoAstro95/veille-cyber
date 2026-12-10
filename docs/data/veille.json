@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-10T01:12:16.744246+00:00",
+  "genere_le": "2026-12-10T06:32:52.313825+00:00",
   "fenetre_jours": 3,
   "stats": {
     "urgentes": 0,
@@ -117,6 +117,48 @@
       ]
     },
     {
+      "cle": "CVE-2026-131530",
+      "cve": "CVE-2026-131530",
+      "cves": [],
+      "titre": "Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability",
+      "resume": "Cisco AsyncOS Software for Cisco Secure Email Gateway contains an improper neutralization of directives in dynamically evaluated code vulnerability in the Anti-Spam engine's email-header parsing logic. An unauthenticated remote attacker can send a crafted email containing arbitrary code in certain…",
+      "editeur": "Cisco",
+      "produit": "Secure Email Gateway",
+      "score": 50,
+      "raisons": [
+        {
+          "code": "kev",
+          "label": "Exploitée activement"
+        },
+        {
+          "code": "repandu",
+          "label": "Produit très répandu"
+        },
+        {
+          "code": "medias",
+          "label": "Citée par 1 média"
+        }
+      ],
+      "cvss": null,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "CISA KEV",
+          "lien": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "nom": "The Hacker News",
+          "lien": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-131530",
+      "date": "2026-12-10T06:20:08+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
       "cle": "CVE-2026-52910",
       "cve": "CVE-2026-52910",
       "cves": [],
@@ -213,40 +255,6 @@
         }
       ],
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-144435",
-      "date": "2026-12-09T00:00:00+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-131530",
-      "cve": "CVE-2026-131530",
-      "cves": [],
-      "titre": "Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability",
-      "resume": "Cisco AsyncOS Software for Cisco Secure Email Gateway contains an improper neutralization of directives in dynamically evaluated code vulnerability in the Anti-Spam engine's email-header parsing logic. An unauthenticated remote attacker can send a crafted email containing arbitrary code in certain…",
-      "editeur": "Cisco",
-      "produit": "Secure Email Gateway",
-      "score": 45,
-      "raisons": [
-        {
-          "code": "kev",
-          "label": "Exploitée activement"
-        },
-        {
-          "code": "repandu",
-          "label": "Produit très répandu"
-        }
-      ],
-      "cvss": null,
-      "epss": null,
-      "epss_percentile": null,
-      "sources": [
-        {
-          "nom": "CISA KEV",
-          "lien": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-131530",
       "date": "2026-12-09T00:00:00+00:00",
       "origines": [
         "int"
@@ -351,44 +359,113 @@
       ]
     },
     {
-      "cle": "CVE-2026-145858",
-      "cve": "CVE-2026-145858",
+      "cle": "CVE-2026-136270",
+      "cve": "CVE-2026-136270",
       "cves": [],
-      "titre": "CVE-2026-145858",
-      "resume": "A flaw has been found in Edimax BR-6288ACL 1.12. Affected by this issue is the function mp of the file /goform/mp. Executing a manipulation of the argument command can lead to os command injection. It is possible to launch the attack remotely. The exploit has been published and may be used.",
+      "titre": "Linux : cette faille de glibc vieille de 26 ans pourrait permettre une élévation de privilèges (CVE-2026-136270)",
+      "resume": "",
       "editeur": null,
       "produit": null,
-      "score": 21,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "repandu",
+          "label": "Produit très répandu"
+        },
+        {
+          "code": "medias",
+          "label": "Citée par 2 médias"
+        }
+      ],
+      "cvss": null,
+      "epss": 0.0014,
+      "epss_percentile": 0.0378,
+      "sources": [
+        {
+          "nom": "IT-Connect",
+          "lien": "https://www.it-connect.fr/faille-glibc-cve-2026-136270-output-charset/"
+        },
+        {
+          "nom": "The Hacker News",
+          "lien": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-136270",
+      "date": "2026-12-10T06:00:37+00:00",
+      "origines": [
+        "fr",
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-131840",
+      "cve": "CVE-2026-131840",
+      "cves": [],
+      "titre": "CVE-2026-131840",
+      "resume": "The ProfilePress – Paid Membership, Online Courses (LMS), Ecommerce, User Registration & Login Form, User Profile & Restrict Content plugin for WordPress is vulnerable to authorization bypass in all versions up to, and including, 4.18.1. This is due to the plugin not properly verifying that a user…",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
       "raisons": [
         {
           "code": "cvss",
-          "label": "CVSS 10.0"
+          "label": "CVSS 9.1"
         }
       ],
-      "cvss": 10.0,
-      "epss": 0.021,
-      "epss_percentile": 0.8253,
+      "cvss": 9.1,
+      "epss": null,
+      "epss_percentile": null,
       "sources": [
         {
           "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-145858"
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-131840"
         }
       ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-145858",
-      "date": "2026-12-07T04:17:15.530000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-131840",
+      "date": "2026-12-10T05:19:35.590000+00:00",
       "origines": [
         "int"
       ]
     },
     {
-      "cle": "CVE-2026-145771",
-      "cve": "CVE-2026-145771",
+      "cle": "CVE-2026-142540",
+      "cve": "CVE-2026-142540",
       "cves": [],
-      "titre": "CVE-2026-145771",
-      "resume": "A security flaw has been discovered in Edimax BR-6288ACL up to 1.12. This impacts the function wlgetHiddenSSIDinfo5g of the file /goform/formWlbasic5G. The manipulation of the argument repeaterSSID results in os command injection. The attack can be launched remotely. The exploit has been released t…",
+      "titre": "CVE-2026-142540",
+      "resume": "The WP Database Backup – Unlimited Database & Files Backup by Backup for WP plugin for WordPress is vulnerable to Arbitrary File Write leading to Remote Code Execution in all versions up to, and including, 7.16 via the migration upload/extract AJAX handlers ('wpdbbkp_upload_site_chunk' and 'wpdbbkp…",
       "editeur": null,
       "produit": null,
-      "score": 21,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.1"
+        }
+      ],
+      "cvss": 9.1,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-142540"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-142540",
+      "date": "2026-12-10T04:17:19.783000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-148955",
+      "cve": "CVE-2026-148955",
+      "cves": [],
+      "titre": "CVE-2026-148955",
+      "resume": "A security flaw has been discovered in D-Link DIR-2150 1.06B01. This affects the function wfaStaCliCommand of the file /sbin/wfa_dut. Performing a manipulation results in os command injection. The attack may be initiated remotely. The exploit has been released to the public and may be used for atta…",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
       "raisons": [
         {
           "code": "cvss",
@@ -396,16 +473,46 @@
         }
       ],
       "cvss": 10.0,
-      "epss": 0.0262,
-      "epss_percentile": 0.861,
+      "epss": null,
+      "epss_percentile": null,
       "sources": [
         {
           "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-145771"
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-148955"
         }
       ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-145771",
-      "date": "2026-12-07T01:17:31.980000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-148955",
+      "date": "2026-12-10T01:17:37.587000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-148954",
+      "cve": "CVE-2026-148954",
+      "cves": [],
+      "titre": "CVE-2026-148954",
+      "resume": "A vulnerability was identified in D-Link DIR-816 1.01CNB04. The impacted element is the function check of the file /cgi-bin/upload.cgi of the component Firmware Upgrade Handler. Such manipulation leads to insufficient verification of data authenticity. The attack can be launched remotely. The explo…",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.1"
+        }
+      ],
+      "cvss": 9.1,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-148954"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-148954",
+      "date": "2026-12-10T01:17:37.323000+00:00",
       "origines": [
         "int"
       ]
@@ -861,36 +968,6 @@
       ]
     },
     {
-      "cle": "CVE-2026-145893",
-      "cve": "CVE-2026-145893",
-      "cves": [],
-      "titre": "CVE-2026-145893",
-      "resume": "A vulnerability was detected in D-Link DCS-6501LH 3.03.02. This vulnerability affects the function ExecuteOneAccept of the file aoni_ipc of the component mydlink StreamProxy. Performing a manipulation of the argument Content-Length results in stack-based buffer overflow. Remote exploitation of the…",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 10.0"
-        }
-      ],
-      "cvss": 10.0,
-      "epss": 0.01,
-      "epss_percentile": 0.643,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-145893"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-145893",
-      "date": "2026-12-07T15:22:42.057000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
       "cle": "CVE-2026-145892",
       "cve": "CVE-2026-145892",
       "cves": [],
@@ -916,70 +993,6 @@
       ],
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-145892",
       "date": "2026-12-07T15:22:41.770000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-144940",
-      "cve": "CVE-2026-144940",
-      "cves": [],
-      "titre": "CVE-2026-144940",
-      "resume": "A vulnerability was determined in Tenda AC5 03.03.14.11_multi_TDE01. Affected by this issue is the function app_set_ucloud_info_sn of the component Cloud Info Setter. Executing a manipulation of the argument sn can lead to stack-based buffer overflow. The attack may be performed from remote. The ex…",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 9.9"
-        }
-      ],
-      "cvss": 9.9,
-      "epss": 0.0063,
-      "epss_percentile": 0.5194,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-144940"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-144940",
-      "date": "2026-12-07T10:17:24.540000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-145705",
-      "cve": "CVE-2026-145705",
-      "cves": [],
-      "titre": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
-      "resume": "",
-      "editeur": null,
-      "produit": null,
-      "score": 15,
-      "raisons": [
-        {
-          "code": "repandu",
-          "label": "Produit très répandu"
-        },
-        {
-          "code": "medias",
-          "label": "Citée par 1 média"
-        }
-      ],
-      "cvss": null,
-      "epss": 0.0132,
-      "epss_percentile": 0.7204,
-      "sources": [
-        {
-          "nom": "BleepingComputer",
-          "lien": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-145705",
-      "date": "2026-12-09T15:52:58+00:00",
       "origines": [
         "int"
       ]
@@ -1201,26 +1214,6 @@
     {
       "source": "NVD",
       "origine": "int",
-      "cve": "CVE-2026-145771",
-      "resume": "A security flaw has been discovered in Edimax BR-6288ACL up to 1.12. This impacts the function wlgetHiddenSSIDinfo5g of the file /goform/formWlbasic5G. The manipulation of the argument repeaterSSID results in os command injection. The attack can be launched remotely. The exploit has been released t…",
-      "score": 10.0,
-      "severite": "CRITICAL",
-      "date": "2026-12-07T01:17:31.980000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-145771"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
-      "cve": "CVE-2026-145858",
-      "resume": "A flaw has been found in Edimax BR-6288ACL 1.12. Affected by this issue is the function mp of the file /goform/mp. Executing a manipulation of the argument command can lead to os command injection. It is possible to launch the attack remotely. The exploit has been published and may be used.",
-      "score": 10.0,
-      "severite": "CRITICAL",
-      "date": "2026-12-07T04:17:15.530000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-145858"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
       "cve": "CVE-2026-145892",
       "resume": "A security vulnerability has been detected in D-Link DCS-6501LH 3.03.02. This affects the function ValidateAuthorizationHeader of the component RTSP Server. Such manipulation of the argument Username leads to stack-based buffer overflow. The attack may be launched remotely. The exploit has been dis…",
       "score": 10.0,
@@ -1231,22 +1224,12 @@
     {
       "source": "NVD",
       "origine": "int",
-      "cve": "CVE-2026-145893",
-      "resume": "A vulnerability was detected in D-Link DCS-6501LH 3.03.02. This vulnerability affects the function ExecuteOneAccept of the file aoni_ipc of the component mydlink StreamProxy. Performing a manipulation of the argument Content-Length results in stack-based buffer overflow. Remote exploitation of the…",
+      "cve": "CVE-2026-148955",
+      "resume": "A security flaw has been discovered in D-Link DIR-2150 1.06B01. This affects the function wfaStaCliCommand of the file /sbin/wfa_dut. Performing a manipulation results in os command injection. The attack may be initiated remotely. The exploit has been released to the public and may be used for atta…",
       "score": 10.0,
       "severite": "CRITICAL",
-      "date": "2026-12-07T15:22:42.057000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-145893"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
-      "cve": "CVE-2026-144940",
-      "resume": "A vulnerability was determined in Tenda AC5 03.03.14.11_multi_TDE01. Affected by this issue is the function app_set_ucloud_info_sn of the component Cloud Info Setter. Executing a manipulation of the argument sn can lead to stack-based buffer overflow. The attack may be performed from remote. The ex…",
-      "score": 9.9,
-      "severite": "CRITICAL",
-      "date": "2026-12-07T10:17:24.540000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-144940"
+      "date": "2026-12-10T01:17:37.587000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-148955"
     },
     {
       "source": "NVD",
@@ -1417,9 +1400,63 @@
       "severite": "CRITICAL",
       "date": "2026-12-08T02:18:38.383000+00:00",
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-120172"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-148954",
+      "resume": "A vulnerability was identified in D-Link DIR-816 1.01CNB04. The impacted element is the function check of the file /cgi-bin/upload.cgi of the component Firmware Upgrade Handler. Such manipulation leads to insufficient verification of data authenticity. The attack can be launched remotely. The explo…",
+      "score": 9.1,
+      "severite": "CRITICAL",
+      "date": "2026-12-10T01:17:37.323000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-148954"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-142540",
+      "resume": "The WP Database Backup – Unlimited Database & Files Backup by Backup for WP plugin for WordPress is vulnerable to Arbitrary File Write leading to Remote Code Execution in all versions up to, and including, 7.16 via the migration upload/extract AJAX handlers ('wpdbbkp_upload_site_chunk' and 'wpdbbkp…",
+      "score": 9.1,
+      "severite": "CRITICAL",
+      "date": "2026-12-10T04:17:19.783000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-142540"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-131840",
+      "resume": "The ProfilePress – Paid Membership, Online Courses (LMS), Ecommerce, User Registration & Login Form, User Profile & Restrict Content plugin for WordPress is vulnerable to authorization bypass in all versions up to, and including, 4.18.1. This is due to the plugin not properly verifying that a user…",
+      "score": 9.1,
+      "severite": "CRITICAL",
+      "date": "2026-12-10T05:19:35.590000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-131840"
     }
   ],
   "presse": [
+    {
+      "source": "The Hacker News",
+      "origine": "int",
+      "titre": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access",
+      "lien": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html",
+      "date": "2026-12-10T06:20:08+00:00",
+      "resume": "Cisco has released security updates for a Critical-severity security flaw impacting Secure Email Gateway that has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-131530 (CVSS score: 6.5), is a case of code injection impacting the Anti-Spam engine of Cisco AsyncOS…",
+      "attaque": true,
+      "cves": [
+        "CVE-2026-131530"
+      ]
+    },
+    {
+      "source": "IT-Connect",
+      "origine": "fr",
+      "titre": "Linux : cette faille de glibc vieille de 26 ans pourrait permettre une élévation de privilèges (CVE-2026-136270)",
+      "lien": "https://www.it-connect.fr/faille-glibc-cve-2026-136270-output-charset/",
+      "date": "2026-12-10T06:00:37+00:00",
+      "resume": "Une faille vieille de 26 ans dans glibc (CVE-2026-136270) pourrait permettre une élévation de privilèges sur Linux via les programmes setuid. Voici l'essentiel. Le post Linux : cette faille de glibc vieille de 26 ans pourrait permettre une élévation de privilèges (CVE-2026-136270) a été publié sur…",
+      "attaque": false,
+      "cves": [
+        "CVE-2026-136270"
+      ]
+    },
     {
       "source": "BleepingComputer",
       "origine": "int",
@@ -2172,18 +2209,6 @@
       "attaque": false,
       "cves": [
         "CVE-2026-139281"
-      ]
-    },
-    {
-      "source": "The Hacker News",
-      "origine": "int",
-      "titre": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
-      "lien": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
-      "date": "2026-12-07T12:56:26+00:00",
-      "resume": "TeamViewer on Monday released security updates for all supported platforms, including a fix for a critical vulnerability chain that could allow an attacker to execute code over a network. The vulnerability, tracked as CVE-2026-125690, carries a CVSS score of 10.0, indicating maximum severity. \"Succ…",
-      "attaque": true,
-      "cves": [
-        "CVE-2026-125690"
       ]
     },
     {
