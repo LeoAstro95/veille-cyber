@@ -1,13 +1,13 @@
 {
-  "genere_le": "2026-12-11T03:59:31.927896+00:00",
+  "genere_le": "2026-12-11T08:19:39.526722+00:00",
   "fenetre_jours": 3,
   "stats": {
     "urgentes": 1,
     "alertes_certfr": 0,
     "avis_certfr": 15,
     "kev": 10,
-    "cve_critiques": 19,
-    "attaques": 44
+    "cve_critiques": 18,
+    "attaques": 43
   },
   "priorites": [
     {
@@ -116,14 +116,14 @@
       ]
     },
     {
-      "cle": "CVE-2026-131530",
-      "cve": "CVE-2026-131530",
+      "cle": "CVE-2026-105519",
+      "cve": "CVE-2026-105519",
       "cves": [],
-      "titre": "Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability",
-      "resume": "Cisco AsyncOS Software for Cisco Secure Email Gateway contains an improper neutralization of directives in dynamically evaluated code vulnerability in the Anti-Spam engine's email-header parsing logic. An unauthenticated remote attacker can send a crafted email containing arbitrary code in certain…",
-      "editeur": "Cisco",
-      "produit": "Secure Email Gateway",
-      "score": 56,
+      "titre": "Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
+      "resume": "Microsoft Windows Internet Information Services (IIS) contains an improper resolution of path equivalence vulnerability that allows an unauthenticated attacker to execute code over a network. Successful exploitation requires an affected application to use ASP.NET Forms authentication and configurat…",
+      "editeur": "Microsoft",
+      "produit": "Windows",
+      "score": 55,
       "raisons": [
         {
           "code": "kev",
@@ -139,25 +139,26 @@
         }
       ],
       "cvss": null,
-      "epss": 0.0238,
-      "epss_percentile": 0.8462,
+      "epss": null,
+      "epss_percentile": null,
       "sources": [
         {
           "nom": "CISA KEV",
           "lien": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
         },
         {
-          "nom": "SecurityWeek",
-          "lien": "https://www.securityweek.com/cisco-warns-of-another-exploited-secure-email-gateway-vulnerability/"
+          "nom": "IT-Connect",
+          "lien": "https://www.it-connect.fr/cve-2026-105519-iis-faille-zero-day-correctif-urgence/"
         },
         {
           "nom": "The Hacker News",
-          "lien": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html"
+          "lien": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html"
         }
       ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-131530",
-      "date": "2026-12-10T07:40:54+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519",
+      "date": "2026-12-11T07:10:05+00:00",
       "origines": [
+        "fr",
         "int"
       ]
     },
@@ -199,6 +200,48 @@
       ],
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-144435",
       "date": "2026-12-10T06:25:53+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-131530",
+      "cve": "CVE-2026-131530",
+      "cves": [],
+      "titre": "Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability",
+      "resume": "Cisco AsyncOS Software for Cisco Secure Email Gateway contains an improper neutralization of directives in dynamically evaluated code vulnerability in the Anti-Spam engine's email-header parsing logic. An unauthenticated remote attacker can send a crafted email containing arbitrary code in certain…",
+      "editeur": "Cisco",
+      "produit": "Secure Email Gateway",
+      "score": 51,
+      "raisons": [
+        {
+          "code": "kev",
+          "label": "Exploitée activement"
+        },
+        {
+          "code": "repandu",
+          "label": "Produit très répandu"
+        },
+        {
+          "code": "medias",
+          "label": "Citée par 1 média"
+        }
+      ],
+      "cvss": null,
+      "epss": 0.0238,
+      "epss_percentile": 0.8462,
+      "sources": [
+        {
+          "nom": "CISA KEV",
+          "lien": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "nom": "The Hacker News",
+          "lien": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-131530",
+      "date": "2026-12-10T06:20:08+00:00",
       "origines": [
         "int"
       ]
@@ -317,40 +360,6 @@
       ],
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-145717",
       "date": "2026-12-09T00:00:00+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-105519",
-      "cve": "CVE-2026-105519",
-      "cves": [],
-      "titre": "Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
-      "resume": "Microsoft Windows Internet Information Services (IIS) contains an improper resolution of path equivalence vulnerability that allows an unauthenticated attacker to execute code over a network. Successful exploitation requires an affected application to use ASP.NET Forms authentication and configurat…",
-      "editeur": "Microsoft",
-      "produit": "Windows",
-      "score": 45,
-      "raisons": [
-        {
-          "code": "kev",
-          "label": "Exploitée activement"
-        },
-        {
-          "code": "repandu",
-          "label": "Produit très répandu"
-        }
-      ],
-      "cvss": null,
-      "epss": null,
-      "epss_percentile": null,
-      "sources": [
-        {
-          "nom": "CISA KEV",
-          "lien": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519",
-      "date": "2026-12-10T00:00:00+00:00",
       "origines": [
         "int"
       ]
@@ -600,36 +609,6 @@
       ]
     },
     {
-      "cle": "CVE-2026-28334",
-      "cve": "CVE-2026-28334",
-      "cves": [],
-      "titre": "CVE-2026-28334",
-      "resume": "SolarWinds Web Help Desk was found to be affected by a remote code execution vulnerability when an injected malicious payload is processed by the application. User authentication with admin privileges is required.",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 9.1"
-        }
-      ],
-      "cvss": 9.1,
-      "epss": null,
-      "epss_percentile": null,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-28334"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-28334",
-      "date": "2026-12-10T19:21:49.837000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
       "cle": "CVE-2026-28333",
       "cve": "CVE-2026-28333",
       "cves": [],
@@ -840,6 +819,36 @@
       ]
     },
     {
+      "cle": "CVE-2026-80468",
+      "cve": "CVE-2026-80468",
+      "cves": [],
+      "titre": "CVE-2026-80468",
+      "resume": "Improper neutralization of special elements used in an SQL command ('SQL injection') vulnerability in Talentsoft Yazılım e-BAP allows SQL Injection. This issue affects e-BAP: before 49555.",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.8"
+        }
+      ],
+      "cvss": 9.8,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-80468"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-80468",
+      "date": "2026-12-10T13:17:57.210000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
       "cle": "CVE-2026-136270",
       "cve": "CVE-2026-136270",
       "cves": [],
@@ -904,36 +913,6 @@
       ],
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-148486",
       "date": "2026-12-09T09:18:18.583000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-132874",
-      "cve": "CVE-2026-132874",
-      "cves": [],
-      "titre": "CVE-2026-132874",
-      "resume": "Adobe Experience Manager Forms JEE is affected by a Server-Side Request Forgery (SSRF) vulnerability that could result in privilege escalation. A low-privileged attacker could exploit this vulnerability to gain unauthorized read and write access to internal resources. Exploitation of this issue doe…",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 9.6"
-        }
-      ],
-      "cvss": 9.6,
-      "epss": 0.0103,
-      "epss_percentile": 0.6505,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-132874"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-132874",
-      "date": "2026-12-08T23:18:20.900000+00:00",
       "origines": [
         "int"
       ]
@@ -1427,22 +1406,22 @@
     {
       "source": "NVD",
       "origine": "int",
+      "cve": "CVE-2026-80468",
+      "resume": "Improper neutralization of special elements used in an SQL command ('SQL injection') vulnerability in Talentsoft Yazılım e-BAP allows SQL Injection. This issue affects e-BAP: before 49555.",
+      "score": 9.8,
+      "severite": "CRITICAL",
+      "date": "2026-12-10T13:17:57.210000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-80468"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
       "cve": "CVE-2026-127238",
       "resume": "SolarWinds Web Help Desk was found to be affected by a broken access control vulnerability that may allow an authenticated user to escalate privileges to that of an administrator.",
       "score": 9.8,
       "severite": "CRITICAL",
       "date": "2026-12-10T19:20:10.243000+00:00",
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-127238"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
-      "cve": "CVE-2026-132874",
-      "resume": "Adobe Experience Manager Forms JEE is affected by a Server-Side Request Forgery (SSRF) vulnerability that could result in privilege escalation. A low-privileged attacker could exploit this vulnerability to gain unauthorized read and write access to internal resources. Exploitation of this issue doe…",
-      "score": 9.6,
-      "severite": "CRITICAL",
-      "date": "2026-12-08T23:18:20.900000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-132874"
     },
     {
       "source": "NVD",
@@ -1477,16 +1456,6 @@
     {
       "source": "NVD",
       "origine": "int",
-      "cve": "CVE-2026-28334",
-      "resume": "SolarWinds Web Help Desk was found to be affected by a remote code execution vulnerability when an injected malicious payload is processed by the application. User authentication with admin privileges is required.",
-      "score": 9.1,
-      "severite": "CRITICAL",
-      "date": "2026-12-10T19:21:49.837000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-28334"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
       "cve": "CVE-2026-139933",
       "resume": "Improper verification of cryptographic signature in Microsoft Teams SDK allows an unauthorized attacker to perform spoofing over a network.",
       "score": 9.1,
@@ -1506,6 +1475,90 @@
     }
   ],
   "presse": [
+    {
+      "source": "SecurityWeek",
+      "origine": "int",
+      "titre": "Hack of FBI Jobs Portal Compromised Personal Information on at Least 100,000 People, Lawmaker Says",
+      "lien": "https://www.securityweek.com/hack-of-fbi-jobs-portal-compromised-personal-information-on-at-least-100000-people-lawmaker-says/",
+      "date": "2026-12-11T08:15:39+00:00",
+      "resume": "The information of White House personnel, federal judges and congressional staff was compromised. The post Hack of FBI Jobs Portal Compromised Personal Information on at Least 100,000 People, Lawmaker Says appeared first on SecurityWeek .",
+      "attaque": true,
+      "cves": []
+    },
+    {
+      "source": "IT-Connect",
+      "origine": "fr",
+      "titre": "Piratage du FBI par ShinyHunters : au moins 100 000 personnes touchées, à cause d’un correctif oublié",
+      "lien": "https://www.it-connect.fr/piratage-fbi-shinyhunters-100000-victimes/",
+      "date": "2026-12-11T07:52:47+00:00",
+      "resume": "Le piratage du FBI par ShinyHunters a exposé les données d'au moins 100 000 personnes, dont des dossiers de la Maison-Blanche. En cause, un correctif oublié. Le post Piratage du FBI par ShinyHunters : au moins 100 000 personnes touchées, à cause d’un correctif oublié a été publié sur IT-Connect .",
+      "attaque": true,
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "origine": "int",
+      "titre": "Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates",
+      "lien": "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html",
+      "date": "2026-12-11T07:19:57+00:00",
+      "resume": "The iPhone of Thai opposition leader Natthaphong Ruengpanyawut was hacked at least 5 times between February and June with spyware made by Paragon, the University of Toronto's Citizen Lab said in a report published yesterday. Some functions of the spyware, including message theft, were designed to s…",
+      "attaque": true,
+      "cves": []
+    },
+    {
+      "source": "IT-Connect",
+      "origine": "fr",
+      "titre": "IIS : Microsoft corrige en urgence une faille zero-day identifiée dans la foulée de NemesIIS",
+      "lien": "https://www.it-connect.fr/cve-2026-105519-iis-faille-zero-day-correctif-urgence/",
+      "date": "2026-12-11T07:10:05+00:00",
+      "resume": "Microsoft a corrigé en urgence la faille zero-day CVE-2026-105519 dans IIS, déjà exploitée et liée à NemesIIS. Voici comment protéger vos serveurs. Le post IIS : Microsoft corrige en urgence une faille zero-day identifiée dans la foulée de NemesIIS a été publié sur IT-Connect .",
+      "attaque": false,
+      "cves": [
+        "CVE-2026-105519"
+      ]
+    },
+    {
+      "source": "The Hacker News",
+      "origine": "int",
+      "titre": "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass",
+      "lien": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
+      "date": "2026-12-11T07:06:30+00:00",
+      "resume": "Citrix has published security updates to address multiple security flaws in customer-managed NetScaler ADC, NetScaler Gateway, and NetScaler Console products. \"As part of our commitment to continuously improving product security, Cloud Software Group has expanded its secure development lifecycle by…",
+      "attaque": false,
+      "cves": []
+    },
+    {
+      "source": "BleepingComputer",
+      "origine": "int",
+      "titre": "Hackers reportedly breach US Cyber Command, target Pentagon",
+      "lien": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/",
+      "date": "2026-12-11T07:04:46+00:00",
+      "resume": "Unknown attackers recently breached the US Cyber Command (USCYBERCOM), which coordinates US military cyberspace operations and defends Department of Defense networks. [...]",
+      "attaque": true,
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "origine": "int",
+      "titre": "Hackers Use Malicious Chrome Extension to Hijack Bank Transfers and Hide Payment Fraud",
+      "lien": "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html",
+      "date": "2026-12-11T06:35:13+00:00",
+      "resume": "Attackers are using a malicious Chrome extension to take over online banking sessions and quietly reroute victims' money, the Milan-based fraud-prevention company Cleafy said this week. The kit, which the company calls WalletLink, runs inside the browser on a victim's Windows computer and changes t…",
+      "attaque": true,
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "origine": "int",
+      "titre": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
+      "lien": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
+      "date": "2026-12-11T05:03:54+00:00",
+      "resume": "Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Information Services (IIS) that has been exploited in the wild. The vulnerability, CVE-2026-105519 (CVSS score: 8.1), is a case of remote code execution arising from improper resolution of path equ…",
+      "attaque": false,
+      "cves": [
+        "CVE-2026-105519"
+      ]
+    },
     {
       "source": "BleepingComputer",
       "origine": "int",
@@ -1849,18 +1902,6 @@
       "cves": []
     },
     {
-      "source": "SecurityWeek",
-      "origine": "int",
-      "titre": "Cisco Warns of Another Exploited Secure Email Gateway Vulnerability",
-      "lien": "https://www.securityweek.com/cisco-warns-of-another-exploited-secure-email-gateway-vulnerability/",
-      "date": "2026-12-10T07:40:54+00:00",
-      "resume": "The vulnerability, tracked as CVE-2026-131530, can be exploited by an unauthenticated remote attacker to execute arbitrary code with root privileges. The post Cisco Warns of Another Exploited Secure Email Gateway Vulnerability appeared first on SecurityWeek .",
-      "attaque": true,
-      "cves": [
-        "CVE-2026-131530"
-      ]
-    },
-    {
       "source": "BleepingComputer",
       "origine": "int",
       "titre": "Critical NemesIIS Microsoft flaw now widely exploited in attacks",
@@ -1935,16 +1976,6 @@
       "cves": [
         "CVE-2026-136270"
       ]
-    },
-    {
-      "source": "BleepingComputer",
-      "origine": "int",
-      "titre": "HashiCorp confirms Terraform cloud breach, suspends services",
-      "lien": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
-      "date": "2026-12-09T23:05:10+00:00",
-      "resume": "IBM subsidiary HashiCorp has suspended its HCP Terraform cloud services after discovering that attackers gained unauthorized access to the environment, as the company continues to investigate a security breach disclosed earlier this week. [...]",
-      "attaque": true,
-      "cves": []
     },
     {
       "source": "Le Monde Informatique",
@@ -2085,36 +2116,6 @@
       ]
     },
     {
-      "source": "The Hacker News",
-      "origine": "int",
-      "titre": "Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them",
-      "lien": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html",
-      "date": "2026-12-09T06:22:36+00:00",
-      "resume": "Microsoft closed out 2026 with fixes for a record 1,329 security flaws in its products, including two vulnerabilities that have been flagged as publicly known at the time of the release. Of these vulnerabilities, 811 security flaws have been addressed in Windows, 220 in Office, 104 in SQL Server, 7…",
-      "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "The Hacker News",
-      "origine": "int",
-      "titre": "Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs Requiring No Login",
-      "lien": "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html",
-      "date": "2026-12-09T06:22:09+00:00",
-      "resume": "Ivanti, SAP, and WatchGuard released patches yesterday for critical flaws in their enterprise software and firewalls, including three rated a maximum 10.0 on the CVSS scale that need no login to exploit. The most severe allows a remote attacker to run code on Ivanti IT Service Management (ITSM) ser…",
-      "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "The Hacker News",
-      "origine": "int",
-      "titre": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography",
-      "lien": "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html",
-      "date": "2026-12-09T04:52:38+00:00",
-      "resume": "Anthropic on Tuesday announced new safeguards and updated its usage policy to bar its Claude artificial intelligence (AI) models from being used to develop new methods that could be used to break cryptography. \"Starting today, our Usage Policy will prohibit using Claude to develop novel or improved…",
-      "attaque": true,
-      "cves": []
-    },
-    {
       "source": "Krebs on Security",
       "origine": "int",
       "titre": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
@@ -2131,16 +2132,6 @@
       "lien": "https://www.it-connect.fr/patch-tuesday-decembre-2026-recapitulatif/",
       "date": "2026-12-08T21:23:11+00:00",
       "resume": "Microsoft a corrigé 1 327 failles avec le Patch Tuesday de décembre 2026, dont 105 critiques. La zero-day d'Exchange reste sans correctif : voici le récap. Le post Patch Tuesday – Décembre 2026 : 1 327 failles corrigées, mais pas la zero-day d’Exchange a été publié sur IT-Connect .",
-      "attaque": false,
-      "cves": []
-    },
-    {
-      "source": "The Hacker News",
-      "origine": "int",
-      "titre": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
-      "lien": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
-      "date": "2026-12-08T16:41:03+00:00",
-      "resume": "Cybersecurity researchers have disclosed details of an indirect prompt injection (IDPI) campaign spanning 531 domains that transmits Git repository data from a developer machine to a third-party domain. The campaign \"tries to trick AI coding agents into pushing their codebases to a suspicious git s…",
       "attaque": false,
       "cves": []
     },
@@ -2222,56 +2213,6 @@
       "date": "2026-12-08T08:37:35+00:00",
       "resume": "Après une cyberattaque, LG Energy Solution a arrêté ses usines de batteries et reprend sa production après contrôle.",
       "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "ZATAZ",
-      "origine": "fr",
-      "titre": "Des failles dans des pilotes NVIDIA secondent des pirates",
-      "lien": "https://www.zataz.com/des-failles-dans-des-pilotes-nvidia-secondent-des-pirates/",
-      "date": "2026-12-08T08:14:16+00:00",
-      "resume": "NHN Cloud confirme une intrusion liée à des pilotes NVIDIA. L’hébergeur enquête sur les données exposées.",
-      "attaque": false,
-      "cves": []
-    },
-    {
-      "source": "ZATAZ",
-      "origine": "fr",
-      "titre": "Quand l’IA s’attaque aux retraités",
-      "lien": "https://www.zataz.com/quand-lia-sattaque-aux-retraites/",
-      "date": "2026-12-08T08:05:53+00:00",
-      "resume": "Une association de retraités suspend des services en ligne pour renforcer sa sécurité face à l’IA et alerte ses adhérents sur les fraudes.",
-      "attaque": false,
-      "cves": []
-    },
-    {
-      "source": "ZATAZ",
-      "origine": "fr",
-      "titre": "Godfather Tech, la fraude bancaire sur Android",
-      "lien": "https://www.zataz.com/godfather-tech-la-fraude-bancaire-sur-android/",
-      "date": "2026-12-08T07:43:39+00:00",
-      "resume": "Godfather Tech, un kit Android qui imite 182 banques et 38 services crypto ou de paiement... et piégé par l'auteur !",
-      "attaque": false,
-      "cves": []
-    },
-    {
-      "source": "ZATAZ",
-      "origine": "fr",
-      "titre": "Des domaines suspects imitent des sites éducatifs",
-      "lien": "https://www.zataz.com/des-domaines-suspects-imitent-des-sites-educatifs/",
-      "date": "2026-12-08T07:13:33+00:00",
-      "resume": "ZATAZ repère des domaines proches de sites éducatifs. Quels risques de phishing et comment vérifier un courriel ?",
-      "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "IT-Connect",
-      "origine": "fr",
-      "titre": "Telegram : un simple message vocal pouvait pirater votre appareil à cause de cette faille",
-      "lien": "https://www.it-connect.fr/telegram-faille-rce-message-vocal-ffmpeg/",
-      "date": "2026-12-08T05:20:00+00:00",
-      "resume": "Écouter un message vocal Telegram piégé suffisait pour exécuter du code sur votre appareil. Pavel Durov évoque une faille déjà patchée dans FFmpeg. Le post Telegram : un simple message vocal pouvait pirater votre appareil à cause de cette faille a été publié sur IT-Connect .",
-      "attaque": false,
       "cves": []
     }
   ],
