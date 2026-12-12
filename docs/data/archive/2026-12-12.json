@@ -1,12 +1,12 @@
 {
-  "genere_le": "2026-12-12T03:51:47.375800+00:00",
+  "genere_le": "2026-12-12T08:34:50.511936+00:00",
   "fenetre_jours": 3,
   "stats": {
     "urgentes": 1,
     "alertes_certfr": 0,
     "avis_certfr": 9,
     "kev": 5,
-    "cve_critiques": 23,
+    "cve_critiques": 21,
     "attaques": 39
   },
   "priorites": [
@@ -387,36 +387,6 @@
       ],
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-139933",
       "date": "2026-12-10T22:20:31.810000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-28333",
-      "cve": "CVE-2026-28333",
-      "cves": [],
-      "titre": "CVE-2026-28333",
-      "resume": "SolarWinds Web Help Desk was found to be affected by a remote code execution vulnerability when an injected malicious payload is processed by the application. User authentication is required.",
-      "editeur": null,
-      "produit": null,
-      "score": 21,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 9.9"
-        }
-      ],
-      "cvss": 9.9,
-      "epss": 0.023,
-      "epss_percentile": 0.8417,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-28333"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-28333",
-      "date": "2026-12-10T19:21:49.640000+00:00",
       "origines": [
         "int"
       ]
@@ -932,36 +902,6 @@
       ]
     },
     {
-      "cle": "CVE-2026-127238",
-      "cve": "CVE-2026-127238",
-      "cves": [],
-      "titre": "CVE-2026-127238",
-      "resume": "SolarWinds Web Help Desk was found to be affected by a broken access control vulnerability that may allow an authenticated user to escalate privileges to that of an administrator.",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 9.8"
-        }
-      ],
-      "cvss": 9.8,
-      "epss": 0.0138,
-      "epss_percentile": 0.7341,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-127238"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-127238",
-      "date": "2026-12-10T19:20:10.243000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
       "cle": "CVE-2026-149437",
       "cve": "CVE-2026-149437",
       "cves": [],
@@ -1017,6 +957,75 @@
       ],
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-80468",
       "date": "2026-12-10T13:17:57.210000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-136270",
+      "cve": "CVE-2026-136270",
+      "cves": [],
+      "titre": "Linux : cette faille de glibc vieille de 26 ans pourrait permettre une élévation de privilèges (CVE-2026-136270)",
+      "resume": "",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "repandu",
+          "label": "Produit très répandu"
+        },
+        {
+          "code": "medias",
+          "label": "Citée par 2 médias"
+        }
+      ],
+      "cvss": null,
+      "epss": 0.0016,
+      "epss_percentile": 0.0505,
+      "sources": [
+        {
+          "nom": "IT-Connect",
+          "lien": "https://www.it-connect.fr/faille-glibc-cve-2026-136270-output-charset/"
+        },
+        {
+          "nom": "The Hacker News",
+          "lien": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-136270",
+      "date": "2026-12-10T06:00:37+00:00",
+      "origines": [
+        "fr",
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-148486",
+      "cve": "CVE-2026-148486",
+      "cves": [],
+      "titre": "CVE-2026-148486",
+      "resume": "The CI-T10 Auto-Tracking PTZ Conferencing Camera developed by AREC has an Initialization of a Resource with an Insecure Default vulnerability. An unauthenticated remote attacker can read and modify system settings, and reboot the system.",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.8"
+        }
+      ],
+      "cvss": 9.8,
+      "epss": 0.0094,
+      "epss_percentile": 0.6245,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-148486"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-148486",
+      "date": "2026-12-09T09:18:18.583000+00:00",
       "origines": [
         "int"
       ]
@@ -1207,16 +1216,6 @@
     {
       "source": "NVD",
       "origine": "int",
-      "cve": "CVE-2026-28333",
-      "resume": "SolarWinds Web Help Desk was found to be affected by a remote code execution vulnerability when an injected malicious payload is processed by the application. User authentication is required.",
-      "score": 9.9,
-      "severite": "CRITICAL",
-      "date": "2026-12-10T19:21:49.640000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-28333"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
       "cve": "CVE-2026-150314",
       "resume": "Incus before 7.7.0 contains a privilege escalation vulnerability that allows restricted clients, incus-user local users, or OCI image authors to execute code as host root by injecting environment variables into the privileged container start helper. Attackers can set PATH through environment.* keys…",
       "score": 9.9,
@@ -1333,16 +1332,6 @@
       "severite": "CRITICAL",
       "date": "2026-12-10T13:17:57.210000+00:00",
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-80468"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
-      "cve": "CVE-2026-127238",
-      "resume": "SolarWinds Web Help Desk was found to be affected by a broken access control vulnerability that may allow an authenticated user to escalate privileges to that of an administrator.",
-      "score": 9.8,
-      "severite": "CRITICAL",
-      "date": "2026-12-10T19:20:10.243000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-127238"
     },
     {
       "source": "NVD",
@@ -2162,16 +2151,6 @@
       "date": "2026-12-09T14:27:04+00:00",
       "resume": "Cybersecurity researchers have disclosed details of the tenth Industrial Control Systems (ICS)-focused malware that has been used to target internet-exposed Rockwell Automation programmable logic controllers (PLCs) at water, wastewater, oil and gas, and manufacturing sites at scale. The malware has…",
       "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "Le Monde Informatique",
-      "origine": "fr",
-      "titre": "Bruxelles donne six mois à AWS et Azure pour se conformer au DMA",
-      "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/bruxelles-donne-six-mois-a-aws-et-azure-pour-se-conformer-au-dma",
-      "date": "2026-12-09T07:44:36+00:00",
-      "resume": "La Commission européenne impose à Amazon et Microsoft de se conformer au Digital Markets Act sous six mois. L’objectif est de faciliter la migration des entreprises vers d'autres fournisseurs cloud.",
-      "attaque": false,
       "cves": []
     }
   ],
