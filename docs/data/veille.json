@@ -1,24 +1,24 @@
 {
-  "genere_le": "2026-12-11T23:13:23.466333+00:00",
+  "genere_le": "2026-12-12T03:51:47.375800+00:00",
   "fenetre_jours": 3,
   "stats": {
     "urgentes": 1,
     "alertes_certfr": 0,
-    "avis_certfr": 24,
-    "kev": 11,
-    "cve_critiques": 26,
-    "attaques": 40
+    "avis_certfr": 9,
+    "kev": 5,
+    "cve_critiques": 23,
+    "attaques": 39
   },
   "priorites": [
     {
       "cle": "CVE-2026-142748",
       "cve": "CVE-2026-142748",
       "cves": [],
-      "titre": "Microsoft .NET Framework Code Injection Vulnerability",
-      "resume": "Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path processed by an affected application.",
-      "editeur": "Microsoft",
-      "produit": ".NET Framework",
-      "score": 90,
+      "titre": "Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts",
+      "resume": "",
+      "editeur": null,
+      "produit": null,
+      "score": 80,
       "raisons": [
         {
           "code": "kev",
@@ -33,10 +33,6 @@
           "label": "EPSS 100 %"
         },
         {
-          "code": "repandu",
-          "label": "Produit très répandu"
-        },
-        {
           "code": "medias",
           "label": "Citée par 2 médias"
         }
@@ -45,10 +41,6 @@
       "epss": 0.9999,
       "epss_percentile": 0.9999,
       "sources": [
-        {
-          "nom": "CISA KEV",
-          "lien": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
-        },
         {
           "nom": "The Hacker News",
           "lien": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html"
@@ -71,8 +63,8 @@
       "cves": [],
       "titre": "Vulnérabilité dans Cisco Secure Email Gateway (10 décembre 2026)",
       "resume": "Une vulnérabilité a été découverte dans Cisco Secure Email Gateway. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance. Cisco indique que la vulnérabilité CVE-2026-131530 est activement exploitée. L'éditeur fournit un indicateur de compromission à rechercher dans...",
-      "editeur": "Cisco",
-      "produit": "Secure Email Gateway",
+      "editeur": null,
+      "produit": null,
       "score": 60,
       "raisons": [
         {
@@ -100,10 +92,6 @@
       "epss": 0.0997,
       "epss_percentile": 0.9585,
       "sources": [
-        {
-          "nom": "CISA KEV",
-          "lien": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
-        },
         {
           "nom": "CERT-FR",
           "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1719/"
@@ -263,10 +251,10 @@
       "cle": "CVE-2026-144435",
       "cve": "CVE-2026-144435",
       "cves": [],
-      "titre": "F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability",
-      "resume": "F5 AI Guardrails and F5 AI Red Team contains a server-side request forgery vulnerability. When configured with the non-default CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL setting enabled, an authenticated attacker with high-level administrative access may cause the affected system to send HTTP request…",
-      "editeur": "F5",
-      "produit": "AI Guardrails and Red Team",
+      "titre": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
+      "resume": "",
+      "editeur": null,
+      "produit": null,
       "score": 51,
       "raisons": [
         {
@@ -287,88 +275,12 @@
       "epss_percentile": 0.8543,
       "sources": [
         {
-          "nom": "CISA KEV",
-          "lien": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
-        },
-        {
           "nom": "The Hacker News",
           "lien": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html"
         }
       ],
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-144435",
       "date": "2026-12-10T06:25:53+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-145717",
-      "cve": "CVE-2026-145717",
-      "cves": [],
-      "titre": "F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability",
-      "resume": "F5 BIG-IP Access Policy Manager (APM) contains an improper neutralization of directives in dynamically evaluated code vulnerability when APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured. An unauthenticated remote attacker can send crafted requests that cause the T…",
-      "editeur": "F5",
-      "produit": "BIG-IP APM",
-      "score": 48,
-      "raisons": [
-        {
-          "code": "kev",
-          "label": "Exploitée activement"
-        },
-        {
-          "code": "epss",
-          "label": "EPSS 12 %"
-        },
-        {
-          "code": "repandu",
-          "label": "Produit très répandu"
-        }
-      ],
-      "cvss": null,
-      "epss": 0.1246,
-      "epss_percentile": 0.9645,
-      "sources": [
-        {
-          "nom": "CISA KEV",
-          "lien": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-145717",
-      "date": "2026-12-09T00:00:00+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-52910",
-      "cve": "CVE-2026-52910",
-      "cves": [],
-      "titre": "Linux Kernel BPF Reuseport Race Condition Vulnerability",
-      "resume": "Linux Kernel contains a race condition in the BPF reuseport mechanism due to improper synchronization when a cBPF program is detached while existing readers may still access it. This condition can result in use-after-free and memory corruption. An attacker with local access may exploit the vulnerab…",
-      "editeur": "Linux",
-      "produit": "Kernel",
-      "score": 45,
-      "raisons": [
-        {
-          "code": "kev",
-          "label": "Exploitée activement"
-        },
-        {
-          "code": "repandu",
-          "label": "Produit très répandu"
-        }
-      ],
-      "cvss": null,
-      "epss": 0.0036,
-      "epss_percentile": 0.3176,
-      "sources": [
-        {
-          "nom": "CISA KEV",
-          "lien": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-52910",
-      "date": "2026-12-09T00:00:00+00:00",
       "origines": [
         "int"
       ]
@@ -441,70 +353,6 @@
       ],
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-136858",
       "date": "2026-12-10T00:00:00+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-23871",
-      "cve": "CVE-2026-23871",
-      "cves": [],
-      "titre": "Meta Platforms WhatsApp Improper Input Validation Vulnerability",
-      "resume": "Meta Platforms WhatsApp contains an improper input validation that could have caused a target's device to reveal its IP information to an attacker if an attacker sent media from an attacker-controlled URL when a crafted Click to WhatsApp ad-reply message was rendered and displayed in a message thre…",
-      "editeur": "Meta Platforms",
-      "produit": "WhatsApp",
-      "score": 35,
-      "raisons": [
-        {
-          "code": "kev",
-          "label": "Exploitée activement"
-        }
-      ],
-      "cvss": null,
-      "epss": 0.0159,
-      "epss_percentile": 0.7682,
-      "sources": [
-        {
-          "nom": "CISA KEV",
-          "lien": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-23871",
-      "date": "2026-12-09T00:00:00+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-150315",
-      "cve": "CVE-2026-150315",
-      "cves": [],
-      "titre": "CVE-2026-150315",
-      "resume": "Incus from 6.0.0 before 6.0.8 contains a configuration injection vulnerability that allows restricted clients to inject liblxc directives by placing line breaks in instance configuration keys or values. Attackers can embed line feeds or carriage returns in linux.sysctl.*, environment.*, or limits.k…",
-      "editeur": null,
-      "produit": null,
-      "score": 30,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 9.9"
-        },
-        {
-          "code": "repandu",
-          "label": "Produit très répandu"
-        }
-      ],
-      "cvss": 9.9,
-      "epss": null,
-      "epss_percentile": null,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-150315"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-150315",
-      "date": "2026-12-11T20:18:22.113000+00:00",
       "origines": [
         "int"
       ]
@@ -694,31 +542,31 @@
       ]
     },
     {
-      "cle": "CVE-2026-147791",
-      "cve": "CVE-2026-147791",
+      "cle": "CVE-2026-150514",
+      "cve": "CVE-2026-150514",
       "cves": [],
-      "titre": "CVE-2026-147791",
-      "resume": "OpenL Studio before 7.0.0 contains an expression language injection vulnerability in TableEditorDispatcher that allows unauthenticated remote attackers to execute arbitrary code by sending a request to a path containing /tableEditor/ under /faces/pages/public/. The dispatcher matches any request UR…",
+      "titre": "CVE-2026-150514",
+      "resume": "Wollomatic socket-proxy 1.8.0 before 1.13.0 contains an incorrect authorization vulnerability that allows permitted clients to bypass the -allowbindmountfrom restriction because checkBindMountRestrictions inspects only versioned Docker API paths. Attackers can send unversioned POST /containers/crea…",
       "editeur": null,
       "produit": null,
-      "score": 21,
+      "score": 20,
       "raisons": [
         {
           "code": "cvss",
-          "label": "CVSS 9.8"
+          "label": "CVSS 9.6"
         }
       ],
-      "cvss": 9.8,
-      "epss": 0.0203,
-      "epss_percentile": 0.8205,
+      "cvss": 9.6,
+      "epss": null,
+      "epss_percentile": null,
       "sources": [
         {
           "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-147791"
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-150514"
         }
       ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-147791",
-      "date": "2026-12-09T15:18:43.860000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-150514",
+      "date": "2026-12-12T01:17:12.117000+00:00",
       "origines": [
         "int"
       ]
@@ -874,36 +722,6 @@
       ]
     },
     {
-      "cle": "CVE-2026-150339",
-      "cve": "CVE-2026-150339",
-      "cves": [],
-      "titre": "CVE-2026-150339",
-      "resume": "Incus incusd before 7.7.0 lets users confined to restricted projects reach the host because disk, unix and TPM device paths may contain '..', root-run QEMU tools follow guessed disk formats and QCOW2 backing files, and raw.idmap can bypass ID restrictions. Attackers, including local incus-user user…",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 9.9"
-        }
-      ],
-      "cvss": 9.9,
-      "epss": null,
-      "epss_percentile": null,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-150339"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-150339",
-      "date": "2026-12-11T20:18:33.763000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
       "cle": "CVE-2026-150338",
       "cve": "CVE-2026-150338",
       "cves": [],
@@ -1024,11 +842,11 @@
       ]
     },
     {
-      "cle": "CVE-2026-150319",
-      "cve": "CVE-2026-150319",
+      "cle": "CVE-2026-150314",
+      "cve": "CVE-2026-150314",
       "cves": [],
-      "titre": "CVE-2026-150319",
-      "resume": "Incus before 7.7.0 contains a privilege escalation vulnerability that allows restricted project users to mount attacker-built filesystems over any host path by importing a filesystem stream declared as block content. Attackers can set a chosen mount point that ZFS mounts as root persistently, overl…",
+      "titre": "CVE-2026-150314",
+      "resume": "Incus before 7.7.0 contains a privilege escalation vulnerability that allows restricted clients, incus-user local users, or OCI image authors to execute code as host root by injecting environment variables into the privileged container start helper. Attackers can set PATH through environment.* keys…",
       "editeur": null,
       "produit": null,
       "score": 20,
@@ -1044,11 +862,161 @@
       "sources": [
         {
           "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-150319"
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-150314"
         }
       ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-150319",
-      "date": "2026-12-11T20:18:24.193000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-150314",
+      "date": "2026-12-11T20:18:21.603000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-144346",
+      "cve": "CVE-2026-144346",
+      "cves": [],
+      "titre": "CVE-2026-144346",
+      "resume": "The JetAppointment (jet-appointments-booking) plugin for WordPress is vulnerable to PHP Object Injection in all versions up to, and including, 2.5.3 via deserialization of untrusted input in the appointment booking submission. The public booking-form endpoint is reachable without authentication (it…",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.8"
+        }
+      ],
+      "cvss": 9.8,
+      "epss": 0.0145,
+      "epss_percentile": 0.7465,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-144346"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-144346",
+      "date": "2026-12-11T09:17:43.283000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-149991",
+      "cve": "CVE-2026-149991",
+      "cves": [],
+      "titre": "CVE-2026-149991",
+      "resume": "Ocelot through 25.0.3 contains an incorrect comparison vulnerability in IPSecurityPolicy.Security that allows unauthenticated remote attackers to bypass route IPBlockedList restrictions by connecting over dual-stack listeners. Kestrel reports blocked IPv4 clients as IPv4-mapped IPv6 addresses that…",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.1"
+        }
+      ],
+      "cvss": 9.1,
+      "epss": 0.0107,
+      "epss_percentile": 0.665,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-149991"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-149991",
+      "date": "2026-12-11T00:17:21.887000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-127238",
+      "cve": "CVE-2026-127238",
+      "cves": [],
+      "titre": "CVE-2026-127238",
+      "resume": "SolarWinds Web Help Desk was found to be affected by a broken access control vulnerability that may allow an authenticated user to escalate privileges to that of an administrator.",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.8"
+        }
+      ],
+      "cvss": 9.8,
+      "epss": 0.0138,
+      "epss_percentile": 0.7341,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-127238"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-127238",
+      "date": "2026-12-10T19:20:10.243000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-149437",
+      "cve": "CVE-2026-149437",
+      "cves": [],
+      "titre": "CVE-2026-149437",
+      "resume": "SiYuan before 3.9.0 contains a stored cross-site scripting vulnerability that allows attackers to inject markup through an unencoded database field identifier in calendar HTML attributes. Attackers can deliver a crafted .sy.zip import whose field identifier executes script when the calendar view re…",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.6"
+        }
+      ],
+      "cvss": 9.6,
+      "epss": 0.0044,
+      "epss_percentile": 0.3973,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-149437"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-149437",
+      "date": "2026-12-10T15:18:32.310000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-80468",
+      "cve": "CVE-2026-80468",
+      "cves": [],
+      "titre": "CVE-2026-80468",
+      "resume": "Improper neutralization of special elements used in an SQL command ('SQL injection') vulnerability in Talentsoft Yazılım e-BAP allows SQL Injection. This issue affects e-BAP: before 49555.",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.8"
+        }
+      ],
+      "cvss": 9.8,
+      "epss": 0.0073,
+      "epss_percentile": 0.5587,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-80468"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-80468",
+      "date": "2026-12-10T13:17:57.210000+00:00",
       "origines": [
         "int"
       ]
@@ -1146,156 +1114,6 @@
       "date": "2026-12-10T00:00:00+00:00",
       "resume": "De multiples vulnérabilités ont été découvertes dans les produits Fortinet. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance. Fortinet indique que la vulnérabilité...",
       "cves": []
-    },
-    {
-      "source": "CERT-FR",
-      "origine": "fr",
-      "categorie": "avis",
-      "titre": "Multiples vulnérabilités dans Microsoft Office (09 décembre 2026)",
-      "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1698/",
-      "date": "2026-12-09T00:00:00+00:00",
-      "resume": "De multiples vulnérabilités ont été découvertes dans Microsoft Office. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et une atteinte à la confidentialité des données.",
-      "cves": []
-    },
-    {
-      "source": "CERT-FR",
-      "origine": "fr",
-      "categorie": "avis",
-      "titre": "Multiples vulnérabilités dans Microsoft .Net (09 décembre 2026)",
-      "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1699/",
-      "date": "2026-12-09T00:00:00+00:00",
-      "resume": "De multiples vulnérabilités ont été découvertes dans Microsoft .Net. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
-      "cves": []
-    },
-    {
-      "source": "CERT-FR",
-      "origine": "fr",
-      "categorie": "avis",
-      "titre": "Multiples vulnérabilités dans Microsoft Windows (09 décembre 2026)",
-      "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1700/",
-      "date": "2026-12-09T00:00:00+00:00",
-      "resume": "De multiples vulnérabilités ont été découvertes dans Microsoft Windows. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
-      "cves": []
-    },
-    {
-      "source": "CERT-FR",
-      "origine": "fr",
-      "categorie": "avis",
-      "titre": "Multiples vulnérabilités dans Microsoft Azure (09 décembre 2026)",
-      "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1701/",
-      "date": "2026-12-09T00:00:00+00:00",
-      "resume": "De multiples vulnérabilités ont été découvertes dans Microsoft Azure. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
-      "cves": []
-    },
-    {
-      "source": "CERT-FR",
-      "origine": "fr",
-      "categorie": "avis",
-      "titre": "Multiples vulnérabilités dans les produits Microsoft (09 décembre 2026)",
-      "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1702/",
-      "date": "2026-12-09T00:00:00+00:00",
-      "resume": "De multiples vulnérabilités ont été découvertes dans les produits Microsoft. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
-      "cves": []
-    },
-    {
-      "source": "CERT-FR",
-      "origine": "fr",
-      "categorie": "avis",
-      "titre": "Multiples vulnérabilités dans les produits Adobe (09 décembre 2026)",
-      "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1703/",
-      "date": "2026-12-09T00:00:00+00:00",
-      "resume": "De multiples vulnérabilités ont été découvertes dans les produits Adobe. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
-      "cves": []
-    },
-    {
-      "source": "CERT-FR",
-      "origine": "fr",
-      "categorie": "avis",
-      "titre": "Multiples vulnérabilités dans les produits Ivanti (09 décembre 2026)",
-      "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1704/",
-      "date": "2026-12-09T00:00:00+00:00",
-      "resume": "De multiples vulnérabilités ont été découvertes dans les produits Ivanti. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une atteinte à la confidentialité des données et une injection SQL (SQLi).",
-      "cves": []
-    },
-    {
-      "source": "CERT-FR",
-      "origine": "fr",
-      "categorie": "avis",
-      "titre": "Multiples vulnérabilités dans Node.js (09 décembre 2026)",
-      "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1705/",
-      "date": "2026-12-09T00:00:00+00:00",
-      "resume": "De multiples vulnérabilités ont été découvertes dans Node.js. Elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et un contournement de la politique de sécurité.",
-      "cves": []
-    },
-    {
-      "source": "CERT-FR",
-      "origine": "fr",
-      "categorie": "avis",
-      "titre": "Vulnérabilité dans les produits Belden (09 décembre 2026)",
-      "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1706/",
-      "date": "2026-12-09T00:00:00+00:00",
-      "resume": "Une vulnérabilité a été découverte dans les produits Belden. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
-      "cves": []
-    },
-    {
-      "source": "CERT-FR",
-      "origine": "fr",
-      "categorie": "avis",
-      "titre": "Multiples vulnérabilités dans Curl (09 décembre 2026)",
-      "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1707/",
-      "date": "2026-12-09T00:00:00+00:00",
-      "resume": "De multiples vulnérabilités ont été découvertes dans Curl. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et un contournement de la politique de sécurité.",
-      "cves": []
-    },
-    {
-      "source": "CERT-FR",
-      "origine": "fr",
-      "categorie": "avis",
-      "titre": "Multiples vulnérabilités dans Laravel (09 décembre 2026)",
-      "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1708/",
-      "date": "2026-12-09T00:00:00+00:00",
-      "resume": "De multiples vulnérabilités ont été découvertes dans Laravel. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et une injection de code indirecte à distance (XSS).",
-      "cves": []
-    },
-    {
-      "source": "CERT-FR",
-      "origine": "fr",
-      "categorie": "avis",
-      "titre": "Vulnérabilité dans Microsoft Office (09 décembre 2026)",
-      "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1709/",
-      "date": "2026-12-09T00:00:00+00:00",
-      "resume": "Une vulnérabilité a été découverte dans Microsoft Office. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance et un déni de service à distance.",
-      "cves": []
-    },
-    {
-      "source": "CERT-FR",
-      "origine": "fr",
-      "categorie": "avis",
-      "titre": "Multiples vulnérabilités dans Microsoft Windows (09 décembre 2026)",
-      "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1710/",
-      "date": "2026-12-09T00:00:00+00:00",
-      "resume": "De multiples vulnérabilités ont été découvertes dans Microsoft Windows. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et une atteinte à la confidentialité des données.",
-      "cves": []
-    },
-    {
-      "source": "CERT-FR",
-      "origine": "fr",
-      "categorie": "avis",
-      "titre": "Multiples vulnérabilités dans les produits Microsoft (09 décembre 2026)",
-      "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1711/",
-      "date": "2026-12-09T00:00:00+00:00",
-      "resume": "De multiples vulnérabilités ont été découvertes dans les produits Microsoft. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et un contournement de la politique de sécurité.",
-      "cves": []
-    },
-    {
-      "source": "CERT-FR",
-      "origine": "fr",
-      "categorie": "avis",
-      "titre": "Multiples vulnérabilités dans les produits F5 (09 décembre 2026)",
-      "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1712/",
-      "date": "2026-12-09T00:00:00+00:00",
-      "resume": "De multiples vulnérabilités ont été découvertes dans les produits F5. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confidentialité des données. F5 indique que les vulnérabilités...",
-      "cves": []
     }
   ],
   "kev": [
@@ -1363,84 +1181,6 @@
       "date": "2026-12-10T00:00:00+00:00",
       "ransomware": false,
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519"
-    },
-    {
-      "source": "CISA KEV",
-      "origine": "int",
-      "cve": "CVE-2026-23871",
-      "titre": "Meta Platforms WhatsApp Improper Input Validation Vulnerability",
-      "editeur": "Meta Platforms",
-      "produit": "WhatsApp",
-      "resume": "Meta Platforms WhatsApp contains an improper input validation that could have caused a target's device to reveal its IP information to an attacker if an attacker sent media from an attacker-controlled URL when a crafted Click to WhatsApp ad-reply message was rendered and displayed in a message thre…",
-      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triag…",
-      "date": "2026-12-09T00:00:00+00:00",
-      "ransomware": false,
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-23871"
-    },
-    {
-      "source": "CISA KEV",
-      "origine": "int",
-      "cve": "CVE-2026-52910",
-      "titre": "Linux Kernel BPF Reuseport Race Condition Vulnerability",
-      "editeur": "Linux",
-      "produit": "Kernel",
-      "resume": "Linux Kernel contains a race condition in the BPF reuseport mechanism due to improper synchronization when a cBPF program is detached while existing readers may still access it. This condition can result in use-after-free and memory corruption. An attacker with local access may exploit the vulnerab…",
-      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triag…",
-      "date": "2026-12-09T00:00:00+00:00",
-      "ransomware": false,
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-52910"
-    },
-    {
-      "source": "CISA KEV",
-      "origine": "int",
-      "cve": "CVE-2026-142748",
-      "titre": "Microsoft .NET Framework Code Injection Vulnerability",
-      "editeur": "Microsoft",
-      "produit": ".NET Framework",
-      "resume": "Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path processed by an affected application.",
-      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triag…",
-      "date": "2026-12-09T00:00:00+00:00",
-      "ransomware": true,
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748"
-    },
-    {
-      "source": "CISA KEV",
-      "origine": "int",
-      "cve": "CVE-2026-145717",
-      "titre": "F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability",
-      "editeur": "F5",
-      "produit": "BIG-IP APM",
-      "resume": "F5 BIG-IP Access Policy Manager (APM) contains an improper neutralization of directives in dynamically evaluated code vulnerability when APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured. An unauthenticated remote attacker can send crafted requests that cause the T…",
-      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triag…",
-      "date": "2026-12-09T00:00:00+00:00",
-      "ransomware": false,
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-145717"
-    },
-    {
-      "source": "CISA KEV",
-      "origine": "int",
-      "cve": "CVE-2026-144435",
-      "titre": "F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability",
-      "editeur": "F5",
-      "produit": "AI Guardrails and Red Team",
-      "resume": "F5 AI Guardrails and F5 AI Red Team contains a server-side request forgery vulnerability. When configured with the non-default CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL setting enabled, an authenticated attacker with high-level administrative access may cause the affected system to send HTTP request…",
-      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triag…",
-      "date": "2026-12-09T00:00:00+00:00",
-      "ransomware": false,
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-144435"
-    },
-    {
-      "source": "CISA KEV",
-      "origine": "int",
-      "cve": "CVE-2026-131530",
-      "titre": "Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability",
-      "editeur": "Cisco",
-      "produit": "Secure Email Gateway",
-      "resume": "Cisco AsyncOS Software for Cisco Secure Email Gateway contains an improper neutralization of directives in dynamically evaluated code vulnerability in the Anti-Spam engine's email-header parsing logic. An unauthenticated remote attacker can send a crafted email containing arbitrary code in certain…",
-      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triag…",
-      "date": "2026-12-09T00:00:00+00:00",
-      "ransomware": false,
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-131530"
     }
   ],
   "nvd": [
@@ -1487,26 +1227,6 @@
     {
       "source": "NVD",
       "origine": "int",
-      "cve": "CVE-2026-150315",
-      "resume": "Incus from 6.0.0 before 6.0.8 contains a configuration injection vulnerability that allows restricted clients to inject liblxc directives by placing line breaks in instance configuration keys or values. Attackers can embed line feeds or carriage returns in linux.sysctl.*, environment.*, or limits.k…",
-      "score": 9.9,
-      "severite": "CRITICAL",
-      "date": "2026-12-11T20:18:22.113000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-150315"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
-      "cve": "CVE-2026-150319",
-      "resume": "Incus before 7.7.0 contains a privilege escalation vulnerability that allows restricted project users to mount attacker-built filesystems over any host path by importing a filesystem stream declared as block content. Attackers can set a chosen mount point that ZFS mounts as root persistently, overl…",
-      "score": 9.9,
-      "severite": "CRITICAL",
-      "date": "2026-12-11T20:18:24.193000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-150319"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
       "cve": "CVE-2026-150320",
       "resume": "Incus before 7.7.0 contains a privilege escalation vulnerability that allows restricted project users to read and write host devices by opening device nodes through the root file transfer helper. Attackers can import images or backups containing block or character device nodes, then use file pull o…",
       "score": 9.9,
@@ -1533,16 +1253,6 @@
       "severite": "CRITICAL",
       "date": "2026-12-11T20:18:33.543000+00:00",
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-150338"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
-      "cve": "CVE-2026-150339",
-      "resume": "Incus incusd before 7.7.0 lets users confined to restricted projects reach the host because disk, unix and TPM device paths may contain '..', root-run QEMU tools follow guessed disk formats and QCOW2 backing files, and raw.idmap can bypass ID restrictions. Attackers, including local incus-user user…",
-      "score": 9.9,
-      "severite": "CRITICAL",
-      "date": "2026-12-11T20:18:33.763000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-150339"
     },
     {
       "source": "NVD",
@@ -1593,16 +1303,6 @@
       "severite": "CRITICAL",
       "date": "2026-12-09T09:18:18.583000+00:00",
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-148486"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
-      "cve": "CVE-2026-147791",
-      "resume": "OpenL Studio before 7.0.0 contains an expression language injection vulnerability in TableEditorDispatcher that allows unauthenticated remote attackers to execute arbitrary code by sending a request to a path containing /tableEditor/ under /faces/pages/public/. The dispatcher matches any request UR…",
-      "score": 9.8,
-      "severite": "CRITICAL",
-      "date": "2026-12-09T15:18:43.860000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-147791"
     },
     {
       "source": "NVD",
@@ -1673,6 +1373,16 @@
       "severite": "CRITICAL",
       "date": "2026-12-10T15:18:32.310000+00:00",
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-149437"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-150514",
+      "resume": "Wollomatic socket-proxy 1.8.0 before 1.13.0 contains an incorrect authorization vulnerability that allows permitted clients to bypass the -allowbindmountfrom restriction because checkBindMountRestrictions inspects only versioned Docker API paths. Attackers can send unversioned POST /containers/crea…",
+      "score": 9.6,
+      "severite": "CRITICAL",
+      "date": "2026-12-12T01:17:12.117000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-150514"
     },
     {
       "source": "NVD",
@@ -2462,16 +2172,6 @@
       "date": "2026-12-09T07:44:36+00:00",
       "resume": "La Commission européenne impose à Amazon et Microsoft de se conformer au Digital Markets Act sous six mois. L’objectif est de faciliter la migration des entreprises vers d'autres fournisseurs cloud.",
       "attaque": false,
-      "cves": []
-    },
-    {
-      "source": "Krebs on Security",
-      "origine": "int",
-      "titre": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
-      "lien": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
-      "date": "2026-12-09T00:42:14+00:00",
-      "resume": "Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attackers are exploiting a critical, as-yet unpatched bug in Outlook Web Access to read or send email from…",
-      "attaque": true,
       "cves": []
     }
   ],
