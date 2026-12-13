@@ -1,12 +1,12 @@
 {
-  "genere_le": "2026-12-12T21:56:18.618952+00:00",
+  "genere_le": "2026-12-13T02:29:47.683427+00:00",
   "fenetre_jours": 3,
   "stats": {
     "urgentes": 1,
     "alertes_certfr": 0,
-    "avis_certfr": 9,
-    "kev": 5,
-    "cve_critiques": 24,
+    "avis_certfr": 0,
+    "kev": 1,
+    "cve_critiques": 25,
     "attaques": 37
   },
   "priorites": [
@@ -56,10 +56,10 @@
       "cle": "CVE-2026-105519",
       "cve": "CVE-2026-105519",
       "cves": [],
-      "titre": "Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
-      "resume": "Microsoft Windows Internet Information Services (IIS) contains an improper resolution of path equivalence vulnerability that allows an unauthenticated attacker to execute code over a network. Successful exploitation requires an affected application to use ASP.NET Forms authentication and configurat…",
-      "editeur": "Microsoft",
-      "produit": "Windows",
+      "titre": "IIS : Microsoft corrige en urgence une faille zero-day identifiée dans la foulée de NemesIIS",
+      "resume": "",
+      "editeur": null,
+      "produit": null,
       "score": 69,
       "raisons": [
         {
@@ -84,10 +84,6 @@
       "epss_percentile": 0.991,
       "sources": [
         {
-          "nom": "CISA KEV",
-          "lien": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
-        },
-        {
           "nom": "IT-Connect",
           "lien": "https://www.it-connect.fr/cve-2026-105519-iis-faille-zero-day-correctif-urgence/"
         },
@@ -107,10 +103,10 @@
       "cle": "CVE-2026-0342",
       "cve": "CVE-2026-0342",
       "cves": [],
-      "titre": "Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability",
-      "resume": "Palo Alto Networks PAN-OS contains an improper verification of cryptographic signature vulnerability in SAML authentication that allows an unauthenticated attacker to cause a denial of service or cause the affected firewall to make unauthorized requests to internal services.",
-      "editeur": "Palo Alto Networks",
-      "produit": "PAN-OS",
+      "titre": "Palo Alto Firewalls Targeted via Newly Patched SAML Vulnerability",
+      "resume": "",
+      "editeur": null,
+      "produit": null,
       "score": 55,
       "raisons": [
         {
@@ -131,10 +127,6 @@
       "epss_percentile": 0.7719,
       "sources": [
         {
-          "nom": "CISA KEV",
-          "lien": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
-        },
-        {
           "nom": "SecurityWeek",
           "lien": "https://www.securityweek.com/palo-alto-firewalls-targeted-via-newly-patched-saml-vulnerability/"
         },
@@ -150,55 +142,13 @@
       ]
     },
     {
-      "cle": "CVE-2026-131530",
-      "cve": "CVE-2026-131530",
-      "cves": [],
-      "titre": "Vulnérabilité dans Cisco Secure Email Gateway (10 décembre 2026)",
-      "resume": "Une vulnérabilité a été découverte dans Cisco Secure Email Gateway. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance. Cisco indique que la vulnérabilité CVE-2026-131530 est activement exploitée. L'éditeur fournit un indicateur de compromission à rechercher dans...",
-      "editeur": null,
-      "produit": null,
-      "score": 55,
-      "raisons": [
-        {
-          "code": "kev",
-          "label": "Exploitée activement"
-        },
-        {
-          "code": "avis",
-          "label": "Avis CERT-FR"
-        },
-        {
-          "code": "epss",
-          "label": "EPSS 10 %"
-        },
-        {
-          "code": "repandu",
-          "label": "Produit très répandu"
-        }
-      ],
-      "cvss": null,
-      "epss": 0.0997,
-      "epss_percentile": 0.9585,
-      "sources": [
-        {
-          "nom": "CERT-FR",
-          "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1719/"
-        }
-      ],
-      "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1719/",
-      "date": "2026-12-10T00:00:00+00:00",
-      "origines": [
-        "fr"
-      ]
-    },
-    {
       "cle": "CVE-2026-147577",
       "cve": "CVE-2026-147577",
       "cves": [],
-      "titre": "Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
-      "resume": "Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability that allows an unauthenticated attacker to execute administrative commands on the affected device via crafted HTTP or HTTPS requests.",
-      "editeur": "Fortinet",
-      "produit": "FortiAnalyzer and FortiManager",
+      "titre": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
+      "resume": "",
+      "editeur": null,
+      "produit": null,
       "score": 51,
       "raisons": [
         {
@@ -218,10 +168,6 @@
       "epss": 0.04,
       "epss_percentile": 0.9106,
       "sources": [
-        {
-          "nom": "CISA KEV",
-          "lien": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
-        },
         {
           "nom": "The Hacker News",
           "lien": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html"
@@ -305,40 +251,6 @@
       ],
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-140097",
       "date": "2026-12-11T16:41:37+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-136858",
-      "cve": "CVE-2026-136858",
-      "cves": [],
-      "titre": "JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability",
-      "resume": "JetBrains TeamCity On-Premises contains an authorization bypass through user-controlled key vulnerability in build-agent registration that allows an unauthenticated remote attacker to impersonate and take over an authorized build agent. Successful exploitation may allow an attacker to intercept bui…",
-      "editeur": "JetBrains",
-      "produit": "TeamCity",
-      "score": 38,
-      "raisons": [
-        {
-          "code": "kev",
-          "label": "Exploitée activement"
-        },
-        {
-          "code": "epss",
-          "label": "EPSS 11 %"
-        }
-      ],
-      "cvss": null,
-      "epss": 0.1079,
-      "epss_percentile": 0.9608,
-      "sources": [
-        {
-          "nom": "CISA KEV",
-          "lien": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-136858",
-      "date": "2026-12-10T00:00:00+00:00",
       "origines": [
         "int"
       ]
@@ -438,31 +350,61 @@
       ]
     },
     {
-      "cle": "CVE-2026-149132",
-      "cve": "CVE-2026-149132",
+      "cle": "CVE-2026-150458",
+      "cve": "CVE-2026-150458",
       "cves": [],
-      "titre": "CVE-2026-149132",
-      "resume": "OmniRoute before v3.8.52 contains an OS command injection vulnerability in the ACP registry's tokenizeVersionCommand function, which allows attackers to bypass the version-probe argument restriction by using backslash-escaped sequences that fold multiple arguments into a single token. Attackers can…",
+      "titre": "CVE-2026-150458",
+      "resume": "A security flaw has been discovered in BlackVue K970X Plus 1.003. Impacted is the function main of the file /res/System/www/blackvue_gps.cgi. The manipulation of the argument del results in stack-based buffer overflow. It is possible to launch the attack remotely. The exploit has been released to t…",
       "editeur": null,
       "produit": null,
-      "score": 21,
+      "score": 20,
       "raisons": [
         {
           "code": "cvss",
-          "label": "CVSS 9.8"
+          "label": "CVSS 10.0"
         }
       ],
-      "cvss": 9.8,
-      "epss": 0.0253,
-      "epss_percentile": 0.8567,
+      "cvss": 10.0,
+      "epss": null,
+      "epss_percentile": null,
       "sources": [
         {
           "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-149132"
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-150458"
         }
       ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-149132",
-      "date": "2026-12-09T22:17:56.793000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-150458",
+      "date": "2026-12-13T02:18:03.613000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-150454",
+      "cve": "CVE-2026-150454",
+      "cves": [],
+      "titre": "CVE-2026-150454",
+      "resume": "A vulnerability has been found in NASA Core Flight System up to 7.0.2-rc2-oss. Affected by this issue is the function TO_LAB_ProcessGroundCommand of the file apps/to_lab/fsw/src/to_lab_dispatch.c. Such manipulation leads to improper input validation. The attack can be executed remotely. The exploit…",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 10.0"
+        }
+      ],
+      "cvss": 10.0,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-150454"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-150454",
+      "date": "2026-12-13T02:18:02.543000+00:00",
       "origines": [
         "int"
       ]
@@ -1006,102 +948,39 @@
       "origines": [
         "int"
       ]
-    }
-  ],
-  "certfr": [
-    {
-      "source": "CERT-FR",
-      "origine": "fr",
-      "categorie": "avis",
-      "titre": "Multiples vulnérabilités dans Xen (10 décembre 2026)",
-      "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1713/",
-      "date": "2026-12-10T00:00:00+00:00",
-      "resume": "De multiples vulnérabilités ont été découvertes dans Xen. Elles permettent à un attaquant de provoquer une élévation de privilèges, un déni de service à distance et une atteinte à la confidentialité des données.",
-      "cves": []
     },
     {
-      "source": "CERT-FR",
-      "origine": "fr",
-      "categorie": "avis",
-      "titre": "Multiples vulnérabilités dans Apache HTTP Server (10 décembre 2026)",
-      "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1714/",
-      "date": "2026-12-10T00:00:00+00:00",
-      "resume": "De multiples vulnérabilités ont été découvertes dans Apache HTTP Server. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
-      "cves": []
-    },
-    {
-      "source": "CERT-FR",
-      "origine": "fr",
-      "categorie": "avis",
-      "titre": "Multiples vulnérabilités dans LibreNMS (10 décembre 2026)",
-      "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1715/",
-      "date": "2026-12-10T00:00:00+00:00",
-      "resume": "De multiples vulnérabilités ont été découvertes dans LibreNMS. Elles permettent à un attaquant de provoquer une atteinte à la confidentialité des données, une injection de code indirecte à distance (XSS) et un contournement de la politique de sécurité.",
-      "cves": []
-    },
-    {
-      "source": "CERT-FR",
-      "origine": "fr",
-      "categorie": "avis",
-      "titre": "Multiples vulnérabilités dans les produits Palo Alto Networks (10 décembre 2026)",
-      "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1716/",
-      "date": "2026-12-10T00:00:00+00:00",
-      "resume": "De multiples vulnérabilités ont été découvertes dans les produits Palo Alto Networks. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confidentialité des données. Palo Alto Networks...",
-      "cves": []
-    },
-    {
-      "source": "CERT-FR",
-      "origine": "fr",
-      "categorie": "avis",
-      "titre": "Multiples vulnérabilités dans Traefik (10 décembre 2026)",
-      "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1717/",
-      "date": "2026-12-10T00:00:00+00:00",
-      "resume": "De multiples vulnérabilités ont été découvertes dans Traefik. Elles permettent à un attaquant de provoquer un contournement de la politique de sécurité.",
-      "cves": []
-    },
-    {
-      "source": "CERT-FR",
-      "origine": "fr",
-      "categorie": "avis",
-      "titre": "Vulnérabilité dans Cisco Secure Email Gateway (10 décembre 2026)",
-      "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1719/",
-      "date": "2026-12-10T00:00:00+00:00",
-      "resume": "Une vulnérabilité a été découverte dans Cisco Secure Email Gateway. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance. Cisco indique que la vulnérabilité CVE-2026-131530 est activement exploitée. L'éditeur fournit un indicateur de compromission à rechercher dans...",
-      "cves": [
-        "CVE-2026-131530"
+      "cle": "CVE-2026-149437",
+      "cve": "CVE-2026-149437",
+      "cves": [],
+      "titre": "CVE-2026-149437",
+      "resume": "SiYuan before 3.9.0 contains a stored cross-site scripting vulnerability that allows attackers to inject markup through an unencoded database field identifier in calendar HTML attributes. Attackers can deliver a crafted .sy.zip import whose field identifier executes script when the calendar view re…",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.6"
+        }
+      ],
+      "cvss": 9.6,
+      "epss": 0.0044,
+      "epss_percentile": 0.3971,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-149437"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-149437",
+      "date": "2026-12-10T15:18:32.310000+00:00",
+      "origines": [
+        "int"
       ]
-    },
-    {
-      "source": "CERT-FR",
-      "origine": "fr",
-      "categorie": "avis",
-      "titre": "Multiples vulnérabilités dans MongoDB (10 décembre 2026)",
-      "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1720/",
-      "date": "2026-12-10T00:00:00+00:00",
-      "resume": "De multiples vulnérabilités ont été découvertes dans MongoDB. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données.",
-      "cves": []
-    },
-    {
-      "source": "CERT-FR",
-      "origine": "fr",
-      "categorie": "avis",
-      "titre": "Multiples vulnérabilités dans Papercut (10 décembre 2026)",
-      "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1721/",
-      "date": "2026-12-10T00:00:00+00:00",
-      "resume": "De multiples vulnérabilités ont été découvertes dans Papercut. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et une atteinte à la confidentialité des données.",
-      "cves": []
-    },
-    {
-      "source": "CERT-FR",
-      "origine": "fr",
-      "categorie": "avis",
-      "titre": "Multiples vulnérabilités dans les produits Fortinet (10 décembre 2026)",
-      "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1718/",
-      "date": "2026-12-10T00:00:00+00:00",
-      "resume": "De multiples vulnérabilités ont été découvertes dans les produits Fortinet. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance. Fortinet indique que la vulnérabilité...",
-      "cves": []
     }
   ],
+  "certfr": [],
   "kev": [
     {
       "source": "CISA KEV",
@@ -1115,58 +994,6 @@
       "date": "2026-12-11T00:00:00+00:00",
       "ransomware": false,
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-140097"
-    },
-    {
-      "source": "CISA KEV",
-      "origine": "int",
-      "cve": "CVE-2026-136858",
-      "titre": "JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability",
-      "editeur": "JetBrains",
-      "produit": "TeamCity",
-      "resume": "JetBrains TeamCity On-Premises contains an authorization bypass through user-controlled key vulnerability in build-agent registration that allows an unauthenticated remote attacker to impersonate and take over an authorized build agent. Successful exploitation may allow an attacker to intercept bui…",
-      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triag…",
-      "date": "2026-12-10T00:00:00+00:00",
-      "ransomware": false,
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-136858"
-    },
-    {
-      "source": "CISA KEV",
-      "origine": "int",
-      "cve": "CVE-2026-147577",
-      "titre": "Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
-      "editeur": "Fortinet",
-      "produit": "FortiAnalyzer and FortiManager",
-      "resume": "Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability that allows an unauthenticated attacker to execute administrative commands on the affected device via crafted HTTP or HTTPS requests.",
-      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triag…",
-      "date": "2026-12-10T00:00:00+00:00",
-      "ransomware": false,
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-147577"
-    },
-    {
-      "source": "CISA KEV",
-      "origine": "int",
-      "cve": "CVE-2026-0342",
-      "titre": "Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability",
-      "editeur": "Palo Alto Networks",
-      "produit": "PAN-OS",
-      "resume": "Palo Alto Networks PAN-OS contains an improper verification of cryptographic signature vulnerability in SAML authentication that allows an unauthenticated attacker to cause a denial of service or cause the affected firewall to make unauthorized requests to internal services.",
-      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triag…",
-      "date": "2026-12-10T00:00:00+00:00",
-      "ransomware": false,
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-0342"
-    },
-    {
-      "source": "CISA KEV",
-      "origine": "int",
-      "cve": "CVE-2026-105519",
-      "titre": "Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
-      "editeur": "Microsoft",
-      "produit": "Windows",
-      "resume": "Microsoft Windows Internet Information Services (IIS) contains an improper resolution of path equivalence vulnerability that allows an unauthenticated attacker to execute code over a network. Successful exploitation requires an affected application to use ASP.NET Forms authentication and configurat…",
-      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triag…",
-      "date": "2026-12-10T00:00:00+00:00",
-      "ransomware": false,
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519"
     }
   ],
   "nvd": [
@@ -1199,6 +1026,26 @@
       "severite": "CRITICAL",
       "date": "2026-12-12T17:19:19.910000+00:00",
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-150421"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-150454",
+      "resume": "A vulnerability has been found in NASA Core Flight System up to 7.0.2-rc2-oss. Affected by this issue is the function TO_LAB_ProcessGroundCommand of the file apps/to_lab/fsw/src/to_lab_dispatch.c. Such manipulation leads to improper input validation. The attack can be executed remotely. The exploit…",
+      "score": 10.0,
+      "severite": "CRITICAL",
+      "date": "2026-12-13T02:18:02.543000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-150454"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-150458",
+      "resume": "A security flaw has been discovered in BlackVue K970X Plus 1.003. Impacted is the function main of the file /res/System/www/blackvue_gps.cgi. The manipulation of the argument del results in stack-based buffer overflow. It is possible to launch the attack remotely. The exploit has been released to t…",
+      "score": 10.0,
+      "severite": "CRITICAL",
+      "date": "2026-12-13T02:18:03.613000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-150458"
     },
     {
       "source": "NVD",
@@ -1289,16 +1136,6 @@
       "severite": "CRITICAL",
       "date": "2026-12-12T19:19:44.563000+00:00",
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-130877"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
-      "cve": "CVE-2026-149132",
-      "resume": "OmniRoute before v3.8.52 contains an OS command injection vulnerability in the ACP registry's tokenizeVersionCommand function, which allows attackers to bypass the version-probe argument restriction by using backslash-escaped sequences that fold multiple arguments into a single token. Attackers can…",
-      "score": 9.8,
-      "severite": "CRITICAL",
-      "date": "2026-12-09T22:17:56.793000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-149132"
     },
     {
       "source": "NVD",
