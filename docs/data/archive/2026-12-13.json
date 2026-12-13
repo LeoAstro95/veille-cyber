@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-13T02:29:47.683427+00:00",
+  "genere_le": "2026-12-13T06:44:34.335807+00:00",
   "fenetre_jours": 3,
   "stats": {
     "urgentes": 1,
@@ -7,7 +7,7 @@
     "avis_certfr": 0,
     "kev": 1,
     "cve_critiques": 25,
-    "attaques": 37
+    "attaques": 35
   },
   "priorites": [
     {
@@ -175,44 +175,6 @@
       ],
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-147577",
       "date": "2026-12-10T18:44:25+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-144435",
-      "cve": "CVE-2026-144435",
-      "cves": [],
-      "titre": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
-      "resume": "",
-      "editeur": null,
-      "produit": null,
-      "score": 51,
-      "raisons": [
-        {
-          "code": "kev",
-          "label": "Exploitée activement"
-        },
-        {
-          "code": "repandu",
-          "label": "Produit très répandu"
-        },
-        {
-          "code": "medias",
-          "label": "Citée par 1 média"
-        }
-      ],
-      "cvss": null,
-      "epss": 0.0249,
-      "epss_percentile": 0.8545,
-      "sources": [
-        {
-          "nom": "The Hacker News",
-          "lien": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-144435",
-      "date": "2026-12-10T06:25:53+00:00",
       "origines": [
         "int"
       ]
@@ -975,6 +937,36 @@
       ],
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-149437",
       "date": "2026-12-10T15:18:32.310000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-80468",
+      "cve": "CVE-2026-80468",
+      "cves": [],
+      "titre": "CVE-2026-80468",
+      "resume": "Improper neutralization of special elements used in an SQL command ('SQL injection') vulnerability in Talentsoft Yazılım e-BAP allows SQL Injection. This issue affects e-BAP: before 49555.",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.8"
+        }
+      ],
+      "cvss": 9.8,
+      "epss": 0.0073,
+      "epss_percentile": 0.5587,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-80468"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-80468",
+      "date": "2026-12-10T13:17:57.210000+00:00",
       "origines": [
         "int"
       ]
@@ -1926,50 +1918,6 @@
       "resume": "A critical flaw in Apache HTTP Server's HTTP/2 module allows a remote attacker to corrupt the server's memory, crash one of its child processes, and potentially lead to remote code execution. Only servers that have HTTP/2 turned on and that perform reverse DNS lookups of a client's address are affe…",
       "attaque": true,
       "cves": []
-    },
-    {
-      "source": "Le Monde Informatique",
-      "origine": "fr",
-      "titre": "Cyberattaques : le modèle ouvert Kimi K3.1 Pro rivalise avec Claude Mythos 5",
-      "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-le-modele-ouvert-kimi-k3-1-pro-rivalise-avec-claude-mythos-5",
-      "date": "2026-12-10T06:42:44+00:00",
-      "resume": "Le modèle d'intelligence artificielle Kimi K3.1 Pro, développé par le chinois Moonshot AI, affiche des capacités offensives comparables à celles de Claude Mythos 5 d'Anthropic dans plusieurs simulations de cyberattaques. Selon l'AI Security Institute britannique, il parvient à compromettre des rése…",
-      "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "The Hacker News",
-      "origine": "int",
-      "titre": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
-      "lien": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html",
-      "date": "2026-12-10T06:41:22+00:00",
-      "resume": "Threat actors have been observed attempting to break into Ivanti IT Service Management (ITSM) and execute arbitrary code, according to telemetry data from Previdian. The threat intelligence firm said it observed an exploitation attempt targeting Ivanti ITSM through its global honeypot network. The…",
-      "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "The Hacker News",
-      "origine": "int",
-      "titre": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
-      "lien": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
-      "date": "2026-12-10T06:25:53+00:00",
-      "resume": "Two security vulnerabilities impacting F5 BIG-IP Access Policy Manager (APM), AI Guardrails, and AI Red Team have come under active exploitation, F5 said Wednesday. The first of the two flaws is CVE-2026-144435 (CVSS v3 score: 6.5/CVSS v4 score: 8.5), which affects the Web Interface of F5 AI Guardr…",
-      "attaque": false,
-      "cves": [
-        "CVE-2026-144435"
-      ]
-    },
-    {
-      "source": "IT-Connect",
-      "origine": "fr",
-      "titre": "Linux : cette faille de glibc vieille de 26 ans pourrait permettre une élévation de privilèges (CVE-2026-136270)",
-      "lien": "https://www.it-connect.fr/faille-glibc-cve-2026-136270-output-charset/",
-      "date": "2026-12-10T06:00:37+00:00",
-      "resume": "Une faille vieille de 26 ans dans glibc (CVE-2026-136270) pourrait permettre une élévation de privilèges sur Linux via les programmes setuid. Voici l'essentiel. Le post Linux : cette faille de glibc vieille de 26 ans pourrait permettre une élévation de privilèges (CVE-2026-136270) a été publié sur…",
-      "attaque": false,
-      "cves": [
-        "CVE-2026-136270"
-      ]
     }
   ],
   "erreurs": []
