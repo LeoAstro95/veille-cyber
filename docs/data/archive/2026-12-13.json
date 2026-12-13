@@ -1,57 +1,15 @@
 {
-  "genere_le": "2026-12-13T06:44:34.335807+00:00",
+  "genere_le": "2026-12-13T21:16:02.694644+00:00",
   "fenetre_jours": 3,
   "stats": {
-    "urgentes": 1,
+    "urgentes": 0,
     "alertes_certfr": 0,
     "avis_certfr": 0,
     "kev": 1,
     "cve_critiques": 25,
-    "attaques": 35
+    "attaques": 28
   },
   "priorites": [
-    {
-      "cle": "CVE-2026-142748",
-      "cve": "CVE-2026-142748",
-      "cves": [],
-      "titre": "Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts",
-      "resume": "",
-      "editeur": null,
-      "produit": null,
-      "score": 75,
-      "raisons": [
-        {
-          "code": "kev",
-          "label": "Exploitée activement"
-        },
-        {
-          "code": "ransomware",
-          "label": "Utilisée par des ransomwares"
-        },
-        {
-          "code": "epss",
-          "label": "EPSS 100 %"
-        },
-        {
-          "code": "medias",
-          "label": "Citée par 1 média"
-        }
-      ],
-      "cvss": null,
-      "epss": 0.9999,
-      "epss_percentile": 0.9999,
-      "sources": [
-        {
-          "nom": "The Hacker News",
-          "lien": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748",
-      "date": "2026-12-10T14:00:57+00:00",
-      "origines": [
-        "int"
-      ]
-    },
     {
       "cle": "CVE-2026-105519",
       "cve": "CVE-2026-105519",
@@ -107,49 +65,7 @@
       "resume": "",
       "editeur": null,
       "produit": null,
-      "score": 55,
-      "raisons": [
-        {
-          "code": "kev",
-          "label": "Exploitée activement"
-        },
-        {
-          "code": "repandu",
-          "label": "Produit très répandu"
-        },
-        {
-          "code": "medias",
-          "label": "Citée par 2 médias"
-        }
-      ],
-      "cvss": null,
-      "epss": 0.0161,
-      "epss_percentile": 0.7719,
-      "sources": [
-        {
-          "nom": "SecurityWeek",
-          "lien": "https://www.securityweek.com/palo-alto-firewalls-targeted-via-newly-patched-saml-vulnerability/"
-        },
-        {
-          "nom": "The Hacker News",
-          "lien": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-0342",
-      "date": "2026-12-11T10:42:05+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-147577",
-      "cve": "CVE-2026-147577",
-      "cves": [],
-      "titre": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
-      "resume": "",
-      "editeur": null,
-      "produit": null,
-      "score": 51,
+      "score": 50,
       "raisons": [
         {
           "code": "kev",
@@ -165,16 +81,16 @@
         }
       ],
       "cvss": null,
-      "epss": 0.04,
-      "epss_percentile": 0.9106,
+      "epss": 0.0161,
+      "epss_percentile": 0.772,
       "sources": [
         {
-          "nom": "The Hacker News",
-          "lien": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html"
+          "nom": "SecurityWeek",
+          "lien": "https://www.securityweek.com/palo-alto-firewalls-targeted-via-newly-patched-saml-vulnerability/"
         }
       ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-147577",
-      "date": "2026-12-10T18:44:25+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-0342",
+      "date": "2026-12-11T10:42:05+00:00",
       "origines": [
         "int"
       ]
@@ -199,8 +115,8 @@
         }
       ],
       "cvss": null,
-      "epss": 0.0462,
-      "epss_percentile": 0.9214,
+      "epss": 0.0426,
+      "epss_percentile": 0.9157,
       "sources": [
         {
           "nom": "CISA KEV",
@@ -213,6 +129,44 @@
       ],
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-140097",
       "date": "2026-12-11T16:41:37+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-145705",
+      "cve": "CVE-2026-145705",
+      "cves": [],
+      "titre": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
+      "resume": "",
+      "editeur": null,
+      "produit": null,
+      "score": 33,
+      "raisons": [
+        {
+          "code": "epss",
+          "label": "EPSS 74 %"
+        },
+        {
+          "code": "repandu",
+          "label": "Produit très répandu"
+        },
+        {
+          "code": "medias",
+          "label": "Citée par 1 média"
+        }
+      ],
+      "cvss": null,
+      "epss": 0.7398,
+      "epss_percentile": 0.9952,
+      "sources": [
+        {
+          "nom": "The Hacker News",
+          "lien": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-145705",
+      "date": "2026-12-11T13:37:18+00:00",
       "origines": [
         "int"
       ]
@@ -238,7 +192,7 @@
       ],
       "cvss": 9.1,
       "epss": 0.0099,
-      "epss_percentile": 0.6423,
+      "epss_percentile": 0.6424,
       "sources": [
         {
           "nom": "NVD",
@@ -252,61 +206,151 @@
       ]
     },
     {
-      "cle": "CVE-2026-149309",
-      "cve": "CVE-2026-149309",
+      "cle": "CVE-2026-150428",
+      "cve": "CVE-2026-150428",
       "cves": [],
-      "titre": "CVE-2026-149309",
-      "resume": "A vulnerability was determined in D-Link DIR-868L 2.03b01. Impacted is the function SetMACFilters2 of the component HNAP. This manipulation of the argument MacAddress causes os command injection. It is possible to initiate the attack remotely. The exploit has been publicly disclosed and may be util…",
+      "titre": "CVE-2026-150428",
+      "resume": "A vulnerability has been found in ADSLR HV MB4P up to 20261112. The affected element is an unknown function of the file /var/html/webserver of the component Firmware Upload Handler. Such manipulation leads to os command injection. The attack may be launched remotely. The vendor was contacted early…",
       "editeur": null,
       "produit": null,
       "score": 21,
       "raisons": [
         {
           "code": "cvss",
-          "label": "CVSS 10.0"
+          "label": "CVSS 9.1"
         }
       ],
-      "cvss": 10.0,
-      "epss": 0.0257,
-      "epss_percentile": 0.8593,
+      "cvss": 9.1,
+      "epss": 0.0328,
+      "epss_percentile": 0.8907,
       "sources": [
         {
           "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-149309"
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-150428"
         }
       ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-149309",
-      "date": "2026-12-10T16:17:41.587000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-150428",
+      "date": "2026-12-12T19:19:46.650000+00:00",
       "origines": [
         "int"
       ]
     },
     {
-      "cle": "CVE-2026-149307",
-      "cve": "CVE-2026-149307",
+      "cle": "CVE-2026-150737",
+      "cve": "CVE-2026-150737",
       "cves": [],
-      "titre": "CVE-2026-149307",
-      "resume": "A vulnerability was found in D-Link DIR-868L 2.01b05/2.03b01/2.05/2.05WW/2.05b01. This issue affects some unknown processing of the file /etc/scripts/mydlink/MYDLINKMAIL.php of the component E-Mail Settings Handler. The manipulation of the argument config.smtp_email_from_email_addr results in os co…",
+      "titre": "CVE-2026-150737",
+      "resume": "A flaw has been found in Tenda AC8 02.03.01.90_multi. The impacted element is an unknown function of the file /goform/setWifi. Executing a manipulation of the argument wifiSSID can lead to stack-based buffer overflow. It is possible to launch the attack remotely. The exploit has been published and…",
       "editeur": null,
       "produit": null,
-      "score": 21,
+      "score": 20,
       "raisons": [
         {
           "code": "cvss",
-          "label": "CVSS 10.0"
+          "label": "CVSS 9.9"
         }
       ],
-      "cvss": 10.0,
-      "epss": 0.0332,
-      "epss_percentile": 0.8922,
+      "cvss": 9.9,
+      "epss": null,
+      "epss_percentile": null,
       "sources": [
         {
           "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-149307"
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-150737"
         }
       ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-149307",
-      "date": "2026-12-10T15:18:22.267000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-150737",
+      "date": "2026-12-13T18:17:35.610000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-151073",
+      "cve": "CVE-2026-151073",
+      "cves": [],
+      "titre": "CVE-2026-151073",
+      "resume": "D-Link DIR-820LW rev A1 firmware through 1.01ALB12 contains an os command injection vulnerability in the ncc2 mydlink dispatcher via the api_page parameter. Unauthenticated attackers can send a crafted request with api_name=login and an api_page value containing shell metacharacters to execute arbi…",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.8"
+        }
+      ],
+      "cvss": 9.8,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151073"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151073",
+      "date": "2026-12-13T16:17:49.277000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-151066",
+      "cve": "CVE-2026-151066",
+      "cves": [],
+      "titre": "CVE-2026-151066",
+      "resume": "D-Link DIR-820L rev B1 firmware 2.02B04 through 2.03B01 contains a path traversal vulnerability in the jjhttpd multipart upload handler serving cfg_op.ccp, fwupgrade.ccp and lang_upgrade.ccp. Unauthenticated attackers can send multipart filenames containing ../ sequences to create, overwrite or del…",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.1"
+        }
+      ],
+      "cvss": 9.1,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151066"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151066",
+      "date": "2026-12-13T16:17:48.680000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-150724",
+      "cve": "CVE-2026-150724",
+      "cves": [],
+      "titre": "CVE-2026-150724",
+      "resume": "A vulnerability was determined in D-Link E15 1.20. This vulnerability affects the function nf_handle_time of the file /bin/httpd of the component DHMAPI. This manipulation of the argument NTPServer causes os command injection. Remote exploitation of the attack is possible. The exploit has been publ…",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.1"
+        }
+      ],
+      "cvss": 9.1,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-150724"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-150724",
+      "date": "2026-12-13T16:17:47.020000+00:00",
       "origines": [
         "int"
       ]
@@ -327,8 +371,8 @@
         }
       ],
       "cvss": 10.0,
-      "epss": null,
-      "epss_percentile": null,
+      "epss": 0.0095,
+      "epss_percentile": 0.6272,
       "sources": [
         {
           "nom": "NVD",
@@ -357,8 +401,8 @@
         }
       ],
       "cvss": 10.0,
-      "epss": null,
-      "epss_percentile": null,
+      "epss": 0.0066,
+      "epss_percentile": 0.5317,
       "sources": [
         {
           "nom": "NVD",
@@ -367,36 +411,6 @@
       ],
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-150454",
       "date": "2026-12-13T02:18:02.543000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-150428",
-      "cve": "CVE-2026-150428",
-      "cves": [],
-      "titre": "CVE-2026-150428",
-      "resume": "A vulnerability has been found in ADSLR HV MB4P up to 20261112. The affected element is an unknown function of the file /var/html/webserver of the component Firmware Upload Handler. Such manipulation leads to os command injection. The attack may be launched remotely. The vendor was contacted early…",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 9.1"
-        }
-      ],
-      "cvss": 9.1,
-      "epss": null,
-      "epss_percentile": null,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-150428"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-150428",
-      "date": "2026-12-12T19:19:46.650000+00:00",
       "origines": [
         "int"
       ]
@@ -417,8 +431,8 @@
         }
       ],
       "cvss": 9.9,
-      "epss": null,
-      "epss_percentile": null,
+      "epss": 0.0076,
+      "epss_percentile": 0.5714,
       "sources": [
         {
           "nom": "NVD",
@@ -447,8 +461,8 @@
         }
       ],
       "cvss": 9.9,
-      "epss": null,
-      "epss_percentile": null,
+      "epss": 0.0038,
+      "epss_percentile": 0.337,
       "sources": [
         {
           "nom": "NVD",
@@ -477,8 +491,8 @@
         }
       ],
       "cvss": 9.9,
-      "epss": null,
-      "epss_percentile": null,
+      "epss": 0.0057,
+      "epss_percentile": 0.491,
       "sources": [
         {
           "nom": "NVD",
@@ -507,8 +521,8 @@
         }
       ],
       "cvss": 9.8,
-      "epss": null,
-      "epss_percentile": null,
+      "epss": 0.0074,
+      "epss_percentile": 0.5646,
       "sources": [
         {
           "nom": "NVD",
@@ -537,8 +551,8 @@
         }
       ],
       "cvss": 10.0,
-      "epss": null,
-      "epss_percentile": null,
+      "epss": 0.0101,
+      "epss_percentile": 0.6466,
       "sources": [
         {
           "nom": "NVD",
@@ -567,8 +581,8 @@
         }
       ],
       "cvss": 9.8,
-      "epss": 0.0087,
-      "epss_percentile": 0.6044,
+      "epss": 0.0095,
+      "epss_percentile": 0.6302,
       "sources": [
         {
           "nom": "NVD",
@@ -628,7 +642,7 @@
       ],
       "cvss": 9.8,
       "epss": 0.0074,
-      "epss_percentile": 0.5644,
+      "epss_percentile": 0.5645,
       "sources": [
         {
           "nom": "NVD",
@@ -658,7 +672,7 @@
       ],
       "cvss": 9.9,
       "epss": 0.0062,
-      "epss_percentile": 0.5168,
+      "epss_percentile": 0.5163,
       "sources": [
         {
           "nom": "NVD",
@@ -718,7 +732,7 @@
       ],
       "cvss": 9.9,
       "epss": 0.0086,
-      "epss_percentile": 0.6011,
+      "epss_percentile": 0.6012,
       "sources": [
         {
           "nom": "NVD",
@@ -748,7 +762,7 @@
       ],
       "cvss": 9.9,
       "epss": 0.0068,
-      "epss_percentile": 0.5394,
+      "epss_percentile": 0.5391,
       "sources": [
         {
           "nom": "NVD",
@@ -808,7 +822,7 @@
       ],
       "cvss": 9.9,
       "epss": 0.0068,
-      "epss_percentile": 0.5394,
+      "epss_percentile": 0.5391,
       "sources": [
         {
           "nom": "NVD",
@@ -838,7 +852,7 @@
       ],
       "cvss": 9.9,
       "epss": 0.0078,
-      "epss_percentile": 0.5762,
+      "epss_percentile": 0.5763,
       "sources": [
         {
           "nom": "NVD",
@@ -867,8 +881,8 @@
         }
       ],
       "cvss": 9.8,
-      "epss": 0.0145,
-      "epss_percentile": 0.7467,
+      "epss": 0.0191,
+      "epss_percentile": 0.8082,
       "sources": [
         {
           "nom": "NVD",
@@ -898,7 +912,7 @@
       ],
       "cvss": 9.1,
       "epss": 0.0118,
-      "epss_percentile": 0.6917,
+      "epss_percentile": 0.6918,
       "sources": [
         {
           "nom": "NVD",
@@ -912,63 +926,37 @@
       ]
     },
     {
-      "cle": "CVE-2026-149437",
-      "cve": "CVE-2026-149437",
+      "cle": "CVE-2026-137827",
+      "cve": "CVE-2026-137827",
       "cves": [],
-      "titre": "CVE-2026-149437",
-      "resume": "SiYuan before 3.9.0 contains a stored cross-site scripting vulnerability that allows attackers to inject markup through an unencoded database field identifier in calendar HTML attributes. Attackers can deliver a crafted .sy.zip import whose field identifier executes script when the calendar view re…",
+      "titre": "h2oodwink : une faille critique dans HTTP/2 permet de prendre le contrôle des serveurs Apache",
+      "resume": "",
       "editeur": null,
       "produit": null,
-      "score": 20,
+      "score": 16,
       "raisons": [
         {
-          "code": "cvss",
-          "label": "CVSS 9.6"
+          "code": "repandu",
+          "label": "Produit très répandu"
+        },
+        {
+          "code": "medias",
+          "label": "Citée par 1 média"
         }
       ],
-      "cvss": 9.6,
-      "epss": 0.0044,
-      "epss_percentile": 0.3971,
+      "cvss": null,
+      "epss": 0.0288,
+      "epss_percentile": 0.8758,
       "sources": [
         {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-149437"
+          "nom": "IT-Connect",
+          "lien": "https://www.it-connect.fr/h2oodwink-faille-apache-cve-2026-137827/"
         }
       ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-149437",
-      "date": "2026-12-10T15:18:32.310000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-137827",
+      "date": "2026-12-11T14:27:05+00:00",
       "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-80468",
-      "cve": "CVE-2026-80468",
-      "cves": [],
-      "titre": "CVE-2026-80468",
-      "resume": "Improper neutralization of special elements used in an SQL command ('SQL injection') vulnerability in Talentsoft Yazılım e-BAP allows SQL Injection. This issue affects e-BAP: before 49555.",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 9.8"
-        }
-      ],
-      "cvss": 9.8,
-      "epss": 0.0073,
-      "epss_percentile": 0.5587,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-80468"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-80468",
-      "date": "2026-12-10T13:17:57.210000+00:00",
-      "origines": [
-        "int"
+        "fr"
       ]
     }
   ],
@@ -989,26 +977,6 @@
     }
   ],
   "nvd": [
-    {
-      "source": "NVD",
-      "origine": "int",
-      "cve": "CVE-2026-149307",
-      "resume": "A vulnerability was found in D-Link DIR-868L 2.01b05/2.03b01/2.05/2.05WW/2.05b01. This issue affects some unknown processing of the file /etc/scripts/mydlink/MYDLINKMAIL.php of the component E-Mail Settings Handler. The manipulation of the argument config.smtp_email_from_email_addr results in os co…",
-      "score": 10.0,
-      "severite": "CRITICAL",
-      "date": "2026-12-10T15:18:22.267000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-149307"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
-      "cve": "CVE-2026-149309",
-      "resume": "A vulnerability was determined in D-Link DIR-868L 2.03b01. Impacted is the function SetMACFilters2 of the component HNAP. This manipulation of the argument MacAddress causes os command injection. It is possible to initiate the attack remotely. The exploit has been publicly disclosed and may be util…",
-      "score": 10.0,
-      "severite": "CRITICAL",
-      "date": "2026-12-10T16:17:41.587000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-149309"
-    },
     {
       "source": "NVD",
       "origine": "int",
@@ -1132,12 +1100,12 @@
     {
       "source": "NVD",
       "origine": "int",
-      "cve": "CVE-2026-80468",
-      "resume": "Improper neutralization of special elements used in an SQL command ('SQL injection') vulnerability in Talentsoft Yazılım e-BAP allows SQL Injection. This issue affects e-BAP: before 49555.",
-      "score": 9.8,
+      "cve": "CVE-2026-150737",
+      "resume": "A flaw has been found in Tenda AC8 02.03.01.90_multi. The impacted element is an unknown function of the file /goform/setWifi. Executing a manipulation of the argument wifiSSID can lead to stack-based buffer overflow. It is possible to launch the attack remotely. The exploit has been published and…",
+      "score": 9.9,
       "severite": "CRITICAL",
-      "date": "2026-12-10T13:17:57.210000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-80468"
+      "date": "2026-12-13T18:17:35.610000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-150737"
     },
     {
       "source": "NVD",
@@ -1182,12 +1150,12 @@
     {
       "source": "NVD",
       "origine": "int",
-      "cve": "CVE-2026-149437",
-      "resume": "SiYuan before 3.9.0 contains a stored cross-site scripting vulnerability that allows attackers to inject markup through an unencoded database field identifier in calendar HTML attributes. Attackers can deliver a crafted .sy.zip import whose field identifier executes script when the calendar view re…",
-      "score": 9.6,
+      "cve": "CVE-2026-151073",
+      "resume": "D-Link DIR-820LW rev A1 firmware through 1.01ALB12 contains an os command injection vulnerability in the ncc2 mydlink dispatcher via the api_page parameter. Unauthenticated attackers can send a crafted request with api_name=login and an api_page value containing shell metacharacters to execute arbi…",
+      "score": 9.8,
       "severite": "CRITICAL",
-      "date": "2026-12-10T15:18:32.310000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-149437"
+      "date": "2026-12-13T16:17:49.277000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151073"
     },
     {
       "source": "NVD",
@@ -1238,9 +1206,59 @@
       "severite": "CRITICAL",
       "date": "2026-12-12T19:19:46.650000+00:00",
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-150428"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-150724",
+      "resume": "A vulnerability was determined in D-Link E15 1.20. This vulnerability affects the function nf_handle_time of the file /bin/httpd of the component DHMAPI. This manipulation of the argument NTPServer causes os command injection. Remote exploitation of the attack is possible. The exploit has been publ…",
+      "score": 9.1,
+      "severite": "CRITICAL",
+      "date": "2026-12-13T16:17:47.020000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-150724"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-151066",
+      "resume": "D-Link DIR-820L rev B1 firmware 2.02B04 through 2.03B01 contains a path traversal vulnerability in the jjhttpd multipart upload handler serving cfg_op.ccp, fwupgrade.ccp and lang_upgrade.ccp. Unauthenticated attackers can send multipart filenames containing ../ sequences to create, overwrite or del…",
+      "score": 9.1,
+      "severite": "CRITICAL",
+      "date": "2026-12-13T16:17:48.680000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151066"
     }
   ],
   "presse": [
+    {
+      "source": "BleepingComputer",
+      "origine": "int",
+      "titre": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
+      "lien": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
+      "date": "2026-12-13T15:26:13+00:00",
+      "resume": "Cloudflare will withdraw its 1.1.1.1 public DNS resolver from Belgium on January 2, 2027, following a court order requiring it to block access to copyright-infringing websites. [...]",
+      "attaque": false,
+      "cves": []
+    },
+    {
+      "source": "ZATAZ",
+      "origine": "fr",
+      "titre": "Nouvelle cyber attaque au Ministére des Finances, l’IA accélère les intrusions",
+      "lien": "https://www.zataz.com/nouvelle-cyber-attaque-au-finistere-des-finances-lia-accelere-les-intrusions/",
+      "date": "2026-12-13T07:32:24+00:00",
+      "resume": "Bercy suspend ses services informatiques après une cyberattaque. Microsoft confirme l’usage d’ARTEX contre NemesIIS. Cet article Nouvelle cyber attaque au Ministére des Finances, l’IA accélère les intrusions est apparu en premier sur ZATAZ.COM .",
+      "attaque": true,
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "origine": "int",
+      "titre": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+      "lien": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+      "date": "2026-12-13T06:14:43+00:00",
+      "resume": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target  Tibetan organizations with an aim to deliver the Sliver implant. The targeted spear-phishing campaigns have been attributed to a cyber espionage group that Volexity tracks as Storm…",
+      "attaque": true,
+      "cves": []
+    },
     {
       "source": "BleepingComputer",
       "origine": "int",
@@ -1782,142 +1800,6 @@
       "cves": [
         "CVE-2026-105519"
       ]
-    },
-    {
-      "source": "BleepingComputer",
-      "origine": "int",
-      "titre": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
-      "lien": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
-      "date": "2026-12-10T23:15:51+00:00",
-      "resume": "An exposed ransomware staging server has revealed a threat actor's compromise of 238 Fortinet FortiGate firewalls across 27 countries as part of a campaign to steal credentials and breach corporate networks in ransomware attacks. [...]",
-      "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "The Hacker News",
-      "origine": "int",
-      "titre": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
-      "lien": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
-      "date": "2026-12-10T18:44:25+00:00",
-      "resume": "A critical vulnerability impacting Fortinet FortiManager and FortiAnalyzer has come under active exploitation in the wild, the company has disclosed. Tracked as CVE-2026-147577 (CVSS score: 9.6), the flaw refers to a case of authentication bypass in the administrative interface. \"An improper authen…",
-      "attaque": false,
-      "cves": [
-        "CVE-2026-147577"
-      ]
-    },
-    {
-      "source": "The Hacker News",
-      "origine": "int",
-      "titre": "Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls",
-      "lien": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html",
-      "date": "2026-12-10T18:18:28+00:00",
-      "resume": "Palo Alto Networks has disclosed details of a critical security flaw in PAN-OS software that has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-0342 (CVSS score: 8.3), has been described as an improper signature validation flaw. \"An improper validation vulnerabil…",
-      "attaque": false,
-      "cves": [
-        "CVE-2026-0342"
-      ]
-    },
-    {
-      "source": "The Hacker News",
-      "origine": "int",
-      "titre": "ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns, Antivirus-Killing Driver + 18 More Stories",
-      "lien": "https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html",
-      "date": "2026-12-10T18:07:02+00:00",
-      "resume": "How much of a cyber attack can happen without anything looking out of place? Quite a bit, judging by this week's stories. Even a genuine website, a routine software update, or a tool meant to stop malware can end up helping the wrong people. There’s also a strange gap between what attackers are alr…",
-      "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "The Hacker News",
-      "origine": "int",
-      "titre": "Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws",
-      "lien": "https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html",
-      "date": "2026-12-10T17:43:18+00:00",
-      "resume": "Unpatched flaws in orjson, a widely used JSON library for Python, can let attackers run their own code and change what applications read from the JSON they parse, the security firm Trail of Bits and OpenAI said today. The attacks work when an application serializes or parses data that an attacker c…",
-      "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "The Hacker News",
-      "origine": "int",
-      "titre": "Two New Linux TCP/IP Bugs Give a Low-Privilege Account Root Without a User Namespace",
-      "lien": "https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html",
-      "date": "2026-12-10T16:23:21+00:00",
-      "resume": "Two flaws in the Linux kernel's TCP/IP code can let an ordinary local user gain root on an unpatched machine, security researcher Hyunwoo Kim reported yesterday. His exploits did not need a user namespace, a kernel feature that defenders often restrict to make this kind of attack harder. Fixes for…",
-      "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "Le Monde Informatique",
-      "origine": "fr",
-      "titre": "Cyberattaques contre le fisc : la CNIL dénonce les faiblesses de Bercy",
-      "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-contre-le-fisc-la-cnil-denonce-les-faiblesses-de-bercy",
-      "date": "2026-12-10T15:18:32+00:00",
-      "resume": "L’autorité de protection des données met en demeure le ministère de l’Action et des Comptes publics après deux cyberattaques ayant exposé les informations de plus d'un million de personnes.",
-      "attaque": false,
-      "cves": []
-    },
-    {
-      "source": "The Hacker News",
-      "origine": "int",
-      "titre": "Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts",
-      "lien": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html",
-      "date": "2026-12-10T14:00:57+00:00",
-      "resume": "A newly patched critical ASP.NET vulnerability codenamed NemesIIS is proving to be quite the cyber nemesis as it comes under widespread exploitation following public disclosure. The vulnerability, tracked as CVE-2026-142748 (CVSS score: 9.8), was discovered by Searchlight Cyber researcher Adam Kues…",
-      "attaque": false,
-      "cves": [
-        "CVE-2026-142748"
-      ]
-    },
-    {
-      "source": "The Hacker News",
-      "origine": "int",
-      "titre": "The Hacker's Toolkit Is Already on Your Endpoints — This Webinar Shows How to Spot It",
-      "lien": "https://thehackernews.com/2026/12/the-hackers-toolkit-is-already-on-your.html",
-      "date": "2026-12-10T11:19:29+00:00",
-      "resume": "Your security team sees PowerShell running on an endpoint. It's a legitimate Windows utility, used every day by IT administrators. But this time, it could be an attacker. How would your team tell the difference? In Bitdefender's 2025 analysis of 700,000 incidents, living-off-the-land (LOTL) binarie…",
-      "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "The Hacker News",
-      "origine": "int",
-      "titre": "Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs",
-      "lien": "https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html",
-      "date": "2026-12-10T10:45:54+00:00",
-      "resume": "Microsoft haș disclosed details of a ClickFix campaign targeting cryptocurrency users to install a malicious browser extension and abuse a legitimate artificial intelligence (AI) coding agent. \"The campaign uses a fake CAPTCHA to instruct targets to paste a PowerShell command into the Windows Run d…",
-      "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "IT-Connect",
-      "origine": "fr",
-      "titre": "HashiCorp suspend HCP Terraform après une intrusion, quatre jours après le piratage de sa CI",
-      "lien": "https://www.it-connect.fr/hcp-terraform-suspendu-intrusion-hashicorp/",
-      "date": "2026-12-10T08:54:00+00:00",
-      "resume": "HashiCorp a suspendu HCP Terraform (ex-Terraform Cloud) le 9 décembre 2026 après une intrusion, sur fond de vol de secrets dans sa CI. Voici ce que l'on sait. Le post HashiCorp suspend HCP Terraform après une intrusion, quatre jours après le piratage de sa CI a été publié sur IT-Connect .",
-      "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "IT-Connect",
-      "origine": "fr",
-      "titre": "Cyberattaque Nestlé : deux groupes de pirates revendiquent le vol de son annuaire Entra ID",
-      "lien": "https://www.it-connect.fr/nestle-cyberattaque-emperador-the-cabal/",
-      "date": "2026-12-10T07:58:00+00:00",
-      "resume": "Nestlé enquête sur une possible cyberattaque revendiquée par Emperador et The CABAL, qui affirment détenir près d'un million de comptes Entra ID. Le post Cyberattaque Nestlé : deux groupes de pirates revendiquent le vol de son annuaire Entra ID a été publié sur IT-Connect .",
-      "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "The Hacker News",
-      "origine": "int",
-      "titre": "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups",
-      "lien": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html",
-      "date": "2026-12-10T07:27:01+00:00",
-      "resume": "A critical flaw in Apache HTTP Server's HTTP/2 module allows a remote attacker to corrupt the server's memory, crash one of its child processes, and potentially lead to remote code execution. Only servers that have HTTP/2 turned on and that perform reverse DNS lookups of a client's address are affe…",
-      "attaque": true,
-      "cves": []
     }
   ],
   "erreurs": []
