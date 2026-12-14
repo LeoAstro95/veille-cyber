@@ -1,12 +1,12 @@
 {
-  "genere_le": "2026-12-13T21:16:02.694644+00:00",
+  "genere_le": "2026-12-14T02:15:40.271246+00:00",
   "fenetre_jours": 3,
   "stats": {
     "urgentes": 0,
     "alertes_certfr": 0,
     "avis_certfr": 0,
-    "kev": 1,
-    "cve_critiques": 25,
+    "kev": 0,
+    "cve_critiques": 23,
     "attaques": 28
   },
   "priorites": [
@@ -99,10 +99,10 @@
       "cle": "CVE-2026-140097",
       "cve": "CVE-2026-140097",
       "cves": [],
-      "titre": "Vite Improper Encoding or Escaping of Output Vulnerability",
-      "resume": "Vite contains an improper encoding or escaping of output vulnerability that allows an unauthenticated remote attacker to inject code through crafted module identifiers. Successful exploitation can result in arbitrary code execution.",
-      "editeur": "Vite",
-      "produit": "Vite",
+      "titre": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
+      "resume": "",
+      "editeur": null,
+      "produit": null,
       "score": 41,
       "raisons": [
         {
@@ -118,10 +118,6 @@
       "epss": 0.0426,
       "epss_percentile": 0.9157,
       "sources": [
-        {
-          "nom": "CISA KEV",
-          "lien": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
-        },
         {
           "nom": "The Hacker News",
           "lien": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html"
@@ -167,40 +163,6 @@
       ],
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-145705",
       "date": "2026-12-11T13:37:18+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-139933",
-      "cve": "CVE-2026-139933",
-      "cves": [],
-      "titre": "CVE-2026-139933",
-      "resume": "Improper verification of cryptographic signature in Microsoft Teams SDK allows an unauthorized attacker to perform spoofing over a network.",
-      "editeur": null,
-      "produit": null,
-      "score": 30,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 9.1"
-        },
-        {
-          "code": "repandu",
-          "label": "Produit très répandu"
-        }
-      ],
-      "cvss": 9.1,
-      "epss": 0.0099,
-      "epss_percentile": 0.6424,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-139933"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-139933",
-      "date": "2026-12-10T22:20:31.810000+00:00",
       "origines": [
         "int"
       ]
@@ -896,36 +858,6 @@
       ]
     },
     {
-      "cle": "CVE-2026-149991",
-      "cve": "CVE-2026-149991",
-      "cves": [],
-      "titre": "CVE-2026-149991",
-      "resume": "Ocelot through 25.0.3 contains an incorrect comparison vulnerability in IPSecurityPolicy.Security that allows unauthenticated remote attackers to bypass route IPBlockedList restrictions by connecting over dual-stack listeners. Kestrel reports blocked IPv4 clients as IPv4-mapped IPv6 addresses that…",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 9.1"
-        }
-      ],
-      "cvss": 9.1,
-      "epss": 0.0118,
-      "epss_percentile": 0.6918,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-149991"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-149991",
-      "date": "2026-12-11T00:17:21.887000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
       "cle": "CVE-2026-137827",
       "cve": "CVE-2026-137827",
       "cves": [],
@@ -961,21 +893,7 @@
     }
   ],
   "certfr": [],
-  "kev": [
-    {
-      "source": "CISA KEV",
-      "origine": "int",
-      "cve": "CVE-2026-140097",
-      "titre": "Vite Improper Encoding or Escaping of Output Vulnerability",
-      "editeur": "Vite",
-      "produit": "Vite",
-      "resume": "Vite contains an improper encoding or escaping of output vulnerability that allows an unauthenticated remote attacker to inject code through crafted module identifiers. Successful exploitation can result in arbitrary code execution.",
-      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triag…",
-      "date": "2026-12-11T00:00:00+00:00",
-      "ransomware": false,
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-140097"
-    }
-  ],
+  "kev": [],
   "nvd": [
     {
       "source": "NVD",
@@ -1166,26 +1084,6 @@
       "severite": "CRITICAL",
       "date": "2026-12-12T01:17:12.117000+00:00",
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-150514"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
-      "cve": "CVE-2026-139933",
-      "resume": "Improper verification of cryptographic signature in Microsoft Teams SDK allows an unauthorized attacker to perform spoofing over a network.",
-      "score": 9.1,
-      "severite": "CRITICAL",
-      "date": "2026-12-10T22:20:31.810000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-139933"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
-      "cve": "CVE-2026-149991",
-      "resume": "Ocelot through 25.0.3 contains an incorrect comparison vulnerability in IPSecurityPolicy.Security that allows unauthenticated remote attackers to bypass route IPBlockedList restrictions by connecting over dual-stack listeners. Kestrel reports blocked IPv4 clients as IPv4-mapped IPv6 addresses that…",
-      "score": 9.1,
-      "severite": "CRITICAL",
-      "date": "2026-12-11T00:17:21.887000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-149991"
     },
     {
       "source": "NVD",
