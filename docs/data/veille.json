@@ -1,13 +1,13 @@
 {
-  "genere_le": "2026-12-14T02:15:40.271246+00:00",
+  "genere_le": "2026-12-14T06:55:20.185061+00:00",
   "fenetre_jours": 3,
   "stats": {
     "urgentes": 0,
     "alertes_certfr": 0,
     "avis_certfr": 0,
     "kev": 0,
-    "cve_critiques": 23,
-    "attaques": 28
+    "cve_critiques": 25,
+    "attaques": 27
   },
   "priorites": [
     {
@@ -18,7 +18,7 @@
       "resume": "",
       "editeur": null,
       "produit": null,
-      "score": 69,
+      "score": 64,
       "raisons": [
         {
           "code": "kev",
@@ -34,7 +34,7 @@
         },
         {
           "code": "medias",
-          "label": "Citée par 2 médias"
+          "label": "Citée par 1 média"
         }
       ],
       "cvss": null,
@@ -44,17 +44,12 @@
         {
           "nom": "IT-Connect",
           "lien": "https://www.it-connect.fr/cve-2026-105519-iis-faille-zero-day-correctif-urgence/"
-        },
-        {
-          "nom": "The Hacker News",
-          "lien": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html"
         }
       ],
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519",
       "date": "2026-12-11T07:10:05+00:00",
       "origines": [
-        "fr",
-        "int"
+        "fr"
       ]
     },
     {
@@ -193,6 +188,66 @@
       ],
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-150428",
       "date": "2026-12-12T19:19:46.650000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-150795",
+      "cve": "CVE-2026-150795",
+      "cves": [],
+      "titre": "CVE-2026-150795",
+      "resume": "A vulnerability was found in TOTOLINK A950RG 4.1.2cu.5204_B20210112/4.1.2cu.5268_B20221104. This affects an unknown function of the file /bin/cste_sub. The manipulation results in stack-based buffer overflow. The attack can be executed remotely. The exploit has been made public and could be used.",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 10.0"
+        }
+      ],
+      "cvss": 10.0,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-150795"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-150795",
+      "date": "2026-12-14T05:19:35.413000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-151154",
+      "cve": "CVE-2026-151154",
+      "cves": [],
+      "titre": "CVE-2026-151154",
+      "resume": "FusionPBX through 5.6.5 contains an OS command injection vulnerability in the inbound fax hangup hook hangup_rx.lua that allows unauthenticated remote attackers to execute commands via a crafted caller ID name. Attackers can call an inbound fax destination with a whitespace-free shell payload that…",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.8"
+        }
+      ],
+      "cvss": 9.8,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151154"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151154",
+      "date": "2026-12-14T02:17:46.480000+00:00",
       "origines": [
         "int"
       ]
@@ -928,6 +983,16 @@
     {
       "source": "NVD",
       "origine": "int",
+      "cve": "CVE-2026-150795",
+      "resume": "A vulnerability was found in TOTOLINK A950RG 4.1.2cu.5204_B20210112/4.1.2cu.5268_B20221104. This affects an unknown function of the file /bin/cste_sub. The manipulation results in stack-based buffer overflow. The attack can be executed remotely. The exploit has been made public and could be used.",
+      "score": 10.0,
+      "severite": "CRITICAL",
+      "date": "2026-12-14T05:19:35.413000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-150795"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
       "cve": "CVE-2026-150314",
       "resume": "Incus before 7.7.0 contains a privilege escalation vulnerability that allows restricted clients, incus-user local users, or OCI image authors to execute code as host root by injecting environment variables into the privileged container start helper. Attackers can set PATH through environment.* keys…",
       "score": 9.9,
@@ -1074,6 +1139,16 @@
       "severite": "CRITICAL",
       "date": "2026-12-13T16:17:49.277000+00:00",
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151073"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-151154",
+      "resume": "FusionPBX through 5.6.5 contains an OS command injection vulnerability in the inbound fax hangup hook hangup_rx.lua that allows unauthenticated remote attackers to execute commands via a crafted caller ID name. Attackers can call an inbound fax destination with a whitespace-free shell payload that…",
+      "score": 9.8,
+      "severite": "CRITICAL",
+      "date": "2026-12-14T02:17:46.480000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151154"
     },
     {
       "source": "NVD",
@@ -1676,28 +1751,6 @@
       "resume": "Unknown attackers recently breached the US Cyber Command (USCYBERCOM), which coordinates US military cyberspace operations and defends Department of Defense networks. [...]",
       "attaque": true,
       "cves": []
-    },
-    {
-      "source": "The Hacker News",
-      "origine": "int",
-      "titre": "Hackers Use Malicious Chrome Extension to Hijack Bank Transfers and Hide Payment Fraud",
-      "lien": "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html",
-      "date": "2026-12-11T06:35:13+00:00",
-      "resume": "Attackers are using a malicious Chrome extension to take over online banking sessions and quietly reroute victims' money, the Milan-based fraud-prevention company Cleafy said this week. The kit, which the company calls WalletLink, runs inside the browser on a victim's Windows computer and changes t…",
-      "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "The Hacker News",
-      "origine": "int",
-      "titre": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
-      "lien": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
-      "date": "2026-12-11T05:03:54+00:00",
-      "resume": "Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Information Services (IIS) that has been exploited in the wild. The vulnerability, CVE-2026-105519 (CVSS score: 8.1), is a case of remote code execution arising from improper resolution of path equ…",
-      "attaque": false,
-      "cves": [
-        "CVE-2026-105519"
-      ]
     }
   ],
   "erreurs": []
