@@ -1,13 +1,13 @@
 {
-  "genere_le": "2026-12-15T01:18:59.241404+00:00",
+  "genere_le": "2026-12-15T08:07:40.477017+00:00",
   "fenetre_jours": 3,
   "stats": {
     "urgentes": 1,
     "alertes_certfr": 0,
     "avis_certfr": 0,
     "kev": 0,
-    "cve_critiques": 28,
-    "attaques": 36
+    "cve_critiques": 30,
+    "attaques": 38
   },
   "priorites": [
     {
@@ -98,11 +98,11 @@
       "cle": "CVE-2026-140097",
       "cve": "CVE-2026-140097",
       "cves": [],
-      "titre": "Critical Vite Vulnerability Exploited Before CVE Publication",
+      "titre": "Faille Vite (CVE-2026-140097) : une porte dérobée cible les accès Claude Code et Codex",
       "resume": "",
       "editeur": null,
       "produit": null,
-      "score": 46,
+      "score": 51,
       "raisons": [
         {
           "code": "kev",
@@ -110,13 +110,17 @@
         },
         {
           "code": "medias",
-          "label": "Citée par 2 médias"
+          "label": "Citée par 3 médias"
         }
       ],
       "cvss": null,
       "epss": 0.0426,
       "epss_percentile": 0.9157,
       "sources": [
+        {
+          "nom": "IT-Connect",
+          "lien": "https://www.it-connect.fr/faille-vite-cve-2026-140097-porte-derobee-claude-code/"
+        },
         {
           "nom": "SecurityWeek",
           "lien": "https://www.securityweek.com/critical-vite-vulnerability-exploited-before-cve-publication/"
@@ -127,8 +131,9 @@
         }
       ],
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-140097",
-      "date": "2026-12-14T13:30:05+00:00",
+      "date": "2026-12-15T06:00:48+00:00",
       "origines": [
+        "fr",
         "int"
       ]
     },
@@ -290,6 +295,66 @@
       ],
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-150428",
       "date": "2026-12-12T19:19:46.650000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-120523",
+      "cve": "CVE-2026-120523",
+      "cves": [],
+      "titre": "CVE-2026-120523",
+      "resume": "The UserPro - Community and User Profile WordPress Plugin plugin for WordPress is vulnerable to Privilege Escalation in all versions up to, and including, 5.1.17 via the `form_role` parameter of the `wp_ajax_nopriv_userpro_fbconnect` AJAX action. This is due to missing allow-list validation of the…",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.8"
+        }
+      ],
+      "cvss": 9.8,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-120523"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-120523",
+      "date": "2026-12-15T07:17:51.193000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-83529",
+      "cve": "CVE-2026-83529",
+      "cves": [],
+      "titre": "CVE-2026-83529",
+      "resume": "The Front End Users plugin for WordPress is vulnerable to privilege escalation via account takeover in all versions up to, and including, 3.2.35 This is due to the plugin not properly validating a user's identity prior to updating their details like change arbitrary users' email addresses and passw…",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.8"
+        }
+      ],
+      "cvss": 9.8,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-83529"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-83529",
+      "date": "2026-12-15T06:20:38.480000+00:00",
       "origines": [
         "int"
       ]
@@ -893,66 +958,6 @@
       "origines": [
         "int"
       ]
-    },
-    {
-      "cle": "CVE-2026-150454",
-      "cve": "CVE-2026-150454",
-      "cves": [],
-      "titre": "CVE-2026-150454",
-      "resume": "A vulnerability has been found in NASA Core Flight System up to 7.0.2-rc2-oss. Affected by this issue is the function TO_LAB_ProcessGroundCommand of the file apps/to_lab/fsw/src/to_lab_dispatch.c. Such manipulation leads to improper input validation. The attack can be executed remotely. The exploit…",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 10.0"
-        }
-      ],
-      "cvss": 10.0,
-      "epss": 0.0066,
-      "epss_percentile": 0.5316,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-150454"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-150454",
-      "date": "2026-12-13T02:18:02.543000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-130877",
-      "cve": "CVE-2026-130877",
-      "cves": [],
-      "titre": "CVE-2026-130877",
-      "resume": "A flaw was found in external-secrets-operator. This issue allows privilege escalation when an authenticated user with permissions to manage secret resources configures provider settings that force the controller to send its internal service account token to an attacker-controlled destination. An at…",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 9.9"
-        }
-      ],
-      "cvss": 9.9,
-      "epss": 0.0076,
-      "epss_percentile": 0.5714,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-130877"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-130877",
-      "date": "2026-12-12T19:19:44.563000+00:00",
-      "origines": [
-        "int"
-      ]
     }
   ],
   "certfr": [],
@@ -1181,6 +1186,26 @@
     {
       "source": "NVD",
       "origine": "int",
+      "cve": "CVE-2026-83529",
+      "resume": "The Front End Users plugin for WordPress is vulnerable to privilege escalation via account takeover in all versions up to, and including, 3.2.35 This is due to the plugin not properly validating a user's identity prior to updating their details like change arbitrary users' email addresses and passw…",
+      "score": 9.8,
+      "severite": "CRITICAL",
+      "date": "2026-12-15T06:20:38.480000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-83529"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-120523",
+      "resume": "The UserPro - Community and User Profile WordPress Plugin plugin for WordPress is vulnerable to Privilege Escalation in all versions up to, and including, 5.1.17 via the `form_role` parameter of the `wp_ajax_nopriv_userpro_fbconnect` AJAX action. This is due to missing allow-list validation of the…",
+      "score": 9.8,
+      "severite": "CRITICAL",
+      "date": "2026-12-15T07:17:51.193000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-120523"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
       "cve": "CVE-2026-151911",
       "resume": "BaaRai ARTEX before 0.7.1 contains an indirect prompt injection vulnerability that allows malicious scanned websites to execute shell commands by embedding instructions fetched via WebFetch. Attackers can run commands as uid 10001 in the panel container to read other engagements' credentials from w…",
       "score": 9.6,
@@ -1240,6 +1265,48 @@
     }
   ],
   "presse": [
+    {
+      "source": "SecurityWeek",
+      "origine": "int",
+      "titre": "Hacker Conversations: Alon Noy – Growing Generations of Hackers for Israel",
+      "lien": "https://www.securityweek.com/hacker-conversations-alon-noy-growing-generations-of-hackers-for-israel/",
+      "date": "2026-12-15T07:56:38+00:00",
+      "resume": "Israeli youngsters are conscripted into the Israel Defense Forces for a period of 32 months. Alon Noy stayed for around 150 months. The post Hacker Conversations: Alon Noy – Growing Generations of Hackers for Israel appeared first on SecurityWeek .",
+      "attaque": true,
+      "cves": []
+    },
+    {
+      "source": "BleepingComputer",
+      "origine": "int",
+      "titre": "Barnes & Noble discloses data breach exposing customer info",
+      "lien": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/",
+      "date": "2026-12-15T07:29:12+00:00",
+      "resume": "US retail bookstore chain giant Barnes & Noble has warned customers that their data was exposed after hackers breached one of its service providers. [...]",
+      "attaque": true,
+      "cves": []
+    },
+    {
+      "source": "IT-Connect",
+      "origine": "fr",
+      "titre": "L’opération Dystopia frappe le ransomware Akira : plus de 300 serveurs saisis et un suspect arrêté",
+      "lien": "https://www.it-connect.fr/akira-ransomware-operation-dystopia/",
+      "date": "2026-12-15T06:49:00+00:00",
+      "resume": "Le 9 décembre 2026, l'opération Dystopia a visé le ransomware Akira : un suspect arrêté en Roumanie et plus de 300 serveurs saisis. Voici l'essentiel à retenir. Le post L’opération Dystopia frappe le ransomware Akira : plus de 300 serveurs saisis et un suspect arrêté a été publié sur IT-Connect .",
+      "attaque": true,
+      "cves": []
+    },
+    {
+      "source": "IT-Connect",
+      "origine": "fr",
+      "titre": "Faille Vite (CVE-2026-140097) : une porte dérobée cible les accès Claude Code et Codex",
+      "lien": "https://www.it-connect.fr/faille-vite-cve-2026-140097-porte-derobee-claude-code/",
+      "date": "2026-12-15T06:00:48+00:00",
+      "resume": "Une faille critique de Vite (CVE-2026-140097) sert à cacher une porte dérobée qui vole les accès à Claude Code, Codex et Antigravity. Voici ce que l'on sait. Le post Faille Vite (CVE-2026-140097) : une porte dérobée cible les accès Claude Code et Codex a été publié sur IT-Connect .",
+      "attaque": false,
+      "cves": [
+        "CVE-2026-140097"
+      ]
+    },
     {
       "source": "BleepingComputer",
       "origine": "int",
@@ -1306,7 +1373,7 @@
       "titre": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
       "lien": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
       "date": "2026-12-14T17:01:55+00:00",
-      "resume": "Attackers impersonated over 100 trusted brands, including GitHub, Cisco, Accenture, Hilton, American Airlines, and UBS, in an active malicious campaign that abused Microsoft 365 to bypass email authentication checks and land on users' inboxes. The campaign, which started in October 2026, has been c…",
+      "resume": "Attackers impersonated over 100 trusted brands, including GitHub, Cisco, Accenture, Hilton, American Airlines, and UBS, in a months-long malicious campaign that abused Microsoft 365 to bypass email authentication checks and land on users' inboxes. The campaign, which started in October 2026, has be…",
       "attaque": true,
       "cves": []
     },
@@ -1614,16 +1681,6 @@
       "lien": "https://www.securityweek.com/trump-orders-federal-cybersecurity-review-as-ai-fueled-attacks-hit-states/",
       "date": "2026-12-14T09:26:25+00:00",
       "resume": "Trump’s memo directs his administration to use advanced AI tools to shore up their own cybersecurity. The post Trump Orders Federal Cybersecurity Review as AI-Fueled Attacks Hit States appeared first on SecurityWeek .",
-      "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "SecurityWeek",
-      "origine": "int",
-      "titre": "Five European Airlines Disclose Customer Data Breaches",
-      "lien": "https://www.securityweek.com/five-european-airlines-disclose-customer-data-breaches/",
-      "date": "2026-12-14T09:02:47+00:00",
-      "resume": "A breach at payment provider APEXX Global alone has impacted more than 575,000 customers of three European airlines. The post Five European Airlines Disclose Customer Data Breaches appeared first on SecurityWeek .",
       "attaque": true,
       "cves": []
     },
