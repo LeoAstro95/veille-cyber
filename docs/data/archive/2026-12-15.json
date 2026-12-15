@@ -1,24 +1,24 @@
 {
-  "genere_le": "2026-12-15T08:07:40.477017+00:00",
+  "genere_le": "2026-12-15T13:09:08.514462+00:00",
   "fenetre_jours": 3,
   "stats": {
     "urgentes": 1,
     "alertes_certfr": 0,
     "avis_certfr": 0,
     "kev": 0,
-    "cve_critiques": 30,
-    "attaques": 38
+    "cve_critiques": 37,
+    "attaques": 33
   },
   "priorites": [
     {
       "cle": "CVE-2026-142748",
       "cve": "CVE-2026-142748",
       "cves": [],
-      "titre": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
+      "titre": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
       "resume": "",
       "editeur": null,
       "produit": null,
-      "score": 75,
+      "score": 90,
       "raisons": [
         {
           "code": "kev",
@@ -33,8 +33,12 @@
           "label": "EPSS 100 %"
         },
         {
+          "code": "repandu",
+          "label": "Produit très répandu"
+        },
+        {
           "code": "medias",
-          "label": "Citée par 1 média"
+          "label": "Citée par 2 médias"
         }
       ],
       "cvss": null,
@@ -43,11 +47,15 @@
       "sources": [
         {
           "nom": "The Hacker News",
-          "lien": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html"
+          "lien": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html"
+        },
+        {
+          "nom": "BleepingComputer",
+          "lien": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/"
         }
       ],
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748",
-      "date": "2026-12-14T10:03:00+00:00",
+      "date": "2026-12-15T09:27:30+00:00",
       "origines": [
         "int"
       ]
@@ -300,11 +308,11 @@
       ]
     },
     {
-      "cle": "CVE-2026-120523",
-      "cve": "CVE-2026-120523",
+      "cle": "CVE-2026-151994",
+      "cve": "CVE-2026-151994",
       "cves": [],
-      "titre": "CVE-2026-120523",
-      "resume": "The UserPro - Community and User Profile WordPress Plugin plugin for WordPress is vulnerable to Privilege Escalation in all versions up to, and including, 5.1.17 via the `form_role` parameter of the `wp_ajax_nopriv_userpro_fbconnect` AJAX action. This is due to missing allow-list validation of the…",
+      "titre": "CVE-2026-151994",
+      "resume": "A vulnerability was detected in D-Link AQUILA PRO AI M32 1.03.01/1.10B02. This issue affects some unknown processing of the file /usr/bin/httpd of the component flupl Upload Handler. Performing a manipulation results in os command injection. It is possible to initiate the attack remotely. The explo…",
       "editeur": null,
       "produit": null,
       "score": 20,
@@ -320,41 +328,281 @@
       "sources": [
         {
           "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-120523"
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151994"
         }
       ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-120523",
-      "date": "2026-12-15T07:17:51.193000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151994",
+      "date": "2026-12-15T12:20:22.600000+00:00",
       "origines": [
         "int"
       ]
     },
     {
-      "cle": "CVE-2026-83529",
-      "cve": "CVE-2026-83529",
+      "cle": "CVE-2026-151937",
+      "cve": "CVE-2026-151937",
       "cves": [],
-      "titre": "CVE-2026-83529",
-      "resume": "The Front End Users plugin for WordPress is vulnerable to privilege escalation via account takeover in all versions up to, and including, 3.2.35 This is due to the plugin not properly validating a user's identity prior to updating their details like change arbitrary users' email addresses and passw…",
+      "titre": "CVE-2026-151937",
+      "resume": "A security flaw has been discovered in DrayTek Vigor2962, Vigor2962P, Vigor3910, Vigor3912 and Vigor3912S up to 4.4.6.3. Affected by this vulnerability is an unknown functionality of the component DrayOS DNS Response Handler. The manipulation results in stack-based buffer overflow. The attack may b…",
       "editeur": null,
       "produit": null,
       "score": 20,
       "raisons": [
         {
           "code": "cvss",
-          "label": "CVSS 9.8"
+          "label": "CVSS 10.0"
         }
       ],
-      "cvss": 9.8,
+      "cvss": 10.0,
       "epss": null,
       "epss_percentile": null,
       "sources": [
         {
           "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-83529"
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151937"
         }
       ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-83529",
-      "date": "2026-12-15T06:20:38.480000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151937",
+      "date": "2026-12-15T12:20:22.077000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-151623",
+      "cve": "CVE-2026-151623",
+      "cves": [],
+      "titre": "CVE-2026-151623",
+      "resume": "A vulnerability was detected in Linksys E2500 2.0.00.001. The affected element is an unknown function of the component httpd. Performing a manipulation of the argument http_passwd results in missing authentication. Remote exploitation of the attack is possible. The exploit is now public and may be…",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 10.0"
+        }
+      ],
+      "cvss": 10.0,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151623"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151623",
+      "date": "2026-12-15T12:20:19.733000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-151622",
+      "cve": "CVE-2026-151622",
+      "cves": [],
+      "titre": "CVE-2026-151622",
+      "resume": "A security vulnerability has been detected in Linksys WRT54GL 4.30.18. Impacted is an unknown function of the component httpd. Such manipulation leads to missing authentication. The attack may be launched remotely. The exploit has been disclosed publicly and may be used.",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 10.0"
+        }
+      ],
+      "cvss": 10.0,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151622"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151622",
+      "date": "2026-12-15T12:20:19.463000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-151621",
+      "cve": "CVE-2026-151621",
+      "cves": [],
+      "titre": "CVE-2026-151621",
+      "resume": "A weakness has been identified in Belkin F7D4301 1.00.30. This issue affects some unknown processing of the component HTTP Web Management Server. This manipulation causes missing authentication. The attack may be initiated remotely. The exploit has been made available to the public and could be use…",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 10.0"
+        }
+      ],
+      "cvss": 10.0,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151621"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151621",
+      "date": "2026-12-15T10:20:06.320000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-151619",
+      "cve": "CVE-2026-151619",
+      "cves": [],
+      "titre": "CVE-2026-151619",
+      "resume": "A vulnerability was identified in D-Link DIR-651 1.10NA B02. This affects the function callback_ccp_cfg_op of the file /cfg_op.ccp?ccp_act=save of the component ncc. The manipulation of the argument ccp_act leads to incorrect authorization. The attack can be initiated remotely. The exploit is publi…",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.1"
+        }
+      ],
+      "cvss": 9.1,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151619"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151619",
+      "date": "2026-12-15T10:20:05.550000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-151616",
+      "cve": "CVE-2026-151616",
+      "cves": [],
+      "titre": "CVE-2026-151616",
+      "resume": "A vulnerability has been found in D-Link DIR-651 1.10NA B02. Affected is the function callback_ccp_get_set of the file /get_set.ccp of the component ncc. Such manipulation of the argument loginInfo_Password_1.1.1.0.0 leads to incorrect authorization. The attack may be performed from remote. The exp…",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.9"
+        }
+      ],
+      "cvss": 9.9,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151616"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151616",
+      "date": "2026-12-15T10:20:04.557000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-151571",
+      "cve": "CVE-2026-151571",
+      "cves": [],
+      "titre": "CVE-2026-151571",
+      "resume": "A vulnerability was determined in D-Link DIR-651 1.10NA B02. This vulnerability affects unknown code of the file /mp_mode.ccp. This manipulation of the argument resetLed causes missing authorization. The attack can be initiated remotely. The exploit has been publicly disclosed and may be utilized.",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 10.0"
+        }
+      ],
+      "cvss": 10.0,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151571"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151571",
+      "date": "2026-12-15T10:20:03.577000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-151568",
+      "cve": "CVE-2026-151568",
+      "cves": [],
+      "titre": "CVE-2026-151568",
+      "resume": "A flaw has been found in D-Link DIR-505L 1.03.B07. Affected by this vulnerability is an unknown functionality of the component HNAP Interface. Executing a manipulation can lead to incorrect authorization. The attack may be performed from remote. The exploit has been published and may be used.",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 10.0"
+        }
+      ],
+      "cvss": 10.0,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151568"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151568",
+      "date": "2026-12-15T10:20:02.650000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-119789",
+      "cve": "CVE-2026-119789",
+      "cves": [],
+      "titre": "CVE-2026-119789",
+      "resume": "A flaw was found in kubev2v/forklift, the upstream of Red Hat Migration Toolkit for Virtualization (MTV). A Provider's spec.secret field is an ObjectReference that carries its own namespace, and neither the provider validating webhook nor the provider controller verifies that the referenced Secret…",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.1"
+        }
+      ],
+      "cvss": 9.1,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-119789"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-119789",
+      "date": "2026-12-15T10:19:51.943000+00:00",
       "origines": [
         "int"
       ]
@@ -660,36 +908,6 @@
       ]
     },
     {
-      "cle": "CVE-2026-151681",
-      "cve": "CVE-2026-151681",
-      "cves": [],
-      "titre": "CVE-2026-151681",
-      "resume": "Source review identified potential unauthorized operator installation in Automation Portal Operator. A tenant-created portal resource can cause a Subscription in openshift-operators or a cluster-scoped ClusterExtension to install the RHDH operator. This uses broader installation authority than the…",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 9.9"
-        }
-      ],
-      "cvss": 9.9,
-      "epss": null,
-      "epss_percentile": null,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151681"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151681",
-      "date": "2026-12-14T18:20:14.320000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
       "cle": "CVE-2026-151156",
       "cve": "CVE-2026-151156",
       "cves": [],
@@ -745,216 +963,6 @@
       ],
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151116",
       "date": "2026-12-14T13:17:54.030000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-151115",
-      "cve": "CVE-2026-151115",
-      "cves": [],
-      "titre": "CVE-2026-151115",
-      "resume": "A vulnerability was detected in TRENDnet TEW-635BRM 1.00.1C. Affected is the function vi_save of the file setup.cgi. Performing a manipulation of the argument savetopath/outlog_Display results in file inclusion. It is possible to initiate the attack remotely. The exploit is now public and may be us…",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 9.9"
-        }
-      ],
-      "cvss": 9.9,
-      "epss": null,
-      "epss_percentile": null,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151115"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151115",
-      "date": "2026-12-14T13:17:53.780000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-151105",
-      "cve": "CVE-2026-151105",
-      "cves": [],
-      "titre": "CVE-2026-151105",
-      "resume": "A vulnerability was detected in Fanvil V64 up to 2.12.17.7/2.12.26.1. This vulnerability affects unknown code of the component XGUI Embedded Web Server. Performing a manipulation results in os command injection. The attack can be initiated remotely. The exploit is now public and may be used. The ve…",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 10.0"
-        }
-      ],
-      "cvss": 10.0,
-      "epss": null,
-      "epss_percentile": null,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151105"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151105",
-      "date": "2026-12-14T11:19:38.390000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-151104",
-      "cve": "CVE-2026-151104",
-      "cves": [],
-      "titre": "CVE-2026-151104",
-      "resume": "A security vulnerability has been detected in Fanvil i16S up to 2.12.19. This affects an unknown part of the file /customer/bin/I10V of the component Diagnostic Endpoint. Such manipulation leads to os command injection. It is possible to launch the attack remotely. The exploit has been disclosed pu…",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 10.0"
-        }
-      ],
-      "cvss": 10.0,
-      "epss": null,
-      "epss_percentile": null,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151104"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151104",
-      "date": "2026-12-14T11:19:37.933000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-150804",
-      "cve": "CVE-2026-150804",
-      "cves": [],
-      "titre": "CVE-2026-150804",
-      "resume": "A security flaw has been discovered in open-gsd gsd-core up to 1.24.0. This impacts the function createStateIO of the file src/state-io.cts of the component gsd-mcp-server. The manipulation of the argument path results in path traversal. The attack may be performed from remote. The exploit has been…",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 9.9"
-        }
-      ],
-      "cvss": 9.9,
-      "epss": 0.008,
-      "epss_percentile": 0.5815,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-150804"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-150804",
-      "date": "2026-12-14T07:19:00.320000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-150795",
-      "cve": "CVE-2026-150795",
-      "cves": [],
-      "titre": "CVE-2026-150795",
-      "resume": "A vulnerability was found in TOTOLINK A950RG 4.1.2cu.5204_B20210112/4.1.2cu.5268_B20221104. This affects an unknown function of the file /bin/cste_sub. The manipulation results in stack-based buffer overflow. The attack can be executed remotely. The exploit has been made public and could be used.",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 10.0"
-        }
-      ],
-      "cvss": 10.0,
-      "epss": 0.0102,
-      "epss_percentile": 0.6504,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-150795"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-150795",
-      "date": "2026-12-14T05:19:35.413000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-150737",
-      "cve": "CVE-2026-150737",
-      "cves": [],
-      "titre": "CVE-2026-150737",
-      "resume": "A flaw has been found in Tenda AC8 02.03.01.90_multi. The impacted element is an unknown function of the file /goform/setWifi. Executing a manipulation of the argument wifiSSID can lead to stack-based buffer overflow. It is possible to launch the attack remotely. The exploit has been published and…",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 9.9"
-        }
-      ],
-      "cvss": 9.9,
-      "epss": 0.0085,
-      "epss_percentile": 0.6,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-150737"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-150737",
-      "date": "2026-12-13T18:17:35.610000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-150458",
-      "cve": "CVE-2026-150458",
-      "cves": [],
-      "titre": "CVE-2026-150458",
-      "resume": "A security flaw has been discovered in BlackVue K970X Plus 1.003. Impacted is the function main of the file /res/System/www/blackvue_gps.cgi. The manipulation of the argument del results in stack-based buffer overflow. It is possible to launch the attack remotely. The exploit has been released to t…",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 10.0"
-        }
-      ],
-      "cvss": 10.0,
-      "epss": 0.0095,
-      "epss_percentile": 0.6273,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-150458"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-150458",
-      "date": "2026-12-13T02:18:03.613000+00:00",
       "origines": [
         "int"
       ]
@@ -1056,6 +1064,66 @@
     {
       "source": "NVD",
       "origine": "int",
+      "cve": "CVE-2026-151568",
+      "resume": "A flaw has been found in D-Link DIR-505L 1.03.B07. Affected by this vulnerability is an unknown functionality of the component HNAP Interface. Executing a manipulation can lead to incorrect authorization. The attack may be performed from remote. The exploit has been published and may be used.",
+      "score": 10.0,
+      "severite": "CRITICAL",
+      "date": "2026-12-15T10:20:02.650000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151568"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-151571",
+      "resume": "A vulnerability was determined in D-Link DIR-651 1.10NA B02. This vulnerability affects unknown code of the file /mp_mode.ccp. This manipulation of the argument resetLed causes missing authorization. The attack can be initiated remotely. The exploit has been publicly disclosed and may be utilized.",
+      "score": 10.0,
+      "severite": "CRITICAL",
+      "date": "2026-12-15T10:20:03.577000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151571"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-151621",
+      "resume": "A weakness has been identified in Belkin F7D4301 1.00.30. This issue affects some unknown processing of the component HTTP Web Management Server. This manipulation causes missing authentication. The attack may be initiated remotely. The exploit has been made available to the public and could be use…",
+      "score": 10.0,
+      "severite": "CRITICAL",
+      "date": "2026-12-15T10:20:06.320000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151621"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-151622",
+      "resume": "A security vulnerability has been detected in Linksys WRT54GL 4.30.18. Impacted is an unknown function of the component httpd. Such manipulation leads to missing authentication. The attack may be launched remotely. The exploit has been disclosed publicly and may be used.",
+      "score": 10.0,
+      "severite": "CRITICAL",
+      "date": "2026-12-15T12:20:19.463000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151622"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-151623",
+      "resume": "A vulnerability was detected in Linksys E2500 2.0.00.001. The affected element is an unknown function of the component httpd. Performing a manipulation of the argument http_passwd results in missing authentication. Remote exploitation of the attack is possible. The exploit is now public and may be…",
+      "score": 10.0,
+      "severite": "CRITICAL",
+      "date": "2026-12-15T12:20:19.733000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151623"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-151937",
+      "resume": "A security flaw has been discovered in DrayTek Vigor2962, Vigor2962P, Vigor3910, Vigor3912 and Vigor3912S up to 4.4.6.3. Affected by this vulnerability is an unknown functionality of the component DrayOS DNS Response Handler. The manipulation results in stack-based buffer overflow. The attack may b…",
+      "score": 10.0,
+      "severite": "CRITICAL",
+      "date": "2026-12-15T12:20:22.077000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151937"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
       "cve": "CVE-2026-130877",
       "resume": "A flaw was found in external-secrets-operator. This issue allows privilege escalation when an authenticated user with permissions to manage secret resources configures provider settings that force the controller to send its internal service account token to an attacker-controlled destination. An at…",
       "score": 9.9,
@@ -1096,12 +1164,12 @@
     {
       "source": "NVD",
       "origine": "int",
-      "cve": "CVE-2026-151681",
-      "resume": "Source review identified potential unauthorized operator installation in Automation Portal Operator. A tenant-created portal resource can cause a Subscription in openshift-operators or a cluster-scoped ClusterExtension to install the RHDH operator. This uses broader installation authority than the…",
+      "cve": "CVE-2026-151616",
+      "resume": "A vulnerability has been found in D-Link DIR-651 1.10NA B02. Affected is the function callback_ccp_get_set of the file /get_set.ccp of the component ncc. Such manipulation of the argument loginInfo_Password_1.1.1.0.0 leads to incorrect authorization. The attack may be performed from remote. The exp…",
       "score": 9.9,
       "severite": "CRITICAL",
-      "date": "2026-12-14T18:20:14.320000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151681"
+      "date": "2026-12-15T10:20:04.557000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151616"
     },
     {
       "source": "NVD",
@@ -1186,22 +1254,12 @@
     {
       "source": "NVD",
       "origine": "int",
-      "cve": "CVE-2026-83529",
-      "resume": "The Front End Users plugin for WordPress is vulnerable to privilege escalation via account takeover in all versions up to, and including, 3.2.35 This is due to the plugin not properly validating a user's identity prior to updating their details like change arbitrary users' email addresses and passw…",
+      "cve": "CVE-2026-151994",
+      "resume": "A vulnerability was detected in D-Link AQUILA PRO AI M32 1.03.01/1.10B02. This issue affects some unknown processing of the file /usr/bin/httpd of the component flupl Upload Handler. Performing a manipulation results in os command injection. It is possible to initiate the attack remotely. The explo…",
       "score": 9.8,
       "severite": "CRITICAL",
-      "date": "2026-12-15T06:20:38.480000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-83529"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
-      "cve": "CVE-2026-120523",
-      "resume": "The UserPro - Community and User Profile WordPress Plugin plugin for WordPress is vulnerable to Privilege Escalation in all versions up to, and including, 5.1.17 via the `form_role` parameter of the `wp_ajax_nopriv_userpro_fbconnect` AJAX action. This is due to missing allow-list validation of the…",
-      "score": 9.8,
-      "severite": "CRITICAL",
-      "date": "2026-12-15T07:17:51.193000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-120523"
+      "date": "2026-12-15T12:20:22.600000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151994"
     },
     {
       "source": "NVD",
@@ -1256,6 +1314,26 @@
     {
       "source": "NVD",
       "origine": "int",
+      "cve": "CVE-2026-119789",
+      "resume": "A flaw was found in kubev2v/forklift, the upstream of Red Hat Migration Toolkit for Virtualization (MTV). A Provider's spec.secret field is an ObjectReference that carries its own namespace, and neither the provider validating webhook nor the provider controller verifies that the referenced Secret…",
+      "score": 9.1,
+      "severite": "CRITICAL",
+      "date": "2026-12-15T10:19:51.943000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-119789"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-151619",
+      "resume": "A vulnerability was identified in D-Link DIR-651 1.10NA B02. This affects the function callback_ccp_cfg_op of the file /cfg_op.ccp?ccp_act=save of the component ncc. The manipulation of the argument ccp_act leads to incorrect authorization. The attack can be initiated remotely. The exploit is publi…",
+      "score": 9.1,
+      "severite": "CRITICAL",
+      "date": "2026-12-15T10:20:05.550000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151619"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
       "cve": "CVE-2026-151308",
       "resume": "A security vulnerability has been detected in D-Link DCS-6501LH 3.03.02. The impacted element is the function aoni_product_cmd_handle of the file aoni_ipc of the component Production Test Service. Such manipulation leads to missing authentication. The attack can be executed remotely. A high complex…",
       "score": 9.0,
@@ -1265,6 +1343,180 @@
     }
   ],
   "presse": [
+    {
+      "source": "SecurityWeek",
+      "origine": "int",
+      "titre": "Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations",
+      "lien": "https://www.securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations/",
+      "date": "2026-12-15T12:54:33+00:00",
+      "resume": "Using an agentic offensive framework, a threat actor hacked the hosting service the company uses for SerDia updates. The post Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations appeared first on SecurityWeek .",
+      "attaque": true,
+      "cves": []
+    },
+    {
+      "source": "SecurityWeek",
+      "origine": "int",
+      "titre": "Vulnerability Exploited in Chrome Among 347 Fixed by Apple",
+      "lien": "https://www.securityweek.com/vulnerability-exploited-in-chrome-among-347-fixed-by-apple/",
+      "date": "2026-12-15T12:28:46+00:00",
+      "resume": "Most of the flaws impact macOS, including bugs that can lead to remote code execution, root access, and Gatekeeper bypasses. The post Vulnerability Exploited in Chrome Among 347 Fixed by Apple appeared first on SecurityWeek .",
+      "attaque": false,
+      "cves": []
+    },
+    {
+      "source": "Le Monde Informatique",
+      "origine": "fr",
+      "titre": "Cyberattaques contre 700 supermarchés : l'UE sanctionne une unité iranienne",
+      "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-contre-700-supermarches-l-ue-sanctionne-une-unite-iranienne",
+      "date": "2026-12-15T12:00:00+00:00",
+      "resume": "Après les cyberattaques ayant perturbé les installations frigorifiques de 700 supermarchés français, l'Union européenne sanctionne trois ressortissants iraniens et une unité cyber-offensive liée aux Gardiens de la révolution islamique. Bruxelles attribue également à cette organisation des opération…",
+      "attaque": false,
+      "cves": []
+    },
+    {
+      "source": "SecurityWeek",
+      "origine": "int",
+      "titre": "Webinar Today: Testing and Verifying AI Agents",
+      "lien": "https://www.securityweek.com/webinar-today-testing-and-verifying-ai-agents/",
+      "date": "2026-12-15T12:00:00+00:00",
+      "resume": "From Policy to Proof: Inside Legora’s SOC 2 + AIUC-1 Examination The post Webinar Today: Testing and Verifying AI Agents appeared first on SecurityWeek .",
+      "attaque": false,
+      "cves": []
+    },
+    {
+      "source": "SecurityWeek",
+      "origine": "int",
+      "titre": "US Security Firm Accused of Arming Predator Spyware Maker With Zero-Days",
+      "lien": "https://www.securityweek.com/us-security-firm-accused-of-arming-predator-spyware-maker-with-zero-days/",
+      "date": "2026-12-15T11:37:57+00:00",
+      "resume": "Kryptos Logic allegedly continued supplying exploits to Intellexa even after the spyware maker was blacklisted by the US government. The post US Security Firm Accused of Arming Predator Spyware Maker With Zero-Days appeared first on SecurityWeek .",
+      "attaque": false,
+      "cves": []
+    },
+    {
+      "source": "SecurityWeek",
+      "origine": "int",
+      "titre": "Akira Ransomware Disrupted, Bulletproof Hosting Provider Arrested",
+      "lien": "https://www.securityweek.com/akira-ransomware-disrupted-bulletproof-hosting-provider-arrested/",
+      "date": "2026-12-15T11:29:22+00:00",
+      "resume": "Investigators arrested a suspect in Romania, seized or disrupted over 300 servers and domains, and seized over $3.2 million. The post Akira Ransomware Disrupted, Bulletproof Hosting Provider Arrested appeared first on SecurityWeek .",
+      "attaque": true,
+      "cves": []
+    },
+    {
+      "source": "BleepingComputer",
+      "origine": "int",
+      "titre": "Woolworths reports $180 million sales loss after cyberattacks",
+      "lien": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/",
+      "date": "2026-12-15T11:14:19+00:00",
+      "resume": "Australian retail giant Woolworths reported $180 million in sales losses after a cyberattack forced it to shut down online shopping last week. [...]",
+      "attaque": false,
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "origine": "int",
+      "titre": "Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands",
+      "lien": "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html",
+      "date": "2026-12-15T11:00:00+00:00",
+      "resume": "TL;DR: The cheapest credential incident never happens: Rotation is slow and risky because nobody is sure what breaks. Catching a credential as it is typed or pasted takes seconds and spares everyone the cleanup. Your riskiest new developers sit in finance and marketing: AI assistants let anyone bui…",
+      "attaque": false,
+      "cves": []
+    },
+    {
+      "source": "ZATAZ",
+      "origine": "fr",
+      "titre": "NIS2 et fuites de données : ce que change le texte",
+      "lien": "https://www.zataz.com/nis2-et-fuites-de-donnees-ce-que-change-le-texte/",
+      "date": "2026-12-15T10:41:15+00:00",
+      "resume": "Le projet de loi Résilience transpose NIS2 et précise l’information du public face aux risques après une fuite de données. Cet article NIS2 et fuites de données : ce que change le texte est apparu en premier sur ZATAZ.COM .",
+      "attaque": true,
+      "cves": []
+    },
+    {
+      "source": "Le Monde Informatique",
+      "origine": "fr",
+      "titre": "iLovePDF victime d'une fuite de données après une intrusion",
+      "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/ilovepdf-victime-d-une-fuite-de-donnees-apres-une-intrusion",
+      "date": "2026-12-15T10:17:02+00:00",
+      "resume": "Le service de traitement de fichiers PDF iLovePDF a confirmé un accès non autorisé à une partie de ses systèmes informatiques. Les noms, prénoms et adresses e-mail d'un nombre limité d'utilisateurs ont pu être copiés, tandis que les documents et les données de paiement seraient restés à l'écart de…",
+      "attaque": true,
+      "cves": []
+    },
+    {
+      "source": "ZATAZ",
+      "origine": "fr",
+      "titre": "Une vidéo pornographique publiée sur l’ENT d’un collège",
+      "lien": "https://www.zataz.com/ecole-outil-video/",
+      "date": "2026-12-15T10:16:54+00:00",
+      "resume": "Onze collégiens face à une vidéo porno sur la plateforme où ils consultent leurs devoirs. Bienvenue dans les 1ers outils pro des enfants ! Cet article Une vidéo pornographique publiée sur l’ENT d’un collège est apparu en premier sur ZATAZ.COM .",
+      "attaque": false,
+      "cves": []
+    },
+    {
+      "source": "BleepingComputer",
+      "origine": "int",
+      "titre": "Microsoft warns of freezes, performance issues on PCs without TPM",
+      "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/",
+      "date": "2026-12-15T09:54:27+00:00",
+      "resume": "Microsoft warned customers on Monday that systems without a Trusted Platform Module (TPM) 2.0 may experience performance issues and freezes after installing the November 2026 security updates. [...]",
+      "attaque": false,
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "origine": "int",
+      "titre": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
+      "lien": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
+      "date": "2026-12-15T09:27:30+00:00",
+      "resume": "Cybersecurity researchers have disclosed details of a self-spreading worm that exploits the newly patched critical Microsoft ASP.NET flaw to breach vulnerable servers. The worm, according to ESET, exploits CVE-2026-142748 (CVSS score: 9.8), also known as NemesIIS, which allows unauthenticated remot…",
+      "attaque": true,
+      "cves": [
+        "CVE-2026-142748"
+      ]
+    },
+    {
+      "source": "Le Monde Informatique",
+      "origine": "fr",
+      "titre": "La cybersécurité reste un point faible des TPE-PME françaises",
+      "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/la-cybersecurite-reste-un-point-faible-des-tpe-pme-francaises",
+      "date": "2026-12-15T09:24:39+00:00",
+      "resume": "Si les petites entreprises françaises sont convaincues de l'intérêt d'une présence en ligne, la sécurisation de leurs sites web reste perfectible. Selon l'édition 2026 de l'étude de l'Afnic, seuls 39 % des répondants effectuent des sauvegardes régulières et 46 % ignorent si leur site bénéficie de m…",
+      "attaque": false,
+      "cves": []
+    },
+    {
+      "source": "BleepingComputer",
+      "origine": "int",
+      "titre": "Hackers automate NemesIIS exploitation with self-spreading malware",
+      "lien": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
+      "date": "2026-12-15T08:55:30+00:00",
+      "resume": "New attacks are using self-spreading malware to scan for and exploit Microsoft IIS and ASP.NET systems vulnerable to the critical NemesIIS vulnerability tracked as CVE-2026-142748. [...]",
+      "attaque": true,
+      "cves": [
+        "CVE-2026-142748"
+      ]
+    },
+    {
+      "source": "BleepingComputer",
+      "origine": "int",
+      "titre": "Microsoft pushes emergency hotpatch for Windows startup issues",
+      "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues/",
+      "date": "2026-12-15T08:47:51+00:00",
+      "resume": "Microsoft is rolling out emergency hotpatch updates to address Windows startup failures on devices with KB5135659, KB5143587, or KB5143900 December 2026 hotpatch updates installed. [...]",
+      "attaque": false,
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "origine": "int",
+      "titre": "19 Malicious Firefox Extensions Target Corporate Banking Passwords, Cookies, and One-Time Codes",
+      "lien": "https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html",
+      "date": "2026-12-15T08:46:42+00:00",
+      "resume": "Cybersecurity researchers have discovered a set of 19 malicious add-ons for Mozilla Firefox that's designed to steal banking credentials from Banco do Brasil corporate customers. The add-ons, available on the official add-ons site, pose as diagnostic tools to trick users into installing them, accor…",
+      "attaque": false,
+      "cves": []
+    },
     {
       "source": "SecurityWeek",
       "origine": "int",
@@ -1552,26 +1804,6 @@
       "cves": []
     },
     {
-      "source": "SecurityWeek",
-      "origine": "int",
-      "titre": "MedCom Solutions Data Breach Affects 500,000 People",
-      "lien": "https://www.securityweek.com/medcom-solutions-data-breach-affects-500000-people/",
-      "date": "2026-12-14T12:19:01+00:00",
-      "resume": "Hackers stole patient information from MedCom servers hosted and managed by a third-party service provider. The post MedCom Solutions Data Breach Affects 500,000 People appeared first on SecurityWeek .",
-      "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "SecurityWeek",
-      "origine": "int",
-      "titre": "Deloitte Notifies US Employees of Payroll Data Breach",
-      "lien": "https://www.securityweek.com/deloitte-notifies-us-employees-of-payroll-data-breach/",
-      "date": "2026-12-14T12:06:52+00:00",
-      "resume": "In September, a threat actor accessed Deloitte’s payroll records, which contain employees’ personal and financial information. The post Deloitte Notifies US Employees of Payroll Data Breach appeared first on SecurityWeek .",
-      "attaque": true,
-      "cves": []
-    },
-    {
       "source": "BleepingComputer",
       "origine": "int",
       "titre": "Microsoft says December security updates may fail on some PCs",
@@ -1598,26 +1830,6 @@
       "lien": "https://www.zataz.com/agent-ia-jeu-video/",
       "date": "2026-12-14T11:14:17+00:00",
       "resume": "Cyberattaque : un agent IA consacre 104 de ses 120 minutes à un jeu vidéo. Au fond du donjon l’attendait une fausse clé admin. Cet article Des jeux vidéo pour ralentir les cyberattaques par agent IA est apparu en premier sur ZATAZ.COM .",
-      "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "SecurityWeek",
-      "origine": "int",
-      "titre": "US Government Servers Hacked via NemesIIS Flaw in AI-Driven Attacks",
-      "lien": "https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/",
-      "date": "2026-12-14T11:03:06+00:00",
-      "resume": "A Chinese-speaking actor likely leveraged Artex to plant webshells as ransomware groups started exploiting NemesIIS. The post US Government Servers Hacked via NemesIIS Flaw in AI-Driven Attacks appeared first on SecurityWeek .",
-      "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "SecurityWeek",
-      "origine": "int",
-      "titre": "British Leader Says Russia was Behind a Cyberattack on the UK Energy Sector in June",
-      "lien": "https://www.securityweek.com/british-leader-says-russia-was-behind-a-cyberattack-on-the-uk-energy-sector-in-june/",
-      "date": "2026-12-14T11:00:00+00:00",
-      "resume": "The British government did not give details of the attack but said it had only a limited impact and did not threaten the energy supply. The post British Leader Says Russia was Behind a Cyberattack on the UK Energy Sector in June appeared first on SecurityWeek .",
       "attaque": true,
       "cves": []
     },
@@ -1671,16 +1883,6 @@
       "lien": "https://www.zataz.com/piratage-de-lom-et-du-rn-le-pirate-etait-deja-en-prison/",
       "date": "2026-12-14T09:27:11+00:00",
       "resume": "Affaire 84city : un suspect interpellé, un agent IA au cœur de l’enquête et des ventes de données revendiquées. Cet article Piratage de l’OM et du RN : le pirate était déjà en prison ! est apparu en premier sur ZATAZ.COM .",
-      "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "SecurityWeek",
-      "origine": "int",
-      "titre": "Trump Orders Federal Cybersecurity Review as AI-Fueled Attacks Hit States",
-      "lien": "https://www.securityweek.com/trump-orders-federal-cybersecurity-review-as-ai-fueled-attacks-hit-states/",
-      "date": "2026-12-14T09:26:25+00:00",
-      "resume": "Trump’s memo directs his administration to use advanced AI tools to shore up their own cybersecurity. The post Trump Orders Federal Cybersecurity Review as AI-Fueled Attacks Hit States appeared first on SecurityWeek .",
       "attaque": true,
       "cves": []
     },
@@ -1767,16 +1969,6 @@
       "cves": []
     },
     {
-      "source": "BleepingComputer",
-      "origine": "int",
-      "titre": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
-      "lien": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
-      "date": "2026-12-13T15:26:13+00:00",
-      "resume": "Cloudflare will withdraw its 1.1.1.1 public DNS resolver from Belgium on January 2, 2027, following a court order requiring it to block access to copyright-infringing websites. [...]",
-      "attaque": false,
-      "cves": []
-    },
-    {
       "source": "ZATAZ",
       "origine": "fr",
       "titre": "Nouvelle cyber attaque au Ministére des Finances, l’IA accélère les intrusions",
@@ -1797,16 +1989,6 @@
       "cves": []
     },
     {
-      "source": "BleepingComputer",
-      "origine": "int",
-      "titre": "EVE Online data breach exposes players' real-world identities",
-      "lien": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
-      "date": "2026-12-12T17:50:56+00:00",
-      "resume": "Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities. [...]",
-      "attaque": true,
-      "cves": []
-    },
-    {
       "source": "ZATAZ",
       "origine": "fr",
       "titre": "Agents de code IA : imposez une validation humaine avant chaque mise en production",
@@ -1814,76 +1996,6 @@
       "date": "2026-12-12T15:51:34+00:00",
       "resume": "Les agents de code comme Claude Code, Codex ou OpenCode produisent désormais de vraies modifications. La difficulté n’est plus d’écrire le code. Elle consiste à répondre à quatre questions : qui a demandé la modification, ce qui a été exécuté, qui l’a validée, ce qui est parti en production. Une va…",
       "attaque": false,
-      "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "origine": "int",
-      "titre": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
-      "lien": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
-      "date": "2026-12-12T15:16:54+00:00",
-      "resume": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow AI-driven cyberattacks. [...]",
-      "attaque": false,
-      "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "origine": "int",
-      "titre": "Mobile Apps Are on the Front Line of Financial Cybercrime",
-      "lien": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
-      "date": "2026-12-12T14:10:19+00:00",
-      "resume": "AI is helping cybercriminals reverse-engineer mobile apps at scale to uncover credentials, API endpoints, and opportunities for fraud. Digital.ai examines the growing threat to financial services applications and why security protections must extend beyond development and into deployed apps. [...]",
-      "attaque": false,
-      "cves": []
-    },
-    {
-      "source": "The Hacker News",
-      "origine": "int",
-      "titre": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
-      "lien": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
-      "date": "2026-12-12T11:48:35+00:00",
-      "resume": "A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet maker said yesterday. It affects Taproot accounts that sent bitcoin using a Ledger Bitcoin app older than version 2.6.0, as well as 7 other apps that run on the d…",
-      "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "The Hacker News",
-      "origine": "int",
-      "titre": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
-      "lien": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
-      "date": "2026-12-12T10:53:27+00:00",
-      "resume": "A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a \"small subset\" and said it has told them directly. HCP Terraform is the company's hosted Terraform service. It has been offline since Wednesday, when the company reported un…",
-      "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "The Hacker News",
-      "origine": "int",
-      "titre": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
-      "lien": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
-      "date": "2026-12-12T10:10:06+00:00",
-      "resume": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday. On one server, the first command came about a second after the server compiled the attackers'…",
-      "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "ZATAZ",
-      "origine": "fr",
-      "titre": "Agence de communication piratée, journalistes ciblés",
-      "lien": "https://www.zataz.com/agence-de-communication-piratee-journalistes-cibles/",
-      "date": "2026-12-12T09:50:51+00:00",
-      "resume": "Le 8 décembre 2026, une agence de communication française piratée a servi de relais à un hameçonnage ciblant des journalistes. Cet article Agence de communication piratée, journalistes ciblés est apparu en premier sur ZATAZ.COM .",
-      "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "The Hacker News",
-      "origine": "int",
-      "titre": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
-      "lien": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
-      "date": "2026-12-12T09:44:28+00:00",
-      "resume": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected machine, Microsoft said yesterday. Because the code arrives from the operators, the backdoor's beh…",
-      "attaque": true,
       "cves": []
     }
   ],
