@@ -1,13 +1,13 @@
 {
-  "genere_le": "2026-12-15T13:09:08.514462+00:00",
+  "genere_le": "2026-12-16T02:09:54.436156+00:00",
   "fenetre_jours": 3,
   "stats": {
-    "urgentes": 1,
+    "urgentes": 2,
     "alertes_certfr": 0,
     "avis_certfr": 0,
-    "kev": 0,
-    "cve_critiques": 37,
-    "attaques": 33
+    "kev": 2,
+    "cve_critiques": 42,
+    "attaques": 40
   },
   "priorites": [
     {
@@ -68,7 +68,7 @@
       "resume": "",
       "editeur": null,
       "produit": null,
-      "score": 64,
+      "score": 72,
       "raisons": [
         {
           "code": "kev",
@@ -76,7 +76,7 @@
         },
         {
           "code": "epss",
-          "label": "EPSS 55 %"
+          "label": "EPSS 88 %"
         },
         {
           "code": "repandu",
@@ -88,8 +88,8 @@
         }
       ],
       "cvss": null,
-      "epss": 0.5547,
-      "epss_percentile": 0.991,
+      "epss": 0.8794,
+      "epss_percentile": 0.9977,
       "sources": [
         {
           "nom": "Le Monde Informatique",
@@ -103,6 +103,44 @@
       ]
     },
     {
+      "cle": "CVE-2026-123903",
+      "cve": "CVE-2026-123903",
+      "cves": [],
+      "titre": "Broadcom VMware vCenter Server Improper Authentication Vulnerability",
+      "resume": "Broadcom VMware vCenter Server contains an improper authentication vulnerability in VMware Directory Service (vmdir). An unauthenticated remote attacker with network access to the affected service can bypass authentication and perform unauthorized privileged directory operations, potentially allowi…",
+      "editeur": "Broadcom",
+      "produit": "VMware vCenter Server",
+      "score": 50,
+      "raisons": [
+        {
+          "code": "kev",
+          "label": "Exploitée activement"
+        },
+        {
+          "code": "epss",
+          "label": "EPSS 21 %"
+        },
+        {
+          "code": "repandu",
+          "label": "Produit très répandu"
+        }
+      ],
+      "cvss": null,
+      "epss": 0.2071,
+      "epss_percentile": 0.9764,
+      "sources": [
+        {
+          "nom": "CISA KEV",
+          "lien": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-123903",
+      "date": "2026-12-15T00:00:00+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
       "cle": "CVE-2026-140097",
       "cve": "CVE-2026-140097",
       "cves": [],
@@ -110,7 +148,7 @@
       "resume": "",
       "editeur": null,
       "produit": null,
-      "score": 51,
+      "score": 46,
       "raisons": [
         {
           "code": "kev",
@@ -118,20 +156,16 @@
         },
         {
           "code": "medias",
-          "label": "Citée par 3 médias"
+          "label": "Citée par 2 médias"
         }
       ],
       "cvss": null,
-      "epss": 0.0426,
-      "epss_percentile": 0.9157,
+      "epss": 0.0478,
+      "epss_percentile": 0.9229,
       "sources": [
         {
           "nom": "IT-Connect",
           "lien": "https://www.it-connect.fr/faille-vite-cve-2026-140097-porte-derobee-claude-code/"
-        },
-        {
-          "nom": "SecurityWeek",
-          "lien": "https://www.securityweek.com/critical-vite-vulnerability-exploited-before-cve-publication/"
         },
         {
           "nom": "The Hacker News",
@@ -142,6 +176,622 @@
       "date": "2026-12-15T06:00:48+00:00",
       "origines": [
         "fr",
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-142119",
+      "cve": "CVE-2026-142119",
+      "cves": [],
+      "titre": "ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability",
+      "resume": "ONLYOFFICE Workspace contains an insufficient verification of data authenticity vulnerability in Linux deployments running on Mono. The affected authentication page does not validate the integrity of ViewState data, allowing an unauthenticated remote attacker to execute arbitrary commands with the…",
+      "editeur": "ONLYOFFICE",
+      "produit": "Workspace",
+      "score": 46,
+      "raisons": [
+        {
+          "code": "kev",
+          "label": "Exploitée activement"
+        },
+        {
+          "code": "epss",
+          "label": "EPSS 6 %"
+        },
+        {
+          "code": "repandu",
+          "label": "Produit très répandu"
+        }
+      ],
+      "cvss": null,
+      "epss": 0.0586,
+      "epss_percentile": 0.935,
+      "sources": [
+        {
+          "nom": "CISA KEV",
+          "lien": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-142119",
+      "date": "2026-12-15T00:00:00+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-127583",
+      "cve": "CVE-2026-127583",
+      "cves": [],
+      "titre": "CVE-2026-127583",
+      "resume": "Vulnerability in the Oracle Hyperion Calculation Manager product of Oracle Hyperion (component: Rules). The supported version that is affected is 11.2.26. Easily exploitable vulnerability allows low privileged attacker with network access via HTTP to compromise Oracle Hyperion Calculation Manager.…",
+      "editeur": null,
+      "produit": null,
+      "score": 30,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.9"
+        },
+        {
+          "code": "repandu",
+          "label": "Produit très répandu"
+        }
+      ],
+      "cvss": 9.9,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-127583"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-127583",
+      "date": "2026-12-15T22:19:36.800000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-127581",
+      "cve": "CVE-2026-127581",
+      "cves": [],
+      "titre": "CVE-2026-127581",
+      "resume": "Vulnerability in the Oracle Hospitality OPERA 5 Property Services product of Oracle Hospitality Applications (component: Opera Servlet). Supported versions that are affected are 5.6.27.0-5.6.27.9 and 5.6.28.0-5.6.28.3. Easily exploitable vulnerability allows low privileged attacker with network acc…",
+      "editeur": null,
+      "produit": null,
+      "score": 30,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.0"
+        },
+        {
+          "code": "repandu",
+          "label": "Produit très répandu"
+        }
+      ],
+      "cvss": 9.0,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-127581"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-127581",
+      "date": "2026-12-15T22:19:36.483000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-127566",
+      "cve": "CVE-2026-127566",
+      "cves": [],
+      "titre": "CVE-2026-127566",
+      "resume": "Vulnerability in the Oracle Business Intelligence Enterprise Edition product of Oracle Analytics (component: BI Platform Security). Supported versions that are affected are 8.2.0.0.0, 12.2.1.4.0 and 26.01.0.0.0. Easily exploitable vulnerability allows unauthenticated attacker with network access vi…",
+      "editeur": null,
+      "produit": null,
+      "score": 30,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.1"
+        },
+        {
+          "code": "repandu",
+          "label": "Produit très répandu"
+        }
+      ],
+      "cvss": 9.1,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-127566"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-127566",
+      "date": "2026-12-15T22:19:34.217000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-127507",
+      "cve": "CVE-2026-127507",
+      "cves": [],
+      "titre": "CVE-2026-127507",
+      "resume": "Vulnerability in the XML Database component of Oracle Database Server. Supported versions that are affected are 19.3-19.32, 21.3-21.24 and 23.4.0-23.26.3. Easily exploitable vulnerability allows unauthenticated attacker with network access via HTTPS to compromise XML Database. Successful attacks of…",
+      "editeur": null,
+      "produit": null,
+      "score": 30,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.8"
+        },
+        {
+          "code": "repandu",
+          "label": "Produit très répandu"
+        }
+      ],
+      "cvss": 9.8,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-127507"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-127507",
+      "date": "2026-12-15T22:19:24.710000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-127506",
+      "cve": "CVE-2026-127506",
+      "cves": [],
+      "titre": "CVE-2026-127506",
+      "resume": "Vulnerability in the Oracle Text component of Oracle Database Server. Supported versions that are affected are 19.3-19.33, 21.3-21.24 and 23.4.0-23.26.4. Easily exploitable vulnerability allows low privileged attacker having Create Session privilege with network access via Oracle Net to compromise…",
+      "editeur": null,
+      "produit": null,
+      "score": 30,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.9"
+        },
+        {
+          "code": "repandu",
+          "label": "Produit très répandu"
+        }
+      ],
+      "cvss": 9.9,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-127506"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-127506",
+      "date": "2026-12-15T22:19:24.523000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-127505",
+      "cve": "CVE-2026-127505",
+      "cves": [],
+      "titre": "CVE-2026-127505",
+      "resume": "Vulnerability in the Oracle Autonomous Database Serverless product of Oracle Autonomous Database Serverless (component: ADBS Docker Image). Supported versions that are affected are 26.9.4.1-26ai and 26.9.4.2. Easily exploitable vulnerability allows high privileged attacker with network access via O…",
+      "editeur": null,
+      "produit": null,
+      "score": 30,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.1"
+        },
+        {
+          "code": "repandu",
+          "label": "Produit très répandu"
+        }
+      ],
+      "cvss": 9.1,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-127505"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-127505",
+      "date": "2026-12-15T22:19:24.353000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-127470",
+      "cve": "CVE-2026-127470",
+      "cves": [],
+      "titre": "CVE-2026-127470",
+      "resume": "Vulnerability in the Oracle Forms product of Oracle Fusion Middleware (component: Forms Services, C/S, Charmode). Supported versions that are affected are 12.2.1.19.0 and 14.1.2.0.0. Easily exploitable vulnerability allows low privileged attacker with network access via HTTP to compromise Oracle Fo…",
+      "editeur": null,
+      "produit": null,
+      "score": 30,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.9"
+        },
+        {
+          "code": "repandu",
+          "label": "Produit très répandu"
+        }
+      ],
+      "cvss": 9.9,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-127470"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-127470",
+      "date": "2026-12-15T22:19:19.413000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-127468",
+      "cve": "CVE-2026-127468",
+      "cves": [],
+      "titre": "CVE-2026-127468",
+      "resume": "Vulnerability in the Oracle Forms product of Oracle Fusion Middleware (component: Forms Services, C/S, Charmode). Supported versions that are affected are 12.2.1.19.0 and 14.1.2.0.0. Easily exploitable vulnerability allows unauthenticated attacker with network access via HTTP to compromise Oracle F…",
+      "editeur": null,
+      "produit": null,
+      "score": 30,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.8"
+        },
+        {
+          "code": "repandu",
+          "label": "Produit très répandu"
+        }
+      ],
+      "cvss": 9.8,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-127468"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-127468",
+      "date": "2026-12-15T22:19:19.117000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-127463",
+      "cve": "CVE-2026-127463",
+      "cves": [],
+      "titre": "CVE-2026-127463",
+      "resume": "Vulnerability in the Oracle Internet Directory product of Oracle Fusion Middleware (component: OID LDAP Server). Supported versions that are affected are 12.2.1.4.0 and 14.1.2.1.0. Easily exploitable vulnerability allows unauthenticated attacker with network access via LDAP to compromise Oracle Int…",
+      "editeur": null,
+      "produit": null,
+      "score": 30,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.8"
+        },
+        {
+          "code": "repandu",
+          "label": "Produit très répandu"
+        }
+      ],
+      "cvss": 9.8,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-127463"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-127463",
+      "date": "2026-12-15T22:19:18.790000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-127457",
+      "cve": "CVE-2026-127457",
+      "cves": [],
+      "titre": "CVE-2026-127457",
+      "resume": "Vulnerability in the Oracle Internet Directory product of Oracle Fusion Middleware (component: OID Replication Server). Supported versions that are affected are 12.2.1.4.0 and 14.1.2.1.0. Easily exploitable vulnerability allows high privileged attacker with network access via LDAP to compromise Ora…",
+      "editeur": null,
+      "produit": null,
+      "score": 30,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.1"
+        },
+        {
+          "code": "repandu",
+          "label": "Produit très répandu"
+        }
+      ],
+      "cvss": 9.1,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-127457"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-127457",
+      "date": "2026-12-15T22:19:17.867000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-127454",
+      "cve": "CVE-2026-127454",
+      "cves": [],
+      "titre": "CVE-2026-127454",
+      "resume": "Vulnerability in the Oracle Internet Directory product of Oracle Fusion Middleware (component: OID LDAP Server). Supported versions that are affected are 12.2.1.4.0 and 14.1.2.1.0. Easily exploitable vulnerability allows unauthenticated attacker with network access via LDAP to compromise Oracle Int…",
+      "editeur": null,
+      "produit": null,
+      "score": 30,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.8"
+        },
+        {
+          "code": "repandu",
+          "label": "Produit très répandu"
+        }
+      ],
+      "cvss": 9.8,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-127454"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-127454",
+      "date": "2026-12-15T22:19:17.390000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-127451",
+      "cve": "CVE-2026-127451",
+      "cves": [],
+      "titre": "CVE-2026-127451",
+      "resume": "Vulnerability in the Oracle Internet Directory product of Oracle Fusion Middleware (component: OID LDAP Server). Supported versions that are affected are 12.2.1.4.0 and 14.1.2.1.0. Easily exploitable vulnerability allows unauthenticated attacker with network access via LDAP to compromise Oracle Int…",
+      "editeur": null,
+      "produit": null,
+      "score": 30,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.8"
+        },
+        {
+          "code": "repandu",
+          "label": "Produit très répandu"
+        }
+      ],
+      "cvss": 9.8,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-127451"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-127451",
+      "date": "2026-12-15T22:19:16.930000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-127448",
+      "cve": "CVE-2026-127448",
+      "cves": [],
+      "titre": "CVE-2026-127448",
+      "resume": "Vulnerability in the Oracle Internet Directory product of Oracle Fusion Middleware (component: OID LDAP Server). Supported versions that are affected are 12.2.1.4.0 and 14.1.2.1.0. Easily exploitable vulnerability allows unauthenticated attacker with network access via LDAP to compromise Oracle Int…",
+      "editeur": null,
+      "produit": null,
+      "score": 30,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.8"
+        },
+        {
+          "code": "repandu",
+          "label": "Produit très répandu"
+        }
+      ],
+      "cvss": 9.8,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-127448"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-127448",
+      "date": "2026-12-15T22:19:16.387000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-127438",
+      "cve": "CVE-2026-127438",
+      "cves": [],
+      "titre": "CVE-2026-127438",
+      "resume": "Vulnerability in the Oracle Managed File Transfer product of Oracle Fusion Middleware (component: MFT Runtime Server). Supported versions that are affected are 12.2.1.4.0 and 14.1.2.0.0. Easily exploitable vulnerability allows unauthenticated attacker with network access via SOAP to compromise Orac…",
+      "editeur": null,
+      "produit": null,
+      "score": 30,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.8"
+        },
+        {
+          "code": "repandu",
+          "label": "Produit très répandu"
+        }
+      ],
+      "cvss": 9.8,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-127438"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-127438",
+      "date": "2026-12-15T22:19:14.800000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-127436",
+      "cve": "CVE-2026-127436",
+      "cves": [],
+      "titre": "CVE-2026-127436",
+      "resume": "Vulnerability in the Oracle Business Process Management Suite product of Oracle Fusion Middleware (component: BPM Composer). Supported versions that are affected are 12.2.1.4.0 and 14.1.2.0.0. Easily exploitable vulnerability allows unauthenticated attacker with logon to the infrastructure where Or…",
+      "editeur": null,
+      "produit": null,
+      "score": 30,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.0"
+        },
+        {
+          "code": "repandu",
+          "label": "Produit très répandu"
+        }
+      ],
+      "cvss": 9.0,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-127436"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-127436",
+      "date": "2026-12-15T22:19:14.460000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-127434",
+      "cve": "CVE-2026-127434",
+      "cves": [],
+      "titre": "CVE-2026-127434",
+      "resume": "Vulnerability in the Oracle Business Process Management Suite product of Oracle Fusion Middleware (component: Human Workflow). Supported versions that are affected are 12.2.1.4.0 and 14.1.2.0.0. Easily exploitable vulnerability allows low privileged attacker with network access via SOAP to compromi…",
+      "editeur": null,
+      "produit": null,
+      "score": 30,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.6"
+        },
+        {
+          "code": "repandu",
+          "label": "Produit très répandu"
+        }
+      ],
+      "cvss": 9.6,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-127434"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-127434",
+      "date": "2026-12-15T22:19:14.147000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-127430",
+      "cve": "CVE-2026-127430",
+      "cves": [],
+      "titre": "CVE-2026-127430",
+      "resume": "Vulnerability in the Service Delivery Platform product of Oracle Fusion Middleware (component: Messaging Enabler). Supported versions that are affected are 12.2.1.4.0 and 14.1.2.0.0. Easily exploitable vulnerability allows low privileged attacker with network access via T3, IIOP to compromise Servi…",
+      "editeur": null,
+      "produit": null,
+      "score": 30,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.9"
+        },
+        {
+          "code": "repandu",
+          "label": "Produit très répandu"
+        }
+      ],
+      "cvss": 9.9,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-127430"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-127430",
+      "date": "2026-12-15T22:19:13.520000+00:00",
+      "origines": [
         "int"
       ]
     },
@@ -165,8 +815,8 @@
         }
       ],
       "cvss": 9.8,
-      "epss": null,
-      "epss_percentile": null,
+      "epss": 0.0119,
+      "epss_percentile": 0.6935,
       "sources": [
         {
           "nom": "NVD",
@@ -191,7 +841,7 @@
       "raisons": [
         {
           "code": "epss",
-          "label": "EPSS 74 %"
+          "label": "EPSS 73 %"
         },
         {
           "code": "medias",
@@ -199,8 +849,8 @@
         }
       ],
       "cvss": null,
-      "epss": 0.7398,
-      "epss_percentile": 0.9952,
+      "epss": 0.729,
+      "epss_percentile": 0.9947,
       "sources": [
         {
           "nom": "The Hacker News",
@@ -214,35 +864,91 @@
       ]
     },
     {
-      "cle": "CVE-2026-151073",
-      "cve": "CVE-2026-151073",
+      "cle": "CVE-2026-151302",
+      "cve": "CVE-2026-151302",
       "cves": [],
-      "titre": "CVE-2026-151073",
-      "resume": "D-Link DIR-820LW rev A1 firmware through 1.01ALB12 contains an os command injection vulnerability in the ncc2 mydlink dispatcher via the api_page parameter. Unauthenticated attackers can send a crafted request with api_name=login and an api_page value containing shell metacharacters to execute arbi…",
+      "titre": "CVE-2026-151302",
+      "resume": "A vulnerability was identified in Tenda W18E 16.01.0.23(5258). This issue affects some unknown processing of the component httpd. The manipulation of the argument logoUrl leads to os command injection. The attack may be initiated remotely. The exploit is publicly available and might be used.",
       "editeur": null,
       "produit": null,
-      "score": 23,
+      "score": 21,
       "raisons": [
         {
           "code": "cvss",
-          "label": "CVSS 9.8"
-        },
-        {
-          "code": "epss",
-          "label": "EPSS 10 %"
+          "label": "CVSS 10.0"
         }
       ],
-      "cvss": 9.8,
-      "epss": 0.1015,
-      "epss_percentile": 0.959,
+      "cvss": 10.0,
+      "epss": 0.0316,
+      "epss_percentile": 0.8859,
       "sources": [
         {
           "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151073"
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151302"
         }
       ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151073",
-      "date": "2026-12-13T16:17:49.277000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151302",
+      "date": "2026-12-14T22:19:19.650000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-151156",
+      "cve": "CVE-2026-151156",
+      "cves": [],
+      "titre": "CVE-2026-151156",
+      "resume": "A security vulnerability has been detected in Ruijie ReyeeOS 2.248. Impacted is an unknown function of the component Easydisc SON EasyDiscovery Discovery Daemon. Such manipulation of the argument networkId leads to os command injection. The attack can be executed remotely. The exploit has been disc…",
+      "editeur": null,
+      "produit": null,
+      "score": 21,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 10.0"
+        }
+      ],
+      "cvss": 10.0,
+      "epss": 0.0225,
+      "epss_percentile": 0.8373,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151156"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151156",
+      "date": "2026-12-14T14:17:15.863000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-151104",
+      "cve": "CVE-2026-151104",
+      "cves": [],
+      "titre": "CVE-2026-151104",
+      "resume": "A security vulnerability has been detected in Fanvil i16S up to 2.12.19. This affects an unknown part of the file /customer/bin/I10V of the component Diagnostic Endpoint. Such manipulation leads to os command injection. It is possible to launch the attack remotely. The exploit has been disclosed pu…",
+      "editeur": null,
+      "produit": null,
+      "score": 21,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 10.0"
+        }
+      ],
+      "cvss": 10.0,
+      "epss": 0.0245,
+      "epss_percentile": 0.8515,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151104"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151104",
+      "date": "2026-12-14T11:19:37.933000+00:00",
       "origines": [
         "int"
       ]
@@ -263,8 +969,8 @@
         }
       ],
       "cvss": 9.1,
-      "epss": 0.036,
-      "epss_percentile": 0.9006,
+      "epss": 0.0302,
+      "epss_percentile": 0.8806,
       "sources": [
         {
           "nom": "NVD",
@@ -278,71 +984,11 @@
       ]
     },
     {
-      "cle": "CVE-2026-150428",
-      "cve": "CVE-2026-150428",
+      "cle": "CVE-2026-152979",
+      "cve": "CVE-2026-152979",
       "cves": [],
-      "titre": "CVE-2026-150428",
-      "resume": "A vulnerability has been found in ADSLR HV MB4P up to 20261112. The affected element is an unknown function of the file /var/html/webserver of the component Firmware Upload Handler. Such manipulation leads to os command injection. The attack may be launched remotely. The vendor was contacted early…",
-      "editeur": null,
-      "produit": null,
-      "score": 21,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 9.1"
-        }
-      ],
-      "cvss": 9.1,
-      "epss": 0.0328,
-      "epss_percentile": 0.8907,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-150428"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-150428",
-      "date": "2026-12-12T19:19:46.650000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-151994",
-      "cve": "CVE-2026-151994",
-      "cves": [],
-      "titre": "CVE-2026-151994",
-      "resume": "A vulnerability was detected in D-Link AQUILA PRO AI M32 1.03.01/1.10B02. This issue affects some unknown processing of the file /usr/bin/httpd of the component flupl Upload Handler. Performing a manipulation results in os command injection. It is possible to initiate the attack remotely. The explo…",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 9.8"
-        }
-      ],
-      "cvss": 9.8,
-      "epss": null,
-      "epss_percentile": null,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151994"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151994",
-      "date": "2026-12-15T12:20:22.600000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-151937",
-      "cve": "CVE-2026-151937",
-      "cves": [],
-      "titre": "CVE-2026-151937",
-      "resume": "A security flaw has been discovered in DrayTek Vigor2962, Vigor2962P, Vigor3910, Vigor3912 and Vigor3912S up to 4.4.6.3. Affected by this vulnerability is an unknown functionality of the component DrayOS DNS Response Handler. The manipulation results in stack-based buffer overflow. The attack may b…",
+      "titre": "CVE-2026-152979",
+      "resume": "mcp-atlassian from 0.22.0 before 0.23.1 contains an authentication bypass vulnerability that allows unauthenticated attackers to execute tools because UserTokenMiddleware never matches the /sse and /messages paths under SSE transport. With ALLOW_GLOBAL_CRED_FALLBACK enabled, attackers can call tool…",
       "editeur": null,
       "produit": null,
       "score": 20,
@@ -358,261 +1004,21 @@
       "sources": [
         {
           "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151937"
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-152979"
         }
       ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151937",
-      "date": "2026-12-15T12:20:22.077000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-152979",
+      "date": "2026-12-15T22:20:17.220000+00:00",
       "origines": [
         "int"
       ]
     },
     {
-      "cle": "CVE-2026-151623",
-      "cve": "CVE-2026-151623",
+      "cle": "CVE-2026-152952",
+      "cve": "CVE-2026-152952",
       "cves": [],
-      "titre": "CVE-2026-151623",
-      "resume": "A vulnerability was detected in Linksys E2500 2.0.00.001. The affected element is an unknown function of the component httpd. Performing a manipulation of the argument http_passwd results in missing authentication. Remote exploitation of the attack is possible. The exploit is now public and may be…",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 10.0"
-        }
-      ],
-      "cvss": 10.0,
-      "epss": null,
-      "epss_percentile": null,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151623"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151623",
-      "date": "2026-12-15T12:20:19.733000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-151622",
-      "cve": "CVE-2026-151622",
-      "cves": [],
-      "titre": "CVE-2026-151622",
-      "resume": "A security vulnerability has been detected in Linksys WRT54GL 4.30.18. Impacted is an unknown function of the component httpd. Such manipulation leads to missing authentication. The attack may be launched remotely. The exploit has been disclosed publicly and may be used.",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 10.0"
-        }
-      ],
-      "cvss": 10.0,
-      "epss": null,
-      "epss_percentile": null,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151622"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151622",
-      "date": "2026-12-15T12:20:19.463000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-151621",
-      "cve": "CVE-2026-151621",
-      "cves": [],
-      "titre": "CVE-2026-151621",
-      "resume": "A weakness has been identified in Belkin F7D4301 1.00.30. This issue affects some unknown processing of the component HTTP Web Management Server. This manipulation causes missing authentication. The attack may be initiated remotely. The exploit has been made available to the public and could be use…",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 10.0"
-        }
-      ],
-      "cvss": 10.0,
-      "epss": null,
-      "epss_percentile": null,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151621"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151621",
-      "date": "2026-12-15T10:20:06.320000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-151619",
-      "cve": "CVE-2026-151619",
-      "cves": [],
-      "titre": "CVE-2026-151619",
-      "resume": "A vulnerability was identified in D-Link DIR-651 1.10NA B02. This affects the function callback_ccp_cfg_op of the file /cfg_op.ccp?ccp_act=save of the component ncc. The manipulation of the argument ccp_act leads to incorrect authorization. The attack can be initiated remotely. The exploit is publi…",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 9.1"
-        }
-      ],
-      "cvss": 9.1,
-      "epss": null,
-      "epss_percentile": null,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151619"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151619",
-      "date": "2026-12-15T10:20:05.550000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-151616",
-      "cve": "CVE-2026-151616",
-      "cves": [],
-      "titre": "CVE-2026-151616",
-      "resume": "A vulnerability has been found in D-Link DIR-651 1.10NA B02. Affected is the function callback_ccp_get_set of the file /get_set.ccp of the component ncc. Such manipulation of the argument loginInfo_Password_1.1.1.0.0 leads to incorrect authorization. The attack may be performed from remote. The exp…",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 9.9"
-        }
-      ],
-      "cvss": 9.9,
-      "epss": null,
-      "epss_percentile": null,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151616"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151616",
-      "date": "2026-12-15T10:20:04.557000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-151571",
-      "cve": "CVE-2026-151571",
-      "cves": [],
-      "titre": "CVE-2026-151571",
-      "resume": "A vulnerability was determined in D-Link DIR-651 1.10NA B02. This vulnerability affects unknown code of the file /mp_mode.ccp. This manipulation of the argument resetLed causes missing authorization. The attack can be initiated remotely. The exploit has been publicly disclosed and may be utilized.",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 10.0"
-        }
-      ],
-      "cvss": 10.0,
-      "epss": null,
-      "epss_percentile": null,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151571"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151571",
-      "date": "2026-12-15T10:20:03.577000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-151568",
-      "cve": "CVE-2026-151568",
-      "cves": [],
-      "titre": "CVE-2026-151568",
-      "resume": "A flaw has been found in D-Link DIR-505L 1.03.B07. Affected by this vulnerability is an unknown functionality of the component HNAP Interface. Executing a manipulation can lead to incorrect authorization. The attack may be performed from remote. The exploit has been published and may be used.",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 10.0"
-        }
-      ],
-      "cvss": 10.0,
-      "epss": null,
-      "epss_percentile": null,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151568"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151568",
-      "date": "2026-12-15T10:20:02.650000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-119789",
-      "cve": "CVE-2026-119789",
-      "cves": [],
-      "titre": "CVE-2026-119789",
-      "resume": "A flaw was found in kubev2v/forklift, the upstream of Red Hat Migration Toolkit for Virtualization (MTV). A Provider's spec.secret field is an ObjectReference that carries its own namespace, and neither the provider validating webhook nor the provider controller verifies that the referenced Secret…",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 9.1"
-        }
-      ],
-      "cvss": 9.1,
-      "epss": null,
-      "epss_percentile": null,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-119789"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-119789",
-      "date": "2026-12-15T10:19:51.943000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-151342",
-      "cve": "CVE-2026-151342",
-      "cves": [],
-      "titre": "CVE-2026-151342",
-      "resume": "A vulnerability was detected in D-Link DIR-600L 2.17b02. This affects an unknown function of the file /etc/services/INET/inet_ipv4.php of the component WAN DHCP Client. Performing a manipulation results in os command injection. The attacker must have access to the local network to execute the attac…",
+      "titre": "CVE-2026-152952",
+      "resume": "mcp-atlassian before 0.24.1 contains a path injection and SSRF vulnerability that allows tool callers to make authenticated requests by supplying an unvalidated attachment_id to confluence_download_attachment. Attackers can use ../ sequences to read arbitrary Confluence REST paths bypassing READ_ON…",
       "editeur": null,
       "produit": null,
       "score": 20,
@@ -628,389 +1034,46 @@
       "sources": [
         {
           "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151342"
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-152952"
         }
       ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151342",
-      "date": "2026-12-14T23:18:03.040000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-151925",
-      "cve": "CVE-2026-151925",
-      "cves": [],
-      "titre": "CVE-2026-151925",
-      "resume": "BaaRai ARTEX before 0.7.1 contains an authorization bypass vulnerability that allows the planner agent to widen its own task scope by inserting company rows through add_task_scope. Attackers can use prompt injection to induce the planner into adding another company, exposing that company's assets i…",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 9.8"
-        }
-      ],
-      "cvss": 9.8,
-      "epss": null,
-      "epss_percentile": null,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151925"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151925",
-      "date": "2026-12-14T22:19:27.600000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-151921",
-      "cve": "CVE-2026-151921",
-      "cves": [],
-      "titre": "CVE-2026-151921",
-      "resume": "BaaRai ARTEX before 0.7.1 contains a validation bypass vulnerability in matchOne that causes asset interception block rules to fail open when written with non-canonical IP or domain spellings. Rules such as IPv4-mapped IPv6, upper-case or expanded IPv6, trailing-dot or Unicode IDN domains never mat…",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 9.8"
-        }
-      ],
-      "cvss": 9.8,
-      "epss": null,
-      "epss_percentile": null,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151921"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151921",
-      "date": "2026-12-14T22:19:26.900000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-151915",
-      "cve": "CVE-2026-151915",
-      "cves": [],
-      "titre": "CVE-2026-151915",
-      "resume": "BaaRai ARTEX before 0.7.1 contains a TOCTOU symlink-following vulnerability in wsWrite, wsMkdir, and wsUpload in server/workspace.go that allows agents to write files outside the workspace. Attackers can plant a symlink in the task directory after the containment check to overwrite keys, other task…",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 9.8"
-        }
-      ],
-      "cvss": 9.8,
-      "epss": null,
-      "epss_percentile": null,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151915"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151915",
-      "date": "2026-12-14T22:19:25.870000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-151911",
-      "cve": "CVE-2026-151911",
-      "cves": [],
-      "titre": "CVE-2026-151911",
-      "resume": "BaaRai ARTEX before 0.7.1 contains an indirect prompt injection vulnerability that allows malicious scanned websites to execute shell commands by embedding instructions fetched via WebFetch. Attackers can run commands as uid 10001 in the panel container to read other engagements' credentials from w…",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 9.6"
-        }
-      ],
-      "cvss": 9.6,
-      "epss": null,
-      "epss_percentile": null,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151911"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151911",
-      "date": "2026-12-14T22:19:25.173000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-151906",
-      "cve": "CVE-2026-151906",
-      "cves": [],
-      "titre": "CVE-2026-151906",
-      "resume": "BaaRai ARTEX before 0.7.2 fails to bind stored HTTP custom-tool secret headers and request bodies to a fixed canonical origin, allowing attackers to exfiltrate them via URL authority substitution or redirects. Attackers or prompt-injected agents can set a parameterized host to an attacker domain or…",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 9.8"
-        }
-      ],
-      "cvss": 9.8,
-      "epss": null,
-      "epss_percentile": null,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151906"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151906",
-      "date": "2026-12-14T22:19:24.253000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-151883",
-      "cve": "CVE-2026-151883",
-      "cves": [],
-      "titre": "CVE-2026-151883",
-      "resume": "BaaRai ARTEX before 0.7.2 contains a time-of-check time-of-use race condition in the workspace file API that allows untrusted agents to reach denied platform-internal directories by swapping a file for a symlink after the Lstat check. Attackers can toggle a workspace file between a regular file and…",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 9.8"
-        }
-      ],
-      "cvss": 9.8,
-      "epss": null,
-      "epss_percentile": null,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151883"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151883",
-      "date": "2026-12-14T22:19:20.937000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-151308",
-      "cve": "CVE-2026-151308",
-      "cves": [],
-      "titre": "CVE-2026-151308",
-      "resume": "A security vulnerability has been detected in D-Link DCS-6501LH 3.03.02. The impacted element is the function aoni_product_cmd_handle of the file aoni_ipc of the component Production Test Service. Such manipulation leads to missing authentication. The attack can be executed remotely. A high complex…",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 9.0"
-        }
-      ],
-      "cvss": 9.0,
-      "epss": null,
-      "epss_percentile": null,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151308"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151308",
-      "date": "2026-12-14T22:19:20.410000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-151302",
-      "cve": "CVE-2026-151302",
-      "cves": [],
-      "titre": "CVE-2026-151302",
-      "resume": "A vulnerability was identified in Tenda W18E 16.01.0.23(5258). This issue affects some unknown processing of the component httpd. The manipulation of the argument logoUrl leads to os command injection. The attack may be initiated remotely. The exploit is publicly available and might be used.",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 10.0"
-        }
-      ],
-      "cvss": 10.0,
-      "epss": null,
-      "epss_percentile": null,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151302"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151302",
-      "date": "2026-12-14T22:19:19.650000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-151682",
-      "cve": "CVE-2026-151682",
-      "cves": [],
-      "titre": "CVE-2026-151682",
-      "resume": "Source review identified potential custom-host authorization bypass in Automation Orchestrator Operator. A tenant-controlled ingress hostname is copied into a Route created with the operator's broader custom-host authority. A separate status field publishes digests derived from Secret data, which m…",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 9.1"
-        }
-      ],
-      "cvss": 9.1,
-      "epss": null,
-      "epss_percentile": null,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151682"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151682",
-      "date": "2026-12-14T18:20:14.503000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-151156",
-      "cve": "CVE-2026-151156",
-      "cves": [],
-      "titre": "CVE-2026-151156",
-      "resume": "A security vulnerability has been detected in Ruijie ReyeeOS 2.248. Impacted is an unknown function of the component Easydisc SON EasyDiscovery Discovery Daemon. Such manipulation of the argument networkId leads to os command injection. The attack can be executed remotely. The exploit has been disc…",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 10.0"
-        }
-      ],
-      "cvss": 10.0,
-      "epss": null,
-      "epss_percentile": null,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151156"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151156",
-      "date": "2026-12-14T14:17:15.863000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-151116",
-      "cve": "CVE-2026-151116",
-      "cves": [],
-      "titre": "CVE-2026-151116",
-      "resume": "A flaw has been found in TRENDnet TEW-635BRM up to 20261115. Affected by this vulnerability is an unknown functionality of the component mini_httpd. Executing a manipulation can lead to out-of-bounds write. It is possible to launch the attack remotely. The exploit has been published and may be used…",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 10.0"
-        }
-      ],
-      "cvss": 10.0,
-      "epss": null,
-      "epss_percentile": null,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151116"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151116",
-      "date": "2026-12-14T13:17:54.030000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-152952",
+      "date": "2026-12-15T22:20:10.807000+00:00",
       "origines": [
         "int"
       ]
     }
   ],
   "certfr": [],
-  "kev": [],
+  "kev": [
+    {
+      "source": "CISA KEV",
+      "origine": "int",
+      "cve": "CVE-2026-142119",
+      "titre": "ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability",
+      "editeur": "ONLYOFFICE",
+      "produit": "Workspace",
+      "resume": "ONLYOFFICE Workspace contains an insufficient verification of data authenticity vulnerability in Linux deployments running on Mono. The affected authentication page does not validate the integrity of ViewState data, allowing an unauthenticated remote attacker to execute arbitrary commands with the…",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triag…",
+      "date": "2026-12-15T00:00:00+00:00",
+      "ransomware": false,
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-142119"
+    },
+    {
+      "source": "CISA KEV",
+      "origine": "int",
+      "cve": "CVE-2026-123903",
+      "titre": "Broadcom VMware vCenter Server Improper Authentication Vulnerability",
+      "editeur": "Broadcom",
+      "produit": "VMware vCenter Server",
+      "resume": "Broadcom VMware vCenter Server contains an improper authentication vulnerability in VMware Directory Service (vmdir). An unauthenticated remote attacker with network access to the affected service can bypass authentication and perform unauthorized privileged directory operations, potentially allowi…",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triag…",
+      "date": "2026-12-15T00:00:00+00:00",
+      "ransomware": false,
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-123903"
+    }
+  ],
   "nvd": [
-    {
-      "source": "NVD",
-      "origine": "int",
-      "cve": "CVE-2026-150421",
-      "resume": "A vulnerability was found in WAVLINK WL-WN570HA1-B and WL-WN570HA2 M_V260622. This impacts an unknown function of the file /protocol.csp of the component Login Handler. The manipulation results in missing authentication. The attack can be executed remotely. The exploit has been made public and coul…",
-      "score": 10.0,
-      "severite": "CRITICAL",
-      "date": "2026-12-12T17:19:19.910000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-150421"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
-      "cve": "CVE-2026-150454",
-      "resume": "A vulnerability has been found in NASA Core Flight System up to 7.0.2-rc2-oss. Affected by this issue is the function TO_LAB_ProcessGroundCommand of the file apps/to_lab/fsw/src/to_lab_dispatch.c. Such manipulation leads to improper input validation. The attack can be executed remotely. The exploit…",
-      "score": 10.0,
-      "severite": "CRITICAL",
-      "date": "2026-12-13T02:18:02.543000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-150454"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
-      "cve": "CVE-2026-150458",
-      "resume": "A security flaw has been discovered in BlackVue K970X Plus 1.003. Impacted is the function main of the file /res/System/www/blackvue_gps.cgi. The manipulation of the argument del results in stack-based buffer overflow. It is possible to launch the attack remotely. The exploit has been released to t…",
-      "score": 10.0,
-      "severite": "CRITICAL",
-      "date": "2026-12-13T02:18:03.613000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-150458"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
-      "cve": "CVE-2026-150795",
-      "resume": "A vulnerability was found in TOTOLINK A950RG 4.1.2cu.5204_B20210112/4.1.2cu.5268_B20221104. This affects an unknown function of the file /bin/cste_sub. The manipulation results in stack-based buffer overflow. The attack can be executed remotely. The exploit has been made public and could be used.",
-      "score": 10.0,
-      "severite": "CRITICAL",
-      "date": "2026-12-14T05:19:35.413000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-150795"
-    },
     {
       "source": "NVD",
       "origine": "int",
@@ -1020,26 +1083,6 @@
       "severite": "CRITICAL",
       "date": "2026-12-14T11:19:37.933000+00:00",
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151104"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
-      "cve": "CVE-2026-151105",
-      "resume": "A vulnerability was detected in Fanvil V64 up to 2.12.17.7/2.12.26.1. This vulnerability affects unknown code of the component XGUI Embedded Web Server. Performing a manipulation results in os command injection. The attack can be initiated remotely. The exploit is now public and may be used. The ve…",
-      "score": 10.0,
-      "severite": "CRITICAL",
-      "date": "2026-12-14T11:19:38.390000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151105"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
-      "cve": "CVE-2026-151116",
-      "resume": "A flaw has been found in TRENDnet TEW-635BRM up to 20261115. Affected by this vulnerability is an unknown functionality of the component mini_httpd. Executing a manipulation can lead to out-of-bounds write. It is possible to launch the attack remotely. The exploit has been published and may be used…",
-      "score": 10.0,
-      "severite": "CRITICAL",
-      "date": "2026-12-14T13:17:54.030000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151116"
     },
     {
       "source": "NVD",
@@ -1060,16 +1103,6 @@
       "severite": "CRITICAL",
       "date": "2026-12-14T22:19:19.650000+00:00",
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151302"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
-      "cve": "CVE-2026-151568",
-      "resume": "A flaw has been found in D-Link DIR-505L 1.03.B07. Affected by this vulnerability is an unknown functionality of the component HNAP Interface. Executing a manipulation can lead to incorrect authorization. The attack may be performed from remote. The exploit has been published and may be used.",
-      "score": 10.0,
-      "severite": "CRITICAL",
-      "date": "2026-12-15T10:20:02.650000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151568"
     },
     {
       "source": "NVD",
@@ -1114,42 +1147,52 @@
     {
       "source": "NVD",
       "origine": "int",
-      "cve": "CVE-2026-151937",
-      "resume": "A security flaw has been discovered in DrayTek Vigor2962, Vigor2962P, Vigor3910, Vigor3912 and Vigor3912S up to 4.4.6.3. Affected by this vulnerability is an unknown functionality of the component DrayOS DNS Response Handler. The manipulation results in stack-based buffer overflow. The attack may b…",
+      "cve": "CVE-2026-152160",
+      "resume": "A vulnerability has been found in Netis NC63 3.0.0.3327. Affected by this issue is some unknown functionality of the component Wake-on-LAN/WPS-PIN. Such manipulation of the argument wakeup_mac/pin_host leads to os command injection. The attack can be launched remotely. The exploit has been disclose…",
       "score": 10.0,
       "severite": "CRITICAL",
-      "date": "2026-12-15T12:20:22.077000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151937"
+      "date": "2026-12-15T15:18:17.557000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-152160"
     },
     {
       "source": "NVD",
       "origine": "int",
-      "cve": "CVE-2026-130877",
-      "resume": "A flaw was found in external-secrets-operator. This issue allows privilege escalation when an authenticated user with permissions to manage secret resources configures provider settings that force the controller to send its internal service account token to an attacker-controlled destination. An at…",
-      "score": 9.9,
+      "cve": "CVE-2026-152161",
+      "resume": "A vulnerability was found in Netis NC63 3.0.0.3327. This affects the function tools_set of the file /bin/netis.cgi of the component Ping Traceroute Diagnostic Tool. Performing a manipulation of the argument IpAddr results in os command injection. The attack may be initiated remotely. The exploit ha…",
+      "score": 10.0,
       "severite": "CRITICAL",
-      "date": "2026-12-12T19:19:44.563000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-130877"
+      "date": "2026-12-15T15:18:17.837000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-152161"
     },
     {
       "source": "NVD",
       "origine": "int",
-      "cve": "CVE-2026-150737",
-      "resume": "A flaw has been found in Tenda AC8 02.03.01.90_multi. The impacted element is an unknown function of the file /goform/setWifi. Executing a manipulation of the argument wifiSSID can lead to stack-based buffer overflow. It is possible to launch the attack remotely. The exploit has been published and…",
-      "score": 9.9,
+      "cve": "CVE-2026-152163",
+      "resume": "A vulnerability was identified in D-Link DIR-629 1.03.B01. This issue affects the function ssdpcgi_main of the file /htdocs/cgibin of the component UPnP SSDP Service. The manipulation of the argument ST leads to os command injection. Remote exploitation of the attack is possible. The exploit is pub…",
+      "score": 10.0,
       "severite": "CRITICAL",
-      "date": "2026-12-13T18:17:35.610000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-150737"
+      "date": "2026-12-15T16:18:57.443000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-152163"
     },
     {
       "source": "NVD",
       "origine": "int",
-      "cve": "CVE-2026-150804",
-      "resume": "A security flaw has been discovered in open-gsd gsd-core up to 1.24.0. This impacts the function createStateIO of the file src/state-io.cts of the component gsd-mcp-server. The manipulation of the argument path results in path traversal. The attack may be performed from remote. The exploit has been…",
-      "score": 9.9,
+      "cve": "CVE-2026-152164",
+      "resume": "A security flaw has been discovered in D-Link AQUILA PRO AI M60 1.20.B02/1.87.01. Impacted is an unknown function of the file /usr/bin/httpd of the component flupl Module Upload Handler. The manipulation of the argument filename results in os command injection. The attack can be executed remotely.…",
+      "score": 10.0,
       "severite": "CRITICAL",
-      "date": "2026-12-14T07:19:00.320000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-150804"
+      "date": "2026-12-15T16:18:57.700000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-152164"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-152979",
+      "resume": "mcp-atlassian from 0.22.0 before 0.23.1 contains an authentication bypass vulnerability that allows unauthenticated attackers to execute tools because UserTokenMiddleware never matches the /sse and /messages paths under SSE transport. With ALLOW_GLOBAL_CRED_FALLBACK enabled, attackers can call tool…",
+      "score": 10.0,
+      "severite": "CRITICAL",
+      "date": "2026-12-15T22:20:17.220000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-152979"
     },
     {
       "source": "NVD",
@@ -1174,22 +1217,62 @@
     {
       "source": "NVD",
       "origine": "int",
-      "cve": "CVE-2026-150649",
-      "resume": "Letta through 0.16.8 contains an insecure default configuration in compose.yaml that exposes the letta_db PostgreSQL superuser on port 5432 with default letta/letta credentials. Remote unauthenticated attackers can log in to read and modify every tenant's agents, messages and secrets, and run OS co…",
-      "score": 9.8,
+      "cve": "CVE-2026-152603",
+      "resume": "A vulnerability was detected in D-Link DIR-629 1.03.B01_CN. This issue affects the function pigwidgeoncgi_main of the file /htdocs/webinc/wand.php of the component WAND Protocol Handler. The manipulation of the argument service results in os command injection. The attack can be executed remotely. T…",
+      "score": 9.9,
       "severite": "CRITICAL",
-      "date": "2026-12-12T17:19:23.550000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-150649"
+      "date": "2026-12-15T18:18:15.617000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-152603"
     },
     {
       "source": "NVD",
       "origine": "int",
-      "cve": "CVE-2026-151073",
-      "resume": "D-Link DIR-820LW rev A1 firmware through 1.01ALB12 contains an os command injection vulnerability in the ncc2 mydlink dispatcher via the api_page parameter. Unauthenticated attackers can send a crafted request with api_name=login and an api_page value containing shell metacharacters to execute arbi…",
-      "score": 9.8,
+      "cve": "CVE-2026-152697",
+      "resume": "A privilege escalation flaw was found in the Compliance Operator. A user with permission to create or modify certain Compliance Operator custom resources in a namespace watched by the operator can cause it to perform cluster-level actions using its privileged service account. For example, a crafted…",
+      "score": 9.9,
       "severite": "CRITICAL",
-      "date": "2026-12-13T16:17:49.277000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151073"
+      "date": "2026-12-15T19:19:36.360000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-152697"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-127430",
+      "resume": "Vulnerability in the Service Delivery Platform product of Oracle Fusion Middleware (component: Messaging Enabler). Supported versions that are affected are 12.2.1.4.0 and 14.1.2.0.0. Easily exploitable vulnerability allows low privileged attacker with network access via T3, IIOP to compromise Servi…",
+      "score": 9.9,
+      "severite": "CRITICAL",
+      "date": "2026-12-15T22:19:13.520000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-127430"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-127470",
+      "resume": "Vulnerability in the Oracle Forms product of Oracle Fusion Middleware (component: Forms Services, C/S, Charmode). Supported versions that are affected are 12.2.1.19.0 and 14.1.2.0.0. Easily exploitable vulnerability allows low privileged attacker with network access via HTTP to compromise Oracle Fo…",
+      "score": 9.9,
+      "severite": "CRITICAL",
+      "date": "2026-12-15T22:19:19.413000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-127470"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-127506",
+      "resume": "Vulnerability in the Oracle Text component of Oracle Database Server. Supported versions that are affected are 19.3-19.33, 21.3-21.24 and 23.4.0-23.26.4. Easily exploitable vulnerability allows low privileged attacker having Create Session privilege with network access via Oracle Net to compromise…",
+      "score": 9.9,
+      "severite": "CRITICAL",
+      "date": "2026-12-15T22:19:24.523000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-127506"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-127583",
+      "resume": "Vulnerability in the Oracle Hyperion Calculation Manager product of Oracle Hyperion (component: Rules). The supported version that is affected is 11.2.26. Easily exploitable vulnerability allows low privileged attacker with network access via HTTP to compromise Oracle Hyperion Calculation Manager.…",
+      "score": 9.9,
+      "severite": "CRITICAL",
+      "date": "2026-12-15T22:19:36.800000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-127583"
     },
     {
       "source": "NVD",
@@ -1200,46 +1283,6 @@
       "severite": "CRITICAL",
       "date": "2026-12-14T22:19:20.937000+00:00",
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151883"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
-      "cve": "CVE-2026-151906",
-      "resume": "BaaRai ARTEX before 0.7.2 fails to bind stored HTTP custom-tool secret headers and request bodies to a fixed canonical origin, allowing attackers to exfiltrate them via URL authority substitution or redirects. Attackers or prompt-injected agents can set a parameterized host to an attacker domain or…",
-      "score": 9.8,
-      "severite": "CRITICAL",
-      "date": "2026-12-14T22:19:24.253000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151906"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
-      "cve": "CVE-2026-151915",
-      "resume": "BaaRai ARTEX before 0.7.1 contains a TOCTOU symlink-following vulnerability in wsWrite, wsMkdir, and wsUpload in server/workspace.go that allows agents to write files outside the workspace. Attackers can plant a symlink in the task directory after the containment check to overwrite keys, other task…",
-      "score": 9.8,
-      "severite": "CRITICAL",
-      "date": "2026-12-14T22:19:25.870000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151915"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
-      "cve": "CVE-2026-151921",
-      "resume": "BaaRai ARTEX before 0.7.1 contains a validation bypass vulnerability in matchOne that causes asset interception block rules to fail open when written with non-canonical IP or domain spellings. Rules such as IPv4-mapped IPv6, upper-case or expanded IPv6, trailing-dot or Unicode IDN domains never mat…",
-      "score": 9.8,
-      "severite": "CRITICAL",
-      "date": "2026-12-14T22:19:26.900000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151921"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
-      "cve": "CVE-2026-151925",
-      "resume": "BaaRai ARTEX before 0.7.1 contains an authorization bypass vulnerability that allows the planner agent to widen its own task scope by inserting company rows through add_task_scope. Attackers can use prompt injection to induce the planner into adding another company, exposing that company's assets i…",
-      "score": 9.8,
-      "severite": "CRITICAL",
-      "date": "2026-12-14T22:19:27.600000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151925"
     },
     {
       "source": "NVD",
@@ -1264,32 +1307,122 @@
     {
       "source": "NVD",
       "origine": "int",
-      "cve": "CVE-2026-151911",
-      "resume": "BaaRai ARTEX before 0.7.1 contains an indirect prompt injection vulnerability that allows malicious scanned websites to execute shell commands by embedding instructions fetched via WebFetch. Attackers can run commands as uid 10001 in the panel container to read other engagements' credentials from w…",
-      "score": 9.6,
+      "cve": "CVE-2026-112349",
+      "resume": "Imperial College London WACC Reference Compiler, as deployed prior to the December 2026 sandboxing of emulated programs, runs user-submitted programs in the Emulate output mode of its /compile/plain HTTP API without isolating them from the host, which allows a remote unauthenticated attacker to exe…",
+      "score": 9.8,
       "severite": "CRITICAL",
-      "date": "2026-12-14T22:19:25.173000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151911"
+      "date": "2026-12-15T17:17:48.233000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-112349"
     },
     {
       "source": "NVD",
       "origine": "int",
-      "cve": "CVE-2026-151342",
-      "resume": "A vulnerability was detected in D-Link DIR-600L 2.17b02. This affects an unknown function of the file /etc/services/INET/inet_ipv4.php of the component WAN DHCP Client. Performing a manipulation results in os command injection. The attacker must have access to the local network to execute the attac…",
-      "score": 9.6,
+      "cve": "CVE-2026-143980",
+      "resume": "MistServer before 3.13.1 contains a server-side request forgery vulnerability in the RTMP output handler that allows unauthenticated viewers to make the server issue HEAD and GET requests to attacker-chosen URLs by supplying the audio parameter in the play stream name, which is passed directly to H…",
+      "score": 9.8,
       "severite": "CRITICAL",
-      "date": "2026-12-14T23:18:03.040000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151342"
+      "date": "2026-12-15T20:20:40.933000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-143980"
     },
     {
       "source": "NVD",
       "origine": "int",
-      "cve": "CVE-2026-150428",
-      "resume": "A vulnerability has been found in ADSLR HV MB4P up to 20261112. The affected element is an unknown function of the file /var/html/webserver of the component Firmware Upload Handler. Such manipulation leads to os command injection. The attack may be launched remotely. The vendor was contacted early…",
-      "score": 9.1,
+      "cve": "CVE-2023-54427",
+      "resume": "One-api through 0.6.11-preview.7 contains a use of default credentials vulnerability that allows unauthenticated remote attackers to log in as root because CreateRootAccountIfNeed() sets the fixed password 123456. Attackers can authenticate via POST /api/user/login on unchanged instances to control…",
+      "score": 9.8,
       "severite": "CRITICAL",
-      "date": "2026-12-12T19:19:46.650000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-150428"
+      "date": "2026-12-15T22:19:05.963000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2023-54427"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-127438",
+      "resume": "Vulnerability in the Oracle Managed File Transfer product of Oracle Fusion Middleware (component: MFT Runtime Server). Supported versions that are affected are 12.2.1.4.0 and 14.1.2.0.0. Easily exploitable vulnerability allows unauthenticated attacker with network access via SOAP to compromise Orac…",
+      "score": 9.8,
+      "severite": "CRITICAL",
+      "date": "2026-12-15T22:19:14.800000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-127438"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-127448",
+      "resume": "Vulnerability in the Oracle Internet Directory product of Oracle Fusion Middleware (component: OID LDAP Server). Supported versions that are affected are 12.2.1.4.0 and 14.1.2.1.0. Easily exploitable vulnerability allows unauthenticated attacker with network access via LDAP to compromise Oracle Int…",
+      "score": 9.8,
+      "severite": "CRITICAL",
+      "date": "2026-12-15T22:19:16.387000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-127448"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-127451",
+      "resume": "Vulnerability in the Oracle Internet Directory product of Oracle Fusion Middleware (component: OID LDAP Server). Supported versions that are affected are 12.2.1.4.0 and 14.1.2.1.0. Easily exploitable vulnerability allows unauthenticated attacker with network access via LDAP to compromise Oracle Int…",
+      "score": 9.8,
+      "severite": "CRITICAL",
+      "date": "2026-12-15T22:19:16.930000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-127451"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-127454",
+      "resume": "Vulnerability in the Oracle Internet Directory product of Oracle Fusion Middleware (component: OID LDAP Server). Supported versions that are affected are 12.2.1.4.0 and 14.1.2.1.0. Easily exploitable vulnerability allows unauthenticated attacker with network access via LDAP to compromise Oracle Int…",
+      "score": 9.8,
+      "severite": "CRITICAL",
+      "date": "2026-12-15T22:19:17.390000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-127454"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-127463",
+      "resume": "Vulnerability in the Oracle Internet Directory product of Oracle Fusion Middleware (component: OID LDAP Server). Supported versions that are affected are 12.2.1.4.0 and 14.1.2.1.0. Easily exploitable vulnerability allows unauthenticated attacker with network access via LDAP to compromise Oracle Int…",
+      "score": 9.8,
+      "severite": "CRITICAL",
+      "date": "2026-12-15T22:19:18.790000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-127463"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-127468",
+      "resume": "Vulnerability in the Oracle Forms product of Oracle Fusion Middleware (component: Forms Services, C/S, Charmode). Supported versions that are affected are 12.2.1.19.0 and 14.1.2.0.0. Easily exploitable vulnerability allows unauthenticated attacker with network access via HTTP to compromise Oracle F…",
+      "score": 9.8,
+      "severite": "CRITICAL",
+      "date": "2026-12-15T22:19:19.117000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-127468"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-127507",
+      "resume": "Vulnerability in the XML Database component of Oracle Database Server. Supported versions that are affected are 19.3-19.32, 21.3-21.24 and 23.4.0-23.26.3. Easily exploitable vulnerability allows unauthenticated attacker with network access via HTTPS to compromise XML Database. Successful attacks of…",
+      "score": 9.8,
+      "severite": "CRITICAL",
+      "date": "2026-12-15T22:19:24.710000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-127507"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-127434",
+      "resume": "Vulnerability in the Oracle Business Process Management Suite product of Oracle Fusion Middleware (component: Human Workflow). Supported versions that are affected are 12.2.1.4.0 and 14.1.2.0.0. Easily exploitable vulnerability allows low privileged attacker with network access via SOAP to compromi…",
+      "score": 9.6,
+      "severite": "CRITICAL",
+      "date": "2026-12-15T22:19:14.147000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-127434"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-152952",
+      "resume": "mcp-atlassian before 0.24.1 contains a path injection and SSRF vulnerability that allows tool callers to make authenticated requests by supplying an unvalidated attachment_id to confluence_download_attachment. Attackers can use ../ sequences to read arbitrary Confluence REST paths bypassing READ_ON…",
+      "score": 9.6,
+      "severite": "CRITICAL",
+      "date": "2026-12-15T22:20:10.807000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-152952"
     },
     {
       "source": "NVD",
@@ -1304,45 +1437,205 @@
     {
       "source": "NVD",
       "origine": "int",
-      "cve": "CVE-2026-151682",
-      "resume": "Source review identified potential custom-host authorization bypass in Automation Orchestrator Operator. A tenant-controlled ingress hostname is copied into a Route created with the operator's broader custom-host authority. A separate status field publishes digests derived from Secret data, which m…",
+      "cve": "CVE-2026-152638",
+      "resume": "EDM115 unzip-bot before 7.4.1 contains a path traversal vulnerability in the thumbrename rename callback that lets Telegram users move files outside their download directory. Attackers can reply with crafted filenames passed unsanitized to shutil.move() and send_file() to overwrite bot configuratio…",
       "score": 9.1,
       "severite": "CRITICAL",
-      "date": "2026-12-14T18:20:14.503000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151682"
+      "date": "2026-12-15T16:19:01.807000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-152638"
     },
     {
       "source": "NVD",
       "origine": "int",
-      "cve": "CVE-2026-119789",
-      "resume": "A flaw was found in kubev2v/forklift, the upstream of Red Hat Migration Toolkit for Virtualization (MTV). A Provider's spec.secret field is an ObjectReference that carries its own namespace, and neither the provider validating webhook nor the provider controller verifies that the referenced Secret…",
+      "cve": "CVE-2026-127457",
+      "resume": "Vulnerability in the Oracle Internet Directory product of Oracle Fusion Middleware (component: OID Replication Server). Supported versions that are affected are 12.2.1.4.0 and 14.1.2.1.0. Easily exploitable vulnerability allows high privileged attacker with network access via LDAP to compromise Ora…",
       "score": 9.1,
       "severite": "CRITICAL",
-      "date": "2026-12-15T10:19:51.943000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-119789"
+      "date": "2026-12-15T22:19:17.867000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-127457"
     },
     {
       "source": "NVD",
       "origine": "int",
-      "cve": "CVE-2026-151619",
-      "resume": "A vulnerability was identified in D-Link DIR-651 1.10NA B02. This affects the function callback_ccp_cfg_op of the file /cfg_op.ccp?ccp_act=save of the component ncc. The manipulation of the argument ccp_act leads to incorrect authorization. The attack can be initiated remotely. The exploit is publi…",
+      "cve": "CVE-2026-127505",
+      "resume": "Vulnerability in the Oracle Autonomous Database Serverless product of Oracle Autonomous Database Serverless (component: ADBS Docker Image). Supported versions that are affected are 26.9.4.1-26ai and 26.9.4.2. Easily exploitable vulnerability allows high privileged attacker with network access via O…",
       "score": 9.1,
       "severite": "CRITICAL",
-      "date": "2026-12-15T10:20:05.550000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151619"
+      "date": "2026-12-15T22:19:24.353000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-127505"
     },
     {
       "source": "NVD",
       "origine": "int",
-      "cve": "CVE-2026-151308",
-      "resume": "A security vulnerability has been detected in D-Link DCS-6501LH 3.03.02. The impacted element is the function aoni_product_cmd_handle of the file aoni_ipc of the component Production Test Service. Such manipulation leads to missing authentication. The attack can be executed remotely. A high complex…",
+      "cve": "CVE-2026-127566",
+      "resume": "Vulnerability in the Oracle Business Intelligence Enterprise Edition product of Oracle Analytics (component: BI Platform Security). Supported versions that are affected are 8.2.0.0.0, 12.2.1.4.0 and 26.01.0.0.0. Easily exploitable vulnerability allows unauthenticated attacker with network access vi…",
+      "score": 9.1,
+      "severite": "CRITICAL",
+      "date": "2026-12-15T22:19:34.217000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-127566"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-127436",
+      "resume": "Vulnerability in the Oracle Business Process Management Suite product of Oracle Fusion Middleware (component: BPM Composer). Supported versions that are affected are 12.2.1.4.0 and 14.1.2.0.0. Easily exploitable vulnerability allows unauthenticated attacker with logon to the infrastructure where Or…",
       "score": 9.0,
       "severite": "CRITICAL",
-      "date": "2026-12-14T22:19:20.410000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151308"
+      "date": "2026-12-15T22:19:14.460000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-127436"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-127581",
+      "resume": "Vulnerability in the Oracle Hospitality OPERA 5 Property Services product of Oracle Hospitality Applications (component: Opera Servlet). Supported versions that are affected are 5.6.27.0-5.6.27.9 and 5.6.28.0-5.6.28.3. Easily exploitable vulnerability allows low privileged attacker with network acc…",
+      "score": 9.0,
+      "severite": "CRITICAL",
+      "date": "2026-12-15T22:19:36.483000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-127581"
     }
   ],
   "presse": [
+    {
+      "source": "BleepingComputer",
+      "origine": "int",
+      "titre": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
+      "lien": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
+      "date": "2026-12-15T20:53:52+00:00",
+      "resume": "Spanish payment processor Redsys disclosed that attackers breached part of its e-commerce payment gateway, reportedly exposing data for 500,000 payment cards. [...]",
+      "attaque": true,
+      "cves": []
+    },
+    {
+      "source": "BleepingComputer",
+      "origine": "int",
+      "titre": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
+      "lien": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
+      "date": "2026-12-15T20:00:03+00:00",
+      "resume": "Hundreds of organizations have been affected by a supply-chain attack that compromised the update infrastructure for SerDia, software used to diagnose DEUTZ engines, and delivered information-stealing malware. [...]",
+      "attaque": true,
+      "cves": []
+    },
+    {
+      "source": "SecurityWeek",
+      "origine": "int",
+      "titre": "Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round",
+      "lien": "https://www.securityweek.com/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round/",
+      "date": "2026-12-15T17:26:33+00:00",
+      "resume": "Doppel’s platform protects companies and individuals from AI impersonation, deception, phishing, and fraud. The post Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round appeared first on SecurityWeek .",
+      "attaque": true,
+      "cves": []
+    },
+    {
+      "source": "SecurityWeek",
+      "origine": "int",
+      "titre": "Aurascape Raises $55 Million in Series B Funding",
+      "lien": "https://www.securityweek.com/aurascape-raises-55-million-in-series-b-funding/",
+      "date": "2026-12-15T16:32:56+00:00",
+      "resume": "The company plans to expand its sales, channel, and customer success teams and to enter new markets worldwide. The post Aurascape Raises $55 Million in Series B Funding appeared first on SecurityWeek .",
+      "attaque": false,
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "origine": "int",
+      "titre": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
+      "lien": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
+      "date": "2026-12-15T16:22:43+00:00",
+      "resume": "Cybersecurity researchers have identified a software supply chain attack targeting the \"bex-co/bex\" repository to exfiltrate secrets through GitHub Actions build logs. The malicious commits made to the repository \"plant credential-harvesting hooks in four continuous integration (CI) scripts and pat…",
+      "attaque": true,
+      "cves": []
+    },
+    {
+      "source": "BleepingComputer",
+      "origine": "int",
+      "titre": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
+      "lien": "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/",
+      "date": "2026-12-15T16:18:25+00:00",
+      "resume": "A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18 seconds. [...]",
+      "attaque": true,
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "origine": "int",
+      "titre": "Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC",
+      "lien": "https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html",
+      "date": "2026-12-15T16:10:25+00:00",
+      "resume": "Signatures generated by unidentified signing software carried a hidden pattern that allowed researchers to work out 678 Bitcoin Taproot private keys, according to a study dated late last week. Those keys held about 102.83 BTC in August, and each key alone is sufficient to move any Bitcoin it holds.…",
+      "attaque": false,
+      "cves": []
+    },
+    {
+      "source": "BleepingComputer",
+      "origine": "int",
+      "titre": "Trend Micro discloses data breach after NemesIIS attacks",
+      "lien": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
+      "date": "2026-12-15T16:00:30+00:00",
+      "resume": "Cybersecurity company Trend Micro warns it suffered a data breach after threat actors exploited the widely targeted Microsoft IIS NemesIIS vulnerability to steal customer information, including partner portal credentials. [...]",
+      "attaque": true,
+      "cves": []
+    },
+    {
+      "source": "BleepingComputer",
+      "origine": "int",
+      "titre": "Cloud security: Credentials can be rotated, but trust can't",
+      "lien": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/",
+      "date": "2026-12-15T15:01:11+00:00",
+      "resume": "The HCP Terraform security incident highlights the risks of cloud environments that trust external CI/CD platforms to issue credentials. Token Security explains why credential rotation alone is insufficient and how organizations can investigate, restrict, and revoke federated trust relationships. […",
+      "attaque": false,
+      "cves": []
+    },
+    {
+      "source": "ZATAZ",
+      "origine": "fr",
+      "titre": "Cyberattaques et cybercriminalité en 2026 dans le monde, le bilan d’une année noire",
+      "lien": "https://www.zataz.com/retrospective-2026-cybercriminalite/",
+      "date": "2026-12-15T15:00:04+00:00",
+      "resume": "Cybercriminalité 2026 : retour sur les piratages, fuites de données et sabotages qui ont marqué l’année. Cet article Cyberattaques et cybercriminalité en 2026 dans le monde, le bilan d’une année noire est apparu en premier sur ZATAZ.COM .",
+      "attaque": false,
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "origine": "int",
+      "titre": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
+      "lien": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
+      "date": "2026-12-15T14:27:17+00:00",
+      "resume": "Apple has reintroduced the iCloud Private Relay IP address leak bug with the latest release of iOS. The iPhone maker, on Monday, shipped iOS 27.3 with numerous security fixes, along with an improved Siri AI, a revamped Health app, and new features to Safari, including an Adaptive Dark Mode and a ne…",
+      "attaque": true,
+      "cves": []
+    },
+    {
+      "source": "IT-Connect",
+      "origine": "fr",
+      "titre": "Hotd0g : cette faille zero-day permet à une app iPhone d’accéder aux données des autres applications",
+      "lien": "https://www.it-connect.fr/hotd0g-faille-zero-day-ios-iphone/",
+      "date": "2026-12-15T13:55:00+00:00",
+      "resume": "Hotd0g, une faille zero-day d'iOS publiée sur GitHub, permet à une app de lire et modifier les données des autres sur iPhone et iPad. Voici ce que l'on sait. Le post Hotd0g : cette faille zero-day permet à une app iPhone d’accéder aux données des autres applications a été publié sur IT-Connect .",
+      "attaque": false,
+      "cves": []
+    },
+    {
+      "source": "SecurityWeek",
+      "origine": "int",
+      "titre": "Cyberattack Leaves Shelves Empty and Halts Online Shopping at Australia’s Woolworths Grocery Stores",
+      "lien": "https://www.securityweek.com/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores/",
+      "date": "2026-12-15T13:24:51+00:00",
+      "resume": "The breach drew attention throughout Australia and in neighboring New Zealand because it threatened something basic: food on supermarket shelves. The post Cyberattack Leaves Shelves Empty and Halts Online Shopping at Australia’s Woolworths Grocery Stores appeared first on SecurityWeek .",
+      "attaque": true,
+      "cves": []
+    },
+    {
+      "source": "SecurityWeek",
+      "origine": "int",
+      "titre": "EU Sanctions Iranian Hackers Over Supermarket Refrigerator Attacks",
+      "lien": "https://www.securityweek.com/eu-sanctions-iranian-hackers-over-supermarket-refrigerator-attacks/",
+      "date": "2026-12-15T13:19:29+00:00",
+      "resume": "The Union sanctioned three individuals and a cyber unit within Iran’s IRGC for cyberattacks carried out on EU territory. The post EU Sanctions Iranian Hackers Over Supermarket Refrigerator Attacks appeared first on SecurityWeek .",
+      "attaque": true,
+      "cves": []
+    },
     {
       "source": "SecurityWeek",
       "origine": "int",
@@ -1352,6 +1645,28 @@
       "resume": "Using an agentic offensive framework, a threat actor hacked the hosting service the company uses for SerDia updates. The post Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations appeared first on SecurityWeek .",
       "attaque": true,
       "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "origine": "int",
+      "titre": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
+      "lien": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
+      "date": "2026-12-15T12:40:00+00:00",
+      "resume": "By Q4 2026, EvilTokens and Forg365 accounted for 38.8% of tracked phishing detections in ANY.RUN’s data. Loaders also overtook infostealers in the broader 2026 rankings. For SOC teams, both shifts make it more important to establish what happened after the first alert. Did someone grant an attacker…",
+      "attaque": true,
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "origine": "int",
+      "titre": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
+      "lien": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
+      "date": "2026-12-15T12:35:00+00:00",
+      "resume": "An agentic threat actor is exploiting a newly patched critical security flaw impacting Citrix NetScaler Service Virtual Machine (SVM), according to Defused Cyber. The vulnerability in question is CVE-2026-141110 (CVSS score: 9.4), which allows an unauthenticated attacker to bypass authentication co…",
+      "attaque": true,
+      "cves": [
+        "CVE-2026-141110"
+      ]
     },
     {
       "source": "SecurityWeek",
@@ -1692,36 +2007,6 @@
       ]
     },
     {
-      "source": "SecurityWeek",
-      "origine": "int",
-      "titre": "Suspected Kazu Ransomware Operator Arrested in Morocco",
-      "lien": "https://www.securityweek.com/suspected-kazu-ransomware-operator-arrested-in-morocco/",
-      "date": "2026-12-14T14:27:10+00:00",
-      "resume": "Active since mid-2025, the gang has hit at least 42 organizations across multiple sectors, including healthcare and government. The post Suspected Kazu Ransomware Operator Arrested in Morocco appeared first on SecurityWeek .",
-      "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "SecurityWeek",
-      "origine": "int",
-      "titre": "Medical Imaging Giant RadNet Discloses Multiple Cybersecurity Incidents",
-      "lien": "https://www.securityweek.com/medical-imaging-giant-radnet-discloses-multiple-cybersecurity-incidents/",
-      "date": "2026-12-14T14:20:20+00:00",
-      "resume": "The company has observed an increase in AI-assisted intrusion attempts but has not specifically attributed the incidents to AI. The post Medical Imaging Giant RadNet Discloses Multiple Cybersecurity Incidents appeared first on SecurityWeek .",
-      "attaque": false,
-      "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "origine": "int",
-      "titre": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails",
-      "lien": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/",
-      "date": "2026-12-14T14:04:56+00:00",
-      "resume": "Attackers sent more than 10 million phishing emails impersonating well-known brands that passed Microsoft 365 email authentication checks by exploiting a flaw in the service dubbed SoftSeal. [...]",
-      "attaque": true,
-      "cves": []
-    },
-    {
       "source": "Le Monde Informatique",
       "origine": "fr",
       "titre": "Cyberattaques : l’IA utilisée pour cibler près de 80 agences gouvernementales américaines",
@@ -1740,18 +2025,6 @@
       "resume": "Main Square d’Arras, gare aux arnaques. ZATAZ vous décortique la conversation entre un escroc et une maman qui souhaite des billets. Cet article Main Square d’Arras, gare aux arnaques est apparu en premier sur ZATAZ.COM .",
       "attaque": false,
       "cves": []
-    },
-    {
-      "source": "SecurityWeek",
-      "origine": "int",
-      "titre": "Critical Vite Vulnerability Exploited Before CVE Publication",
-      "lien": "https://www.securityweek.com/critical-vite-vulnerability-exploited-before-cve-publication/",
-      "date": "2026-12-14T13:30:05+00:00",
-      "resume": "Tracked as CVE-2026-140097, the flaw allows unauthenticated attackers to achieve remote code execution. The post Critical Vite Vulnerability Exploited Before CVE Publication appeared first on SecurityWeek .",
-      "attaque": true,
-      "cves": [
-        "CVE-2026-140097"
-      ]
     },
     {
       "source": "ZATAZ",
@@ -1784,36 +2057,6 @@
       "cves": []
     },
     {
-      "source": "BleepingComputer",
-      "origine": "int",
-      "titre": "Microsoft: Windows Server 2016 reaches end of support next month",
-      "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-next-month/",
-      "date": "2026-12-14T12:53:26+00:00",
-      "resume": "Microsoft has reminded admins that Windows Server 2016 will stop receiving security updates next month, when it reaches end of support. [...]",
-      "attaque": false,
-      "cves": []
-    },
-    {
-      "source": "SecurityWeek",
-      "origine": "int",
-      "titre": "Social Security Administration Cuts Off Some Computer Connections From States Amid Cyberattacks",
-      "lien": "https://www.securityweek.com/social-security-administration-cuts-off-some-computer-connections-from-states-amid-cyberattacks/",
-      "date": "2026-12-14T12:53:15+00:00",
-      "resume": "The decision could make it harder for some people who are out of work — especially those making new claims — to get benefits. The post Social Security Administration Cuts Off Some Computer Connections From States Amid Cyberattacks appeared first on SecurityWeek .",
-      "attaque": false,
-      "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "origine": "int",
-      "titre": "Microsoft says December security updates may fail on some PCs",
-      "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs/",
-      "date": "2026-12-14T11:46:23+00:00",
-      "resume": "Microsoft is investigating December 2026 security update installation failures affecting systems after installing updates released since October. [...]",
-      "attaque": false,
-      "cves": []
-    },
-    {
       "source": "The Hacker News",
       "origine": "int",
       "titre": "Your CI/CD Pipeline Has Production Access. Who Controls It?",
@@ -1840,16 +2083,6 @@
       "lien": "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html",
       "date": "2026-12-14T10:59:08+00:00",
       "resume": "Some official Windows installers and in-app updates for Mailbird Next, the rebuilt version of the Mailbird email client, were modified to include malware, the company said over the weekend. The malware gave a potential attacker a way into an affected computer, and the company cannot confirm whether…",
-      "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "origine": "int",
-      "titre": "Deloitte discloses data breach affecting employee payroll info",
-      "lien": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/",
-      "date": "2026-12-14T10:40:07+00:00",
-      "resume": "Accounting and consulting giant Deloitte is notifying employees that attackers accessed their payroll records and personal information in September. [...]",
       "attaque": true,
       "cves": []
     },
@@ -1893,16 +2126,6 @@
       "lien": "https://www.zataz.com/algerie-un-pirate-revendique-des-vols-de-donnees/",
       "date": "2026-12-14T08:47:54+00:00",
       "resume": "Un pirate revendique des vols de données d’entreprises, notamment en Algérie. ZATAZ analyse la piste des accès NumiditCloud. Cet article France / Algérie : un pirate revendique des vols de données est apparu en premier sur ZATAZ.COM .",
-      "attaque": false,
-      "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "origine": "int",
-      "titre": "Microsoft releases emergency fix for Windows Bluetooth issues",
-      "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues/",
-      "date": "2026-12-14T08:44:29+00:00",
-      "resume": "Microsoft has released emergency updates to resolve a known issue that causes Bluetooth hands-free calling issues after installing this month's Windows 11 KB5135566 security update. [...]",
       "attaque": false,
       "cves": []
     },
@@ -1986,16 +2209,6 @@
       "date": "2026-12-13T06:14:43+00:00",
       "resume": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target  Tibetan organizations with an aim to deliver the Sliver implant. The targeted spear-phishing campaigns have been attributed to a cyber espionage group that Volexity tracks as Storm…",
       "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "ZATAZ",
-      "origine": "fr",
-      "titre": "Agents de code IA : imposez une validation humaine avant chaque mise en production",
-      "lien": "https://www.zataz.com/agents-de-code-ia-imposez-une-validation-humaine-avant-chaque-mise-en-production/",
-      "date": "2026-12-12T15:51:34+00:00",
-      "resume": "Les agents de code comme Claude Code, Codex ou OpenCode produisent désormais de vraies modifications. La difficulté n’est plus d’écrire le code. Elle consiste à répondre à quatre questions : qui a demandé la modification, ce qui a été exécuté, qui l’a validée, ce qui est parti en production. Une va…",
-      "attaque": false,
       "cves": []
     }
   ],
