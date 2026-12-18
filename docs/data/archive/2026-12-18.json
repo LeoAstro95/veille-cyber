@@ -1,13 +1,13 @@
 {
-  "genere_le": "2026-12-18T16:33:18.881332+00:00",
+  "genere_le": "2026-12-18T20:55:44.845473+00:00",
   "fenetre_jours": 3,
   "stats": {
-    "urgentes": 2,
+    "urgentes": 1,
     "alertes_certfr": 0,
     "avis_certfr": 0,
-    "kev": 25,
-    "cve_critiques": 38,
-    "attaques": 44
+    "kev": 35,
+    "cve_critiques": 29,
+    "attaques": 45
   },
   "priorites": [
     {
@@ -60,7 +60,7 @@
       "resume": "Fortinet FortiWeb contains a path traversal vulnerability in the GUI that may allow an unauthenticated remote attacker to bypass authentication and execute requests as an administrator.",
       "editeur": "Fortinet",
       "produit": "FortiWeb",
-      "score": 70,
+      "score": 65,
       "raisons": [
         {
           "code": "kev",
@@ -76,7 +76,7 @@
         },
         {
           "code": "medias",
-          "label": "Citée par 2 médias"
+          "label": "Citée par 1 média"
         }
       ],
       "cvss": null,
@@ -90,10 +90,6 @@
         {
           "nom": "IT-Connect",
           "lien": "https://www.it-connect.fr/fortiweb-cve-2026-142383-faille-exploitee/"
-        },
-        {
-          "nom": "The Hacker News",
-          "lien": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html"
         }
       ],
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-142383",
@@ -183,6 +179,52 @@
       ],
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151754",
       "date": "2026-12-18T09:12:30+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-133146",
+      "cve": "CVE-2026-133146",
+      "cves": [],
+      "titre": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
+      "resume": "Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. The issue affects default, unhardened self-hosted deployments when self-service regist…",
+      "editeur": "Ping Identity",
+      "produit": "PingAM",
+      "score": 60,
+      "raisons": [
+        {
+          "code": "kev",
+          "label": "Exploitée activement"
+        },
+        {
+          "code": "cvss",
+          "label": "CVSS 9.8"
+        },
+        {
+          "code": "medias",
+          "label": "Citée par 1 média"
+        }
+      ],
+      "cvss": 9.8,
+      "epss": 0.0085,
+      "epss_percentile": 0.6,
+      "sources": [
+        {
+          "nom": "CISA KEV",
+          "lien": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-133146"
+        },
+        {
+          "nom": "The Hacker News",
+          "lien": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-133146",
+      "date": "2026-12-18T08:56:08+00:00",
       "origines": [
         "int"
       ]
@@ -612,6 +654,44 @@
       ]
     },
     {
+      "cle": "CVE-2026-146888",
+      "cve": "CVE-2026-146888",
+      "cves": [],
+      "titre": "Mitel MiCollab OS Command Injection Vulnerability",
+      "resume": "Mitel MiCollab contains an OS command injection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary commands on the affected system due to insufficient validation of attacker-controlled input.",
+      "editeur": "Mitel",
+      "produit": "MiCollab",
+      "score": 40,
+      "raisons": [
+        {
+          "code": "kev",
+          "label": "Exploitée activement"
+        },
+        {
+          "code": "medias",
+          "label": "Citée par 1 média"
+        }
+      ],
+      "cvss": null,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "CISA KEV",
+          "lien": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "nom": "The Hacker News",
+          "lien": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-146888",
+      "date": "2026-12-18T17:44:35+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
       "cle": "CVE-2026-154269",
       "cve": "CVE-2026-154269",
       "cves": [],
@@ -645,44 +725,6 @@
       ],
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-154269",
       "date": "2026-12-18T11:04:15+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-133146",
-      "cve": "CVE-2026-133146",
-      "cves": [],
-      "titre": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
-      "resume": "Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. The issue affects default, unhardened self-hosted deployments when self-service regist…",
-      "editeur": "Ping Identity",
-      "produit": "PingAM",
-      "score": 40,
-      "raisons": [
-        {
-          "code": "kev",
-          "label": "Exploitée activement"
-        },
-        {
-          "code": "medias",
-          "label": "Citée par 1 média"
-        }
-      ],
-      "cvss": null,
-      "epss": 0.0085,
-      "epss_percentile": 0.6,
-      "sources": [
-        {
-          "nom": "CISA KEV",
-          "lien": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
-        },
-        {
-          "nom": "The Hacker News",
-          "lien": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-133146",
-      "date": "2026-12-18T08:56:08+00:00",
       "origines": [
         "int"
       ]
@@ -850,13 +892,13 @@
       ]
     },
     {
-      "cle": "CVE-2026-120017",
-      "cve": "CVE-2026-120017",
+      "cle": "CVE-2026-152070",
+      "cve": "CVE-2026-152070",
       "cves": [],
-      "titre": "SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability",
-      "resume": "SAP NetWeaver AS ABAP and ABAP Platform contain an improper verification of cryptographic signature vulnerability that, under certain configurations, could allow an unauthenticated attacker to bypass authentication and impersonate users, including privileged accounts. Successful exploitation could…",
-      "editeur": "SAP",
-      "produit": "NetWeaver AS ABAP and ABAP Platform",
+      "titre": "Acronis Backup Improper Authorization Vulnerability",
+      "resume": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collectioon that allows for local privilege escalation.",
+      "editeur": "Acronis",
+      "produit": "Acronis Backup",
       "score": 35,
       "raisons": [
         {
@@ -865,28 +907,28 @@
         }
       ],
       "cvss": null,
-      "epss": 0.0108,
-      "epss_percentile": 0.6684,
+      "epss": 0.0014,
+      "epss_percentile": 0.0342,
       "sources": [
         {
           "nom": "CISA KEV",
           "lien": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
         }
       ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-120017",
-      "date": "2026-12-16T00:00:00+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-152070",
+      "date": "2026-12-18T00:00:00+00:00",
       "origines": [
         "int"
       ]
     },
     {
-      "cle": "CVE-2026-58072",
-      "cve": "CVE-2026-58072",
+      "cle": "CVE-2026-152079",
+      "cve": "CVE-2026-152079",
       "cves": [],
-      "titre": "Veeam Service Provider Console Path Traversal Vulnerability",
-      "resume": "Veeam Service Provider Console contains a path traversal vulnerability that could allow an attacker to write arbitrary files to the management server, potentially resulting in remote code execution.",
-      "editeur": "Veeam",
-      "produit": "Service Provider Console",
+      "titre": "Acronis Backup OS Command Injection Vulnerability",
+      "resume": "Acronis Backup plugin for cPanel & WHM contains an OS command injection vulnerability that allows for local privilege escalation.",
+      "editeur": "Acronis",
+      "produit": "Acronis Backup",
       "score": 35,
       "raisons": [
         {
@@ -895,28 +937,28 @@
         }
       ],
       "cvss": null,
-      "epss": 0.0144,
-      "epss_percentile": 0.7467,
+      "epss": 0.0082,
+      "epss_percentile": 0.5901,
       "sources": [
         {
           "nom": "CISA KEV",
           "lien": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
         }
       ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-58072",
-      "date": "2026-12-16T00:00:00+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-152079",
+      "date": "2026-12-18T00:00:00+00:00",
       "origines": [
         "int"
       ]
     },
     {
-      "cle": "CVE-2026-58073",
-      "cve": "CVE-2026-58073",
+      "cle": "CVE-2026-146879",
+      "cve": "CVE-2026-146879",
       "cves": [],
-      "titre": "Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
-      "resume": "Veeam Service Provider Console contains an authentication bypass using an alternate path or channel vulnerability that could allow an unauthenticated attacker to impersonate a managed agent and obtain that agent’s credentials.",
-      "editeur": "Veeam",
-      "produit": "Service Provider Console",
+      "titre": "Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
+      "resume": "Mitel MiCollab contains a use of hard-coded credentials vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated remote attacker to gain unauthorized access to conferencing functionality due to embedded service account credentials. Successful exploi…",
+      "editeur": "Mitel",
+      "produit": "MiCollab",
       "score": 35,
       "raisons": [
         {
@@ -925,28 +967,28 @@
         }
       ],
       "cvss": null,
-      "epss": 0.0163,
-      "epss_percentile": 0.7752,
+      "epss": null,
+      "epss_percentile": null,
       "sources": [
         {
           "nom": "CISA KEV",
           "lien": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
         }
       ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-58073",
-      "date": "2026-12-16T00:00:00+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-146879",
+      "date": "2026-12-18T00:00:00+00:00",
       "origines": [
         "int"
       ]
     },
     {
-      "cle": "CVE-2025-46337",
-      "cve": "CVE-2025-46337",
+      "cle": "CVE-2026-146868",
+      "cve": "CVE-2026-146868",
       "cves": [],
-      "titre": "ADOdb SQL Injection Vulnerability",
-      "resume": "ADOdb contains an SQL injection vulnerability that could allow an attacker to execute arbitrary SQL statements when an application connects to a PostgreSQL database and passes user-supplied data to the affected pg_insert_id() method.",
-      "editeur": "ADOdb",
-      "produit": "ADOdb",
+      "titre": "Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
+      "resume": "Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) contain an unrestricted upload of file with dangerous type vulnerability in the MiCollab Client Service component that could allow an authenticated remote attacker to upload a specially crafted file due to insufficient validat…",
+      "editeur": "Mitel",
+      "produit": "MiCollab and MiVoice",
       "score": 35,
       "raisons": [
         {
@@ -955,118 +997,76 @@
         }
       ],
       "cvss": null,
-      "epss": 0.016,
-      "epss_percentile": 0.7713,
+      "epss": null,
+      "epss_percentile": null,
       "sources": [
         {
           "nom": "CISA KEV",
           "lien": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
         }
       ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2025-46337",
-      "date": "2026-12-16T00:00:00+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-146868",
+      "date": "2026-12-18T00:00:00+00:00",
       "origines": [
         "int"
       ]
     },
     {
-      "cle": "CVE-2026-125148",
-      "cve": "CVE-2026-125148",
+      "cle": "CVE-2026-146859",
+      "cve": "CVE-2026-146859",
       "cves": [],
-      "titre": "CVE-2026-125148",
-      "resume": "Authentication bypass by spoofing in Microsoft Purview allows an unauthorized attacker to elevate privileges over a network.",
-      "editeur": null,
-      "produit": null,
-      "score": 30,
+      "titre": "Mitel MiCollab OS Command Injection Vulnerability",
+      "resume": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to execute arbitrary commands within the context of the system due to improper handling of user-con…",
+      "editeur": "Mitel",
+      "produit": "MiCollab",
+      "score": 35,
       "raisons": [
         {
-          "code": "cvss",
-          "label": "CVSS 9.8"
-        },
-        {
-          "code": "repandu",
-          "label": "Produit très répandu"
+          "code": "kev",
+          "label": "Exploitée activement"
         }
       ],
-      "cvss": 9.8,
-      "epss": 0.0092,
-      "epss_percentile": 0.621,
+      "cvss": null,
+      "epss": null,
+      "epss_percentile": null,
       "sources": [
         {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-125148"
+          "nom": "CISA KEV",
+          "lien": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
         }
       ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-125148",
-      "date": "2026-12-17T23:19:14.153000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-146859",
+      "date": "2026-12-18T00:00:00+00:00",
       "origines": [
         "int"
       ]
     },
     {
-      "cle": "CVE-2026-122186",
-      "cve": "CVE-2026-122186",
+      "cle": "CVE-2026-146857",
+      "cve": "CVE-2026-146857",
       "cves": [],
-      "titre": "CVE-2026-122186",
-      "resume": "Improper neutralization of special elements used in an sql command ('sql injection') in Microsoft Dataverse allows an unauthorized attacker to elevate privileges over a network.",
-      "editeur": null,
-      "produit": null,
-      "score": 30,
+      "titre": "Mitel MiCollab SQL Injection Vulnerability",
+      "resume": "Mitel MiCollab contains a SQL injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to conduct a SQL injection attack due to insufficient input validation. Successful exploitation could allow…",
+      "editeur": "Mitel",
+      "produit": "MiCollab",
+      "score": 35,
       "raisons": [
         {
-          "code": "cvss",
-          "label": "CVSS 9.3"
-        },
-        {
-          "code": "repandu",
-          "label": "Produit très répandu"
+          "code": "kev",
+          "label": "Exploitée activement"
         }
       ],
-      "cvss": 9.3,
-      "epss": 0.0062,
-      "epss_percentile": 0.5117,
+      "cvss": null,
+      "epss": null,
+      "epss_percentile": null,
       "sources": [
         {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-122186"
+          "nom": "CISA KEV",
+          "lien": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
         }
       ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-122186",
-      "date": "2026-12-17T23:18:24.527000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-28706",
-      "cve": "CVE-2026-28706",
-      "cves": [],
-      "titre": "CVE-2026-28706",
-      "resume": "An unsafe default password exists for the Linux root user of Econolite Cobalt 03.02.20. Successful recovery of `/etc/shadow` enables an attacker to crack the cryptographically weak password hash to the root account, shared across devices. An attacker can authenticate with default credentials to tri…",
-      "editeur": null,
-      "produit": null,
-      "score": 30,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 9.1"
-        },
-        {
-          "code": "repandu",
-          "label": "Produit très répandu"
-        }
-      ],
-      "cvss": 9.1,
-      "epss": 0.0054,
-      "epss_percentile": 0.4709,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-28706"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-28706",
-      "date": "2026-12-16T21:22:31.093000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-146857",
+      "date": "2026-12-18T00:00:00+00:00",
       "origines": [
         "int"
       ]
@@ -1074,6 +1074,136 @@
   ],
   "certfr": [],
   "kev": [
+    {
+      "source": "CISA KEV",
+      "origine": "int",
+      "cve": "CVE-2026-152070",
+      "titre": "Acronis Backup Improper Authorization Vulnerability",
+      "editeur": "Acronis",
+      "produit": "Acronis Backup",
+      "resume": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collectioon that allows for local privilege escalation.",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triag…",
+      "date": "2026-12-18T00:00:00+00:00",
+      "ransomware": false,
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-152070"
+    },
+    {
+      "source": "CISA KEV",
+      "origine": "int",
+      "cve": "CVE-2026-152079",
+      "titre": "Acronis Backup OS Command Injection Vulnerability",
+      "editeur": "Acronis",
+      "produit": "Acronis Backup",
+      "resume": "Acronis Backup plugin for cPanel & WHM contains an OS command injection vulnerability that allows for local privilege escalation.",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triag…",
+      "date": "2026-12-18T00:00:00+00:00",
+      "ransomware": false,
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-152079"
+    },
+    {
+      "source": "CISA KEV",
+      "origine": "int",
+      "cve": "CVE-2026-146888",
+      "titre": "Mitel MiCollab OS Command Injection Vulnerability",
+      "editeur": "Mitel",
+      "produit": "MiCollab",
+      "resume": "Mitel MiCollab contains an OS command injection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary commands on the affected system due to insufficient validation of attacker-controlled input.",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triag…",
+      "date": "2026-12-18T00:00:00+00:00",
+      "ransomware": false,
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-146888"
+    },
+    {
+      "source": "CISA KEV",
+      "origine": "int",
+      "cve": "CVE-2026-146879",
+      "titre": "Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
+      "editeur": "Mitel",
+      "produit": "MiCollab",
+      "resume": "Mitel MiCollab contains a use of hard-coded credentials vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated remote attacker to gain unauthorized access to conferencing functionality due to embedded service account credentials. Successful exploi…",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triag…",
+      "date": "2026-12-18T00:00:00+00:00",
+      "ransomware": false,
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-146879"
+    },
+    {
+      "source": "CISA KEV",
+      "origine": "int",
+      "cve": "CVE-2026-146868",
+      "titre": "Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
+      "editeur": "Mitel",
+      "produit": "MiCollab and MiVoice",
+      "resume": "Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) contain an unrestricted upload of file with dangerous type vulnerability in the MiCollab Client Service component that could allow an authenticated remote attacker to upload a specially crafted file due to insufficient validat…",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triag…",
+      "date": "2026-12-18T00:00:00+00:00",
+      "ransomware": false,
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-146868"
+    },
+    {
+      "source": "CISA KEV",
+      "origine": "int",
+      "cve": "CVE-2026-146859",
+      "titre": "Mitel MiCollab OS Command Injection Vulnerability",
+      "editeur": "Mitel",
+      "produit": "MiCollab",
+      "resume": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to execute arbitrary commands within the context of the system due to improper handling of user-con…",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triag…",
+      "date": "2026-12-18T00:00:00+00:00",
+      "ransomware": false,
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-146859"
+    },
+    {
+      "source": "CISA KEV",
+      "origine": "int",
+      "cve": "CVE-2026-146857",
+      "titre": "Mitel MiCollab SQL Injection Vulnerability",
+      "editeur": "Mitel",
+      "produit": "MiCollab",
+      "resume": "Mitel MiCollab contains a SQL injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to conduct a SQL injection attack due to insufficient input validation. Successful exploitation could allow…",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triag…",
+      "date": "2026-12-18T00:00:00+00:00",
+      "ransomware": false,
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-146857"
+    },
+    {
+      "source": "CISA KEV",
+      "origine": "int",
+      "cve": "CVE-2026-155117",
+      "titre": "Mitel MiCollab Untrusted Search Path Vulnerability",
+      "editeur": "Mitel",
+      "produit": "MiCollab",
+      "resume": "Mitel MiCollab contains an untrusted search path vulnerability in the NuPoint Unified Messaging (NPM) component that could allow an authenticated local attacker to execute arbitrary commands with elevated privileges due to improper validation of externally supplied configuration files.",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triag…",
+      "date": "2026-12-18T00:00:00+00:00",
+      "ransomware": false,
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-155117"
+    },
+    {
+      "source": "CISA KEV",
+      "origine": "int",
+      "cve": "CVE-2026-155111",
+      "titre": "Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability",
+      "editeur": "Mitel",
+      "produit": "MiCollab",
+      "resume": "Mitel MiCollab contains an initialization of a resource with an insecure default vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute pre-staged malicious content due to an insecure web server configuration. Successful exploi…",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triag…",
+      "date": "2026-12-18T00:00:00+00:00",
+      "ransomware": false,
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-155111"
+    },
+    {
+      "source": "CISA KEV",
+      "origine": "int",
+      "cve": "CVE-2026-155112",
+      "titre": "Mitel MiCollab OS Command Injection Vulnerability",
+      "editeur": "Mitel",
+      "produit": "MiCollab",
+      "resume": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated attacker to execute arbitrary commands within the context of the system due to insufficient parameter sanitization. Successful exploitation could…",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triag…",
+      "date": "2026-12-18T00:00:00+00:00",
+      "ransomware": false,
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-155112"
+    },
     {
       "source": "CISA KEV",
       "origine": "int",
@@ -1404,26 +1534,6 @@
     {
       "source": "NVD",
       "origine": "int",
-      "cve": "CVE-2026-153349",
-      "resume": "A security vulnerability has been detected in Tenda AC6 15.03.05.16. Affected by this issue is some unknown functionality of the file /goform/fast_setting_internet_set of the component httpd. Such manipulation of the argument mac/staticIp leads to os command injection. The attack may be performed f…",
-      "score": 10.0,
-      "severite": "CRITICAL",
-      "date": "2026-12-16T11:18:04.760000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-153349"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
-      "cve": "CVE-2026-153405",
-      "resume": "A vulnerability was determined in Tenda AC18 15.03.05.19. Affected is the function tpi_set_user_policy of the component netctrl. Executing a manipulation can lead to os command injection. The attack can be launched remotely. The exploit has been publicly disclosed and may be utilized.",
-      "score": 10.0,
-      "severite": "CRITICAL",
-      "date": "2026-12-16T14:20:10.170000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-153405"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
       "cve": "CVE-2026-154860",
       "resume": "A vulnerability was found in BiJetSoft BIOS Report 6.1 B20240815/7.0 B20260212. Impacted is an unknown function of the file bios/platform/common/f/u.class of the component Authentication Remember-Me Cookie Handler. The manipulation results in use of hard-coded cryptographic key . The attack may be…",
       "score": 10.0,
@@ -1544,56 +1654,6 @@
     {
       "source": "NVD",
       "origine": "int",
-      "cve": "CVE-2026-155594",
-      "resume": "ZITADEL 4.2.0 before 4.20.8 does not validate that admins[].roles values supplied to the Management API V1 project-creation endpoint (POST /management/v1/projects) are project-scoped roles. An authenticated user holding the ORG_PROJECT_CREATOR or organization owner role can assign themselves IAM_OW…",
-      "score": 9.9,
-      "severite": "CRITICAL",
-      "date": "2026-12-18T13:17:59.580000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-155594"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
-      "cve": "CVE-2023-54427",
-      "resume": "One-api through 0.6.11-preview.7 contains a use of default credentials vulnerability that allows unauthenticated remote attackers to log in as root because CreateRootAccountIfNeed() sets the fixed password 123456. Attackers can authenticate via POST /api/user/login on unchanged instances to control…",
-      "score": 9.8,
-      "severite": "CRITICAL",
-      "date": "2026-12-15T22:19:05.963000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2023-54427"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
-      "cve": "CVE-2026-133427",
-      "resume": "The WP Steam Auth plugin for WordPress is vulnerable to Authentication Bypass in all versions up to, and including, 0.6.4. This is due to the plugin's OpenID login callback trusting any OpenID provider named in the request's 'openid.claimed_id' parameter, and not stopping when the returned identity…",
-      "score": 9.8,
-      "severite": "CRITICAL",
-      "date": "2026-12-16T09:17:45.570000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-133427"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
-      "cve": "CVE-2026-154162",
-      "resume": "aprsc 2.0.20 before 3.0.2 contains a heap-based out-of-bounds write in filter_parse_one_callsignset() that allows unauthenticated attackers to corrupt memory via extended callsign-set filters. Attackers can send one login line to port 14580 with a long callsign-set filter followed by short same-typ…",
-      "score": 9.8,
-      "severite": "CRITICAL",
-      "date": "2026-12-16T14:20:11.263000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-154162"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
-      "cve": "CVE-2026-154140",
-      "resume": "A security flaw has been discovered in Tenda AC18 15.03.05.05. This affects the function formGetPortStatus of the file /bin/httpd. The manipulation of the argument wan.ipv6.en results in stack-based buffer overflow. It is possible to launch the attack remotely. The exploit has been released to the…",
-      "score": 9.8,
-      "severite": "CRITICAL",
-      "date": "2026-12-16T18:19:16.700000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-154140"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
       "cve": "CVE-2026-151754",
       "resume": "Improper neutralization of special elements used in an OS command in a mail log-related web endpoint in Barracuda Email Security Gateway builds before 9.4.0.033 allows unauthenticated remote attackers to execute operating-system commands with the privileges of the web service via causing crafted ma…",
       "score": 9.8,
@@ -1634,6 +1694,16 @@
     {
       "source": "NVD",
       "origine": "int",
+      "cve": "CVE-2026-133146",
+      "resume": "An improper validation vulnerability exists within default, unhardened self-hosted platform deployments of PingAM (including deployments where PingIDM is configured for user management, as well as ForgeOps deployments) when self-service registration journeys are exposed in the top-level realm. Unde…",
+      "score": 9.8,
+      "severite": "CRITICAL",
+      "date": "2026-12-17T16:18:20.400000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-133146"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
       "cve": "CVE-2022-51036",
       "resume": "Landray OA contains an unauthenticated remote code execution vulnerability in the /data/sys-common/treexml.tmpl endpoint. The endpoint accepts an s_bean parameter that selects a server-side bean without requiring authentication. When s_bean is set to ruleFormulaValidate, the script parameter is eva…",
       "score": 9.8,
@@ -1650,16 +1720,6 @@
       "severite": "CRITICAL",
       "date": "2026-12-17T23:19:14.153000+00:00",
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-125148"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
-      "cve": "CVE-2026-138673",
-      "resume": "Missing authentication for critical function vulnerability in EticSoft Bilgi Teknolojileri Anonim Şirketi SanalPosPRO PrestaShop Payment Module allows Authentication Bypass. This issue affects SanalPosPRO PrestaShop Payment Module: from 10.1.0 before 10.1.1.",
-      "score": 9.8,
-      "severite": "CRITICAL",
-      "date": "2026-12-18T12:18:43.007000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-138673"
     },
     {
       "source": "NVD",
@@ -1714,16 +1774,6 @@
     {
       "source": "NVD",
       "origine": "int",
-      "cve": "CVE-2026-73689",
-      "resume": "ICTBroadcast before 7.3.01 contains an unauthenticated SQL injection vulnerability in the response.php delivery and inbound webhook that allows remote attackers to read and modify the application database. The webhook requires no authentication and is protected only by an MD5 token computed from re…",
-      "score": 9.1,
-      "severite": "CRITICAL",
-      "date": "2026-12-16T15:18:10.960000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-73689"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
       "cve": "CVE-2026-28706",
       "resume": "An unsafe default password exists for the Linux root user of Econolite Cobalt 03.02.20. Successful recovery of `/etc/shadow` enables an attacker to crack the cryptographically weak password hash to the root account, shared across devices. An attacker can authenticate with default credentials to tri…",
       "score": 9.1,
@@ -1740,16 +1790,6 @@
       "severite": "CRITICAL",
       "date": "2026-12-17T19:18:15.180000+00:00",
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-137380"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
-      "cve": "CVE-2026-155634",
-      "resume": "GuruxDLMS.c before 9.0.2608.1701 contains a heap-based buffer overflow vulnerability in cosem_copyIP6Address() that allows remote unauthenticated attackers to corrupt memory by sending oversized IPv6 addresses. Attackers can supply crafted DLMS values for IPv6 Setup attributes, copied unbounded int…",
-      "score": 9.1,
-      "severite": "CRITICAL",
-      "date": "2026-12-18T14:18:10.297000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-155634"
     },
     {
       "source": "NVD",
@@ -1783,6 +1823,48 @@
     }
   ],
   "presse": [
+    {
+      "source": "BleepingComputer",
+      "origine": "int",
+      "titre": "Polish energy giants hit by cyberattacks disrupting gas station sales",
+      "lien": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+      "date": "2026-12-18T20:12:09+00:00",
+      "resume": "Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [...]",
+      "attaque": true,
+      "cves": []
+    },
+    {
+      "source": "BleepingComputer",
+      "origine": "int",
+      "titre": "Side-channel attack could leak 1Password vault data to any site",
+      "lien": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
+      "date": "2026-12-18T19:54:51+00:00",
+      "resume": "A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to any website users visit with their password vault is unlocked. [...]",
+      "attaque": true,
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "origine": "int",
+      "titre": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+      "lien": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+      "date": "2026-12-18T17:45:31+00:00",
+      "resume": "ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based backdoor called SUOMIRAT. \"SUOMIRAT is delivered as a malicious loader DLL that decrypts, decompresses, and manually map…",
+      "attaque": true,
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "origine": "int",
+      "titre": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+      "lien": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+      "date": "2026-12-18T17:44:35+00:00",
+      "resume": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening script to help customers mitigate their exposure. The list of exploited vulnerabilities is below - C…",
+      "attaque": true,
+      "cves": [
+        "CVE-2026-146888"
+      ]
+    },
     {
       "source": "Le Monde Informatique",
       "origine": "fr",
@@ -2368,16 +2450,6 @@
       "cves": []
     },
     {
-      "source": "BleepingComputer",
-      "origine": "int",
-      "titre": "Microsoft: Users may need to reinstall Windows to fix update failures",
-      "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
-      "date": "2026-12-17T12:21:42+00:00",
-      "resume": "Microsoft says users may need to reinstall Windows to resolve a known issue that causes failures when installing the December 2026 security update. [...]",
-      "attaque": false,
-      "cves": []
-    },
-    {
       "source": "Le Monde Informatique",
       "origine": "fr",
       "titre": "IA : quatre États américains veulent suspendre le développement des modèles jugés à haut risque",
@@ -2395,16 +2467,6 @@
       "date": "2026-12-17T11:30:39+00:00",
       "resume": "Google has agreed to pay $1 billion to settle with the U.S. Federal Trade Commission (FTC) and allow parents and schools to use its online search engine without artificial intelligence (AI) mode. The FTC said the settlement is the largest amount ever obtained for a violation of the Children's Onlin…",
       "attaque": false,
-      "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "origine": "int",
-      "titre": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
-      "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
-      "date": "2026-12-17T11:19:46+00:00",
-      "resume": "Microsoft warned customers on Wednesday that attackers are now exploiting a high-severity flaw recently patched in the Windows HTTP.sys kernel driver. [...]",
-      "attaque": true,
       "cves": []
     },
     {
@@ -2480,16 +2542,6 @@
       "cves": []
     },
     {
-      "source": "The Hacker News",
-      "origine": "int",
-      "titre": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
-      "lien": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
-      "date": "2026-12-17T07:14:15+00:00",
-      "resume": "Attackers are exploiting a critical vulnerability in Drupal's core JSON:API module that can expose restricted site data, the Drupal security team said yesterday. The module gives applications a web interface to site content, and only sites with it installed are affected. Fixed versions were release…",
-      "attaque": true,
-      "cves": []
-    },
-    {
       "source": "Le Monde Informatique",
       "origine": "fr",
       "titre": "Anthropic, OpenAI et Meta mettent au jour un réseau de recrutement militaire russe exploitant l'IA",
@@ -2508,18 +2560,6 @@
       "resume": "D'après la startup Intelligence, GPT-6.3 Astra a deviné en dix essais le code d'un iPhone dans 4 vidéos sur 5, écran caché. Voici ce que l'on sait. Le post GPT-6.3 Astra a deviné des codes d’iPhone sans voir l’écran, en suivant les mouvements du pouce a été publié sur IT-Connect .",
       "attaque": false,
       "cves": []
-    },
-    {
-      "source": "The Hacker News",
-      "origine": "int",
-      "titre": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
-      "lien": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
-      "date": "2026-12-17T05:16:22+00:00",
-      "resume": "A newly patched critical security flaw impacting Fortinet FortiWeb has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-142383 (CVSS score: 9.8), refers to a path traversal flaw in the GUI component of FortiWeb that could allow a remote unauthenticated attacker to…",
-      "attaque": true,
-      "cves": [
-        "CVE-2026-142383"
-      ]
     },
     {
       "source": "Le Monde Informatique",
