@@ -1,142 +1,15 @@
 {
-  "genere_le": "2026-12-18T20:55:44.845473+00:00",
+  "genere_le": "2026-12-19T11:48:52.219509+00:00",
   "fenetre_jours": 3,
   "stats": {
-    "urgentes": 1,
+    "urgentes": 0,
     "alertes_certfr": 0,
     "avis_certfr": 0,
-    "kev": 35,
-    "cve_critiques": 29,
-    "attaques": 45
+    "kev": 13,
+    "cve_critiques": 22,
+    "attaques": 41
   },
   "priorites": [
-    {
-      "cle": "CVE-2026-142748",
-      "cve": "CVE-2026-142748",
-      "cves": [],
-      "titre": "NemesIIS Autohunt : ce ver informatique pirate tout seul les serveurs IIS non patchés",
-      "resume": "",
-      "editeur": null,
-      "produit": null,
-      "score": 75,
-      "raisons": [
-        {
-          "code": "kev",
-          "label": "Exploitée activement"
-        },
-        {
-          "code": "ransomware",
-          "label": "Utilisée par des ransomwares"
-        },
-        {
-          "code": "epss",
-          "label": "EPSS 100 %"
-        },
-        {
-          "code": "medias",
-          "label": "Citée par 1 média"
-        }
-      ],
-      "cvss": null,
-      "epss": 0.9981,
-      "epss_percentile": 0.9996,
-      "sources": [
-        {
-          "nom": "IT-Connect",
-          "lien": "https://www.it-connect.fr/nemesiis-autohunt-ver-serveurs-iis/"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748",
-      "date": "2026-12-16T06:58:00+00:00",
-      "origines": [
-        "fr"
-      ]
-    },
-    {
-      "cle": "CVE-2026-142383",
-      "cve": "CVE-2026-142383",
-      "cves": [],
-      "titre": "Fortinet FortiWeb Path Traversal Vulnerability",
-      "resume": "Fortinet FortiWeb contains a path traversal vulnerability in the GUI that may allow an unauthenticated remote attacker to bypass authentication and execute requests as an administrator.",
-      "editeur": "Fortinet",
-      "produit": "FortiWeb",
-      "score": 65,
-      "raisons": [
-        {
-          "code": "kev",
-          "label": "Exploitée activement"
-        },
-        {
-          "code": "epss",
-          "label": "EPSS 58 %"
-        },
-        {
-          "code": "repandu",
-          "label": "Produit très répandu"
-        },
-        {
-          "code": "medias",
-          "label": "Citée par 1 média"
-        }
-      ],
-      "cvss": null,
-      "epss": 0.5813,
-      "epss_percentile": 0.9913,
-      "sources": [
-        {
-          "nom": "CISA KEV",
-          "lien": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
-        },
-        {
-          "nom": "IT-Connect",
-          "lien": "https://www.it-connect.fr/fortiweb-cve-2026-142383-faille-exploitee/"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-142383",
-      "date": "2026-12-17T15:08:21+00:00",
-      "origines": [
-        "fr",
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-145705",
-      "cve": "CVE-2026-145705",
-      "cves": [],
-      "titre": "Microsoft Windows Out-of-bounds Read Vulnerability",
-      "resume": "Microsoft Windows contains an out-of-bounds read vulnerability in HTTP.sys that allows an unauthenticated remote attacker to disclose sensitive memory by sending crafted HTTP requests.",
-      "editeur": "Microsoft",
-      "produit": "Windows",
-      "score": 65,
-      "raisons": [
-        {
-          "code": "kev",
-          "label": "Exploitée activement"
-        },
-        {
-          "code": "epss",
-          "label": "EPSS 79 %"
-        },
-        {
-          "code": "repandu",
-          "label": "Produit très répandu"
-        }
-      ],
-      "cvss": null,
-      "epss": 0.7904,
-      "epss_percentile": 0.9961,
-      "sources": [
-        {
-          "nom": "CISA KEV",
-          "lien": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-145705",
-      "date": "2026-12-16T00:00:00+00:00",
-      "origines": [
-        "int"
-      ]
-    },
     {
       "cle": "CVE-2026-151754",
       "cve": "CVE-2026-151754",
@@ -230,116 +103,14 @@
       ]
     },
     {
-      "cle": "CVE-2025-29927",
-      "cve": "CVE-2025-29927",
+      "cle": "CVE-2026-142383",
+      "cve": "CVE-2026-142383",
       "cves": [],
-      "titre": "Vercel Next.js Improper Authorization Vulnerability",
-      "resume": "\"Vercel Next.js contains an improper authorization vulnerability that could allow an attacker to bypass authorization checks when an application relies on Next.js middleware to enforce them. This could allow unauthorized access to protected application resources.",
-      "editeur": "Vercel",
-      "produit": "Next.js",
-      "score": 60,
-      "raisons": [
-        {
-          "code": "kev",
-          "label": "Exploitée activement"
-        },
-        {
-          "code": "epss",
-          "label": "EPSS 99 %"
-        }
-      ],
-      "cvss": null,
-      "epss": 0.9948,
-      "epss_percentile": 0.9994,
-      "sources": [
-        {
-          "nom": "CISA KEV",
-          "lien": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2025-29927",
-      "date": "2026-12-16T00:00:00+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2025-4123",
-      "cve": "CVE-2025-4123",
-      "cves": [],
-      "titre": "Grafana Cross-Site Scripting and Open Redirect Vulnerability",
-      "resume": "Grafana contains a cross-site scripting involving client-side path traversal and an open redirect vulnerability where an attacker could redirect a user to a site hosting a malicious frontend plugin, resulting in arbitrary JavaScript execution in the user’s browser. If the Grafana Image Renderer plu…",
-      "editeur": "Grafana",
-      "produit": "Grafana",
-      "score": 60,
-      "raisons": [
-        {
-          "code": "kev",
-          "label": "Exploitée activement"
-        },
-        {
-          "code": "epss",
-          "label": "EPSS 99 %"
-        }
-      ],
-      "cvss": null,
-      "epss": 0.987,
-      "epss_percentile": 0.9992,
-      "sources": [
-        {
-          "nom": "CISA KEV",
-          "lien": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2025-4123",
-      "date": "2026-12-16T00:00:00+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2022-0342",
-      "cve": "CVE-2022-0342",
-      "cves": [],
-      "titre": "Zyxel Multiple Firewalls Improper Authentication Vulnerability",
-      "resume": "Zyxel USG/ZyWALL, USG FLEX, ATP, VPN, and NSG series firewalls contain an improper authentication vulnerability in the CGI program due to a lack of a proper access control mechanism. An unauthenticated remote attacker could exploit this vulnerability to bypass web authentication and obtain administ…",
-      "editeur": "Zyxel",
-      "produit": "Multiple Firewalls",
-      "score": 60,
-      "raisons": [
-        {
-          "code": "kev",
-          "label": "Exploitée activement"
-        },
-        {
-          "code": "epss",
-          "label": "EPSS 100 %"
-        }
-      ],
-      "cvss": null,
-      "epss": 0.9983,
-      "epss_percentile": 0.9996,
-      "sources": [
-        {
-          "nom": "CISA KEV",
-          "lien": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2022-0342",
-      "date": "2026-12-16T00:00:00+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-142119",
-      "cve": "CVE-2026-142119",
-      "cves": [],
-      "titre": "ONLYOFFICE Workspace : la faille CVE-2026-142119 est exploitée pour pirater les serveurs Linux",
+      "titre": "FortiWeb : la faille critique CVE-2026-142383 est exploitée pour créer des comptes admins pirates",
       "resume": "",
       "editeur": null,
       "produit": null,
-      "score": 57,
+      "score": 55,
       "raisons": [
         {
           "code": "kev",
@@ -347,11 +118,7 @@
         },
         {
           "code": "epss",
-          "label": "EPSS 28 %"
-        },
-        {
-          "code": "repandu",
-          "label": "Produit très répandu"
+          "label": "EPSS 58 %"
         },
         {
           "code": "medias",
@@ -359,298 +126,18 @@
         }
       ],
       "cvss": null,
-      "epss": 0.2841,
-      "epss_percentile": 0.9821,
+      "epss": 0.5813,
+      "epss_percentile": 0.9913,
       "sources": [
         {
           "nom": "IT-Connect",
-          "lien": "https://www.it-connect.fr/cve-2026-142119-onlyoffice-workspace-faille-exploitee/"
+          "lien": "https://www.it-connect.fr/fortiweb-cve-2026-142383-faille-exploitee/"
         }
       ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-142119",
-      "date": "2026-12-16T05:53:40+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-142383",
+      "date": "2026-12-17T15:08:21+00:00",
       "origines": [
         "fr"
-      ]
-    },
-    {
-      "cle": "CVE-2023-45648",
-      "cve": "CVE-2023-45648",
-      "cves": [],
-      "titre": "Apache Tomcat Improper Input Validation Vulnerability",
-      "resume": "Apache Tomcat contains an improper input validation vulnerability in the parsing of HTTP trailer headers. An unauthenticated remote attacker can submit a specially crafted invalid trailer header that may cause Tomcat to treat a single request as multiple requests, potentially enabling HTTP request…",
-      "editeur": "Apache",
-      "produit": "Tomcat",
-      "score": 52,
-      "raisons": [
-        {
-          "code": "kev",
-          "label": "Exploitée activement"
-        },
-        {
-          "code": "epss",
-          "label": "EPSS 28 %"
-        },
-        {
-          "code": "repandu",
-          "label": "Produit très répandu"
-        }
-      ],
-      "cvss": null,
-      "epss": 0.2781,
-      "epss_percentile": 0.9818,
-      "sources": [
-        {
-          "nom": "CISA KEV",
-          "lien": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2023-45648",
-      "date": "2026-12-16T00:00:00+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-131524",
-      "cve": "CVE-2026-131524",
-      "cves": [],
-      "titre": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability",
-      "resume": "Cisco Secure Firewall ASA Software and Secure Firewall FTD Software contain a heap-based buffer overflow vulnerability that could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device.",
-      "editeur": "Cisco",
-      "produit": "Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software",
-      "score": 47,
-      "raisons": [
-        {
-          "code": "kev",
-          "label": "Exploitée activement"
-        },
-        {
-          "code": "epss",
-          "label": "EPSS 10 %"
-        },
-        {
-          "code": "repandu",
-          "label": "Produit très répandu"
-        }
-      ],
-      "cvss": null,
-      "epss": 0.0985,
-      "epss_percentile": 0.9578,
-      "sources": [
-        {
-          "nom": "CISA KEV",
-          "lien": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-131524",
-      "date": "2026-12-16T00:00:00+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2022-32793",
-      "cve": "CVE-2022-32793",
-      "cves": [],
-      "titre": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
-      "resume": "Apple iOS, iPadOS, macOS, tvOS, and watchOS contain an out-of-bounds write vulnerability in the GPU Drivers component that may allow an application to disclose kernel memory.",
-      "editeur": "Apple",
-      "produit": "Multiple Products",
-      "score": 46,
-      "raisons": [
-        {
-          "code": "kev",
-          "label": "Exploitée activement"
-        },
-        {
-          "code": "repandu",
-          "label": "Produit très répandu"
-        }
-      ],
-      "cvss": null,
-      "epss": 0.0225,
-      "epss_percentile": 0.8382,
-      "sources": [
-        {
-          "nom": "CISA KEV",
-          "lien": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2022-32793",
-      "date": "2026-12-16T00:00:00+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2022-26771",
-      "cve": "CVE-2022-26771",
-      "cves": [],
-      "titre": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
-      "resume": "Apple iOS, iPadOS, watchOS, and tvOS contain a memory corruption vulnerability that could allow a malicious application to execute arbitrary code with kernel privileges. Apple identifies the affected component as IOSurfaceAccelerator.",
-      "editeur": "Apple",
-      "produit": "Multiple Products",
-      "score": 46,
-      "raisons": [
-        {
-          "code": "kev",
-          "label": "Exploitée activement"
-        },
-        {
-          "code": "repandu",
-          "label": "Produit très répandu"
-        }
-      ],
-      "cvss": null,
-      "epss": 0.028,
-      "epss_percentile": 0.872,
-      "sources": [
-        {
-          "nom": "CISA KEV",
-          "lien": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2022-26771",
-      "date": "2026-12-16T00:00:00+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2024-38474",
-      "cve": "CVE-2024-38474",
-      "cves": [],
-      "titre": "Apache HTTP Server Improper Encoding or Escaping of Output Vulnerability",
-      "resume": "Apache HTTP Server contains an improper encoding or escaping of output vulnerability in mod_rewrite that could allow an attacker to execute scripts in directories permitted by the server configuration but not directly reachable by a URL, or disclose the source of scripts intended to execute as CGI.…",
-      "editeur": "Apache",
-      "produit": "HTTP Server",
-      "score": 46,
-      "raisons": [
-        {
-          "code": "kev",
-          "label": "Exploitée activement"
-        },
-        {
-          "code": "repandu",
-          "label": "Produit très répandu"
-        }
-      ],
-      "cvss": null,
-      "epss": 0.0445,
-      "epss_percentile": 0.9186,
-      "sources": [
-        {
-          "nom": "CISA KEV",
-          "lien": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2024-38474",
-      "date": "2026-12-16T00:00:00+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2024-3157",
-      "cve": "CVE-2024-3157",
-      "cves": [],
-      "titre": "Google Chromium Out-of-Bounds Write Vulnerability",
-      "resume": "Google Chromium contains an out-of-bounds write vulnerability in the Compositing component that may allow a remote attacker who has compromised the GPU process to potentially perform a sandbox escape via specific UI gestures. This vulnerability could affect multiple web browsers that utilize Chromi…",
-      "editeur": "Google",
-      "produit": "Chromium",
-      "score": 45,
-      "raisons": [
-        {
-          "code": "kev",
-          "label": "Exploitée activement"
-        },
-        {
-          "code": "repandu",
-          "label": "Produit très répandu"
-        }
-      ],
-      "cvss": null,
-      "epss": 0.0185,
-      "epss_percentile": 0.8023,
-      "sources": [
-        {
-          "nom": "CISA KEV",
-          "lien": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2024-3157",
-      "date": "2026-12-16T00:00:00+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-41225",
-      "cve": "CVE-2026-41225",
-      "cves": [],
-      "titre": "F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability",
-      "resume": "F5 BIG-IP contains an incorrect use of privileged APIs vulnerability in iControl REST that could allow a highly privileged, authenticated attacker with at least the Manager role to create configuration objects that run arbitrary commands.",
-      "editeur": "F5",
-      "produit": "BIG-IP",
-      "score": 45,
-      "raisons": [
-        {
-          "code": "kev",
-          "label": "Exploitée activement"
-        },
-        {
-          "code": "repandu",
-          "label": "Produit très répandu"
-        }
-      ],
-      "cvss": null,
-      "epss": 0.0086,
-      "epss_percentile": 0.6033,
-      "sources": [
-        {
-          "nom": "CISA KEV",
-          "lien": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-41225",
-      "date": "2026-12-16T00:00:00+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2025-54249",
-      "cve": "CVE-2025-54249",
-      "cves": [],
-      "titre": "Adobe Experience Manager Server-Side Request Forgery Vulnerability",
-      "resume": "Adobe Experience Manager contains a server-side request forgery vulnerability that could allow a low-privileged attacker to manipulate server-side requests, bypass security controls, and obtain unauthorized read access",
-      "editeur": "Adobe",
-      "produit": "Experience Manager",
-      "score": 41,
-      "raisons": [
-        {
-          "code": "kev",
-          "label": "Exploitée activement"
-        },
-        {
-          "code": "epss",
-          "label": "EPSS 26 %"
-        }
-      ],
-      "cvss": null,
-      "epss": 0.2579,
-      "epss_percentile": 0.9806,
-      "sources": [
-        {
-          "nom": "CISA KEV",
-          "lien": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2025-54249",
-      "date": "2026-12-16T00:00:00+00:00",
-      "origines": [
-        "int"
       ]
     },
     {
@@ -725,168 +212,6 @@
       ],
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-154269",
       "date": "2026-12-18T11:04:15+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2024-37152",
-      "cve": "CVE-2024-37152",
-      "cves": [],
-      "titre": "Argo Project Argo CD Improper Authentication Vulnerability",
-      "resume": "Argo CD contains an improper authentication vulnerability that could allow an unauthenticated attacker to access settings through the /api/v1/settings endpoint. The affected response hides other sensitive settings but exposes the passwordPattern setting.",
-      "editeur": "Argo Project",
-      "produit": "Argo CD",
-      "score": 40,
-      "raisons": [
-        {
-          "code": "kev",
-          "label": "Exploitée activement"
-        },
-        {
-          "code": "epss",
-          "label": "EPSS 20 %"
-        }
-      ],
-      "cvss": null,
-      "epss": 0.1999,
-      "epss_percentile": 0.9756,
-      "sources": [
-        {
-          "nom": "CISA KEV",
-          "lien": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2024-37152",
-      "date": "2026-12-16T00:00:00+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2025-4388",
-      "cve": "CVE-2025-4388",
-      "cves": [],
-      "titre": "Liferay Portal and DXP Cross-Site Scripting Vulnerability",
-      "resume": "Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the Marketplace App Manager component that could allow an unauthenticated remote attacker to inject JavaScript that executes in a user’s browser.",
-      "editeur": "Liferay",
-      "produit": "Portal and DXP",
-      "score": 39,
-      "raisons": [
-        {
-          "code": "kev",
-          "label": "Exploitée activement"
-        },
-        {
-          "code": "epss",
-          "label": "EPSS 17 %"
-        }
-      ],
-      "cvss": null,
-      "epss": 0.1714,
-      "epss_percentile": 0.9723,
-      "sources": [
-        {
-          "nom": "CISA KEV",
-          "lien": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2025-4388",
-      "date": "2026-12-16T00:00:00+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-86934",
-      "cve": "CVE-2026-86934",
-      "cves": [],
-      "titre": "Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability",
-      "resume": "Claris FileMaker Server contains an authorization bypass vulnerability that could allow a request containing an extended privilege header to bypass the disabled Custom Web Publishing with XML setting and access the XML Web Publishing interface.",
-      "editeur": "Claris",
-      "produit": "FileMaker Server",
-      "score": 38,
-      "raisons": [
-        {
-          "code": "kev",
-          "label": "Exploitée activement"
-        },
-        {
-          "code": "epss",
-          "label": "EPSS 10 %"
-        }
-      ],
-      "cvss": null,
-      "epss": 0.1048,
-      "epss_percentile": 0.9597,
-      "sources": [
-        {
-          "nom": "CISA KEV",
-          "lien": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-86934",
-      "date": "2026-12-16T00:00:00+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2025-4576",
-      "cve": "CVE-2025-4576",
-      "cves": [],
-      "titre": "Liferay Portal and DXP Cross-Site Scripting Vulnerability",
-      "resume": "Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the blogs component that could allow an unauthenticated remote attacker to inject JavaScript into a blog entry’s cover image caption. The script could execute in a user’s browser.",
-      "editeur": "Liferay",
-      "produit": "Portal and DXP",
-      "score": 36,
-      "raisons": [
-        {
-          "code": "kev",
-          "label": "Exploitée activement"
-        }
-      ],
-      "cvss": null,
-      "epss": 0.0351,
-      "epss_percentile": 0.8978,
-      "sources": [
-        {
-          "nom": "CISA KEV",
-          "lien": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2025-4576",
-      "date": "2026-12-16T00:00:00+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2024-25608",
-      "cve": "CVE-2024-25608",
-      "cves": [],
-      "titre": "Liferay Portal and DXP Open Redirect Vulnerability",
-      "resume": "Liferay Portal and Liferay DXP contain an open redirect vulnerability that could allow a remote attacker to bypass redirect validation and send users to an arbitrary external URL.",
-      "editeur": "Liferay",
-      "produit": "Portal and DXP",
-      "score": 36,
-      "raisons": [
-        {
-          "code": "kev",
-          "label": "Exploitée activement"
-        }
-      ],
-      "cvss": null,
-      "epss": 0.0206,
-      "epss_percentile": 0.8232,
-      "sources": [
-        {
-          "nom": "CISA KEV",
-          "lien": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2024-25608",
-      "date": "2026-12-16T00:00:00+00:00",
       "origines": [
         "int"
       ]
@@ -1070,6 +395,588 @@
       "origines": [
         "int"
       ]
+    },
+    {
+      "cle": "CVE-2026-155117",
+      "cve": "CVE-2026-155117",
+      "cves": [],
+      "titre": "Mitel MiCollab Untrusted Search Path Vulnerability",
+      "resume": "Mitel MiCollab contains an untrusted search path vulnerability in the NuPoint Unified Messaging (NPM) component that could allow an authenticated local attacker to execute arbitrary commands with elevated privileges due to improper validation of externally supplied configuration files.",
+      "editeur": "Mitel",
+      "produit": "MiCollab",
+      "score": 35,
+      "raisons": [
+        {
+          "code": "kev",
+          "label": "Exploitée activement"
+        }
+      ],
+      "cvss": null,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "CISA KEV",
+          "lien": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-155117",
+      "date": "2026-12-18T00:00:00+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-155111",
+      "cve": "CVE-2026-155111",
+      "cves": [],
+      "titre": "Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability",
+      "resume": "Mitel MiCollab contains an initialization of a resource with an insecure default vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute pre-staged malicious content due to an insecure web server configuration. Successful exploi…",
+      "editeur": "Mitel",
+      "produit": "MiCollab",
+      "score": 35,
+      "raisons": [
+        {
+          "code": "kev",
+          "label": "Exploitée activement"
+        }
+      ],
+      "cvss": null,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "CISA KEV",
+          "lien": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-155111",
+      "date": "2026-12-18T00:00:00+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-155112",
+      "cve": "CVE-2026-155112",
+      "cves": [],
+      "titre": "Mitel MiCollab OS Command Injection Vulnerability",
+      "resume": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated attacker to execute arbitrary commands within the context of the system due to insufficient parameter sanitization. Successful exploitation could…",
+      "editeur": "Mitel",
+      "produit": "MiCollab",
+      "score": 35,
+      "raisons": [
+        {
+          "code": "kev",
+          "label": "Exploitée activement"
+        }
+      ],
+      "cvss": null,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "CISA KEV",
+          "lien": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-155112",
+      "date": "2026-12-18T00:00:00+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-125148",
+      "cve": "CVE-2026-125148",
+      "cves": [],
+      "titre": "CVE-2026-125148",
+      "resume": "Authentication bypass by spoofing in Microsoft Purview allows an unauthorized attacker to elevate privileges over a network.",
+      "editeur": null,
+      "produit": null,
+      "score": 30,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.8"
+        },
+        {
+          "code": "repandu",
+          "label": "Produit très répandu"
+        }
+      ],
+      "cvss": 9.8,
+      "epss": 0.0092,
+      "epss_percentile": 0.621,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-125148"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-125148",
+      "date": "2026-12-17T23:19:14.153000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-122186",
+      "cve": "CVE-2026-122186",
+      "cves": [],
+      "titre": "CVE-2026-122186",
+      "resume": "Improper neutralization of special elements used in an sql command ('sql injection') in Microsoft Dataverse allows an unauthorized attacker to elevate privileges over a network.",
+      "editeur": null,
+      "produit": null,
+      "score": 30,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.3"
+        },
+        {
+          "code": "repandu",
+          "label": "Produit très répandu"
+        }
+      ],
+      "cvss": 9.3,
+      "epss": 0.0062,
+      "epss_percentile": 0.5117,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-122186"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-122186",
+      "date": "2026-12-17T23:18:24.527000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-28706",
+      "cve": "CVE-2026-28706",
+      "cves": [],
+      "titre": "CVE-2026-28706",
+      "resume": "An unsafe default password exists for the Linux root user of Econolite Cobalt 03.02.20. Successful recovery of `/etc/shadow` enables an attacker to crack the cryptographically weak password hash to the root account, shared across devices. An attacker can authenticate with default credentials to tri…",
+      "editeur": null,
+      "produit": null,
+      "score": 30,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.1"
+        },
+        {
+          "code": "repandu",
+          "label": "Produit très répandu"
+        }
+      ],
+      "cvss": 9.1,
+      "epss": 0.0054,
+      "epss_percentile": 0.4709,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-28706"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-28706",
+      "date": "2026-12-16T21:22:31.093000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-155181",
+      "cve": "CVE-2026-155181",
+      "cves": [],
+      "titre": "CVE-2026-155181",
+      "resume": "A vulnerability was identified in DrayTek Vigor2960 1.5.1.6. Impacted is the function doAPMUpload of the file mainfunction.cgi of the component apmupload Handler. The manipulation leads to command injection. Remote exploitation of the attack is possible. The exploit is publicly available and might…",
+      "editeur": null,
+      "produit": null,
+      "score": 21,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.9"
+        }
+      ],
+      "cvss": 9.9,
+      "epss": 0.0308,
+      "epss_percentile": 0.8837,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-155181"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-155181",
+      "date": "2026-12-18T01:17:50.880000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-155920",
+      "cve": "CVE-2026-155920",
+      "cves": [],
+      "titre": "CVE-2026-155920",
+      "resume": "llama.cpp b12658 through b13467 contains an out-of-bounds read and write vulnerability in deserialize_tensor() that allows unauthenticated remote attackers to bypass bounds checks using zero-stride quantized tensors. Attackers can send a GRAPH_COMPUTE request to ggml-rpc-server with a Q8_0 tensor w…",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.8"
+        }
+      ],
+      "cvss": 9.8,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-155920"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-155920",
+      "date": "2026-12-18T21:18:30.093000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-155912",
+      "cve": "CVE-2026-155912",
+      "cves": [],
+      "titre": "CVE-2026-155912",
+      "resume": "LinkPi ENC1 firmware builds 20260731 through 20260930 contain an unauthenticated OS command injection vulnerability in the /link/upgrade.php endpoint, which lacks the session.php login check. Attackers can inject shell metacharacters into the name JSON parameter of the update action, which is passe…",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.8"
+        }
+      ],
+      "cvss": 9.8,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-155912"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-155912",
+      "date": "2026-12-18T21:18:27.530000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-155911",
+      "cve": "CVE-2026-155911",
+      "cves": [],
+      "titre": "CVE-2026-155911",
+      "resume": "LinkPi ENC1 builds 20231130 through 20260930 contain a missing authentication vulnerability in /link/relay.php that allows unauthenticated attackers to invoke arbitrary Link\\Ctx class methods via the JSON url parameter. Attackers can call Root::delResFile with a crafted data parameter that is conca…",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.8"
+        }
+      ],
+      "cvss": 9.8,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-155911"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-155911",
+      "date": "2026-12-18T21:18:27.337000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-155908",
+      "cve": "CVE-2026-155908",
+      "cves": [],
+      "titre": "CVE-2026-155908",
+      "resume": "Agenta before 0.133.2 contains a use of default credentials vulnerability that allows unauthenticated remote attackers to gain administrator access when AGENTA_AUTH_KEY is unset or left as 'replace-me'. Attackers can send 'Authorization: Access replace-me' to /api/admin/ routes to reset passwords,…",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.8"
+        }
+      ],
+      "cvss": 9.8,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-155908"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-155908",
+      "date": "2026-12-18T21:18:26.763000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-128891",
+      "cve": "CVE-2026-128891",
+      "cves": [],
+      "titre": "CVE-2026-128891",
+      "resume": "IBM Netezza Appliance CallHome 1.0.0.0 - 1.0.2.7, NPS 11.3.0.2-IF2 - 11.3.1.5, Cyclops 11.3.0.2-IF2 - 11.3.1.5, and Platform 1.0.0.0 - 1.0.2.0 SP04 could allow a remote attacker to execute arbitrary code due to use of a format string with an unbounded '%s' placeholder.",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.8"
+        }
+      ],
+      "cvss": 9.8,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-128891"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-128891",
+      "date": "2026-12-18T21:18:05.667000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-155680",
+      "cve": "CVE-2026-155680",
+      "cves": [],
+      "titre": "CVE-2026-155680",
+      "resume": "GuruxDLMS.c before 9.0.2608.1701 contains an out-of-bounds write vulnerability in apdu_parsePDU() that allows remote unauthenticated attackers to overflow the 8-byte sourceSystemTitle field via unciphered AARQ requests. Attackers can send a crafted AARQ with an oversized calling-AP-title before ass…",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.1"
+        }
+      ],
+      "cvss": 9.1,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-155680"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-155680",
+      "date": "2026-12-18T14:18:14.940000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-155597",
+      "cve": "CVE-2026-155597",
+      "cves": [],
+      "titre": "CVE-2026-155597",
+      "resume": "ZITADEL from 4.15.2 before 4.20.8 contains a privilege escalation vulnerability that allows organization administrators to impersonate users in other organizations by creating service users with a chosen existing user ID. Attackers can supply a victim's userId via the Management API or User API v2,…",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.6"
+        }
+      ],
+      "cvss": 9.6,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-155597"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-155597",
+      "date": "2026-12-18T13:18:00.193000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-155295",
+      "cve": "CVE-2026-155295",
+      "cves": [],
+      "titre": "CVE-2026-155295",
+      "resume": "A security vulnerability has been detected in TOTOLINK X6000R 9.4.0cu.1640_B20260528. Impacted is the function getVpnAccountCfg/setVpnAccountCfg/delVpnAccountCfg of the component shttpd. The manipulation leads to missing authentication. It is possible to initiate the attack remotely. The exploit ha…",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 10.0"
+        }
+      ],
+      "cvss": 10.0,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-155295"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-155295",
+      "date": "2026-12-18T11:17:57.683000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-137380",
+      "cve": "CVE-2026-137380",
+      "cves": [],
+      "titre": "CVE-2026-137380",
+      "resume": "IBM WebSphere Extreme Scale 8.6.1.0 through 8.6.2.2 could allow a remote authenticated attacker to obtain sensitive information due to exposure of sensitive information to an unauthorized actor.",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.1"
+        }
+      ],
+      "cvss": 9.1,
+      "epss": 0.0061,
+      "epss_percentile": 0.5065,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-137380"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-137380",
+      "date": "2026-12-17T19:18:15.180000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2022-51036",
+      "cve": "CVE-2022-51036",
+      "cves": [],
+      "titre": "CVE-2022-51036",
+      "resume": "Landray OA contains an unauthenticated remote code execution vulnerability in the /data/sys-common/treexml.tmpl endpoint. The endpoint accepts an s_bean parameter that selects a server-side bean without requiring authentication. When s_bean is set to ruleFormulaValidate, the script parameter is eva…",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.8"
+        }
+      ],
+      "cvss": 9.8,
+      "epss": 0.0159,
+      "epss_percentile": 0.77,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2022-51036"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2022-51036",
+      "date": "2026-12-17T19:17:48.820000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-154860",
+      "cve": "CVE-2026-154860",
+      "cves": [],
+      "titre": "CVE-2026-154860",
+      "resume": "A vulnerability was found in BiJetSoft BIOS Report 6.1 B20240815/7.0 B20260212. Impacted is an unknown function of the file bios/platform/common/f/u.class of the component Authentication Remember-Me Cookie Handler. The manipulation results in use of hard-coded cryptographic key . The attack may be…",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 10.0"
+        }
+      ],
+      "cvss": 10.0,
+      "epss": 0.0124,
+      "epss_percentile": 0.7078,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-154860"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-154860",
+      "date": "2026-12-17T15:26:08.953000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-154827",
+      "cve": "CVE-2026-154827",
+      "cves": [],
+      "titre": "CVE-2026-154827",
+      "resume": "Monoscope before 0.6.32 contains an SQL injection vulnerability in the unauthenticated GET /chart_data_shot endpoint that allows remote attackers to run arbitrary SQL via the query_sql parameter. Attackers can supply crafted SQL that executes unparameterized without project_id scoping to read logs,…",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.8"
+        }
+      ],
+      "cvss": 9.8,
+      "epss": 0.0076,
+      "epss_percentile": 0.57,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-154827"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-154827",
+      "date": "2026-12-17T15:26:04.833000+00:00",
+      "origines": [
+        "int"
+      ]
     }
   ],
   "certfr": [],
@@ -1242,292 +1149,6 @@
       "date": "2026-12-17T00:00:00+00:00",
       "ransomware": false,
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-133146"
-    },
-    {
-      "source": "CISA KEV",
-      "origine": "int",
-      "cve": "CVE-2022-32793",
-      "titre": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
-      "editeur": "Apple",
-      "produit": "Multiple Products",
-      "resume": "Apple iOS, iPadOS, macOS, tvOS, and watchOS contain an out-of-bounds write vulnerability in the GPU Drivers component that may allow an application to disclose kernel memory.",
-      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triag…",
-      "date": "2026-12-16T00:00:00+00:00",
-      "ransomware": false,
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2022-32793"
-    },
-    {
-      "source": "CISA KEV",
-      "origine": "int",
-      "cve": "CVE-2022-26771",
-      "titre": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
-      "editeur": "Apple",
-      "produit": "Multiple Products",
-      "resume": "Apple iOS, iPadOS, watchOS, and tvOS contain a memory corruption vulnerability that could allow a malicious application to execute arbitrary code with kernel privileges. Apple identifies the affected component as IOSurfaceAccelerator.",
-      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triag…",
-      "date": "2026-12-16T00:00:00+00:00",
-      "ransomware": false,
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2022-26771"
-    },
-    {
-      "source": "CISA KEV",
-      "origine": "int",
-      "cve": "CVE-2024-3157",
-      "titre": "Google Chromium Out-of-Bounds Write Vulnerability",
-      "editeur": "Google",
-      "produit": "Chromium",
-      "resume": "Google Chromium contains an out-of-bounds write vulnerability in the Compositing component that may allow a remote attacker who has compromised the GPU process to potentially perform a sandbox escape via specific UI gestures. This vulnerability could affect multiple web browsers that utilize Chromi…",
-      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triag…",
-      "date": "2026-12-16T00:00:00+00:00",
-      "ransomware": false,
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2024-3157"
-    },
-    {
-      "source": "CISA KEV",
-      "origine": "int",
-      "cve": "CVE-2026-120017",
-      "titre": "SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability",
-      "editeur": "SAP",
-      "produit": "NetWeaver AS ABAP and ABAP Platform",
-      "resume": "SAP NetWeaver AS ABAP and ABAP Platform contain an improper verification of cryptographic signature vulnerability that, under certain configurations, could allow an unauthenticated attacker to bypass authentication and impersonate users, including privileged accounts. Successful exploitation could…",
-      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triag…",
-      "date": "2026-12-16T00:00:00+00:00",
-      "ransomware": false,
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-120017"
-    },
-    {
-      "source": "CISA KEV",
-      "origine": "int",
-      "cve": "CVE-2025-29927",
-      "titre": "Vercel Next.js Improper Authorization Vulnerability",
-      "editeur": "Vercel",
-      "produit": "Next.js",
-      "resume": "\"Vercel Next.js contains an improper authorization vulnerability that could allow an attacker to bypass authorization checks when an application relies on Next.js middleware to enforce them. This could allow unauthorized access to protected application resources.",
-      "action": "Apply mitigations per vendor instructions, follow applicable BOD 22-01 guidance for cloud services, or discontinue use of the product if mitigations are unavailable.",
-      "date": "2026-12-16T00:00:00+00:00",
-      "ransomware": false,
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2025-29927"
-    },
-    {
-      "source": "CISA KEV",
-      "origine": "int",
-      "cve": "CVE-2026-86934",
-      "titre": "Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability",
-      "editeur": "Claris",
-      "produit": "FileMaker Server",
-      "resume": "Claris FileMaker Server contains an authorization bypass vulnerability that could allow a request containing an extended privilege header to bypass the disabled Custom Web Publishing with XML setting and access the XML Web Publishing interface.",
-      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triag…",
-      "date": "2026-12-16T00:00:00+00:00",
-      "ransomware": false,
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-86934"
-    },
-    {
-      "source": "CISA KEV",
-      "origine": "int",
-      "cve": "CVE-2026-58072",
-      "titre": "Veeam Service Provider Console Path Traversal Vulnerability",
-      "editeur": "Veeam",
-      "produit": "Service Provider Console",
-      "resume": "Veeam Service Provider Console contains a path traversal vulnerability that could allow an attacker to write arbitrary files to the management server, potentially resulting in remote code execution.",
-      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triag…",
-      "date": "2026-12-16T00:00:00+00:00",
-      "ransomware": false,
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-58072"
-    },
-    {
-      "source": "CISA KEV",
-      "origine": "int",
-      "cve": "CVE-2026-58073",
-      "titre": "Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
-      "editeur": "Veeam",
-      "produit": "Service Provider Console",
-      "resume": "Veeam Service Provider Console contains an authentication bypass using an alternate path or channel vulnerability that could allow an unauthenticated attacker to impersonate a managed agent and obtain that agent’s credentials.",
-      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triag…",
-      "date": "2026-12-16T00:00:00+00:00",
-      "ransomware": false,
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-58073"
-    },
-    {
-      "source": "CISA KEV",
-      "origine": "int",
-      "cve": "CVE-2026-41225",
-      "titre": "F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability",
-      "editeur": "F5",
-      "produit": "BIG-IP",
-      "resume": "F5 BIG-IP contains an incorrect use of privileged APIs vulnerability in iControl REST that could allow a highly privileged, authenticated attacker with at least the Manager role to create configuration objects that run arbitrary commands.",
-      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triag…",
-      "date": "2026-12-16T00:00:00+00:00",
-      "ransomware": false,
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-41225"
-    },
-    {
-      "source": "CISA KEV",
-      "origine": "int",
-      "cve": "CVE-2025-54249",
-      "titre": "Adobe Experience Manager Server-Side Request Forgery Vulnerability",
-      "editeur": "Adobe",
-      "produit": "Experience Manager",
-      "resume": "Adobe Experience Manager contains a server-side request forgery vulnerability that could allow a low-privileged attacker to manipulate server-side requests, bypass security controls, and obtain unauthorized read access",
-      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triag…",
-      "date": "2026-12-16T00:00:00+00:00",
-      "ransomware": false,
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2025-54249"
-    },
-    {
-      "source": "CISA KEV",
-      "origine": "int",
-      "cve": "CVE-2025-4576",
-      "titre": "Liferay Portal and DXP Cross-Site Scripting Vulnerability",
-      "editeur": "Liferay",
-      "produit": "Portal and DXP",
-      "resume": "Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the blogs component that could allow an unauthenticated remote attacker to inject JavaScript into a blog entry’s cover image caption. The script could execute in a user’s browser.",
-      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triag…",
-      "date": "2026-12-16T00:00:00+00:00",
-      "ransomware": false,
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2025-4576"
-    },
-    {
-      "source": "CISA KEV",
-      "origine": "int",
-      "cve": "CVE-2025-4123",
-      "titre": "Grafana Cross-Site Scripting and Open Redirect Vulnerability",
-      "editeur": "Grafana",
-      "produit": "Grafana",
-      "resume": "Grafana contains a cross-site scripting involving client-side path traversal and an open redirect vulnerability where an attacker could redirect a user to a site hosting a malicious frontend plugin, resulting in arbitrary JavaScript execution in the user’s browser. If the Grafana Image Renderer plu…",
-      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triag…",
-      "date": "2026-12-16T00:00:00+00:00",
-      "ransomware": false,
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2025-4123"
-    },
-    {
-      "source": "CISA KEV",
-      "origine": "int",
-      "cve": "CVE-2025-4388",
-      "titre": "Liferay Portal and DXP Cross-Site Scripting Vulnerability",
-      "editeur": "Liferay",
-      "produit": "Portal and DXP",
-      "resume": "Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the Marketplace App Manager component that could allow an unauthenticated remote attacker to inject JavaScript that executes in a user’s browser.",
-      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triag…",
-      "date": "2026-12-16T00:00:00+00:00",
-      "ransomware": false,
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2025-4388"
-    },
-    {
-      "source": "CISA KEV",
-      "origine": "int",
-      "cve": "CVE-2025-46337",
-      "titre": "ADOdb SQL Injection Vulnerability",
-      "editeur": "ADOdb",
-      "produit": "ADOdb",
-      "resume": "ADOdb contains an SQL injection vulnerability that could allow an attacker to execute arbitrary SQL statements when an application connects to a PostgreSQL database and passes user-supplied data to the affected pg_insert_id() method.",
-      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triag…",
-      "date": "2026-12-16T00:00:00+00:00",
-      "ransomware": false,
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2025-46337"
-    },
-    {
-      "source": "CISA KEV",
-      "origine": "int",
-      "cve": "CVE-2024-38474",
-      "titre": "Apache HTTP Server Improper Encoding or Escaping of Output Vulnerability",
-      "editeur": "Apache",
-      "produit": "HTTP Server",
-      "resume": "Apache HTTP Server contains an improper encoding or escaping of output vulnerability in mod_rewrite that could allow an attacker to execute scripts in directories permitted by the server configuration but not directly reachable by a URL, or disclose the source of scripts intended to execute as CGI.…",
-      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triag…",
-      "date": "2026-12-16T00:00:00+00:00",
-      "ransomware": false,
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2024-38474"
-    },
-    {
-      "source": "CISA KEV",
-      "origine": "int",
-      "cve": "CVE-2024-25608",
-      "titre": "Liferay Portal and DXP Open Redirect Vulnerability",
-      "editeur": "Liferay",
-      "produit": "Portal and DXP",
-      "resume": "Liferay Portal and Liferay DXP contain an open redirect vulnerability that could allow a remote attacker to bypass redirect validation and send users to an arbitrary external URL.",
-      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triag…",
-      "date": "2026-12-16T00:00:00+00:00",
-      "ransomware": false,
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2024-25608"
-    },
-    {
-      "source": "CISA KEV",
-      "origine": "int",
-      "cve": "CVE-2024-37152",
-      "titre": "Argo Project Argo CD Improper Authentication Vulnerability",
-      "editeur": "Argo Project",
-      "produit": "Argo CD",
-      "resume": "Argo CD contains an improper authentication vulnerability that could allow an unauthenticated attacker to access settings through the /api/v1/settings endpoint. The affected response hides other sensitive settings but exposes the passwordPattern setting.",
-      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triag…",
-      "date": "2026-12-16T00:00:00+00:00",
-      "ransomware": false,
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2024-37152"
-    },
-    {
-      "source": "CISA KEV",
-      "origine": "int",
-      "cve": "CVE-2023-45648",
-      "titre": "Apache Tomcat Improper Input Validation Vulnerability",
-      "editeur": "Apache",
-      "produit": "Tomcat",
-      "resume": "Apache Tomcat contains an improper input validation vulnerability in the parsing of HTTP trailer headers. An unauthenticated remote attacker can submit a specially crafted invalid trailer header that may cause Tomcat to treat a single request as multiple requests, potentially enabling HTTP request…",
-      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triag…",
-      "date": "2026-12-16T00:00:00+00:00",
-      "ransomware": false,
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2023-45648"
-    },
-    {
-      "source": "CISA KEV",
-      "origine": "int",
-      "cve": "CVE-2022-0342",
-      "titre": "Zyxel Multiple Firewalls Improper Authentication Vulnerability",
-      "editeur": "Zyxel",
-      "produit": "Multiple Firewalls",
-      "resume": "Zyxel USG/ZyWALL, USG FLEX, ATP, VPN, and NSG series firewalls contain an improper authentication vulnerability in the CGI program due to a lack of a proper access control mechanism. An unauthenticated remote attacker could exploit this vulnerability to bypass web authentication and obtain administ…",
-      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triag…",
-      "date": "2026-12-16T00:00:00+00:00",
-      "ransomware": false,
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2022-0342"
-    },
-    {
-      "source": "CISA KEV",
-      "origine": "int",
-      "cve": "CVE-2026-142383",
-      "titre": "Fortinet FortiWeb Path Traversal Vulnerability",
-      "editeur": "Fortinet",
-      "produit": "FortiWeb",
-      "resume": "Fortinet FortiWeb contains a path traversal vulnerability in the GUI that may allow an unauthenticated remote attacker to bypass authentication and execute requests as an administrator.",
-      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triag…",
-      "date": "2026-12-16T00:00:00+00:00",
-      "ransomware": false,
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-142383"
-    },
-    {
-      "source": "CISA KEV",
-      "origine": "int",
-      "cve": "CVE-2026-131524",
-      "titre": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability",
-      "editeur": "Cisco",
-      "produit": "Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software",
-      "resume": "Cisco Secure Firewall ASA Software and Secure Firewall FTD Software contain a heap-based buffer overflow vulnerability that could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device.",
-      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triag…",
-      "date": "2026-12-16T00:00:00+00:00",
-      "ransomware": false,
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-131524"
-    },
-    {
-      "source": "CISA KEV",
-      "origine": "int",
-      "cve": "CVE-2026-145705",
-      "titre": "Microsoft Windows Out-of-bounds Read Vulnerability",
-      "editeur": "Microsoft",
-      "produit": "Windows",
-      "resume": "Microsoft Windows contains an out-of-bounds read vulnerability in HTTP.sys that allows an unauthenticated remote attacker to disclose sensitive memory by sending crafted HTTP requests.",
-      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triag…",
-      "date": "2026-12-16T00:00:00+00:00",
-      "ransomware": false,
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-145705"
     }
   ],
   "nvd": [
@@ -1544,62 +1165,12 @@
     {
       "source": "NVD",
       "origine": "int",
-      "cve": "CVE-2026-155217",
-      "resume": "A security vulnerability has been detected in Tenda HG9 and HG10 3.3.0-250113. This affects the function generic_ate of the file /bin/ate of the component ATE Factory Service. The manipulation leads to os command injection. The attack is possible to be carried out remotely. The exploit has been dis…",
-      "score": 10.0,
-      "severite": "CRITICAL",
-      "date": "2026-12-18T07:17:49.213000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-155217"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
       "cve": "CVE-2026-155295",
       "resume": "A security vulnerability has been detected in TOTOLINK X6000R 9.4.0cu.1640_B20260528. Impacted is the function getVpnAccountCfg/setVpnAccountCfg/delVpnAccountCfg of the component shttpd. The manipulation leads to missing authentication. It is possible to initiate the attack remotely. The exploit ha…",
       "score": 10.0,
       "severite": "CRITICAL",
       "date": "2026-12-18T11:17:57.683000+00:00",
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-155295"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
-      "cve": "CVE-2026-127430",
-      "resume": "Vulnerability in the Service Delivery Platform product of Oracle Fusion Middleware (component: Messaging Enabler). Supported versions that are affected are 12.2.1.4.0 and 14.1.2.0.0. Easily exploitable vulnerability allows low privileged attacker with network access via T3, IIOP to compromise Servi…",
-      "score": 9.9,
-      "severite": "CRITICAL",
-      "date": "2026-12-15T22:19:13.520000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-127430"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
-      "cve": "CVE-2026-127470",
-      "resume": "Vulnerability in the Oracle Forms product of Oracle Fusion Middleware (component: Forms Services, C/S, Charmode). Supported versions that are affected are 12.2.1.19.0 and 14.1.2.0.0. Easily exploitable vulnerability allows low privileged attacker with network access via HTTP to compromise Oracle Fo…",
-      "score": 9.9,
-      "severite": "CRITICAL",
-      "date": "2026-12-15T22:19:19.413000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-127470"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
-      "cve": "CVE-2026-127506",
-      "resume": "Vulnerability in the Oracle Text component of Oracle Database Server. Supported versions that are affected are 19.3-19.33, 21.3-21.24 and 23.4.0-23.26.4. Easily exploitable vulnerability allows low privileged attacker having Create Session privilege with network access via Oracle Net to compromise…",
-      "score": 9.9,
-      "severite": "CRITICAL",
-      "date": "2026-12-15T22:19:24.523000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-127506"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
-      "cve": "CVE-2026-127583",
-      "resume": "Vulnerability in the Oracle Hyperion Calculation Manager product of Oracle Hyperion (component: Rules). The supported version that is affected is 11.2.26. Easily exploitable vulnerability allows low privileged attacker with network access via HTTP to compromise Oracle Hyperion Calculation Manager.…",
-      "score": 9.9,
-      "severite": "CRITICAL",
-      "date": "2026-12-15T22:19:36.800000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-127583"
     },
     {
       "source": "NVD",
@@ -1624,32 +1195,12 @@
     {
       "source": "NVD",
       "origine": "int",
-      "cve": "CVE-2026-155178",
-      "resume": "A vulnerability was found in DrayTek Vigor2960 1.5.1.6. This vulnerability affects the function app_guest_export of the file /cgi-bin/mainfunction.cgi. Performing a manipulation of the argument filename results in heap-based buffer overflow. The attack may be initiated remotely. The exploit has bee…",
-      "score": 9.9,
-      "severite": "CRITICAL",
-      "date": "2026-12-18T00:17:47.677000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-155178"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
       "cve": "CVE-2026-155181",
       "resume": "A vulnerability was identified in DrayTek Vigor2960 1.5.1.6. Impacted is the function doAPMUpload of the file mainfunction.cgi of the component apmupload Handler. The manipulation leads to command injection. Remote exploitation of the attack is possible. The exploit is publicly available and might…",
       "score": 9.9,
       "severite": "CRITICAL",
       "date": "2026-12-18T01:17:50.880000+00:00",
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-155181"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
-      "cve": "CVE-2026-155182",
-      "resume": "A security flaw has been discovered in DrayTek Vigor2960 1.5.1.6. The affected element is an unknown function of the file mainfunction.cgi of the component cvmupload. The manipulation results in os command injection. The attack can be executed remotely. The exploit has been released to the public a…",
-      "score": 9.9,
-      "severite": "CRITICAL",
-      "date": "2026-12-18T01:17:51.150000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-155182"
     },
     {
       "source": "NVD",
@@ -1724,12 +1275,52 @@
     {
       "source": "NVD",
       "origine": "int",
-      "cve": "CVE-2026-127434",
-      "resume": "Vulnerability in the Oracle Business Process Management Suite product of Oracle Fusion Middleware (component: Human Workflow). Supported versions that are affected are 12.2.1.4.0 and 14.1.2.0.0. Easily exploitable vulnerability allows low privileged attacker with network access via SOAP to compromi…",
-      "score": 9.6,
+      "cve": "CVE-2026-128891",
+      "resume": "IBM Netezza Appliance CallHome 1.0.0.0 - 1.0.2.7, NPS 11.3.0.2-IF2 - 11.3.1.5, Cyclops 11.3.0.2-IF2 - 11.3.1.5, and Platform 1.0.0.0 - 1.0.2.0 SP04 could allow a remote attacker to execute arbitrary code due to use of a format string with an unbounded '%s' placeholder.",
+      "score": 9.8,
       "severite": "CRITICAL",
-      "date": "2026-12-15T22:19:14.147000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-127434"
+      "date": "2026-12-18T21:18:05.667000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-128891"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-155908",
+      "resume": "Agenta before 0.133.2 contains a use of default credentials vulnerability that allows unauthenticated remote attackers to gain administrator access when AGENTA_AUTH_KEY is unset or left as 'replace-me'. Attackers can send 'Authorization: Access replace-me' to /api/admin/ routes to reset passwords,…",
+      "score": 9.8,
+      "severite": "CRITICAL",
+      "date": "2026-12-18T21:18:26.763000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-155908"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-155911",
+      "resume": "LinkPi ENC1 builds 20231130 through 20260930 contain a missing authentication vulnerability in /link/relay.php that allows unauthenticated attackers to invoke arbitrary Link\\Ctx class methods via the JSON url parameter. Attackers can call Root::delResFile with a crafted data parameter that is conca…",
+      "score": 9.8,
+      "severite": "CRITICAL",
+      "date": "2026-12-18T21:18:27.337000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-155911"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-155912",
+      "resume": "LinkPi ENC1 firmware builds 20260731 through 20260930 contain an unauthenticated OS command injection vulnerability in the /link/upgrade.php endpoint, which lacks the session.php login check. Attackers can inject shell metacharacters into the name JSON parameter of the update action, which is passe…",
+      "score": 9.8,
+      "severite": "CRITICAL",
+      "date": "2026-12-18T21:18:27.530000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-155912"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-155920",
+      "resume": "llama.cpp b12658 through b13467 contains an out-of-bounds read and write vulnerability in deserialize_tensor() that allows unauthenticated remote attackers to bypass bounds checks using zero-stride quantized tensors. Attackers can send a GRAPH_COMPUTE request to ggml-rpc-server with a Q8_0 tensor w…",
+      "score": 9.8,
+      "severite": "CRITICAL",
+      "date": "2026-12-18T21:18:30.093000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-155920"
     },
     {
       "source": "NVD",
@@ -1750,26 +1341,6 @@
       "severite": "CRITICAL",
       "date": "2026-12-17T23:18:24.527000+00:00",
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-122186"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
-      "cve": "CVE-2026-127457",
-      "resume": "Vulnerability in the Oracle Internet Directory product of Oracle Fusion Middleware (component: OID Replication Server). Supported versions that are affected are 12.2.1.4.0 and 14.1.2.1.0. Easily exploitable vulnerability allows high privileged attacker with network access via LDAP to compromise Ora…",
-      "score": 9.1,
-      "severite": "CRITICAL",
-      "date": "2026-12-15T22:19:17.867000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-127457"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
-      "cve": "CVE-2026-127505",
-      "resume": "Vulnerability in the Oracle Autonomous Database Serverless product of Oracle Autonomous Database Serverless (component: ADBS Docker Image). Supported versions that are affected are 26.9.4.1-26ai and 26.9.4.2. Easily exploitable vulnerability allows high privileged attacker with network access via O…",
-      "score": 9.1,
-      "severite": "CRITICAL",
-      "date": "2026-12-15T22:19:24.353000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-127505"
     },
     {
       "source": "NVD",
@@ -1800,29 +1371,79 @@
       "severite": "CRITICAL",
       "date": "2026-12-18T14:18:14.940000+00:00",
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-155680"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
-      "cve": "CVE-2026-127436",
-      "resume": "Vulnerability in the Oracle Business Process Management Suite product of Oracle Fusion Middleware (component: BPM Composer). Supported versions that are affected are 12.2.1.4.0 and 14.1.2.0.0. Easily exploitable vulnerability allows unauthenticated attacker with logon to the infrastructure where Or…",
-      "score": 9.0,
-      "severite": "CRITICAL",
-      "date": "2026-12-15T22:19:14.460000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-127436"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
-      "cve": "CVE-2026-127581",
-      "resume": "Vulnerability in the Oracle Hospitality OPERA 5 Property Services product of Oracle Hospitality Applications (component: Opera Servlet). Supported versions that are affected are 5.6.27.0-5.6.27.9 and 5.6.28.0-5.6.28.3. Easily exploitable vulnerability allows low privileged attacker with network acc…",
-      "score": 9.0,
-      "severite": "CRITICAL",
-      "date": "2026-12-15T22:19:36.483000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-127581"
     }
   ],
   "presse": [
+    {
+      "source": "ZATAZ",
+      "origine": "fr",
+      "titre": "Banque alimentaire : une fuite de données revendiquée",
+      "lien": "https://www.zataz.com/banque-alimentaire-pirate/",
+      "date": "2026-12-19T11:42:24+00:00",
+      "resume": "Une fuite présumée expose des données personnelles et sociales attribuées aux bénéficiaires de la Banque alimentaire. Cet article Banque alimentaire : une fuite de données revendiquée est apparu en premier sur ZATAZ.COM .",
+      "attaque": true,
+      "cves": []
+    },
+    {
+      "source": "ZATAZ",
+      "origine": "fr",
+      "titre": "Manifestations : les réseaux sociaux sous surveillance",
+      "lien": "https://www.zataz.com/manifestations-les-reseaux-sociaux-sous-surveillance/",
+      "date": "2026-12-19T11:19:45+00:00",
+      "resume": "Manifestations du 19 décembre : comment le cyber-renseignement détecte les appels à la violence sur les réseaux sociaux. Cet article Manifestations : les réseaux sociaux sous surveillance est apparu en premier sur ZATAZ.COM .",
+      "attaque": false,
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "origine": "int",
+      "titre": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
+      "lien": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+      "date": "2026-12-19T07:23:54+00:00",
+      "resume": "A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday. The result shows that a server is not out of the flaw's reach just because Multipath TCP is switched off. A kerne…",
+      "attaque": false,
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "origine": "int",
+      "titre": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
+      "lien": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
+      "date": "2026-12-19T06:57:04+00:00",
+      "resume": "Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram. \"This will help personalise your experience and show you better content, including more relevant ads a…",
+      "attaque": false,
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "origine": "int",
+      "titre": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+      "lien": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+      "date": "2026-12-19T06:49:06+00:00",
+      "resume": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Exploited Vulnerabilities (KEV) catalog, following reports of active exploitation…",
+      "attaque": true,
+      "cves": []
+    },
+    {
+      "source": "BleepingComputer",
+      "origine": "int",
+      "titre": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+      "lien": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+      "date": "2026-12-18T22:41:27+00:00",
+      "resume": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals. [...]",
+      "attaque": true,
+      "cves": []
+    },
+    {
+      "source": "BleepingComputer",
+      "origine": "int",
+      "titre": "FreshBooks takes accounting platform offline after security threat",
+      "lien": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
+      "date": "2026-12-18T21:11:31+00:00",
+      "resume": "Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their accounts for more than 24 hours. [...]",
+      "attaque": false,
+      "cves": []
+    },
     {
       "source": "BleepingComputer",
       "origine": "int",
@@ -2171,7 +1792,7 @@
       "titre": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
       "lien": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
       "date": "2026-12-18T05:18:19+00:00",
-      "resume": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including three critical-severity issues that could be exploited to execute arbitrary code on the system. The vulnerabilities are listed below - CVE-2…",
+      "resume": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including three critical-severity issues that could be exploited to execute arbitrary code on the system. Four of the 13 vulnerabilities can lead to c…",
       "attaque": false,
       "cves": [
         "CVE-2026-149556"
@@ -2360,16 +1981,6 @@
       "cves": []
     },
     {
-      "source": "BleepingComputer",
-      "origine": "int",
-      "titre": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
-      "lien": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
-      "date": "2026-12-17T14:27:54+00:00",
-      "resume": "Attackers are now exploiting a maximum-severity SAP NetWeaver vulnerability that lets them bypass authentication and impersonate other users. [...]",
-      "attaque": true,
-      "cves": []
-    },
-    {
       "source": "The Hacker News",
       "origine": "int",
       "titre": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
@@ -2396,16 +2007,6 @@
       "lien": "https://www.zataz.com/vestiaire-collective-fuite-de-donnees-danciens-clients/",
       "date": "2026-12-17T13:34:28+00:00",
       "resume": "Vestiaire Collective révèle une fuite de données touchant les données personnelles d’anciens utilisateurs. Cet article Vestiaire Collective : fuite de données d’anciens clients est apparu en premier sur ZATAZ.COM .",
-      "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "origine": "int",
-      "titre": "TikTok fined $2 bilion in Europe over addictive design",
-      "lien": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/",
-      "date": "2026-12-17T13:24:48+00:00",
-      "resume": "The European Commission has fined TikTok a record €1.91 billion (approximately $2 billion) for breaching the EU's Digital Services Act (DSA) by failing to address how its addictive design affects users' well-being. [...]",
       "attaque": true,
       "cves": []
     },
@@ -2490,26 +2091,6 @@
       "cves": []
     },
     {
-      "source": "The Hacker News",
-      "origine": "int",
-      "titre": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
-      "lien": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
-      "date": "2026-12-17T08:36:28+00:00",
-      "resume": "Attackers have exploited a critical flaw in Barracuda Email Security Gateway (ESG) appliances to gain root access, install persistent malicious files, and remove log entries, Barracuda said yesterday. The appliances filter an organization's email. The company has released a patch and said it has \"i…",
-      "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "The Hacker News",
-      "origine": "int",
-      "titre": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
-      "lien": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
-      "date": "2026-12-17T08:30:11+00:00",
-      "resume": "Cybersecurity researchers have disclosed details of an espionage-motivated threat cluster called TA393 that mainly singles out government, investment, and energy organizations in the United Arab Emirates and Saudi Arabia, as well as consultancies, law firms, and advisory institutions that work with…",
-      "attaque": true,
-      "cves": []
-    },
-    {
       "source": "IT-Connect",
       "origine": "fr",
       "titre": "Oracle24Shell : cette faille vieille de 24 ans permet de prendre le contrôle d’un serveur Oracle Database",
@@ -2520,16 +2101,6 @@
       "cves": [
         "CVE-2026-127507"
       ]
-    },
-    {
-      "source": "The Hacker News",
-      "origine": "int",
-      "titre": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
-      "lien": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
-      "date": "2026-12-17T08:01:26+00:00",
-      "resume": "Hackers broke into a U.S. Justice Department system used to send emergency alerts to federal personnel, according to security researchers and people familiar with the incident. Files copied from the system's databases are believed to include employees' phone numbers and text communications. The dep…",
-      "attaque": true,
-      "cves": []
     },
     {
       "source": "Le Monde Informatique",
@@ -2569,60 +2140,6 @@
       "date": "2026-12-16T15:18:47+00:00",
       "resume": "Présente dans Oracle Database depuis une version de 2002, la vulnérabilité Oracle24Shell permet d'exécuter du code à distance sans authentification. Notée 9,8 sur 10 sur l'échelle CVSS, elle a été corrigée par l'éditeur le 15 décembre 2026. Les bases de données hébergées sur les réseaux internes so…",
       "attaque": false,
-      "cves": []
-    },
-    {
-      "source": "IT-Connect",
-      "origine": "fr",
-      "titre": "NIS 2 : la loi Résilience est définitivement adoptée, voici ce qui attend plus de 15 000 organisations",
-      "lien": "https://www.it-connect.fr/nis-2-loi-resilience-adoptee/",
-      "date": "2026-12-16T11:12:00+00:00",
-      "resume": "Le Parlement a définitivement adopté la loi Résilience, qui transpose NIS 2 avec plus de deux ans de retard. Qui est concerné et que faire ? Voici l'essentiel. Le post NIS 2 : la loi Résilience est définitivement adoptée, voici ce qui attend plus de 15 000 organisations a été publié sur IT-Connect .",
-      "attaque": false,
-      "cves": []
-    },
-    {
-      "source": "Le Monde Informatique",
-      "origine": "fr",
-      "titre": "Floa : une fuite de données interne expose les IBAN de milliers de clients",
-      "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/floa-une-fuite-de-donnees-interne-expose-les-iban-de-milliers-de-clients",
-      "date": "2026-12-16T07:30:00+00:00",
-      "resume": "Floa, filiale de BNP Paribas spécialisée dans le paiement fractionné, a confirmé le vol de données personnelles et bancaires de certains de ses clients. L'incident, qui impliquerait une personne interne à l'entreprise, concernerait moins de 80 000 comptes. Des noms, des adresses électroniques et de…",
-      "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "IT-Connect",
-      "origine": "fr",
-      "titre": "NemesIIS Autohunt : ce ver informatique pirate tout seul les serveurs IIS non patchés",
-      "lien": "https://www.it-connect.fr/nemesiis-autohunt-ver-serveurs-iis/",
-      "date": "2026-12-16T06:58:00+00:00",
-      "resume": "NemesIIS Autohunt, un ver repéré par ESET, exploite la faille CVE-2026-142748 pour pirater les serveurs IIS. La France fait partie de ses cibles prioritaires. Le post NemesIIS Autohunt : ce ver informatique pirate tout seul les serveurs IIS non patchés a été publié sur IT-Connect .",
-      "attaque": false,
-      "cves": [
-        "CVE-2026-142748"
-      ]
-    },
-    {
-      "source": "IT-Connect",
-      "origine": "fr",
-      "titre": "ONLYOFFICE Workspace : la faille CVE-2026-142119 est exploitée pour pirater les serveurs Linux",
-      "lien": "https://www.it-connect.fr/cve-2026-142119-onlyoffice-workspace-faille-exploitee/",
-      "date": "2026-12-16T05:53:40+00:00",
-      "resume": "La faille CVE-2026-142119 d'ONLYOFFICE Workspace permet d'exécuter des commandes sans authentification sous Linux. Elle est exploitée : voici comment réagir. Le post ONLYOFFICE Workspace : la faille CVE-2026-142119 est exploitée pour pirater les serveurs Linux a été publié sur IT-Connect .",
-      "attaque": false,
-      "cves": [
-        "CVE-2026-142119"
-      ]
-    },
-    {
-      "source": "Krebs on Security",
-      "origine": "int",
-      "titre": "AI Attack Tools are Making Margin Calls on Tech Debt",
-      "lien": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-      "date": "2026-12-16T03:00:29+00:00",
-      "resume": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms help to streamline and speed up intrusions, and that cyberc…",
-      "attaque": true,
       "cves": []
     }
   ],
