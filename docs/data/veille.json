@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-19T11:48:52.219509+00:00",
+  "genere_le": "2026-12-19T15:38:51.668384+00:00",
   "fenetre_jours": 3,
   "stats": {
     "urgentes": 0,
@@ -7,7 +7,7 @@
     "avis_certfr": 0,
     "kev": 13,
     "cve_critiques": 22,
-    "attaques": 41
+    "attaques": 43
   },
   "priorites": [
     {
@@ -34,8 +34,8 @@
         }
       ],
       "cvss": 9.8,
-      "epss": 0.023,
-      "epss_percentile": 0.8418,
+      "epss": 0.0278,
+      "epss_percentile": 0.8714,
       "sources": [
         {
           "nom": "CISA KEV",
@@ -64,7 +64,7 @@
       "resume": "Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. The issue affects default, unhardened self-hosted deployments when self-service regist…",
       "editeur": "Ping Identity",
       "produit": "PingAM",
-      "score": 60,
+      "score": 61,
       "raisons": [
         {
           "code": "kev",
@@ -80,8 +80,8 @@
         }
       ],
       "cvss": 9.8,
-      "epss": 0.0085,
-      "epss_percentile": 0.6,
+      "epss": 0.0239,
+      "epss_percentile": 0.8484,
       "sources": [
         {
           "nom": "CISA KEV",
@@ -110,7 +110,7 @@
       "resume": "",
       "editeur": null,
       "produit": null,
-      "score": 55,
+      "score": 59,
       "raisons": [
         {
           "code": "kev",
@@ -118,7 +118,7 @@
         },
         {
           "code": "epss",
-          "label": "EPSS 58 %"
+          "label": "EPSS 76 %"
         },
         {
           "code": "medias",
@@ -126,8 +126,8 @@
         }
       ],
       "cvss": null,
-      "epss": 0.5813,
-      "epss_percentile": 0.9913,
+      "epss": 0.7592,
+      "epss_percentile": 0.9954,
       "sources": [
         {
           "nom": "IT-Connect",
@@ -148,7 +148,7 @@
       "resume": "Mitel MiCollab contains an OS command injection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary commands on the affected system due to insufficient validation of attacker-controlled input.",
       "editeur": "Mitel",
       "produit": "MiCollab",
-      "score": 40,
+      "score": 41,
       "raisons": [
         {
           "code": "kev",
@@ -160,8 +160,8 @@
         }
       ],
       "cvss": null,
-      "epss": null,
-      "epss_percentile": null,
+      "epss": 0.0307,
+      "epss_percentile": 0.8833,
       "sources": [
         {
           "nom": "CISA KEV",
@@ -198,8 +198,8 @@
         }
       ],
       "cvss": null,
-      "epss": 0.006,
-      "epss_percentile": 0.5052,
+      "epss": 0.0158,
+      "epss_percentile": 0.768,
       "sources": [
         {
           "nom": "CISA KEV",
@@ -212,6 +212,126 @@
       ],
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-154269",
       "date": "2026-12-18T11:04:15+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-152079",
+      "cve": "CVE-2026-152079",
+      "cves": [],
+      "titre": "Acronis Backup OS Command Injection Vulnerability",
+      "resume": "Acronis Backup plugin for cPanel & WHM contains an OS command injection vulnerability that allows for local privilege escalation.",
+      "editeur": "Acronis",
+      "produit": "Acronis Backup",
+      "score": 36,
+      "raisons": [
+        {
+          "code": "kev",
+          "label": "Exploitée activement"
+        }
+      ],
+      "cvss": null,
+      "epss": 0.035,
+      "epss_percentile": 0.8977,
+      "sources": [
+        {
+          "nom": "CISA KEV",
+          "lien": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-152079",
+      "date": "2026-12-18T00:00:00+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-146868",
+      "cve": "CVE-2026-146868",
+      "cves": [],
+      "titre": "Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
+      "resume": "Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) contain an unrestricted upload of file with dangerous type vulnerability in the MiCollab Client Service component that could allow an authenticated remote attacker to upload a specially crafted file due to insufficient validat…",
+      "editeur": "Mitel",
+      "produit": "MiCollab and MiVoice",
+      "score": 36,
+      "raisons": [
+        {
+          "code": "kev",
+          "label": "Exploitée activement"
+        }
+      ],
+      "cvss": null,
+      "epss": 0.0209,
+      "epss_percentile": 0.8267,
+      "sources": [
+        {
+          "nom": "CISA KEV",
+          "lien": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-146868",
+      "date": "2026-12-18T00:00:00+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-146859",
+      "cve": "CVE-2026-146859",
+      "cves": [],
+      "titre": "Mitel MiCollab OS Command Injection Vulnerability",
+      "resume": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to execute arbitrary commands within the context of the system due to improper handling of user-con…",
+      "editeur": "Mitel",
+      "produit": "MiCollab",
+      "score": 36,
+      "raisons": [
+        {
+          "code": "kev",
+          "label": "Exploitée activement"
+        }
+      ],
+      "cvss": null,
+      "epss": 0.034,
+      "epss_percentile": 0.8948,
+      "sources": [
+        {
+          "nom": "CISA KEV",
+          "lien": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-146859",
+      "date": "2026-12-18T00:00:00+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-155112",
+      "cve": "CVE-2026-155112",
+      "cves": [],
+      "titre": "Mitel MiCollab OS Command Injection Vulnerability",
+      "resume": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated attacker to execute arbitrary commands within the context of the system due to insufficient parameter sanitization. Successful exploitation could…",
+      "editeur": "Mitel",
+      "produit": "MiCollab",
+      "score": 36,
+      "raisons": [
+        {
+          "code": "kev",
+          "label": "Exploitée activement"
+        }
+      ],
+      "cvss": null,
+      "epss": 0.0321,
+      "epss_percentile": 0.8886,
+      "sources": [
+        {
+          "nom": "CISA KEV",
+          "lien": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-155112",
+      "date": "2026-12-18T00:00:00+00:00",
       "origines": [
         "int"
       ]
@@ -232,8 +352,8 @@
         }
       ],
       "cvss": null,
-      "epss": 0.0014,
-      "epss_percentile": 0.0342,
+      "epss": 0.008,
+      "epss_percentile": 0.5843,
       "sources": [
         {
           "nom": "CISA KEV",
@@ -241,36 +361,6 @@
         }
       ],
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-152070",
-      "date": "2026-12-18T00:00:00+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-152079",
-      "cve": "CVE-2026-152079",
-      "cves": [],
-      "titre": "Acronis Backup OS Command Injection Vulnerability",
-      "resume": "Acronis Backup plugin for cPanel & WHM contains an OS command injection vulnerability that allows for local privilege escalation.",
-      "editeur": "Acronis",
-      "produit": "Acronis Backup",
-      "score": 35,
-      "raisons": [
-        {
-          "code": "kev",
-          "label": "Exploitée activement"
-        }
-      ],
-      "cvss": null,
-      "epss": 0.0082,
-      "epss_percentile": 0.5901,
-      "sources": [
-        {
-          "nom": "CISA KEV",
-          "lien": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-152079",
       "date": "2026-12-18T00:00:00+00:00",
       "origines": [
         "int"
@@ -292,8 +382,8 @@
         }
       ],
       "cvss": null,
-      "epss": null,
-      "epss_percentile": null,
+      "epss": 0.0157,
+      "epss_percentile": 0.7674,
       "sources": [
         {
           "nom": "CISA KEV",
@@ -301,66 +391,6 @@
         }
       ],
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-146879",
-      "date": "2026-12-18T00:00:00+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-146868",
-      "cve": "CVE-2026-146868",
-      "cves": [],
-      "titre": "Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
-      "resume": "Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) contain an unrestricted upload of file with dangerous type vulnerability in the MiCollab Client Service component that could allow an authenticated remote attacker to upload a specially crafted file due to insufficient validat…",
-      "editeur": "Mitel",
-      "produit": "MiCollab and MiVoice",
-      "score": 35,
-      "raisons": [
-        {
-          "code": "kev",
-          "label": "Exploitée activement"
-        }
-      ],
-      "cvss": null,
-      "epss": null,
-      "epss_percentile": null,
-      "sources": [
-        {
-          "nom": "CISA KEV",
-          "lien": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-146868",
-      "date": "2026-12-18T00:00:00+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-146859",
-      "cve": "CVE-2026-146859",
-      "cves": [],
-      "titre": "Mitel MiCollab OS Command Injection Vulnerability",
-      "resume": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to execute arbitrary commands within the context of the system due to improper handling of user-con…",
-      "editeur": "Mitel",
-      "produit": "MiCollab",
-      "score": 35,
-      "raisons": [
-        {
-          "code": "kev",
-          "label": "Exploitée activement"
-        }
-      ],
-      "cvss": null,
-      "epss": null,
-      "epss_percentile": null,
-      "sources": [
-        {
-          "nom": "CISA KEV",
-          "lien": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-146859",
       "date": "2026-12-18T00:00:00+00:00",
       "origines": [
         "int"
@@ -382,8 +412,8 @@
         }
       ],
       "cvss": null,
-      "epss": null,
-      "epss_percentile": null,
+      "epss": 0.0165,
+      "epss_percentile": 0.7782,
       "sources": [
         {
           "nom": "CISA KEV",
@@ -412,8 +442,8 @@
         }
       ],
       "cvss": null,
-      "epss": null,
-      "epss_percentile": null,
+      "epss": 0.006,
+      "epss_percentile": 0.5033,
       "sources": [
         {
           "nom": "CISA KEV",
@@ -442,8 +472,8 @@
         }
       ],
       "cvss": null,
-      "epss": null,
-      "epss_percentile": null,
+      "epss": 0.0164,
+      "epss_percentile": 0.7773,
       "sources": [
         {
           "nom": "CISA KEV",
@@ -451,36 +481,6 @@
         }
       ],
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-155111",
-      "date": "2026-12-18T00:00:00+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-155112",
-      "cve": "CVE-2026-155112",
-      "cves": [],
-      "titre": "Mitel MiCollab OS Command Injection Vulnerability",
-      "resume": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated attacker to execute arbitrary commands within the context of the system due to insufficient parameter sanitization. Successful exploitation could…",
-      "editeur": "Mitel",
-      "produit": "MiCollab",
-      "score": 35,
-      "raisons": [
-        {
-          "code": "kev",
-          "label": "Exploitée activement"
-        }
-      ],
-      "cvss": null,
-      "epss": null,
-      "epss_percentile": null,
-      "sources": [
-        {
-          "nom": "CISA KEV",
-          "lien": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-155112",
       "date": "2026-12-18T00:00:00+00:00",
       "origines": [
         "int"
@@ -506,8 +506,8 @@
         }
       ],
       "cvss": 9.8,
-      "epss": 0.0092,
-      "epss_percentile": 0.621,
+      "epss": 0.0182,
+      "epss_percentile": 0.7994,
       "sources": [
         {
           "nom": "NVD",
@@ -540,8 +540,8 @@
         }
       ],
       "cvss": 9.3,
-      "epss": 0.0062,
-      "epss_percentile": 0.5117,
+      "epss": 0.0082,
+      "epss_percentile": 0.5911,
       "sources": [
         {
           "nom": "NVD",
@@ -575,7 +575,7 @@
       ],
       "cvss": 9.1,
       "epss": 0.0054,
-      "epss_percentile": 0.4709,
+      "epss_percentile": 0.4701,
       "sources": [
         {
           "nom": "NVD",
@@ -589,31 +589,31 @@
       ]
     },
     {
-      "cle": "CVE-2026-155181",
-      "cve": "CVE-2026-155181",
+      "cle": "CVE-2026-155912",
+      "cve": "CVE-2026-155912",
       "cves": [],
-      "titre": "CVE-2026-155181",
-      "resume": "A vulnerability was identified in DrayTek Vigor2960 1.5.1.6. Impacted is the function doAPMUpload of the file mainfunction.cgi of the component apmupload Handler. The manipulation leads to command injection. Remote exploitation of the attack is possible. The exploit is publicly available and might…",
+      "titre": "CVE-2026-155912",
+      "resume": "LinkPi ENC1 firmware builds 20260731 through 20260930 contain an unauthenticated OS command injection vulnerability in the /link/upgrade.php endpoint, which lacks the session.php login check. Attackers can inject shell metacharacters into the name JSON parameter of the update action, which is passe…",
       "editeur": null,
       "produit": null,
       "score": 21,
       "raisons": [
         {
           "code": "cvss",
-          "label": "CVSS 9.9"
+          "label": "CVSS 9.8"
         }
       ],
-      "cvss": 9.9,
-      "epss": 0.0308,
-      "epss_percentile": 0.8837,
+      "cvss": 9.8,
+      "epss": 0.023,
+      "epss_percentile": 0.8421,
       "sources": [
         {
           "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-155181"
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-155912"
         }
       ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-155181",
-      "date": "2026-12-18T01:17:50.880000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-155912",
+      "date": "2026-12-18T21:18:27.530000+00:00",
       "origines": [
         "int"
       ]
@@ -634,8 +634,8 @@
         }
       ],
       "cvss": 9.8,
-      "epss": null,
-      "epss_percentile": null,
+      "epss": 0.0084,
+      "epss_percentile": 0.5984,
       "sources": [
         {
           "nom": "NVD",
@@ -644,36 +644,6 @@
       ],
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-155920",
       "date": "2026-12-18T21:18:30.093000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-155912",
-      "cve": "CVE-2026-155912",
-      "cves": [],
-      "titre": "CVE-2026-155912",
-      "resume": "LinkPi ENC1 firmware builds 20260731 through 20260930 contain an unauthenticated OS command injection vulnerability in the /link/upgrade.php endpoint, which lacks the session.php login check. Attackers can inject shell metacharacters into the name JSON parameter of the update action, which is passe…",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 9.8"
-        }
-      ],
-      "cvss": 9.8,
-      "epss": null,
-      "epss_percentile": null,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-155912"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-155912",
-      "date": "2026-12-18T21:18:27.530000+00:00",
       "origines": [
         "int"
       ]
@@ -694,8 +664,8 @@
         }
       ],
       "cvss": 9.8,
-      "epss": null,
-      "epss_percentile": null,
+      "epss": 0.0072,
+      "epss_percentile": 0.5556,
       "sources": [
         {
           "nom": "NVD",
@@ -724,8 +694,8 @@
         }
       ],
       "cvss": 9.8,
-      "epss": null,
-      "epss_percentile": null,
+      "epss": 0.012,
+      "epss_percentile": 0.6972,
       "sources": [
         {
           "nom": "NVD",
@@ -754,8 +724,8 @@
         }
       ],
       "cvss": 9.8,
-      "epss": null,
-      "epss_percentile": null,
+      "epss": 0.0078,
+      "epss_percentile": 0.5765,
       "sources": [
         {
           "nom": "NVD",
@@ -784,8 +754,8 @@
         }
       ],
       "cvss": 9.1,
-      "epss": null,
-      "epss_percentile": null,
+      "epss": 0.0106,
+      "epss_percentile": 0.6621,
       "sources": [
         {
           "nom": "NVD",
@@ -814,8 +784,8 @@
         }
       ],
       "cvss": 9.6,
-      "epss": null,
-      "epss_percentile": null,
+      "epss": 0.0046,
+      "epss_percentile": 0.4173,
       "sources": [
         {
           "nom": "NVD",
@@ -844,8 +814,8 @@
         }
       ],
       "cvss": 10.0,
-      "epss": null,
-      "epss_percentile": null,
+      "epss": 0.0105,
+      "epss_percentile": 0.6592,
       "sources": [
         {
           "nom": "NVD",
@@ -854,6 +824,36 @@
       ],
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-155295",
       "date": "2026-12-18T11:17:57.683000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-155181",
+      "cve": "CVE-2026-155181",
+      "cves": [],
+      "titre": "CVE-2026-155181",
+      "resume": "A vulnerability was identified in DrayTek Vigor2960 1.5.1.6. Impacted is the function doAPMUpload of the file mainfunction.cgi of the component apmupload Handler. The manipulation leads to command injection. Remote exploitation of the attack is possible. The exploit is publicly available and might…",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.9"
+        }
+      ],
+      "cvss": 9.9,
+      "epss": 0.0188,
+      "epss_percentile": 0.8056,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-155181"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-155181",
+      "date": "2026-12-18T01:17:50.880000+00:00",
       "origines": [
         "int"
       ]
@@ -874,8 +874,8 @@
         }
       ],
       "cvss": 9.1,
-      "epss": 0.0061,
-      "epss_percentile": 0.5065,
+      "epss": 0.0081,
+      "epss_percentile": 0.5861,
       "sources": [
         {
           "nom": "NVD",
@@ -904,8 +904,8 @@
         }
       ],
       "cvss": 9.8,
-      "epss": 0.0159,
-      "epss_percentile": 0.77,
+      "epss": 0.0188,
+      "epss_percentile": 0.8057,
       "sources": [
         {
           "nom": "NVD",
@@ -934,8 +934,8 @@
         }
       ],
       "cvss": 10.0,
-      "epss": 0.0124,
-      "epss_percentile": 0.7078,
+      "epss": 0.0138,
+      "epss_percentile": 0.7357,
       "sources": [
         {
           "nom": "NVD",
@@ -964,8 +964,8 @@
         }
       ],
       "cvss": 9.8,
-      "epss": 0.0076,
-      "epss_percentile": 0.57,
+      "epss": 0.014,
+      "epss_percentile": 0.7402,
       "sources": [
         {
           "nom": "NVD",
@@ -1374,6 +1374,86 @@
     }
   ],
   "presse": [
+    {
+      "source": "BleepingComputer",
+      "origine": "int",
+      "titre": "GitHub 'fixes' in OpenAI Codex, Claude Code bug reports push malware",
+      "lien": "https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/",
+      "date": "2026-12-19T15:26:32+00:00",
+      "resume": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects. [...]",
+      "attaque": true,
+      "cves": []
+    },
+    {
+      "source": "BleepingComputer",
+      "origine": "int",
+      "titre": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+      "lien": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+      "date": "2026-12-19T15:17:34+00:00",
+      "resume": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 200onat its online store, Konami Style. [...]",
+      "attaque": true,
+      "cves": []
+    },
+    {
+      "source": "ZATAZ",
+      "origine": "fr",
+      "titre": "Leocare piraté : les données d’assurés dérobées",
+      "lien": "https://www.zataz.com/leocare-pirate-les-donnees-dassures-derobees/",
+      "date": "2026-12-19T13:38:13+00:00",
+      "resume": "Leocare victime d'un piratage : données personnelles, IBAN et immatriculations dérobés. Cet article Leocare piraté : les données d’assurés dérobées est apparu en premier sur ZATAZ.COM .",
+      "attaque": true,
+      "cves": []
+    },
+    {
+      "source": "ZATAZ",
+      "origine": "fr",
+      "titre": "Jacquie et Michel : deux fuites affichées !",
+      "lien": "https://www.zataz.com/jacquie-et-michel-deux-fuites-affichees/",
+      "date": "2026-12-19T13:05:38+00:00",
+      "resume": "Jacquie et Michel : deux fuites revendiquées, avec des risques de sextorsion. Cet article Jacquie et Michel : deux fuites affichées ! est apparu en premier sur ZATAZ.COM .",
+      "attaque": false,
+      "cves": []
+    },
+    {
+      "source": "SecurityWeek",
+      "origine": "int",
+      "titre": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
+      "lien": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/",
+      "date": "2026-12-19T12:58:06+00:00",
+      "resume": "Acronis warns that two high-severity local privilege escalation flaws have been exploited in limited, targeted attacks. The post Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks appeared first on SecurityWeek .",
+      "attaque": true,
+      "cves": []
+    },
+    {
+      "source": "ZATAZ",
+      "origine": "fr",
+      "titre": "Auchan et Waltio : la vengeance d’un pirate informatique",
+      "lien": "https://www.zataz.com/pirate-informatique-waltio-auchan/",
+      "date": "2026-12-19T12:51:40+00:00",
+      "resume": "Pirate informatique : Auchan et Waltio voient leurs données ressurgir, sur fond de règlement de comptes. Cet article Auchan et Waltio : la vengeance d’un pirate informatique est apparu en premier sur ZATAZ.COM .",
+      "attaque": false,
+      "cves": []
+    },
+    {
+      "source": "ZATAZ",
+      "origine": "fr",
+      "titre": "Magic Box : quand les pirates jouent à la boîte mystère",
+      "lien": "https://www.zataz.com/magic-box-quand-les-pirates-jouent-a-la-boite-mystere/",
+      "date": "2026-12-19T12:29:11+00:00",
+      "resume": "Magic box : une boîte mystère cybercriminelle expose des données personnelles. Cet article Magic Box : quand les pirates jouent à la boîte mystère est apparu en premier sur ZATAZ.COM .",
+      "attaque": false,
+      "cves": []
+    },
+    {
+      "source": "SecurityWeek",
+      "origine": "int",
+      "titre": "Russian Jailed in US for Role in ICS Hacking Spree",
+      "lien": "https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/",
+      "date": "2026-12-19T12:24:27+00:00",
+      "resume": "Artem Revenskii worked with Sector16, a Russian government-sponsored group, on hacking operations targeting ICS and SCADA systems. The post Russian Jailed in US for Role in ICS Hacking Spree appeared first on SecurityWeek .",
+      "attaque": true,
+      "cves": []
+    },
     {
       "source": "ZATAZ",
       "origine": "fr",
@@ -1839,16 +1919,6 @@
       "cves": []
     },
     {
-      "source": "SecurityWeek",
-      "origine": "int",
-      "titre": "PHP Security Updates Resolve Critical Code Execution Vulnerabilities",
-      "lien": "https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/",
-      "date": "2026-12-17T18:35:51+00:00",
-      "resume": "The new PHP releases resolve five critical security defects, three high-severity issues, and seven moderate-severity flaws. The post PHP Security Updates Resolve Critical Code Execution Vulnerabilities appeared first on SecurityWeek .",
-      "attaque": false,
-      "cves": []
-    },
-    {
       "source": "BleepingComputer",
       "origine": "int",
       "titre": "Germany sends Android device alerts to Keenadu malware victims",
@@ -1856,16 +1926,6 @@
       "date": "2026-12-17T17:32:37+00:00",
       "resume": "Germany's Federal Office for Information Security (BSI) has sinkholed the Keenadu Android backdoor communications and is using the malware itself to display pop-up warnings to users with infected devices. [...]",
       "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "ZATAZ",
-      "origine": "fr",
-      "titre": "Belgique : Cloudflare et OpenDNS arrêtent leurs DNS publics",
-      "lien": "https://www.zataz.com/belgique-cloudflare-et-opendns-arretent-leurs-dns-publics/",
-      "date": "2026-12-17T17:08:28+00:00",
-      "resume": "Cloudflare et OpenDNS quittent la Belgique, menaçant la connectivité des particuliers et des entreprises. Cet article Belgique : Cloudflare et OpenDNS arrêtent leurs DNS publics est apparu en premier sur ZATAZ.COM .",
-      "attaque": false,
       "cves": []
     },
     {
@@ -1889,32 +1949,12 @@
       "cves": []
     },
     {
-      "source": "ZATAZ",
-      "origine": "fr",
-      "titre": "NIS 2 : ce qui va changer pour les victimes de cyberattaques. Questions à la Députée Marie-Agnès Poussier-Winsback",
-      "lien": "https://www.zataz.com/nis2-victimes-cyberattaques/",
-      "date": "2026-12-17T16:28:19+00:00",
-      "resume": "NIS 2, cyberattaques et fuites de données : Marie-Agnès Poussier-Winsback répond aux questions de ZATAZ. Cet article NIS 2 : ce qui va changer pour les victimes de cyberattaques. Questions à la Députée Marie-Agnès Poussier-Winsback est apparu en premier sur ZATAZ.COM .",
-      "attaque": false,
-      "cves": []
-    },
-    {
       "source": "Le Monde Informatique",
       "origine": "fr",
       "titre": "Pare-feu Cisco : le CERT-FR alerte sur une vulnérabilité critique activement exploitée",
       "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/pare-feu-cisco-le-cert-fr-alerte-sur-une-vulnerabilite-critique-activement-exploitee",
       "date": "2026-12-17T16:11:48+00:00",
       "resume": "L'Agence nationale de la sécurité des systèmes d'information (Anssi) a publié, ce 17 décembre, une alerte concernant les pare-feu Cisco Secure Firewall ASA et FTD. Elle recommande aux entreprises d'installer les dernières versions logicielles disponibles, les correctifs de septembre ne couvrant pas…",
-      "attaque": false,
-      "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "origine": "int",
-      "titre": "FTC seeks $1 billion Google settlement over children’s Gemini privacy",
-      "lien": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
-      "date": "2026-12-17T15:29:51+00:00",
-      "resume": "The Federal Trade Commission (FTC) is seeking a $1 billion settlement with Google over charges that it violated the Children's Online Privacy Protection Rule (COPPA) and the FTC Act. [...]",
       "attaque": false,
       "cves": []
     },
@@ -1929,26 +1969,6 @@
       "cves": [
         "CVE-2026-142383"
       ]
-    },
-    {
-      "source": "BleepingComputer",
-      "origine": "int",
-      "titre": "NemesIIS exploitation: From reconnaissance to ransomware",
-      "lien": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
-      "date": "2026-12-17T15:01:11+00:00",
-      "resume": "NemesIIS attacks have escalated from reconnaissance to ransomware deployment, highlighting the risks of returning compromised IIS servers to service. ThreatLocker examines how organizations can investigate potential compromises, verify patches, and limit the impact of exploitation. [...]",
-      "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "ZATAZ",
-      "origine": "fr",
-      "titre": "Ce que l’IA change dans le métier d’expert en cybersécurité",
-      "lien": "https://www.zataz.com/expert-cybersecurite-intelligence-artificielle/",
-      "date": "2026-12-17T15:00:09+00:00",
-      "resume": "L'intelligence artificielle transforme le métier d'expert en cybersécurité, ses outils, ses missions et ses compétences. Cet article Ce que l’IA change dans le métier d’expert en cybersécurité est apparu en premier sur ZATAZ.COM .",
-      "attaque": false,
-      "cves": []
     },
     {
       "source": "The Hacker News",
@@ -1971,16 +1991,6 @@
       "cves": []
     },
     {
-      "source": "SecurityWeek",
-      "origine": "int",
-      "titre": "Redis Development Systems Hacked, Customer Data Exposed",
-      "lien": "https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/",
-      "date": "2026-12-17T14:41:17+00:00",
-      "resume": "A threat actor compromised Redis credentials and used them to push malicious workflows to internal and public repositories. The post Redis Development Systems Hacked, Customer Data Exposed appeared first on SecurityWeek .",
-      "attaque": true,
-      "cves": []
-    },
-    {
       "source": "The Hacker News",
       "origine": "int",
       "titre": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
@@ -1997,16 +2007,6 @@
       "lien": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
       "date": "2026-12-17T13:51:19+00:00",
       "resume": "A friend request that the recipient never accepted was enough to allow an attacker to run code inside WeChat for Android once the target later opened or switched back to the app. Researchers at the University of Toronto's Citizen Lab reconstructed the attack, linked it to the spyware maker Candiru,…",
-      "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "ZATAZ",
-      "origine": "fr",
-      "titre": "Vestiaire Collective : fuite de données d’anciens clients",
-      "lien": "https://www.zataz.com/vestiaire-collective-fuite-de-donnees-danciens-clients/",
-      "date": "2026-12-17T13:34:28+00:00",
-      "resume": "Vestiaire Collective révèle une fuite de données touchant les données personnelles d’anciens utilisateurs. Cet article Vestiaire Collective : fuite de données d’anciens clients est apparu en premier sur ZATAZ.COM .",
       "attaque": true,
       "cves": []
     },
@@ -2129,16 +2129,6 @@
       "lien": "https://www.it-connect.fr/gpt-6-3-astra-code-iphone-video/",
       "date": "2026-12-17T05:58:15+00:00",
       "resume": "D'après la startup Intelligence, GPT-6.3 Astra a deviné en dix essais le code d'un iPhone dans 4 vidéos sur 5, écran caché. Voici ce que l'on sait. Le post GPT-6.3 Astra a deviné des codes d’iPhone sans voir l’écran, en suivant les mouvements du pouce a été publié sur IT-Connect .",
-      "attaque": false,
-      "cves": []
-    },
-    {
-      "source": "Le Monde Informatique",
-      "origine": "fr",
-      "titre": "Oracle corrige une faille critique vieille de 24 ans dans Oracle Database",
-      "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/oracle-corrige-une-faille-critique-vieille-de-24-ans-dans-oracle-database",
-      "date": "2026-12-16T15:18:47+00:00",
-      "resume": "Présente dans Oracle Database depuis une version de 2002, la vulnérabilité Oracle24Shell permet d'exécuter du code à distance sans authentification. Notée 9,8 sur 10 sur l'échelle CVSS, elle a été corrigée par l'éditeur le 15 décembre 2026. Les bases de données hébergées sur les réseaux internes so…",
       "attaque": false,
       "cves": []
     }
