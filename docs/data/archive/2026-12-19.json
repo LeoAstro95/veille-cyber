@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-19T15:38:51.668384+00:00",
+  "genere_le": "2026-12-19T20:01:12.814986+00:00",
   "fenetre_jours": 3,
   "stats": {
     "urgentes": 0,
@@ -1377,8 +1377,8 @@
     {
       "source": "BleepingComputer",
       "origine": "int",
-      "titre": "GitHub 'fixes' in OpenAI Codex, Claude Code bug reports push malware",
-      "lien": "https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/",
+      "titre": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+      "lien": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
       "date": "2026-12-19T15:26:32+00:00",
       "resume": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects. [...]",
       "attaque": true,
@@ -1390,7 +1390,7 @@
       "titre": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
       "lien": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
       "date": "2026-12-19T15:17:34+00:00",
-      "resume": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 200onat its online store, Konami Style. [...]",
+      "resume": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 2003 on its online store, Konami Style. [...]",
       "attaque": true,
       "cves": []
     },
