@@ -1,57 +1,15 @@
 {
-  "genere_le": "2026-12-20T15:54:13.053007+00:00",
+  "genere_le": "2026-12-20T20:26:19.239807+00:00",
   "fenetre_jours": 3,
   "stats": {
     "urgentes": 0,
     "alertes_certfr": 0,
     "avis_certfr": 0,
     "kev": 10,
-    "cve_critiques": 14,
-    "attaques": 35
+    "cve_critiques": 12,
+    "attaques": 30
   },
   "priorites": [
-    {
-      "cle": "CVE-2026-133146",
-      "cve": "CVE-2026-133146",
-      "cves": [],
-      "titre": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
-      "resume": "An improper validation vulnerability exists within default, unhardened self-hosted platform deployments of PingAM (including deployments where PingIDM is configured for user management, as well as ForgeOps deployments) when self-service registration journeys are exposed in the top-level realm. Unde…",
-      "editeur": null,
-      "produit": null,
-      "score": 61,
-      "raisons": [
-        {
-          "code": "kev",
-          "label": "Exploitée activement"
-        },
-        {
-          "code": "cvss",
-          "label": "CVSS 9.8"
-        },
-        {
-          "code": "medias",
-          "label": "Citée par 1 média"
-        }
-      ],
-      "cvss": 9.8,
-      "epss": 0.0271,
-      "epss_percentile": 0.868,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-133146"
-        },
-        {
-          "nom": "The Hacker News",
-          "lien": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-133146",
-      "date": "2026-12-18T08:56:08+00:00",
-      "origines": [
-        "int"
-      ]
-    },
     {
       "cle": "CVE-2026-146888",
       "cve": "CVE-2026-146888",
@@ -120,6 +78,40 @@
       ],
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151754",
       "date": "2026-12-18T09:12:30+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-133146",
+      "cve": "CVE-2026-133146",
+      "cves": [],
+      "titre": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+      "resume": "",
+      "editeur": null,
+      "produit": null,
+      "score": 41,
+      "raisons": [
+        {
+          "code": "kev",
+          "label": "Exploitée activement"
+        },
+        {
+          "code": "medias",
+          "label": "Citée par 1 média"
+        }
+      ],
+      "cvss": null,
+      "epss": 0.0271,
+      "epss_percentile": 0.868,
+      "sources": [
+        {
+          "nom": "The Hacker News",
+          "lien": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-133146",
+      "date": "2026-12-18T08:56:08+00:00",
       "origines": [
         "int"
       ]
@@ -527,6 +519,36 @@
       ]
     },
     {
+      "cle": "CVE-2026-108370",
+      "cve": "CVE-2026-108370",
+      "cves": [],
+      "titre": "CVE-2026-108370",
+      "resume": "IBM TRIRIGA Application Platform 5.0.0 through 5.0.10 could allow a remote unauthenticated attacker to execute arbitrary code on the system due to the deserialization of untrusted data.",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.8"
+        }
+      ],
+      "cvss": 9.8,
+      "epss": 0.0085,
+      "epss_percentile": 0.5995,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-108370"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-108370",
+      "date": "2026-12-20T20:14:21.467000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
       "cle": "CVE-2026-155920",
       "cve": "CVE-2026-155920",
       "cves": [],
@@ -762,66 +784,6 @@
       ],
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-155181",
       "date": "2026-12-18T01:17:50.880000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-137380",
-      "cve": "CVE-2026-137380",
-      "cves": [],
-      "titre": "CVE-2026-137380",
-      "resume": "IBM WebSphere Extreme Scale 8.6.1.0 through 8.6.2.2 could allow a remote authenticated attacker to obtain sensitive information due to exposure of sensitive information to an unauthorized actor.",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 9.1"
-        }
-      ],
-      "cvss": 9.1,
-      "epss": 0.0081,
-      "epss_percentile": 0.5863,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-137380"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-137380",
-      "date": "2026-12-17T19:18:15.180000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2022-51036",
-      "cve": "CVE-2022-51036",
-      "cves": [],
-      "titre": "CVE-2022-51036",
-      "resume": "Landray OA contains an unauthenticated remote code execution vulnerability in the /data/sys-common/treexml.tmpl endpoint. The endpoint accepts an s_bean parameter that selects a server-side bean without requiring authentication. When s_bean is set to ruleFormulaValidate, the script parameter is eva…",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 9.8"
-        }
-      ],
-      "cvss": 9.8,
-      "epss": 0.0188,
-      "epss_percentile": 0.8058,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2022-51036"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2022-51036",
-      "date": "2026-12-17T19:17:48.820000+00:00",
       "origines": [
         "int"
       ]
@@ -1082,26 +1044,6 @@
     {
       "source": "NVD",
       "origine": "int",
-      "cve": "CVE-2026-133146",
-      "resume": "An improper validation vulnerability exists within default, unhardened self-hosted platform deployments of PingAM (including deployments where PingIDM is configured for user management, as well as ForgeOps deployments) when self-service registration journeys are exposed in the top-level realm. Unde…",
-      "score": 9.8,
-      "severite": "CRITICAL",
-      "date": "2026-12-17T16:18:20.400000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-133146"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
-      "cve": "CVE-2022-51036",
-      "resume": "Landray OA contains an unauthenticated remote code execution vulnerability in the /data/sys-common/treexml.tmpl endpoint. The endpoint accepts an s_bean parameter that selects a server-side bean without requiring authentication. When s_bean is set to ruleFormulaValidate, the script parameter is eva…",
-      "score": 9.8,
-      "severite": "CRITICAL",
-      "date": "2026-12-17T19:17:48.820000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2022-51036"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
       "cve": "CVE-2026-125148",
       "resume": "Authentication bypass by spoofing in Microsoft Purview allows an unauthorized attacker to elevate privileges over a network.",
       "score": 9.8,
@@ -1162,6 +1104,16 @@
     {
       "source": "NVD",
       "origine": "int",
+      "cve": "CVE-2026-108370",
+      "resume": "IBM TRIRIGA Application Platform 5.0.0 through 5.0.10 could allow a remote unauthenticated attacker to execute arbitrary code on the system due to the deserialization of untrusted data.",
+      "score": 9.8,
+      "severite": "CRITICAL",
+      "date": "2026-12-20T20:14:21.467000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-108370"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
       "cve": "CVE-2026-155597",
       "resume": "ZITADEL from 4.15.2 before 4.20.8 contains a privilege escalation vulnerability that allows organization administrators to impersonate users in other organizations by creating service users with a chosen existing user ID. Attackers can supply a victim's userId via the Management API or User API v2,…",
       "score": 9.6,
@@ -1178,16 +1130,6 @@
       "severite": "CRITICAL",
       "date": "2026-12-17T23:18:24.527000+00:00",
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-122186"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
-      "cve": "CVE-2026-137380",
-      "resume": "IBM WebSphere Extreme Scale 8.6.1.0 through 8.6.2.2 could allow a remote authenticated attacker to obtain sensitive information due to exposure of sensitive information to an unauthorized actor.",
-      "score": 9.1,
-      "severite": "CRITICAL",
-      "date": "2026-12-17T19:18:15.180000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-137380"
     },
     {
       "source": "NVD",
@@ -1714,76 +1656,6 @@
       "cves": [
         "CVE-2026-149556"
       ]
-    },
-    {
-      "source": "BleepingComputer",
-      "origine": "int",
-      "titre": "Booking.com warns of third-party breach exposing ID verification data",
-      "lien": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
-      "date": "2026-12-17T20:19:23+00:00",
-      "resume": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...]",
-      "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "The Hacker News",
-      "origine": "int",
-      "titre": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
-      "lien": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
-      "date": "2026-12-17T19:48:21+00:00",
-      "resume": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed. One privately reported exploit, reproduced by the Node.js project's security team, went further and ran code on the server. The project disclosed…",
-      "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "origine": "int",
-      "titre": "Redis suffers security breach exposing customer database backups",
-      "lien": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
-      "date": "2026-12-17T19:24:00+00:00",
-      "resume": "Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]",
-      "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "The Hacker News",
-      "origine": "int",
-      "titre": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
-      "lien": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
-      "date": "2026-12-17T18:55:47+00:00",
-      "resume": "How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI is getting rather good at handling the tedious bits of breaking into things. What's interesting this…",
-      "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "origine": "int",
-      "titre": "Germany sends Android device alerts to Keenadu malware victims",
-      "lien": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
-      "date": "2026-12-17T17:32:37+00:00",
-      "resume": "Germany's Federal Office for Information Security (BSI) has sinkholed the Keenadu Android backdoor communications and is using the malware itself to display pop-up warnings to users with infected devices. [...]",
-      "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "Le Monde Informatique",
-      "origine": "fr",
-      "titre": "PHP corrige cinq failles critiques dans ses versions 8.2 à 8.6",
-      "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/php-corrige-cinq-failles-critiques-dans-ses-versions-8-2-a-8-6",
-      "date": "2026-12-17T16:53:48+00:00",
-      "resume": "L'équipe de développement de PHP a publié ce 17 décembre les correctifs de sécurité annoncés la veille. Parmi les vulnérabilités corrigées, plusieurs peuvent conduire à l'exécution de code à distance ou à des injections SQL. Les environnements Apache, le compilateur JIT et le pilote natif MySQL son…",
-      "attaque": false,
-      "cves": []
-    },
-    {
-      "source": "Le Monde Informatique",
-      "origine": "fr",
-      "titre": "Pare-feu Cisco : le CERT-FR alerte sur une vulnérabilité critique activement exploitée",
-      "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/pare-feu-cisco-le-cert-fr-alerte-sur-une-vulnerabilite-critique-activement-exploitee",
-      "date": "2026-12-17T16:11:48+00:00",
-      "resume": "L'Agence nationale de la sécurité des systèmes d'information (Anssi) a publié, ce 17 décembre, une alerte concernant les pare-feu Cisco Secure Firewall ASA et FTD. Elle recommande aux entreprises d'installer les dernières versions logicielles disponibles, les correctifs de septembre ne couvrant pas…",
-      "attaque": false,
-      "cves": []
     }
   ],
   "erreurs": []
