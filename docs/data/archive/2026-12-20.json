@@ -1,13 +1,13 @@
 {
-  "genere_le": "2026-12-20T11:55:16.648152+00:00",
+  "genere_le": "2026-12-20T15:54:13.053007+00:00",
   "fenetre_jours": 3,
   "stats": {
     "urgentes": 0,
     "alertes_certfr": 0,
     "avis_certfr": 0,
     "kev": 10,
-    "cve_critiques": 18,
-    "attaques": 41
+    "cve_critiques": 14,
+    "attaques": 35
   },
   "priorites": [
     {
@@ -34,8 +34,8 @@
         }
       ],
       "cvss": 9.8,
-      "epss": 0.0239,
-      "epss_percentile": 0.8484,
+      "epss": 0.0271,
+      "epss_percentile": 0.868,
       "sources": [
         {
           "nom": "NVD",
@@ -50,44 +50,6 @@
       "date": "2026-12-18T08:56:08+00:00",
       "origines": [
         "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-142383",
-      "cve": "CVE-2026-142383",
-      "cves": [],
-      "titre": "FortiWeb : la faille critique CVE-2026-142383 est exploitée pour créer des comptes admins pirates",
-      "resume": "",
-      "editeur": null,
-      "produit": null,
-      "score": 59,
-      "raisons": [
-        {
-          "code": "kev",
-          "label": "Exploitée activement"
-        },
-        {
-          "code": "epss",
-          "label": "EPSS 76 %"
-        },
-        {
-          "code": "medias",
-          "label": "Citée par 1 média"
-        }
-      ],
-      "cvss": null,
-      "epss": 0.7592,
-      "epss_percentile": 0.9954,
-      "sources": [
-        {
-          "nom": "IT-Connect",
-          "lien": "https://www.it-connect.fr/fortiweb-cve-2026-142383-faille-exploitee/"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-142383",
-      "date": "2026-12-17T15:08:21+00:00",
-      "origines": [
-        "fr"
       ]
     },
     {
@@ -111,7 +73,7 @@
       ],
       "cvss": null,
       "epss": 0.0307,
-      "epss_percentile": 0.8833,
+      "epss_percentile": 0.8834,
       "sources": [
         {
           "nom": "CISA KEV",
@@ -149,7 +111,7 @@
       ],
       "cvss": null,
       "epss": 0.0278,
-      "epss_percentile": 0.8714,
+      "epss_percentile": 0.8715,
       "sources": [
         {
           "nom": "SecurityWeek",
@@ -182,8 +144,8 @@
         }
       ],
       "cvss": null,
-      "epss": 0.0158,
-      "epss_percentile": 0.768,
+      "epss": 0.0169,
+      "epss_percentile": 0.783,
       "sources": [
         {
           "nom": "SecurityWeek",
@@ -213,7 +175,7 @@
       ],
       "cvss": null,
       "epss": 0.035,
-      "epss_percentile": 0.8977,
+      "epss_percentile": 0.8978,
       "sources": [
         {
           "nom": "CISA KEV",
@@ -243,7 +205,7 @@
       ],
       "cvss": null,
       "epss": 0.0209,
-      "epss_percentile": 0.8267,
+      "epss_percentile": 0.8268,
       "sources": [
         {
           "nom": "CISA KEV",
@@ -273,7 +235,7 @@
       ],
       "cvss": null,
       "epss": 0.034,
-      "epss_percentile": 0.8948,
+      "epss_percentile": 0.8949,
       "sources": [
         {
           "nom": "CISA KEV",
@@ -333,7 +295,7 @@
       ],
       "cvss": null,
       "epss": 0.008,
-      "epss_percentile": 0.5843,
+      "epss_percentile": 0.5846,
       "sources": [
         {
           "nom": "CISA KEV",
@@ -363,7 +325,7 @@
       ],
       "cvss": null,
       "epss": 0.0157,
-      "epss_percentile": 0.7674,
+      "epss_percentile": 0.7675,
       "sources": [
         {
           "nom": "CISA KEV",
@@ -393,7 +355,7 @@
       ],
       "cvss": null,
       "epss": 0.0165,
-      "epss_percentile": 0.7782,
+      "epss_percentile": 0.7783,
       "sources": [
         {
           "nom": "CISA KEV",
@@ -423,7 +385,7 @@
       ],
       "cvss": null,
       "epss": 0.006,
-      "epss_percentile": 0.5033,
+      "epss_percentile": 0.5036,
       "sources": [
         {
           "nom": "CISA KEV",
@@ -453,7 +415,7 @@
       ],
       "cvss": null,
       "epss": 0.0164,
-      "epss_percentile": 0.7773,
+      "epss_percentile": 0.7774,
       "sources": [
         {
           "nom": "CISA KEV",
@@ -487,7 +449,7 @@
       ],
       "cvss": 9.8,
       "epss": 0.0182,
-      "epss_percentile": 0.7994,
+      "epss_percentile": 0.7995,
       "sources": [
         {
           "nom": "NVD",
@@ -521,7 +483,7 @@
       ],
       "cvss": 9.3,
       "epss": 0.0082,
-      "epss_percentile": 0.5911,
+      "epss_percentile": 0.5913,
       "sources": [
         {
           "nom": "NVD",
@@ -551,7 +513,7 @@
       ],
       "cvss": 9.8,
       "epss": 0.023,
-      "epss_percentile": 0.8421,
+      "epss_percentile": 0.8422,
       "sources": [
         {
           "nom": "NVD",
@@ -581,7 +543,7 @@
       ],
       "cvss": 9.8,
       "epss": 0.0084,
-      "epss_percentile": 0.5984,
+      "epss_percentile": 0.5986,
       "sources": [
         {
           "nom": "NVD",
@@ -611,7 +573,7 @@
       ],
       "cvss": 9.8,
       "epss": 0.0072,
-      "epss_percentile": 0.5556,
+      "epss_percentile": 0.5558,
       "sources": [
         {
           "nom": "NVD",
@@ -641,7 +603,7 @@
       ],
       "cvss": 9.8,
       "epss": 0.012,
-      "epss_percentile": 0.6972,
+      "epss_percentile": 0.6974,
       "sources": [
         {
           "nom": "NVD",
@@ -671,7 +633,7 @@
       ],
       "cvss": 9.8,
       "epss": 0.0078,
-      "epss_percentile": 0.5765,
+      "epss_percentile": 0.5768,
       "sources": [
         {
           "nom": "NVD",
@@ -701,7 +663,7 @@
       ],
       "cvss": 9.1,
       "epss": 0.0106,
-      "epss_percentile": 0.6621,
+      "epss_percentile": 0.6623,
       "sources": [
         {
           "nom": "NVD",
@@ -731,7 +693,7 @@
       ],
       "cvss": 9.6,
       "epss": 0.0046,
-      "epss_percentile": 0.4173,
+      "epss_percentile": 0.4175,
       "sources": [
         {
           "nom": "NVD",
@@ -761,7 +723,7 @@
       ],
       "cvss": 10.0,
       "epss": 0.0105,
-      "epss_percentile": 0.6592,
+      "epss_percentile": 0.6594,
       "sources": [
         {
           "nom": "NVD",
@@ -791,7 +753,7 @@
       ],
       "cvss": 9.9,
       "epss": 0.0188,
-      "epss_percentile": 0.8056,
+      "epss_percentile": 0.8057,
       "sources": [
         {
           "nom": "NVD",
@@ -821,7 +783,7 @@
       ],
       "cvss": 9.1,
       "epss": 0.0081,
-      "epss_percentile": 0.5861,
+      "epss_percentile": 0.5863,
       "sources": [
         {
           "nom": "NVD",
@@ -851,7 +813,7 @@
       ],
       "cvss": 9.8,
       "epss": 0.0188,
-      "epss_percentile": 0.8057,
+      "epss_percentile": 0.8058,
       "sources": [
         {
           "nom": "NVD",
@@ -865,91 +827,99 @@
       ]
     },
     {
-      "cle": "CVE-2026-154860",
-      "cve": "CVE-2026-154860",
+      "cle": "CVE-2026-152654",
+      "cve": "CVE-2026-152654",
       "cves": [],
-      "titre": "CVE-2026-154860",
-      "resume": "A vulnerability was found in BiJetSoft BIOS Report 6.1 B20240815/7.0 B20260212. Impacted is an unknown function of the file bios/platform/common/f/u.class of the component Authentication Remember-Me Cookie Handler. The manipulation results in use of hard-coded cryptographic key . The attack may be…",
+      "titre": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
+      "resume": "",
       "editeur": null,
       "produit": null,
-      "score": 20,
+      "score": 15,
       "raisons": [
         {
-          "code": "cvss",
-          "label": "CVSS 10.0"
+          "code": "repandu",
+          "label": "Produit très répandu"
+        },
+        {
+          "code": "medias",
+          "label": "Citée par 1 média"
         }
       ],
-      "cvss": 10.0,
-      "epss": 0.0138,
-      "epss_percentile": 0.7357,
+      "cvss": null,
+      "epss": 0.0192,
+      "epss_percentile": 0.8107,
       "sources": [
         {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-154860"
+          "nom": "The Hacker News",
+          "lien": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html"
         }
       ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-154860",
-      "date": "2026-12-17T15:26:08.953000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-152654",
+      "date": "2026-12-18T05:21:26+00:00",
       "origines": [
         "int"
       ]
     },
     {
-      "cle": "CVE-2026-154827",
-      "cve": "CVE-2026-154827",
+      "cle": "CVE-2026-149556",
+      "cve": "CVE-2026-149556",
       "cves": [],
-      "titre": "CVE-2026-154827",
-      "resume": "Monoscope before 0.6.32 contains an SQL injection vulnerability in the unauthenticated GET /chart_data_shot endpoint that allows remote attackers to run arbitrary SQL via the query_sql parameter. Attackers can supply crafted SQL that executes unparameterized without project_id scoping to read logs,…",
+      "titre": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+      "resume": "",
       "editeur": null,
       "produit": null,
-      "score": 20,
+      "score": 15,
       "raisons": [
         {
-          "code": "cvss",
-          "label": "CVSS 9.8"
+          "code": "repandu",
+          "label": "Produit très répandu"
+        },
+        {
+          "code": "medias",
+          "label": "Citée par 1 média"
         }
       ],
-      "cvss": 9.8,
-      "epss": 0.014,
-      "epss_percentile": 0.7402,
+      "cvss": null,
+      "epss": 0.0048,
+      "epss_percentile": 0.4261,
       "sources": [
         {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-154827"
+          "nom": "The Hacker News",
+          "lien": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html"
         }
       ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-154827",
-      "date": "2026-12-17T15:26:04.833000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-149556",
+      "date": "2026-12-18T05:18:19+00:00",
       "origines": [
         "int"
       ]
     },
     {
-      "cle": "CVE-2026-154822",
-      "cve": "CVE-2026-154822",
+      "cle": "CVE-2026-138442",
+      "cve": "CVE-2026-138442",
       "cves": [],
-      "titre": "CVE-2026-154822",
-      "resume": "MintHCM before 4.3.6 contains a weak password recovery vulnerability in AuthController::resetForgetPassword() that allows unauthenticated attackers to reset any account password by supplying an unrelated valid token. Attackers can request a reset token for their own account, then submit it to /api/…",
+      "titre": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+      "resume": "",
       "editeur": null,
       "produit": null,
-      "score": 20,
+      "score": 5,
       "raisons": [
         {
-          "code": "cvss",
-          "label": "CVSS 9.8"
+          "code": "medias",
+          "label": "Citée par 1 média"
         }
       ],
-      "cvss": 9.8,
-      "epss": 0.0111,
-      "epss_percentile": 0.6764,
+      "cvss": null,
+      "epss": 0.0158,
+      "epss_percentile": 0.769,
       "sources": [
         {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-154822"
+          "nom": "The Hacker News",
+          "lien": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html"
         }
       ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-154822",
-      "date": "2026-12-17T15:26:01.853000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-138442",
+      "date": "2026-12-18T05:21:43+00:00",
       "origines": [
         "int"
       ]
@@ -1092,16 +1062,6 @@
     {
       "source": "NVD",
       "origine": "int",
-      "cve": "CVE-2026-154860",
-      "resume": "A vulnerability was found in BiJetSoft BIOS Report 6.1 B20240815/7.0 B20260212. Impacted is an unknown function of the file bios/platform/common/f/u.class of the component Authentication Remember-Me Cookie Handler. The manipulation results in use of hard-coded cryptographic key . The attack may be…",
-      "score": 10.0,
-      "severite": "CRITICAL",
-      "date": "2026-12-17T15:26:08.953000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-154860"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
       "cve": "CVE-2026-155295",
       "resume": "A security vulnerability has been detected in TOTOLINK X6000R 9.4.0cu.1640_B20260528. Impacted is the function getVpnAccountCfg/setVpnAccountCfg/delVpnAccountCfg of the component shttpd. The manipulation leads to missing authentication. It is possible to initiate the attack remotely. The exploit ha…",
       "score": 10.0,
@@ -1118,36 +1078,6 @@
       "severite": "CRITICAL",
       "date": "2026-12-18T01:17:50.880000+00:00",
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-155181"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
-      "cve": "CVE-2026-154719",
-      "resume": "@remix-run/data-table before 1.1.0 contains a sql injection vulnerability in the sql tagged-template helper that treats any object with text and values properties as a trusted SQL fragment. Unauthenticated attackers can send a crafted JSON request body that is interpolated into sql or passed to db.…",
-      "score": 9.8,
-      "severite": "CRITICAL",
-      "date": "2026-12-17T15:25:46.013000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-154719"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
-      "cve": "CVE-2026-154822",
-      "resume": "MintHCM before 4.3.6 contains a weak password recovery vulnerability in AuthController::resetForgetPassword() that allows unauthenticated attackers to reset any account password by supplying an unrelated valid token. Attackers can request a reset token for their own account, then submit it to /api/…",
-      "score": 9.8,
-      "severite": "CRITICAL",
-      "date": "2026-12-17T15:26:01.853000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-154822"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
-      "cve": "CVE-2026-154827",
-      "resume": "Monoscope before 0.6.32 contains an SQL injection vulnerability in the unauthenticated GET /chart_data_shot endpoint that allows remote attackers to run arbitrary SQL via the query_sql parameter. Attackers can supply crafted SQL that executes unparameterized without project_id scoping to read logs,…",
-      "score": 9.8,
-      "severite": "CRITICAL",
-      "date": "2026-12-17T15:26:04.833000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-154827"
     },
     {
       "source": "NVD",
@@ -1271,6 +1201,16 @@
     }
   ],
   "presse": [
+    {
+      "source": "BleepingComputer",
+      "origine": "int",
+      "titre": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
+      "lien": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
+      "date": "2026-12-20T15:26:44+00:00",
+      "resume": "A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States. [...]",
+      "attaque": true,
+      "cves": []
+    },
     {
       "source": "SecurityWeek",
       "origine": "int",
@@ -1836,124 +1776,12 @@
       "cves": []
     },
     {
-      "source": "BleepingComputer",
-      "origine": "int",
-      "titre": "PHP fixes two critical RCE flaws in Apache mod_php",
-      "lien": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
-      "date": "2026-12-17T16:38:25+00:00",
-      "resume": "The PHP development team has released security updates for multiple vulnerabilities, including two critical flaws that could allow unauthenticated attackers to remotely execute code on Apache web servers. [...]",
-      "attaque": true,
-      "cves": []
-    },
-    {
       "source": "Le Monde Informatique",
       "origine": "fr",
       "titre": "Pare-feu Cisco : le CERT-FR alerte sur une vulnérabilité critique activement exploitée",
       "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/pare-feu-cisco-le-cert-fr-alerte-sur-une-vulnerabilite-critique-activement-exploitee",
       "date": "2026-12-17T16:11:48+00:00",
       "resume": "L'Agence nationale de la sécurité des systèmes d'information (Anssi) a publié, ce 17 décembre, une alerte concernant les pare-feu Cisco Secure Firewall ASA et FTD. Elle recommande aux entreprises d'installer les dernières versions logicielles disponibles, les correctifs de septembre ne couvrant pas…",
-      "attaque": false,
-      "cves": []
-    },
-    {
-      "source": "IT-Connect",
-      "origine": "fr",
-      "titre": "FortiWeb : la faille critique CVE-2026-142383 est exploitée pour créer des comptes admins pirates",
-      "lien": "https://www.it-connect.fr/fortiweb-cve-2026-142383-faille-exploitee/",
-      "date": "2026-12-17T15:08:21+00:00",
-      "resume": "La faille critique CVE-2026-142383 de FortiWeb est exploitée pour créer des comptes admins pirates, qui survivent au patch. Voici ce qu'il faut savoir. Le post FortiWeb : la faille critique CVE-2026-142383 est exploitée pour créer des comptes admins pirates a été publié sur IT-Connect .",
-      "attaque": false,
-      "cves": [
-        "CVE-2026-142383"
-      ]
-    },
-    {
-      "source": "The Hacker News",
-      "origine": "int",
-      "titre": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
-      "lien": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
-      "date": "2026-12-17T14:55:00+00:00",
-      "resume": "The PHP development team has fixed 15 security flaws across all supported versions of the language, five of them rated critical. Two of the five have been part of PHP's Apache module since 2003 and 2005, according to the advisories published today. Where a server's setup allows it, each of the two…",
-      "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "The Hacker News",
-      "origine": "int",
-      "titre": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
-      "lien": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
-      "date": "2026-12-17T14:49:19+00:00",
-      "resume": "Cybersecurity researchers have disclosed details of a new software supply chain attack vector that enables attackers to potentially deliver malicious code into Fortune 500 companies through their artificial intelligence (AI) agents without the need for compromising a single repository, modifying ag…",
-      "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "The Hacker News",
-      "origine": "int",
-      "titre": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
-      "lien": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
-      "date": "2026-12-17T14:24:20+00:00",
-      "resume": "A new algorithm for breaking elliptic curve cryptography, the signature math that secures Bitcoin, Ethereum, and much else online, went public this week. Its author says it is mostly the work of an AI, and that no human has fully checked it. By his own rough estimate, it also cannot crack a real ke…",
-      "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "The Hacker News",
-      "origine": "int",
-      "titre": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
-      "lien": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
-      "date": "2026-12-17T13:51:19+00:00",
-      "resume": "A friend request that the recipient never accepted was enough to allow an attacker to run code inside WeChat for Android once the target later opened or switched back to the app. Researchers at the University of Toronto's Citizen Lab reconstructed the attack, linked it to the spyware maker Candiru,…",
-      "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "Le Monde Informatique",
-      "origine": "fr",
-      "titre": "I-Tracing mise sur l'IA agentique pour accélérer la qualification des vulnérabilités critiques",
-      "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/i-tracing-mise-sur-l-ia-agentique-pour-accelerer-la-qualification-des-vulnerabilites-critiques",
-      "date": "2026-12-17T13:15:00+00:00",
-      "resume": "Avec Agentic VOC, I-Tracing développe un service de qualification des vulnérabilités reposant sur des agents IA. L'objectif est d'identifier les systèmes potentiellement exposés dès la divulgation d'une faille, sans attendre la mise à jour des scanners. Encore en développement, la solution doit êtr…",
-      "attaque": false,
-      "cves": []
-    },
-    {
-      "source": "The Hacker News",
-      "origine": "int",
-      "titre": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
-      "lien": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
-      "date": "2026-12-17T12:57:41+00:00",
-      "resume": "Cybersecurity researchers have disclosed details of a WebRTC-based skimmer malware on eight sites by abusing the jsDelivr content delivery network (CDN). \"It serves malicious JavaScript from the genuine jsDelivr CDN, disguised as Vue, jQuery and Bootstrap,\" Reflectiz security researcher Or Sahar sa…",
-      "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "The Hacker News",
-      "origine": "int",
-      "titre": "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027",
-      "lien": "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html",
-      "date": "2026-12-17T12:40:00+00:00",
-      "resume": "AI systems are getting better at finding and exploiting software flaws, changing the cybersecurity world in ways I haven’t seen in thirty years in the industry. While this is a big area of concern, it is also tremendously exciting and presents numerous areas of opportunities.  On December 9, CISA a…",
-      "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "Le Monde Informatique",
-      "origine": "fr",
-      "titre": "Une faille critique dans les pare-feux Cisco activement exploitée",
-      "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/une-faille-critique-dans-les-pare-feux-cisco-activement-exploitee",
-      "date": "2026-12-17T12:30:00+00:00",
-      "resume": "Cisco alerte sur l'exploitation active d'une vulnérabilité critique dans ses pare-feux Secure Firewall ASA et FTD. Notée 10 sur 10 sur l'échelle CVSS, cette faille permet à un attaquant distant non authentifié d'exécuter du code avec les privilèges root. Si des correctifs existent depuis septembre,…",
-      "attaque": false,
-      "cves": []
-    },
-    {
-      "source": "Le Monde Informatique",
-      "origine": "fr",
-      "titre": "IA : quatre États américains veulent suspendre le développement des modèles jugés à haut risque",
-      "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/ia-quatre-etats-americains-veulent-suspendre-le-developpement-des-modeles-juges-a-haut-risque",
-      "date": "2026-12-17T12:08:37+00:00",
-      "resume": "Le Kentucky, le Nouveau-Mexique, le New Hampshire et le Rhode Island ont engagé des poursuites contre neuf entreprises spécialisées dans l'IA, dont OpenAI, Google, Meta et Anthropic. Ils demandent à la justice de suspendre le développement de certains modèles jusqu'à la mise en place de contrôles i…",
       "attaque": false,
       "cves": []
     }
