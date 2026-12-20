@@ -1,69 +1,23 @@
 {
-  "genere_le": "2026-12-19T20:01:12.814986+00:00",
+  "genere_le": "2026-12-20T11:55:16.648152+00:00",
   "fenetre_jours": 3,
   "stats": {
     "urgentes": 0,
     "alertes_certfr": 0,
     "avis_certfr": 0,
-    "kev": 13,
-    "cve_critiques": 22,
-    "attaques": 43
+    "kev": 10,
+    "cve_critiques": 18,
+    "attaques": 41
   },
   "priorites": [
-    {
-      "cle": "CVE-2026-151754",
-      "cve": "CVE-2026-151754",
-      "cves": [],
-      "titre": "Barracuda Email Security Gateway OS Command Injection Vulnerability",
-      "resume": "Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands. Successful exploitation may result in root-level access to the appliance.",
-      "editeur": "Barracuda Networks",
-      "produit": "Email Security Gateway (ESG)",
-      "score": 61,
-      "raisons": [
-        {
-          "code": "kev",
-          "label": "Exploitée activement"
-        },
-        {
-          "code": "cvss",
-          "label": "CVSS 9.8"
-        },
-        {
-          "code": "medias",
-          "label": "Citée par 1 média"
-        }
-      ],
-      "cvss": 9.8,
-      "epss": 0.0278,
-      "epss_percentile": 0.8714,
-      "sources": [
-        {
-          "nom": "CISA KEV",
-          "lien": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
-        },
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151754"
-        },
-        {
-          "nom": "SecurityWeek",
-          "lien": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151754",
-      "date": "2026-12-18T09:12:30+00:00",
-      "origines": [
-        "int"
-      ]
-    },
     {
       "cle": "CVE-2026-133146",
       "cve": "CVE-2026-133146",
       "cves": [],
-      "titre": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
-      "resume": "Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. The issue affects default, unhardened self-hosted deployments when self-service regist…",
-      "editeur": "Ping Identity",
-      "produit": "PingAM",
+      "titre": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+      "resume": "An improper validation vulnerability exists within default, unhardened self-hosted platform deployments of PingAM (including deployments where PingIDM is configured for user management, as well as ForgeOps deployments) when self-service registration journeys are exposed in the top-level realm. Unde…",
+      "editeur": null,
+      "produit": null,
       "score": 61,
       "raisons": [
         {
@@ -83,10 +37,6 @@
       "epss": 0.0239,
       "epss_percentile": 0.8484,
       "sources": [
-        {
-          "nom": "CISA KEV",
-          "lien": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
-        },
         {
           "nom": "NVD",
           "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-133146"
@@ -179,13 +129,47 @@
       ]
     },
     {
+      "cle": "CVE-2026-151754",
+      "cve": "CVE-2026-151754",
+      "cves": [],
+      "titre": "Barracuda Warns of Third Exploited ESG Vulnerability Since November",
+      "resume": "",
+      "editeur": null,
+      "produit": null,
+      "score": 41,
+      "raisons": [
+        {
+          "code": "kev",
+          "label": "Exploitée activement"
+        },
+        {
+          "code": "medias",
+          "label": "Citée par 1 média"
+        }
+      ],
+      "cvss": null,
+      "epss": 0.0278,
+      "epss_percentile": 0.8714,
+      "sources": [
+        {
+          "nom": "SecurityWeek",
+          "lien": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151754",
+      "date": "2026-12-18T09:12:30+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
       "cle": "CVE-2026-154269",
       "cve": "CVE-2026-154269",
       "cves": [],
-      "titre": "Drupal Core Missing Authorization Vulnerability",
-      "resume": "Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit this vulnerability to access and disclose information that should otherwise be res…",
-      "editeur": "Drupal",
-      "produit": "Core",
+      "titre": "Second Anthropic-Found Drupal Flaw Comes Under Attack",
+      "resume": "",
+      "editeur": null,
+      "produit": null,
       "score": 40,
       "raisons": [
         {
@@ -201,10 +185,6 @@
       "epss": 0.0158,
       "epss_percentile": 0.768,
       "sources": [
-        {
-          "nom": "CISA KEV",
-          "lien": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
-        },
         {
           "nom": "SecurityWeek",
           "lien": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/"
@@ -550,40 +530,6 @@
       ],
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-122186",
       "date": "2026-12-17T23:18:24.527000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-28706",
-      "cve": "CVE-2026-28706",
-      "cves": [],
-      "titre": "CVE-2026-28706",
-      "resume": "An unsafe default password exists for the Linux root user of Econolite Cobalt 03.02.20. Successful recovery of `/etc/shadow` enables an attacker to crack the cryptographically weak password hash to the root account, shared across devices. An attacker can authenticate with default credentials to tri…",
-      "editeur": null,
-      "produit": null,
-      "score": 30,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 9.1"
-        },
-        {
-          "code": "repandu",
-          "label": "Produit très répandu"
-        }
-      ],
-      "cvss": 9.1,
-      "epss": 0.0054,
-      "epss_percentile": 0.4701,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-28706"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-28706",
-      "date": "2026-12-16T21:22:31.093000+00:00",
       "origines": [
         "int"
       ]
@@ -977,6 +923,36 @@
       "origines": [
         "int"
       ]
+    },
+    {
+      "cle": "CVE-2026-154822",
+      "cve": "CVE-2026-154822",
+      "cves": [],
+      "titre": "CVE-2026-154822",
+      "resume": "MintHCM before 4.3.6 contains a weak password recovery vulnerability in AuthController::resetForgetPassword() that allows unauthenticated attackers to reset any account password by supplying an unrelated valid token. Attackers can request a reset token for their own account, then submit it to /api/…",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.8"
+        }
+      ],
+      "cvss": 9.8,
+      "epss": 0.0111,
+      "epss_percentile": 0.6764,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-154822"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-154822",
+      "date": "2026-12-17T15:26:01.853000+00:00",
+      "origines": [
+        "int"
+      ]
     }
   ],
   "certfr": [],
@@ -1110,45 +1086,6 @@
       "date": "2026-12-18T00:00:00+00:00",
       "ransomware": false,
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-155112"
-    },
-    {
-      "source": "CISA KEV",
-      "origine": "int",
-      "cve": "CVE-2026-151754",
-      "titre": "Barracuda Email Security Gateway OS Command Injection Vulnerability",
-      "editeur": "Barracuda Networks",
-      "produit": "Email Security Gateway (ESG)",
-      "resume": "Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands. Successful exploitation may result in root-level access to the appliance.",
-      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triag…",
-      "date": "2026-12-17T00:00:00+00:00",
-      "ransomware": false,
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151754"
-    },
-    {
-      "source": "CISA KEV",
-      "origine": "int",
-      "cve": "CVE-2026-154269",
-      "titre": "Drupal Core Missing Authorization Vulnerability",
-      "editeur": "Drupal",
-      "produit": "Core",
-      "resume": "Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit this vulnerability to access and disclose information that should otherwise be res…",
-      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triag…",
-      "date": "2026-12-17T00:00:00+00:00",
-      "ransomware": false,
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-154269"
-    },
-    {
-      "source": "CISA KEV",
-      "origine": "int",
-      "cve": "CVE-2026-133146",
-      "titre": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
-      "editeur": "Ping Identity",
-      "produit": "PingAM",
-      "resume": "Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. The issue affects default, unhardened self-hosted deployments when self-service regist…",
-      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triag…",
-      "date": "2026-12-17T00:00:00+00:00",
-      "ransomware": false,
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-133146"
     }
   ],
   "nvd": [
@@ -1175,42 +1112,12 @@
     {
       "source": "NVD",
       "origine": "int",
-      "cve": "CVE-2026-154329",
-      "resume": "A privilege escalation flaw was found in the Red Hat OpenShift Logging Operator (Cluster Logging Operator). When a ClusterLogForwarder custom resource that declares only receiver-type inputs is created in a tenant namespace, the operator reconciles it using its own cluster-wide privileges without v…",
-      "score": 9.9,
-      "severite": "CRITICAL",
-      "date": "2026-12-16T21:22:25.847000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-154329"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
-      "cve": "CVE-2026-154632",
-      "resume": "Source review identified potential credential disclosure in 3scale Operator. Tenant-controlled resource references can make the operator read credentials from another namespace and send them to a tenant-selected endpoint, including through Tenant master credential configuration. Other audit paths i…",
-      "score": 9.9,
-      "severite": "CRITICAL",
-      "date": "2026-12-16T22:22:28.163000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-154632"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
       "cve": "CVE-2026-155181",
       "resume": "A vulnerability was identified in DrayTek Vigor2960 1.5.1.6. Impacted is the function doAPMUpload of the file mainfunction.cgi of the component apmupload Handler. The manipulation leads to command injection. Remote exploitation of the attack is possible. The exploit is publicly available and might…",
       "score": 9.9,
       "severite": "CRITICAL",
       "date": "2026-12-18T01:17:50.880000+00:00",
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-155181"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
-      "cve": "CVE-2026-151754",
-      "resume": "Improper neutralization of special elements used in an OS command in a mail log-related web endpoint in Barracuda Email Security Gateway builds before 9.4.0.033 allows unauthenticated remote attackers to execute operating-system commands with the privileges of the web service via causing crafted ma…",
-      "score": 9.8,
-      "severite": "CRITICAL",
-      "date": "2026-12-16T21:22:07.210000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-151754"
     },
     {
       "source": "NVD",
@@ -1345,16 +1252,6 @@
     {
       "source": "NVD",
       "origine": "int",
-      "cve": "CVE-2026-28706",
-      "resume": "An unsafe default password exists for the Linux root user of Econolite Cobalt 03.02.20. Successful recovery of `/etc/shadow` enables an attacker to crack the cryptographically weak password hash to the root account, shared across devices. An attacker can authenticate with default credentials to tri…",
-      "score": 9.1,
-      "severite": "CRITICAL",
-      "date": "2026-12-16T21:22:31.093000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-28706"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
       "cve": "CVE-2026-137380",
       "resume": "IBM WebSphere Extreme Scale 8.6.1.0 through 8.6.2.2 could allow a remote authenticated attacker to obtain sensitive information due to exposure of sensitive information to an unauthorized actor.",
       "score": 9.1,
@@ -1374,6 +1271,56 @@
     }
   ],
   "presse": [
+    {
+      "source": "SecurityWeek",
+      "origine": "int",
+      "titre": "Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm",
+      "lien": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/",
+      "date": "2026-12-20T11:00:00+00:00",
+      "resume": "CISA has added all eight defects to its KEV catalog, urging federal civilian agencies to patch them within three days. The post Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm appeared first on SecurityWeek .",
+      "attaque": false,
+      "cves": []
+    },
+    {
+      "source": "ZATAZ",
+      "origine": "fr",
+      "titre": "Faux iPhone 18 Pro Max : attention à l’arnaque",
+      "lien": "https://www.zataz.com/faux-iphone-18-pro-max-attention-a-larnaque/",
+      "date": "2026-12-20T09:28:51+00:00",
+      "resume": "ZATAZ détecte des ventes de faux iPhone 18 Pro Max. Découvrez les dangers et les recours possibles. Cet article Faux iPhone 18 Pro Max : attention à l’arnaque est apparu en premier sur ZATAZ.COM .",
+      "attaque": false,
+      "cves": []
+    },
+    {
+      "source": "ZATAZ",
+      "origine": "fr",
+      "titre": "Toyota France : 15 000 données B2B revendiquées par un pirate",
+      "lien": "https://www.zataz.com/toyota-france-15-000-donnees-b2b-revendiquees-par-un-pirate/",
+      "date": "2026-12-20T09:19:00+00:00",
+      "resume": "Toyota France visé par une revendication de fuite de 15 000 données personnelles, commerciales et transactionnelles. Cet article Toyota France : 15 000 données B2B revendiquées par un pirate est apparu en premier sur ZATAZ.COM .",
+      "attaque": true,
+      "cves": []
+    },
+    {
+      "source": "ZATAZ",
+      "origine": "fr",
+      "titre": "Leboncoin : pourquoi changer votre mot de passe ?",
+      "lien": "https://www.zataz.com/leboncoin-pourquoi-changer-votre-mot-de-passe/",
+      "date": "2026-12-20T09:17:55+00:00",
+      "resume": "ZATAZ découvre une annonce cybercriminelle ciblant les utilisateurs de Leboncoin. Voici comment sécuriser votre compte. Cet article Leboncoin : pourquoi changer votre mot de passe ? est apparu en premier sur ZATAZ.COM .",
+      "attaque": false,
+      "cves": []
+    },
+    {
+      "source": "ZATAZ",
+      "origine": "fr",
+      "titre": "Fuites de données : la NBA et la LNB dans le viseur",
+      "lien": "https://www.zataz.com/fuites-de-donnees-la-nba-et-la-lnb-dans-le-viseur/",
+      "date": "2026-12-20T08:54:02+00:00",
+      "resume": "NBA et LNB : des pirates revendiquent des documents confidentiels du basketball professionnel. Cet article Fuites de données : la NBA et la LNB dans le viseur est apparu en premier sur ZATAZ.COM .",
+      "attaque": false,
+      "cves": []
+    },
     {
       "source": "BleepingComputer",
       "origine": "int",
@@ -1577,26 +1524,6 @@
       "cves": []
     },
     {
-      "source": "ZATAZ",
-      "origine": "fr",
-      "titre": "Booking.com : alerte sur les données d’identité",
-      "lien": "https://www.zataz.com/booking-com-alerte-sur-les-donnees-didentite/",
-      "date": "2026-12-18T15:25:28+00:00",
-      "resume": "Booking.com alerte sur une fuite d’identités. Quels risques pour les voyageurs et comment se protéger ? Cet article Booking.com : alerte sur les données d’identité est apparu en premier sur ZATAZ.COM .",
-      "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "ZATAZ",
-      "origine": "fr",
-      "titre": "Alerte ZATAZ : attention à la fausse mise à jour Ledger",
-      "lien": "https://www.zataz.com/alerte-zataz-attention-a-la-fausse-mise-a-jour-ledger/",
-      "date": "2026-12-18T15:10:38+00:00",
-      "resume": "ZATAZ alerte sur une fausse mise à jour Ledger destinée à piéger les détenteurs de cryptomonnaies. Cet article Alerte ZATAZ : attention à la fausse mise à jour Ledger est apparu en premier sur ZATAZ.COM .",
-      "attaque": false,
-      "cves": []
-    },
-    {
       "source": "BleepingComputer",
       "origine": "int",
       "titre": "Chatbots Are Your Frontline and Your Biggest Risk",
@@ -1633,16 +1560,6 @@
       "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/regulation-numerique-meta-deboute-par-la-justice-britannique-face-a-ofcom",
       "date": "2026-12-18T13:34:46+00:00",
       "resume": "Le groupe de Mark Zuckerberg a perdu son recours devant la Haute Cour de Londres contre Ofcom, le régulateur britannique des médias et des télécommunications.",
-      "attaque": false,
-      "cves": []
-    },
-    {
-      "source": "ZATAZ",
-      "origine": "fr",
-      "titre": "Paiement en ligne : cloisonner pour mieux se protéger",
-      "lien": "https://www.zataz.com/paiement-en-ligne-cloisonner-pour-mieux-se-proteger/",
-      "date": "2026-12-18T13:31:00+00:00",
-      "resume": "Carte prépayée : cloisonnez vos paiements en ligne pour limiter votre exposition aux risques de fraude. Cet article Paiement en ligne : cloisonner pour mieux se protéger est apparu en premier sur ZATAZ.COM .",
       "attaque": false,
       "cves": []
     },
@@ -1759,16 +1676,6 @@
       "cves": []
     },
     {
-      "source": "ZATAZ",
-      "origine": "fr",
-      "titre": "Cormeilles-en-Parisis : Majin diffuse 225 979 documents",
-      "lien": "https://www.zataz.com/cormeilles-en-parisis-majin-diffuse-225-979-documents/",
-      "date": "2026-12-18T10:06:09+00:00",
-      "resume": "Cyberattaque à Cormeilles-en-Parisis : Majin revendique la diffusion de 225 979 documents dérobés à la mairie. Cet article Cormeilles-en-Parisis : Majin diffuse 225 979 documents est apparu en premier sur ZATAZ.COM .",
-      "attaque": true,
-      "cves": []
-    },
-    {
       "source": "BleepingComputer",
       "origine": "int",
       "titre": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
@@ -1789,16 +1696,6 @@
       "cves": [
         "CVE-2026-151754"
       ]
-    },
-    {
-      "source": "SecurityWeek",
-      "origine": "int",
-      "titre": "SonicWall Fixes SMA 1000 Flaw After Suspected Attacks",
-      "lien": "https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/",
-      "date": "2026-12-18T09:06:31+00:00",
-      "resume": "An authentication bypass could allow unauthenticated attackers to read the SMA 1000 appliance’s configuration and take over the operating system. The post SonicWall Fixes SMA 1000 Flaw After Suspected Attacks appeared first on SecurityWeek .",
-      "attaque": true,
-      "cves": []
     },
     {
       "source": "The Hacker News",
@@ -2057,78 +1954,6 @@
       "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/ia-quatre-etats-americains-veulent-suspendre-le-developpement-des-modeles-juges-a-haut-risque",
       "date": "2026-12-17T12:08:37+00:00",
       "resume": "Le Kentucky, le Nouveau-Mexique, le New Hampshire et le Rhode Island ont engagé des poursuites contre neuf entreprises spécialisées dans l'IA, dont OpenAI, Google, Meta et Anthropic. Ils demandent à la justice de suspendre le développement de certains modèles jusqu'à la mise en place de contrôles i…",
-      "attaque": false,
-      "cves": []
-    },
-    {
-      "source": "The Hacker News",
-      "origine": "int",
-      "titre": "Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations",
-      "lien": "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html",
-      "date": "2026-12-17T11:30:39+00:00",
-      "resume": "Google has agreed to pay $1 billion to settle with the U.S. Federal Trade Commission (FTC) and allow parents and schools to use its online search engine without artificial intelligence (AI) mode. The FTC said the settlement is the largest amount ever obtained for a violation of the Children's Onlin…",
-      "attaque": false,
-      "cves": []
-    },
-    {
-      "source": "Le Monde Informatique",
-      "origine": "fr",
-      "titre": "PHP prépare de nouveaux correctifs pour des failles critiques",
-      "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/php-prepare-de-nouveaux-correctifs-pour-des-failles-critiques",
-      "date": "2026-12-17T10:55:11+00:00",
-      "resume": "Après les alertes d'octobre et de novembre, l'équipe de sécurité de PHP s'apprête à publier de nouveaux correctifs ce jeudi 17 décembre. Cette troisième vague de mises à jour en moins de deux mois concerne toutes les versions encore sous support du langage, alors que l'intelligence artificielle acc…",
-      "attaque": false,
-      "cves": []
-    },
-    {
-      "source": "The Hacker News",
-      "origine": "int",
-      "titre": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
-      "lien": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
-      "date": "2026-12-17T08:47:35+00:00",
-      "resume": "The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release. The security release, per the PHP Foundation, is scheduled for December 17, 2026, between 2:00 and 2:30 p.m. UTC. UPDATE: PHP patches 15 security flaws, including 5 criti…",
-      "attaque": false,
-      "cves": []
-    },
-    {
-      "source": "IT-Connect",
-      "origine": "fr",
-      "titre": "Oracle24Shell : cette faille vieille de 24 ans permet de prendre le contrôle d’un serveur Oracle Database",
-      "lien": "https://www.it-connect.fr/oracle24shell-cve-2026-127507-oracle-database/",
-      "date": "2026-12-17T08:10:28+00:00",
-      "resume": "Oracle24Shell (CVE-2026-127507) permet d'exécuter des commandes sur un serveur Oracle Database sans identifiant. Elle a 24 ans : voici comment s'en protéger. Le post Oracle24Shell : cette faille vieille de 24 ans permet de prendre le contrôle d’un serveur Oracle Database a été publié sur IT-Connect…",
-      "attaque": false,
-      "cves": [
-        "CVE-2026-127507"
-      ]
-    },
-    {
-      "source": "Le Monde Informatique",
-      "origine": "fr",
-      "titre": "NemesIIS : un ver automatise les attaques contre les serveurs Microsoft IIS",
-      "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/nemesiis-un-ver-automatise-les-attaques-contre-les-serveurs-microsoft-iis",
-      "date": "2026-12-17T07:15:00+00:00",
-      "resume": "La vulnérabilité critique NemesIIS est désormais exploitée par un ver informatique capable de se propager de manière autonome. Microsoft confirme cette menace, tandis que les chercheurs d'ESET identifient la France parmi les 34 pays privilégiés par le logiciel malveillant.",
-      "attaque": false,
-      "cves": []
-    },
-    {
-      "source": "Le Monde Informatique",
-      "origine": "fr",
-      "titre": "Anthropic, OpenAI et Meta mettent au jour un réseau de recrutement militaire russe exploitant l'IA",
-      "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/anthropic-openai-et-meta-mettent-au-jour-un-reseau-de-recrutement-militaire-russe-exploitant-l-ia",
-      "date": "2026-12-17T07:00:00+00:00",
-      "resume": "Une société informatique basée à Moscou aurait détourné plusieurs outils d'IA générative pour recruter des ressortissants étrangers destinés à combattre en Ukraine. Les investigations d'Anthropic, d'OpenAI et de Meta révèlent une infrastructure numérique associant automatisation du recrutement, dés…",
-      "attaque": false,
-      "cves": []
-    },
-    {
-      "source": "IT-Connect",
-      "origine": "fr",
-      "titre": "GPT-6.3 Astra a deviné des codes d’iPhone sans voir l’écran, en suivant les mouvements du pouce",
-      "lien": "https://www.it-connect.fr/gpt-6-3-astra-code-iphone-video/",
-      "date": "2026-12-17T05:58:15+00:00",
-      "resume": "D'après la startup Intelligence, GPT-6.3 Astra a deviné en dix essais le code d'un iPhone dans 4 vidéos sur 5, écran caché. Voici ce que l'on sait. Le post GPT-6.3 Astra a deviné des codes d’iPhone sans voir l’écran, en suivant les mouvements du pouce a été publié sur IT-Connect .",
       "attaque": false,
       "cves": []
     }
