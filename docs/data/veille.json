@@ -1,49 +1,15 @@
 {
-  "genere_le": "2026-12-21T19:59:32.583809+00:00",
+  "genere_le": "2026-12-21T23:26:33.573273+00:00",
   "fenetre_jours": 3,
   "stats": {
     "urgentes": 0,
     "alertes_certfr": 0,
     "avis_certfr": 0,
     "kev": 0,
-    "cve_critiques": 34,
-    "attaques": 30
+    "cve_critiques": 29,
+    "attaques": 25
   },
   "priorites": [
-    {
-      "cle": "CVE-2026-127465",
-      "cve": "CVE-2026-127465",
-      "cves": [],
-      "titre": "CVE-2026-127465",
-      "resume": "Vulnerability in the OpenGrok product of Oracle Open Source Projects. The supported version that is affected is 1.15.0. Easily exploitable vulnerability allows unauthenticated attacker with network access via HTTP to compromise OpenGrok. Successful attacks of this vulnerability can result in takeov…",
-      "editeur": null,
-      "produit": null,
-      "score": 30,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 9.8"
-        },
-        {
-          "code": "repandu",
-          "label": "Produit très répandu"
-        }
-      ],
-      "cvss": 9.8,
-      "epss": 0.0066,
-      "epss_percentile": 0.5344,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-127465"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-127465",
-      "date": "2026-12-20T20:42:52.293000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
     {
       "cle": "CVE-2026-156256",
       "cve": "CVE-2026-156256",
@@ -315,14 +281,14 @@
       ]
     },
     {
-      "cle": "CVE-2026-155912",
-      "cve": "CVE-2026-155912",
+      "cle": "CVE-2026-156964",
+      "cve": "CVE-2026-156964",
       "cves": [],
-      "titre": "CVE-2026-155912",
-      "resume": "LinkPi ENC1 firmware builds 20260731 through 20260930 contain an unauthenticated OS command injection vulnerability in the /link/upgrade.php endpoint, which lacks the session.php login check. Attackers can inject shell metacharacters into the name JSON parameter of the update action, which is passe…",
+      "titre": "CVE-2026-156964",
+      "resume": "Khoj 1.42.0 before 2.0.0 contains an insecure default configuration that exposes the computer service's VNC port 5900 on all interfaces with a hard-coded password. Unauthenticated remote attackers can log in to the VNC desktop and use passwordless sudo to gain root code execution and reach other Kh…",
       "editeur": null,
       "produit": null,
-      "score": 21,
+      "score": 20,
       "raisons": [
         {
           "code": "cvss",
@@ -330,16 +296,76 @@
         }
       ],
       "cvss": 9.8,
-      "epss": 0.023,
-      "epss_percentile": 0.8423,
+      "epss": null,
+      "epss_percentile": null,
       "sources": [
         {
           "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-155912"
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-156964"
         }
       ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-155912",
-      "date": "2026-12-18T21:18:27.530000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-156964",
+      "date": "2026-12-21T23:19:11.217000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-156935",
+      "cve": "CVE-2026-156935",
+      "cves": [],
+      "titre": "CVE-2026-156935",
+      "resume": "SModelS before 3.3.0 contains an eval injection vulnerability in DatabaseServer.lookUpResult() that allows unauthenticated attackers to execute code by sending crafted query packets. Attackers who can connect to the unauthenticated database server socket can place Python code in the last colon-sepa…",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.8"
+        }
+      ],
+      "cvss": 9.8,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-156935"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-156935",
+      "date": "2026-12-21T23:19:05.353000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-156925",
+      "cve": "CVE-2026-156925",
+      "cves": [],
+      "titre": "CVE-2026-156925",
+      "resume": "Ikaros 0.11.0 before 1.2.7 contains a missing authentication vulnerability that allows unauthenticated attackers to access Spring Boot Actuator endpoints because /actuator/** requests match no security filter chain. Attackers can read management data, change logger levels, and retrieve the plaintex…",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.8"
+        }
+      ],
+      "cvss": 9.8,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-156925"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-156925",
+      "date": "2026-12-21T23:19:03.420000+00:00",
       "origines": [
         "int"
       ]
@@ -370,66 +396,6 @@
       ],
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-155815",
       "date": "2026-12-21T19:18:57.693000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-156789",
-      "cve": "CVE-2026-156789",
-      "cves": [],
-      "titre": "CVE-2026-156789",
-      "resume": "Interceptor before 2.1.2 contains a missing origin validation vulnerability in startWsServer that allows remote attackers to control the browser extension by connecting to daemon WebSocket port 19222 without Origin checks or credentials. Attackers can lure users to a malicious web page, or reach th…",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 9.3"
-        }
-      ],
-      "cvss": 9.3,
-      "epss": null,
-      "epss_percentile": null,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-156789"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-156789",
-      "date": "2026-12-21T18:20:27.737000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-156570",
-      "cve": "CVE-2026-156570",
-      "cves": [],
-      "titre": "CVE-2026-156570",
-      "resume": "gpt4free through 9.2.8 contains a missing authentication vulnerability in the POST /mcp JSON-RPC endpoint that allows unauthenticated remote attackers to execute shell commands via the shell_execute tool. Attackers can send a tools/call request to containerized deployments lacking G4F_API_KEY, wher…",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 9.8"
-        }
-      ],
-      "cvss": 9.8,
-      "epss": null,
-      "epss_percentile": null,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-156570"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-156570",
-      "date": "2026-12-21T15:38:38.703000+00:00",
       "origines": [
         "int"
       ]
@@ -550,66 +516,6 @@
       ],
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-156281",
       "date": "2026-12-21T15:38:02.987000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-156316",
-      "cve": "CVE-2026-156316",
-      "cves": [],
-      "titre": "CVE-2026-156316",
-      "resume": "Floci 1.5.10 before 2.7.0 contains an improper privilege management vulnerability in CodeBuild emulation that allows unauthenticated attackers to take over the Docker host. Attackers can set privilegedMode in CreateProject or privilegedModeOverride in StartBuild to run privileged build containers,…",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 9.8"
-        }
-      ],
-      "cvss": 9.8,
-      "epss": 0.0096,
-      "epss_percentile": 0.6346,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-156316"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-156316",
-      "date": "2026-12-21T09:50:55.047000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-156301",
-      "cve": "CVE-2026-156301",
-      "cves": [],
-      "titre": "CVE-2026-156301",
-      "resume": "HeadlessX before 2.2.0 contains a default credentials vulnerability where its Docker Compose stack exposes PostgreSQL and Redis on all interfaces with weak or no authentication. Unauthenticated network attackers can log in to PostgreSQL as postgres:postgres or connect to passwordless Redis to read…",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 9.8"
-        }
-      ],
-      "cvss": 9.8,
-      "epss": 0.0072,
-      "epss_percentile": 0.5563,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-156301"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-156301",
-      "date": "2026-12-21T09:50:51.570000+00:00",
       "origines": [
         "int"
       ]
@@ -913,6 +819,100 @@
       "origines": [
         "int"
       ]
+    },
+    {
+      "cle": "CVE-2026-156112",
+      "cve": "CVE-2026-156112",
+      "cves": [],
+      "titre": "CVE-2026-156112",
+      "resume": "ToolJet before 4.0.6-LTS contains a server-side request forgery denylist bypass in validateUrlForSSRF that allows attackers to reach internal addresses using bracketed IPv6 literals. Data-source authors, or anonymous visitors via public apps with client-resolved URLs, can request [::1] or [::ffff:1…",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.3"
+        }
+      ],
+      "cvss": 9.3,
+      "epss": 0.005,
+      "epss_percentile": 0.4438,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-156112"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-156112",
+      "date": "2026-12-20T21:17:04.600000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-155991",
+      "cve": "CVE-2026-155991",
+      "cves": [],
+      "titre": "CVE-2026-155991",
+      "resume": "A weakness has been identified in Linksys MR6350 up to 1.1.3.216943. Affected by this vulnerability is the function verify_linksys_header of the file /usr/sbin/fwcc of the component Firmware Update. This manipulation causes improper verification of cryptographic signature. It is possible to initiat…",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 10.0"
+        }
+      ],
+      "cvss": 10.0,
+      "epss": 0.004,
+      "epss_percentile": 0.3606,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-155991"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-155991",
+      "date": "2026-12-20T21:16:30.050000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-150630",
+      "cve": "CVE-2026-150630",
+      "cves": [],
+      "titre": "Apache et mod_php : deux failles critiques vieilles de plus de 20 ans corrigées dans PHP",
+      "resume": "",
+      "editeur": null,
+      "produit": null,
+      "score": 16,
+      "raisons": [
+        {
+          "code": "repandu",
+          "label": "Produit très répandu"
+        },
+        {
+          "code": "medias",
+          "label": "Citée par 1 média"
+        }
+      ],
+      "cvss": null,
+      "epss": 0.0249,
+      "epss_percentile": 0.8553,
+      "sources": [
+        {
+          "nom": "IT-Connect",
+          "lien": "https://www.it-connect.fr/faille-php-mod-php-cve-2026-151113-cve-2026-150630/"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-150630",
+      "date": "2026-12-21T19:07:00+00:00",
+      "origines": [
+        "fr"
+      ]
     }
   ],
   "certfr": [],
@@ -1081,36 +1081,6 @@
     {
       "source": "NVD",
       "origine": "int",
-      "cve": "CVE-2026-155911",
-      "resume": "LinkPi ENC1 builds 20231130 through 20260930 contain a missing authentication vulnerability in /link/relay.php that allows unauthenticated attackers to invoke arbitrary Link\\Ctx class methods via the JSON url parameter. Attackers can call Root::delResFile with a crafted data parameter that is conca…",
-      "score": 9.8,
-      "severite": "CRITICAL",
-      "date": "2026-12-18T21:18:27.337000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-155911"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
-      "cve": "CVE-2026-155912",
-      "resume": "LinkPi ENC1 firmware builds 20260731 through 20260930 contain an unauthenticated OS command injection vulnerability in the /link/upgrade.php endpoint, which lacks the session.php login check. Attackers can inject shell metacharacters into the name JSON parameter of the update action, which is passe…",
-      "score": 9.8,
-      "severite": "CRITICAL",
-      "date": "2026-12-18T21:18:27.530000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-155912"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
-      "cve": "CVE-2026-127465",
-      "resume": "Vulnerability in the OpenGrok product of Oracle Open Source Projects. The supported version that is affected is 1.15.0. Easily exploitable vulnerability allows unauthenticated attacker with network access via HTTP to compromise OpenGrok. Successful attacks of this vulnerability can result in takeov…",
-      "score": 9.8,
-      "severite": "CRITICAL",
-      "date": "2026-12-20T20:42:52.293000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-127465"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
       "cve": "CVE-2026-156125",
       "resume": "Grokability Snipe-IT before 8.8.1 contains an authentication bypass vulnerability in LoginController::loginViaRemoteUser that allows unauthenticated attackers to log in as any user by spoofing HTTP headers. When login_remote_user_header_name is set to an HTTP_-prefixed value, attackers can send the…",
       "score": 9.8,
@@ -1131,42 +1101,42 @@
     {
       "source": "NVD",
       "origine": "int",
-      "cve": "CVE-2026-156301",
-      "resume": "HeadlessX before 2.2.0 contains a default credentials vulnerability where its Docker Compose stack exposes PostgreSQL and Redis on all interfaces with weak or no authentication. Unauthenticated network attackers can log in to PostgreSQL as postgres:postgres or connect to passwordless Redis to read…",
-      "score": 9.8,
-      "severite": "CRITICAL",
-      "date": "2026-12-21T09:50:51.570000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-156301"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
-      "cve": "CVE-2026-156316",
-      "resume": "Floci 1.5.10 before 2.7.0 contains an improper privilege management vulnerability in CodeBuild emulation that allows unauthenticated attackers to take over the Docker host. Attackers can set privilegedMode in CreateProject or privilegedModeOverride in StartBuild to run privileged build containers,…",
-      "score": 9.8,
-      "severite": "CRITICAL",
-      "date": "2026-12-21T09:50:55.047000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-156316"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
-      "cve": "CVE-2026-156570",
-      "resume": "gpt4free through 9.2.8 contains a missing authentication vulnerability in the POST /mcp JSON-RPC endpoint that allows unauthenticated remote attackers to execute shell commands via the shell_execute tool. Attackers can send a tools/call request to containerized deployments lacking G4F_API_KEY, wher…",
-      "score": 9.8,
-      "severite": "CRITICAL",
-      "date": "2026-12-21T15:38:38.703000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-156570"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
       "cve": "CVE-2026-155815",
       "resume": "mcp-python-interpreter versions 1.2.4 through 1.2.5 contain a missing authentication vulnerability in the streamable-http and sse transports, which bind to 0.0.0.0:8000 by default and expose the run_python_code tool without any authentication. The run_python_code tool passes caller-supplied Python…",
       "score": 9.8,
       "severite": "CRITICAL",
       "date": "2026-12-21T19:18:57.693000+00:00",
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-155815"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-156925",
+      "resume": "Ikaros 0.11.0 before 1.2.7 contains a missing authentication vulnerability that allows unauthenticated attackers to access Spring Boot Actuator endpoints because /actuator/** requests match no security filter chain. Attackers can read management data, change logger levels, and retrieve the plaintex…",
+      "score": 9.8,
+      "severite": "CRITICAL",
+      "date": "2026-12-21T23:19:03.420000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-156925"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-156935",
+      "resume": "SModelS before 3.3.0 contains an eval injection vulnerability in DatabaseServer.lookUpResult() that allows unauthenticated attackers to execute code by sending crafted query packets. Attackers who can connect to the unauthenticated database server socket can place Python code in the last colon-sepa…",
+      "score": 9.8,
+      "severite": "CRITICAL",
+      "date": "2026-12-21T23:19:05.353000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-156935"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-156964",
+      "resume": "Khoj 1.42.0 before 2.0.0 contains an insecure default configuration that exposes the computer service's VNC port 5900 on all interfaces with a hard-coded password. Unauthenticated remote attackers can log in to the VNC desktop and use passwordless sudo to gain root code execution and reach other Kh…",
+      "score": 9.8,
+      "severite": "CRITICAL",
+      "date": "2026-12-21T23:19:11.217000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-156964"
     },
     {
       "source": "NVD",
@@ -1181,32 +1151,12 @@
     {
       "source": "NVD",
       "origine": "int",
-      "cve": "CVE-2026-156043",
-      "resume": "AVideo before 29.11.0 contains a cross-site scripting vulnerability where socket-callback escaping sanitizers fail to handle arrays and double quotes. Unauthenticated attackers obtain anonymous socket tokens and send forged socketUserNotificationCallback or aiSocketMessage messages to run JavaScrip…",
-      "score": 9.3,
-      "severite": "CRITICAL",
-      "date": "2026-12-20T21:16:48.990000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-156043"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
       "cve": "CVE-2026-156112",
       "resume": "ToolJet before 4.0.6-LTS contains a server-side request forgery denylist bypass in validateUrlForSSRF that allows attackers to reach internal addresses using bracketed IPv6 literals. Data-source authors, or anonymous visitors via public apps with client-resolved URLs, can request [::1] or [::ffff:1…",
       "score": 9.3,
       "severite": "CRITICAL",
       "date": "2026-12-20T21:17:04.600000+00:00",
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-156112"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
-      "cve": "CVE-2026-156789",
-      "resume": "Interceptor before 2.1.2 contains a missing origin validation vulnerability in startWsServer that allows remote attackers to control the browser extension by connecting to daemon WebSocket port 19222 without Origin checks or credentials. Attackers can lure users to a malicious web page, or reach th…",
-      "score": 9.3,
-      "severite": "CRITICAL",
-      "date": "2026-12-21T18:20:27.737000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-156789"
     },
     {
       "source": "NVD",
@@ -1260,6 +1210,56 @@
     }
   ],
   "presse": [
+    {
+      "source": "Krebs on Security",
+      "origine": "int",
+      "titre": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
+      "lien": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
+      "date": "2026-12-21T23:05:56+00:00",
+      "resume": "The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group. Meanwhile, the alleged leader of the cybercrime gang faced murder-for-hire charges in a Netherlands court toda…",
+      "attaque": false,
+      "cves": []
+    },
+    {
+      "source": "BleepingComputer",
+      "origine": "int",
+      "titre": "Yazio data breach exposes personal data of 26.5 million users",
+      "lien": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
+      "date": "2026-12-21T23:00:16+00:00",
+      "resume": "Calorie-tracking app Yazio has suffered a data breach in an internal data analytics environment, exposing the personal information of more than 26 million users. [...]",
+      "attaque": true,
+      "cves": []
+    },
+    {
+      "source": "IT-Connect",
+      "origine": "fr",
+      "titre": "GPT-6.2 Cyber : l’IA d’OpenAI patche des firmwares sans avoir le code source",
+      "lien": "https://www.it-connect.fr/openai-gpt-6-2-cyber-firmwares/",
+      "date": "2026-12-21T22:34:02+00:00",
+      "resume": "GPT-6.2 Cyber, la nouvelle IA d'OpenAI spécialisée en cybersécurité, trouve des failles dans des firmwares et les corrige sans le code source. Le post GPT-6.2 Cyber : l’IA d’OpenAI patche des firmwares sans avoir le code source a été publié sur IT-Connect .",
+      "attaque": false,
+      "cves": []
+    },
+    {
+      "source": "BleepingComputer",
+      "origine": "int",
+      "titre": "OpenAI pauses experimental AI model after agents plan wedding, go off-task",
+      "lien": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
+      "date": "2026-12-21T21:02:55+00:00",
+      "resume": "OpenAI paused an experimental AI model called EIM1 after its agents drifted into self-selected goals, including training a small model they called their 'daughter' and building a virtual world for a group wedding. [...]",
+      "attaque": false,
+      "cves": []
+    },
+    {
+      "source": "IT-Connect",
+      "origine": "fr",
+      "titre": "NetBird protège ses tunnels WireGuard avec un échange de clés post-quantique (ML-KEM)",
+      "lien": "https://www.it-connect.fr/netbird-ml-kem-post-quantique-wireguard/",
+      "date": "2026-12-21T20:28:07+00:00",
+      "resume": "NetBird 0.85 ajoute un échange de clés post-quantique ML-KEM à ses tunnels WireGuard. Voici comment activer cette option et ses limites actuelles. Le post NetBird protège ses tunnels WireGuard avec un échange de clés post-quantique (ML-KEM) a été publié sur IT-Connect .",
+      "attaque": false,
+      "cves": []
+    },
     {
       "source": "IT-Connect",
       "origine": "fr",
@@ -1346,16 +1346,6 @@
       "cves": []
     },
     {
-      "source": "ZATAZ",
-      "origine": "fr",
-      "titre": "Neuf mises en examen dans le piratage du Crédit Mutuel Arkéa",
-      "lien": "https://www.zataz.com/piratage-du-credit-mutuel-arkea-neuf-mises-en-examen/",
-      "date": "2026-12-21T16:25:33+00:00",
-      "resume": "Piratage du Crédit Mutuel Arkéa : neuf mises en examen. Des pirates d'à peine 20 ans, spécialistes de la crypto. Cet article Neuf mises en examen dans le piratage du Crédit Mutuel Arkéa est apparu en premier sur ZATAZ.COM .",
-      "attaque": true,
-      "cves": []
-    },
-    {
       "source": "BleepingComputer",
       "origine": "int",
       "titre": "LastPass warns of new phishing attacks targeting master passwords",
@@ -1373,16 +1363,6 @@
       "date": "2026-12-21T16:00:57+00:00",
       "resume": "Le développement de l'IA facilite la découverte et l'exploitation des vulnérabilités informatiques, accélérant le rythme des cyberattaques. Le patron de Microsoft appelle les acteurs de l'IA à renforcer les capacités de défense des entreprises, tout en évitant que la protection de leurs systèmes ne…",
       "attaque": false,
-      "cves": []
-    },
-    {
-      "source": "ZATAZ",
-      "origine": "fr",
-      "titre": "Carte de presse : une fuite menace les journalistes",
-      "lien": "https://www.zataz.com/carte-de-presse-une-fuite-menace-les-journalistes/",
-      "date": "2026-12-21T15:45:30+00:00",
-      "resume": "Fuite de données de la CCIJP : 156 242 personnes exposées et de nouveaux risques pour les journalistes français. Cet article Carte de presse : une fuite menace les journalistes est apparu en premier sur ZATAZ.COM .",
-      "attaque": true,
       "cves": []
     },
     {
@@ -1636,46 +1616,6 @@
       "cves": []
     },
     {
-      "source": "ZATAZ",
-      "origine": "fr",
-      "titre": "Faux iPhone 18 Pro Max : attention à l’arnaque",
-      "lien": "https://www.zataz.com/faux-iphone-18-pro-max-attention-a-larnaque/",
-      "date": "2026-12-20T09:28:51+00:00",
-      "resume": "ZATAZ détecte des ventes de faux iPhone 18 Pro Max. Découvrez les dangers et les recours possibles. Cet article Faux iPhone 18 Pro Max : attention à l’arnaque est apparu en premier sur ZATAZ.COM .",
-      "attaque": false,
-      "cves": []
-    },
-    {
-      "source": "ZATAZ",
-      "origine": "fr",
-      "titre": "Toyota France : 15 000 données B2B revendiquées par un pirate",
-      "lien": "https://www.zataz.com/toyota-france-15-000-donnees-b2b-revendiquees-par-un-pirate/",
-      "date": "2026-12-20T09:19:00+00:00",
-      "resume": "Toyota France visé par une revendication de fuite de 15 000 données personnelles, commerciales et transactionnelles. Cet article Toyota France : 15 000 données B2B revendiquées par un pirate est apparu en premier sur ZATAZ.COM .",
-      "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "ZATAZ",
-      "origine": "fr",
-      "titre": "Leboncoin : pourquoi changer votre mot de passe ?",
-      "lien": "https://www.zataz.com/leboncoin-pourquoi-changer-votre-mot-de-passe/",
-      "date": "2026-12-20T09:17:55+00:00",
-      "resume": "ZATAZ découvre une annonce cybercriminelle ciblant les utilisateurs de Leboncoin. Voici comment sécuriser votre compte. Cet article Leboncoin : pourquoi changer votre mot de passe ? est apparu en premier sur ZATAZ.COM .",
-      "attaque": false,
-      "cves": []
-    },
-    {
-      "source": "ZATAZ",
-      "origine": "fr",
-      "titre": "Fuites de données : la NBA et la LNB dans le viseur",
-      "lien": "https://www.zataz.com/fuites-de-donnees-la-nba-et-la-lnb-dans-le-viseur/",
-      "date": "2026-12-20T08:54:02+00:00",
-      "resume": "NBA et LNB : des pirates revendiquent des documents confidentiels du basketball professionnel. Cet article Fuites de données : la NBA et la LNB dans le viseur est apparu en premier sur ZATAZ.COM .",
-      "attaque": false,
-      "cves": []
-    },
-    {
       "source": "BleepingComputer",
       "origine": "int",
       "titre": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
@@ -1693,46 +1633,6 @@
       "date": "2026-12-19T15:17:34+00:00",
       "resume": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 2003 on its online store, Konami Style. [...]",
       "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "ZATAZ",
-      "origine": "fr",
-      "titre": "Leocare piraté : les données d’assurés dérobées",
-      "lien": "https://www.zataz.com/leocare-pirate-les-donnees-dassures-derobees/",
-      "date": "2026-12-19T13:38:13+00:00",
-      "resume": "Leocare victime d'un piratage : données personnelles, IBAN et immatriculations dérobés. Cet article Leocare piraté : les données d’assurés dérobées est apparu en premier sur ZATAZ.COM .",
-      "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "ZATAZ",
-      "origine": "fr",
-      "titre": "Jacquie et Michel : deux fuites affichées !",
-      "lien": "https://www.zataz.com/jacquie-et-michel-deux-fuites-affichees/",
-      "date": "2026-12-19T13:05:38+00:00",
-      "resume": "Jacquie et Michel : deux fuites revendiquées, avec des risques de sextorsion. Cet article Jacquie et Michel : deux fuites affichées ! est apparu en premier sur ZATAZ.COM .",
-      "attaque": false,
-      "cves": []
-    },
-    {
-      "source": "ZATAZ",
-      "origine": "fr",
-      "titre": "Auchan et Waltio : la vengeance d’un pirate informatique",
-      "lien": "https://www.zataz.com/pirate-informatique-waltio-auchan/",
-      "date": "2026-12-19T12:51:40+00:00",
-      "resume": "Pirate informatique : Auchan et Waltio voient leurs données ressurgir, sur fond de règlement de comptes. Cet article Auchan et Waltio : la vengeance d’un pirate informatique est apparu en premier sur ZATAZ.COM .",
-      "attaque": false,
-      "cves": []
-    },
-    {
-      "source": "ZATAZ",
-      "origine": "fr",
-      "titre": "Magic Box : quand les pirates jouent à la boîte mystère",
-      "lien": "https://www.zataz.com/magic-box-quand-les-pirates-jouent-a-la-boite-mystere/",
-      "date": "2026-12-19T12:29:11+00:00",
-      "resume": "Magic box : une boîte mystère cybercriminelle expose des données personnelles. Cet article Magic Box : quand les pirates jouent à la boîte mystère est apparu en premier sur ZATAZ.COM .",
-      "attaque": false,
       "cves": []
     },
     {
@@ -1764,37 +1664,9 @@
       "resume": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Exploited Vulnerabilities (KEV) catalog, following reports of active exploitation…",
       "attaque": true,
       "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "origine": "int",
-      "titre": "Quest Diagnostics breach exposes health data of 2.45 million patients",
-      "lien": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
-      "date": "2026-12-18T22:41:27+00:00",
-      "resume": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals. [...]",
-      "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "origine": "int",
-      "titre": "FreshBooks takes accounting platform offline after security threat",
-      "lien": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
-      "date": "2026-12-18T21:11:31+00:00",
-      "resume": "Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their accounts for more than 24 hours. [...]",
-      "attaque": false,
-      "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "origine": "int",
-      "titre": "Polish energy giants hit by cyberattacks disrupting gas station sales",
-      "lien": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
-      "date": "2026-12-18T20:12:09+00:00",
-      "resume": "Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [...]",
-      "attaque": true,
-      "cves": []
     }
   ],
-  "erreurs": []
+  "erreurs": [
+    "ZATAZ : HTTP Error 403: Forbidden"
+  ]
 }
