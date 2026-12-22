@@ -1,13 +1,13 @@
 {
-  "genere_le": "2026-12-21T23:26:33.573273+00:00",
+  "genere_le": "2026-12-22T13:49:10.399700+00:00",
   "fenetre_jours": 3,
   "stats": {
     "urgentes": 0,
     "alertes_certfr": 0,
     "avis_certfr": 0,
     "kev": 0,
-    "cve_critiques": 29,
-    "attaques": 25
+    "cve_critiques": 55,
+    "attaques": 35
   },
   "priorites": [
     {
@@ -191,36 +191,6 @@
       ]
     },
     {
-      "cle": "CVE-2026-155970",
-      "cve": "CVE-2026-155970",
-      "cves": [],
-      "titre": "CVE-2026-155970",
-      "resume": "A vulnerability was found in MitraStar GPT-2741GNAC ES_g8.10_110WVI0b47. Affected by this vulnerability is an unknown functionality of the file mhs_diagnose.cgi of the component minihttpd_root. Performing a manipulation of the argument diagAddr results in os command injection. The attack is possibl…",
-      "editeur": null,
-      "produit": null,
-      "score": 21,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 9.9"
-        }
-      ],
-      "cvss": 9.9,
-      "epss": 0.0327,
-      "epss_percentile": 0.8906,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-155970"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-155970",
-      "date": "2026-12-20T21:16:24.533000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
       "cle": "CVE-2026-155968",
       "cve": "CVE-2026-155968",
       "cves": [],
@@ -251,221 +221,41 @@
       ]
     },
     {
-      "cle": "CVE-2026-155967",
-      "cve": "CVE-2026-155967",
+      "cle": "CVE-2026-156354",
+      "cve": "CVE-2026-156354",
       "cves": [],
-      "titre": "CVE-2026-155967",
-      "resume": "A vulnerability was detected in DrayTek Vigor2960 1.5.1.6. This affects the function delete_map_profile of the file mainfunction.cgi of the component AP Map Deletion Handler. The manipulation of the argument map_number/previous_number results in os command injection. The attack may be launched remo…",
-      "editeur": null,
-      "produit": null,
-      "score": 21,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 9.1"
-        }
-      ],
-      "cvss": 9.1,
-      "epss": 0.034,
-      "epss_percentile": 0.8948,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-155967"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-155967",
-      "date": "2026-12-20T21:16:23.710000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-156964",
-      "cve": "CVE-2026-156964",
-      "cves": [],
-      "titre": "CVE-2026-156964",
-      "resume": "Khoj 1.42.0 before 2.0.0 contains an insecure default configuration that exposes the computer service's VNC port 5900 on all interfaces with a hard-coded password. Unauthenticated remote attackers can log in to the VNC desktop and use passwordless sudo to gain root code execution and reach other Kh…",
+      "titre": "CVE-2026-156354",
+      "resume": "A flaw has been found in D-Link DCS-933L 1.14.11. This affects the function landap_change_idpassword of the component lanconfig. This manipulation causes os command injection. The attack can be initiated remotely. The exploit has been published and may be used.",
       "editeur": null,
       "produit": null,
       "score": 20,
       "raisons": [
         {
           "code": "cvss",
-          "label": "CVSS 9.8"
+          "label": "CVSS 10.0"
         }
       ],
-      "cvss": 9.8,
+      "cvss": 10.0,
       "epss": null,
       "epss_percentile": null,
       "sources": [
         {
           "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-156964"
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-156354"
         }
       ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-156964",
-      "date": "2026-12-21T23:19:11.217000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-156354",
+      "date": "2026-12-22T13:19:22.483000+00:00",
       "origines": [
         "int"
       ]
     },
     {
-      "cle": "CVE-2026-156935",
-      "cve": "CVE-2026-156935",
+      "cle": "CVE-2026-156339",
+      "cve": "CVE-2026-156339",
       "cves": [],
-      "titre": "CVE-2026-156935",
-      "resume": "SModelS before 3.3.0 contains an eval injection vulnerability in DatabaseServer.lookUpResult() that allows unauthenticated attackers to execute code by sending crafted query packets. Attackers who can connect to the unauthenticated database server socket can place Python code in the last colon-sepa…",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 9.8"
-        }
-      ],
-      "cvss": 9.8,
-      "epss": null,
-      "epss_percentile": null,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-156935"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-156935",
-      "date": "2026-12-21T23:19:05.353000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-156925",
-      "cve": "CVE-2026-156925",
-      "cves": [],
-      "titre": "CVE-2026-156925",
-      "resume": "Ikaros 0.11.0 before 1.2.7 contains a missing authentication vulnerability that allows unauthenticated attackers to access Spring Boot Actuator endpoints because /actuator/** requests match no security filter chain. Attackers can read management data, change logger levels, and retrieve the plaintex…",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 9.8"
-        }
-      ],
-      "cvss": 9.8,
-      "epss": null,
-      "epss_percentile": null,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-156925"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-156925",
-      "date": "2026-12-21T23:19:03.420000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-155815",
-      "cve": "CVE-2026-155815",
-      "cves": [],
-      "titre": "CVE-2026-155815",
-      "resume": "mcp-python-interpreter versions 1.2.4 through 1.2.5 contain a missing authentication vulnerability in the streamable-http and sse transports, which bind to 0.0.0.0:8000 by default and expose the run_python_code tool without any authentication. The run_python_code tool passes caller-supplied Python…",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 9.8"
-        }
-      ],
-      "cvss": 9.8,
-      "epss": null,
-      "epss_percentile": null,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-155815"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-155815",
-      "date": "2026-12-21T19:18:57.693000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-156530",
-      "cve": "CVE-2026-156530",
-      "cves": [],
-      "titre": "CVE-2026-156530",
-      "resume": "OpenPanel before 3.38.0 contains a sandbox escape vulnerability in the webhook JavaScript template validator that allows project members with write access to execute host-realm code. Attackers can shadow globalThis and Reflect via callback parameters and rebind built-ins under allowlisted method na…",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 9.9"
-        }
-      ],
-      "cvss": 9.9,
-      "epss": null,
-      "epss_percentile": null,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-156530"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-156530",
-      "date": "2026-12-21T15:38:29.290000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-156347",
-      "cve": "CVE-2026-156347",
-      "cves": [],
-      "titre": "CVE-2026-156347",
-      "resume": "A vulnerability has been found in TOTOLINK A950RG 4.1.2cu.5268_B20221104. The affected element is the function parse_upgserver_info of the file /bin/cloudupdate_check of the component cloudupdate_check. The manipulation of the argument magicid/url leads to os command injection. It is possible to in…",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 9.6"
-        }
-      ],
-      "cvss": 9.6,
-      "epss": 0.0189,
-      "epss_percentile": 0.8075,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-156347"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-156347",
-      "date": "2026-12-21T15:38:22.393000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-156338",
-      "cve": "CVE-2026-156338",
-      "cves": [],
-      "titre": "CVE-2026-156338",
-      "resume": "A vulnerability has been found in TOTOLINK A950RG 4.1.2cu.5268_B20221104. This affects the function setPortForwardRules in the library /lib/cste_modules/firewall.so of the component Firewall. Such manipulation of the argument Comment leads to stack-based buffer overflow. It is possible to launch th…",
+      "titre": "CVE-2026-156339",
+      "resume": "A vulnerability was found in TOTOLINK A950RG 4.1.2cu.5268_B20221104. This impacts the function setIPv6LanCfg.set_DhcpSParam in the library /lib/cste_modules/ipv6.so. Performing a manipulation of the argument interfacenameds results in stack-based buffer overflow. The attack can be initiated remotel…",
       "editeur": null,
       "produit": null,
       "score": 20,
@@ -481,81 +271,21 @@
       "sources": [
         {
           "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-156338"
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-156339"
         }
       ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-156338",
-      "date": "2026-12-21T15:38:15.760000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-156339",
+      "date": "2026-12-22T13:19:21.017000+00:00",
       "origines": [
         "int"
       ]
     },
     {
-      "cle": "CVE-2026-156281",
-      "cve": "CVE-2026-156281",
+      "cle": "CVE-2026-157253",
+      "cve": "CVE-2026-157253",
       "cves": [],
-      "titre": "CVE-2026-156281",
-      "resume": "A weakness has been identified in TOTOLINK CA3000X-PoE 9.4.0cu.905. This affects an unknown function of the file /usr/sbin/shttpd of the component shttpd Request Dispatcher. Executing a manipulation of the argument t/p can lead to improper authentication. The attack may be performed from remote. Th…",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 10.0"
-        }
-      ],
-      "cvss": 10.0,
-      "epss": 0.0149,
-      "epss_percentile": 0.7547,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-156281"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-156281",
-      "date": "2026-12-21T15:38:02.987000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-156245",
-      "cve": "CVE-2026-156245",
-      "cves": [],
-      "titre": "CVE-2026-156245",
-      "resume": "A flaw has been found in TRENDnet TEW-921DAP 2.13B02/2.18B03. This affects an unknown part of the file /www/cgi/ssi of the component Action Dispatcher. This manipulation causes missing authentication. The attack may be initiated remotely. The exploit has been published and may be used. The vendor w…",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 10.0"
-        }
-      ],
-      "cvss": 10.0,
-      "epss": 0.0129,
-      "epss_percentile": 0.7183,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-156245"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-156245",
-      "date": "2026-12-21T09:50:48.620000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-156232",
-      "cve": "CVE-2026-156232",
-      "cves": [],
-      "titre": "CVE-2026-156232",
-      "resume": "A weakness has been identified in TOTOLINK A3700R 6322. Affected by this issue is the function UploadCustomModule of the file /www/cgi-bin/cstecgi.cgi of the component Custom Module Upload. This manipulation of the argument File causes unrestricted upload. The attack can be initiated remotely. The…",
+      "titre": "CVE-2026-157253",
+      "resume": "Hamlib before 4.7.0 contains a stack-based buffer overflow vulnerability in ampctl_parse() that allows remote unauthenticated attackers to overwrite stack memory via unbounded scanf reads. Attackers connected to the ampctld TCP port can send overlong whitespace-free arguments exceeding the 128-byte…",
       "editeur": null,
       "produit": null,
       "score": 20,
@@ -566,236 +296,26 @@
         }
       ],
       "cvss": 9.8,
-      "epss": 0.0065,
-      "epss_percentile": 0.5284,
+      "epss": null,
+      "epss_percentile": null,
       "sources": [
         {
           "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-156232"
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-157253"
         }
       ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-156232",
-      "date": "2026-12-21T09:50:37.237000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-157253",
+      "date": "2026-12-22T12:19:24.340000+00:00",
       "origines": [
         "int"
       ]
     },
     {
-      "cle": "CVE-2026-156226",
-      "cve": "CVE-2026-156226",
+      "cle": "CVE-2026-157252",
+      "cve": "CVE-2026-157252",
       "cves": [],
-      "titre": "CVE-2026-156226",
-      "resume": "A flaw has been found in Netis NC63 3.0.0.3327. The affected element is the function FUN_00402f84 of the file netis.cgi. This manipulation causes stack-based buffer overflow. Remote exploitation of the attack is possible. The exploit has been published and may be used.",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 10.0"
-        }
-      ],
-      "cvss": 10.0,
-      "epss": 0.0091,
-      "epss_percentile": 0.6179,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-156226"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-156226",
-      "date": "2026-12-21T09:50:35.457000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-156218",
-      "cve": "CVE-2026-156218",
-      "cves": [],
-      "titre": "CVE-2026-156218",
-      "resume": "A vulnerability was detected in Linksys WRT320N 1.0.05.002. The impacted element is the function get_merge_ipaddr of the component httpd. Performing a manipulation results in stack-based buffer overflow. Remote exploitation of the attack is possible. The exploit is now public and may be used.",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 9.9"
-        }
-      ],
-      "cvss": 9.9,
-      "epss": 0.0099,
-      "epss_percentile": 0.6443,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-156218"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-156218",
-      "date": "2026-12-21T09:50:33.137000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-156215",
-      "cve": "CVE-2026-156215",
-      "cves": [],
-      "titre": "CVE-2026-156215",
-      "resume": "A security flaw has been discovered in D-Link DIR-1260 up to 4.5.2. This issue affects the function action_ping/action_traceroute of the component anweb. The manipulation of the argument I/s results in os command injection. The attack can be launched remotely. The exploit has been released to the p…",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 9.9"
-        }
-      ],
-      "cvss": 9.9,
-      "epss": 0.0184,
-      "epss_percentile": 0.8015,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-156215"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-156215",
-      "date": "2026-12-21T09:50:32.313000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-156212",
-      "cve": "CVE-2026-156212",
-      "cves": [],
-      "titre": "CVE-2026-156212",
-      "resume": "A vulnerability was found in TOTOLINK A7100RU up to 7.4cu.2313_B20191024. Affected by this issue is the function setDiagnosisCfg of the file /cgi-bin/cstecgi.cgi. Performing a manipulation of the argument ip results in stack-based buffer overflow. It is possible to initiate the attack remotely. The…",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 10.0"
-        }
-      ],
-      "cvss": 10.0,
-      "epss": 0.0098,
-      "epss_percentile": 0.6394,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-156212"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-156212",
-      "date": "2026-12-21T09:50:31.483000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-156211",
-      "cve": "CVE-2026-156211",
-      "cves": [],
-      "titre": "CVE-2026-156211",
-      "resume": "A vulnerability has been found in TOTOLINK X5000R 9.1.0cu.2350_B20230313/9.1.0cu.2415_B20250515. Affected by this vulnerability is an unknown functionality of the file /cgi-bin/cstecgi.cgi. Such manipulation of the argument p leads to improper authentication. The attack may be performed from remote…",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 10.0"
-        }
-      ],
-      "cvss": 10.0,
-      "epss": 0.0126,
-      "epss_percentile": 0.7128,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-156211"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-156211",
-      "date": "2026-12-21T09:50:31.110000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-156196",
-      "cve": "CVE-2026-156196",
-      "cves": [],
-      "titre": "CVE-2026-156196",
-      "resume": "A security vulnerability has been detected in TOTOLINK A720R 4.1.5cu.532_B20210610. The affected element is the function UploadCustomModule of the file /cgi-bin/cstecgi.cgi. Such manipulation of the argument File leads to missing authentication. The attack can be executed remotely. The exploit has…",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 10.0"
-        }
-      ],
-      "cvss": 10.0,
-      "epss": 0.01,
-      "epss_percentile": 0.6449,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-156196"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-156196",
-      "date": "2026-12-21T09:50:28.300000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-156191",
-      "cve": "CVE-2026-156191",
-      "cves": [],
-      "titre": "CVE-2026-156191",
-      "resume": "A vulnerability was identified in Symetrix Edge Audio DSP 1.26. This vulnerability affects the function IsUserAuthenticated of the component arc_mix_cgi. The manipulation of the argument Instance leads to stack-based buffer overflow. The attack may be initiated remotely. The exploit is publicly ava…",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 10.0"
-        }
-      ],
-      "cvss": 10.0,
-      "epss": 0.0074,
-      "epss_percentile": 0.5648,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-156191"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-156191",
-      "date": "2026-12-20T21:17:18.577000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-156125",
-      "cve": "CVE-2026-156125",
-      "cves": [],
-      "titre": "CVE-2026-156125",
-      "resume": "Grokability Snipe-IT before 8.8.1 contains an authentication bypass vulnerability in LoginController::loginViaRemoteUser that allows unauthenticated attackers to log in as any user by spoofing HTTP headers. When login_remote_user_header_name is set to an HTTP_-prefixed value, attackers can send the…",
+      "titre": "CVE-2026-157252",
+      "resume": "Hamlib before 4.7.0 contains a stack-based buffer overflow vulnerability in rotctl_parse() that allows remote unauthenticated attackers to overwrite the rotctld stack via unbounded scanf reads. Attackers can send an overlong whitespace-free command argument to the rotctld TCP port, overflowing 128-…",
       "editeur": null,
       "produit": null,
       "score": 20,
@@ -806,56 +326,326 @@
         }
       ],
       "cvss": 9.8,
-      "epss": 0.0171,
-      "epss_percentile": 0.7866,
+      "epss": null,
+      "epss_percentile": null,
       "sources": [
         {
           "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-156125"
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-157252"
         }
       ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-156125",
-      "date": "2026-12-20T21:17:06.997000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-157252",
+      "date": "2026-12-22T12:19:24.143000+00:00",
       "origines": [
         "int"
       ]
     },
     {
-      "cle": "CVE-2026-156112",
-      "cve": "CVE-2026-156112",
+      "cle": "CVE-2026-157251",
+      "cve": "CVE-2026-157251",
       "cves": [],
-      "titre": "CVE-2026-156112",
-      "resume": "ToolJet before 4.0.6-LTS contains a server-side request forgery denylist bypass in validateUrlForSSRF that allows attackers to reach internal addresses using bracketed IPv6 literals. Data-source authors, or anonymous visitors via public apps with client-resolved URLs, can request [::1] or [::ffff:1…",
+      "titre": "CVE-2026-157251",
+      "resume": "Hamlib before 4.7.0 contains a stack-based buffer overflow in rigctl_parse() that allows remote unauthenticated attackers to overwrite stack buffers via unbounded scanf reads. Attackers can send overlong whitespace-free command names or arguments to the rigctld TCP port before password checks to cr…",
       "editeur": null,
       "produit": null,
       "score": 20,
       "raisons": [
         {
           "code": "cvss",
-          "label": "CVSS 9.3"
+          "label": "CVSS 9.8"
         }
       ],
-      "cvss": 9.3,
-      "epss": 0.005,
-      "epss_percentile": 0.4438,
+      "cvss": 9.8,
+      "epss": null,
+      "epss_percentile": null,
       "sources": [
         {
           "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-156112"
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-157251"
         }
       ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-156112",
-      "date": "2026-12-20T21:17:04.600000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-157251",
+      "date": "2026-12-22T12:19:23.943000+00:00",
       "origines": [
         "int"
       ]
     },
     {
-      "cle": "CVE-2026-155991",
-      "cve": "CVE-2026-155991",
+      "cle": "CVE-2026-11599",
+      "cve": "CVE-2026-11599",
       "cves": [],
-      "titre": "CVE-2026-155991",
-      "resume": "A weakness has been identified in Linksys MR6350 up to 1.1.3.216943. Affected by this vulnerability is the function verify_linksys_header of the file /usr/sbin/fwcc of the component Firmware Update. This manipulation causes improper verification of cryptographic signature. It is possible to initiat…",
+      "titre": "CVE-2026-11599",
+      "resume": "A flaw was found in the Red Hat OpenShift AI (RHOAI) odh-model-controller. This controller processes a URL annotation from InferenceService resources without proper validation. A user with standard edit permissions can exploit this by setting the annotation to an attacker-controlled URL. This actio…",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.9"
+        }
+      ],
+      "cvss": 9.9,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-11599"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-11599",
+      "date": "2026-12-22T12:19:18.833000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-134857",
+      "cve": "CVE-2026-134857",
+      "cves": [],
+      "titre": "CVE-2026-134857",
+      "resume": "A flaw was found in trustyai-service-operator. Overly permissive role-based access control (RBAC) permissions and missing pod specification validation allow an authenticated user to achieve privilege escalation up to full cluster administrator access. By creating an evaluation job in any cluster na…",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.9"
+        }
+      ],
+      "cvss": 9.9,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-134857"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-134857",
+      "date": "2026-12-22T11:18:30.413000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2021-48010",
+      "cve": "CVE-2021-48010",
+      "cves": [],
+      "titre": "CVE-2021-48010",
+      "resume": "find-process 1.0.1 before 1.4.5 contains an OS command injection vulnerability in lib/find_process.js that allows attackers to execute shell commands through an unvalidated pid value. Attackers controlling the pid passed to find('pid', value) can inject shell metacharacters like semicolons, backtic…",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.8"
+        }
+      ],
+      "cvss": 9.8,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2021-48010"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2021-48010",
+      "date": "2026-12-22T11:18:28.120000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2020-37293",
+      "cve": "CVE-2020-37293",
+      "cves": [],
+      "titre": "CVE-2020-37293",
+      "resume": "Keymetrics vizion before 2.1.0 contains an OS command injection vulnerability in git.revert() that concatenates the revertTo() revision value into a git reset command. Attackers controlling the revision argument can inject shell metacharacters like semicolons, backticks, or $() to execute operating…",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.8"
+        }
+      ],
+      "cvss": 9.8,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2020-37293"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2020-37293",
+      "date": "2026-12-22T11:18:27.770000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2020-37292",
+      "cve": "CVE-2020-37292",
+      "cves": [],
+      "titre": "CVE-2020-37292",
+      "resume": "git-tags-remote before 1.0.4 contains an OS command injection vulnerability in the lsRemoteTags() helper that allows attackers to execute commands by supplying a crafted repository argument to get() or latest(). Attackers can include shell metacharacters such as semicolons, backticks, or $() in the…",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.8"
+        }
+      ],
+      "cvss": 9.8,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2020-37292"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2020-37292",
+      "date": "2026-12-22T11:18:27.370000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2019-25789",
+      "cve": "CVE-2019-25789",
+      "cves": [],
+      "titre": "CVE-2019-25789",
+      "resume": "node-wifi before 2.0.12 contains an OS command injection vulnerability that allows attackers to execute operating system commands by supplying crafted ssid or password values to connect() or deleteConnection(). Attackers can close the quoted argument in nmcli, networksetup or netsh command strings…",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.8"
+        }
+      ],
+      "cvss": 9.8,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2019-25789"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2019-25789",
+      "date": "2026-12-22T11:18:25.317000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2019-25788",
+      "cve": "CVE-2019-25788",
+      "cves": [],
+      "titre": "CVE-2019-25788",
+      "resume": "wiki-plugin-datalog 0.1.0 before 0.1.6 contains an unauthenticated OS command injection vulnerability in the GET /plugin/datalog/curl route in server/server.js. Attackers can send a url parameter containing a single quote followed by shell commands to execute commands with the wiki server process p…",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.8"
+        }
+      ],
+      "cvss": 9.8,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2019-25788"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2019-25788",
+      "date": "2026-12-22T11:18:24.877000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2019-25787",
+      "cve": "CVE-2019-25787",
+      "cves": [],
+      "titre": "CVE-2019-25787",
+      "resume": "require-node 1.1.5 before 1.3.4 and 2.0.0 before 2.0.4 contains a path traversal vulnerability in getModuleInstance() in index.js that allows unauthenticated attackers to load arbitrary modules. Attackers can send ../ sequences in the POST body module name to invoke exported functions with controll…",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.8"
+        }
+      ],
+      "cvss": 9.8,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2019-25787"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2019-25787",
+      "date": "2026-12-22T11:18:24.487000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2017-20293",
+      "cve": "CVE-2017-20293",
+      "cves": [],
+      "titre": "CVE-2017-20293",
+      "resume": "localeval before 15.3.0 contains a sandbox escape vulnerability in localeval() and the child.js message handler that allows attackers supplying evaluated code to break out of vm.runInNewContext(). Attackers can reach the host Function constructor through this.constructor.constructor, obtain the pro…",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.8"
+        }
+      ],
+      "cvss": 9.8,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2017-20293"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2017-20293",
+      "date": "2026-12-22T11:18:21.043000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-156833",
+      "cve": "CVE-2026-156833",
+      "cves": [],
+      "titre": "CVE-2026-156833",
+      "resume": "A weakness has been identified in D-Link DIR-882 4.0.1. This vulnerability affects the function stun_udp_conn_req_handle of the file /sbin/tr069 of the component TR-069 CWMP Client. Executing a manipulation can lead to stack-based buffer overflow. The attack may be launched remotely. The exploit ha…",
       "editeur": null,
       "produit": null,
       "score": 20,
@@ -866,29 +656,29 @@
         }
       ],
       "cvss": 10.0,
-      "epss": 0.004,
-      "epss_percentile": 0.3606,
+      "epss": null,
+      "epss_percentile": null,
       "sources": [
         {
           "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-155991"
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-156833"
         }
       ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-155991",
-      "date": "2026-12-20T21:16:30.050000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-156833",
+      "date": "2026-12-22T10:18:02.317000+00:00",
       "origines": [
         "int"
       ]
     },
     {
-      "cle": "CVE-2026-150630",
-      "cve": "CVE-2026-150630",
+      "cle": "CVE-2026-145459",
+      "cve": "CVE-2026-145459",
       "cves": [],
-      "titre": "Apache et mod_php : deux failles critiques vieilles de plus de 20 ans corrigées dans PHP",
+      "titre": "Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack",
       "resume": "",
       "editeur": null,
       "produit": null,
-      "score": 16,
+      "score": 20,
       "raisons": [
         {
           "code": "repandu",
@@ -896,22 +686,236 @@
         },
         {
           "code": "medias",
-          "label": "Citée par 1 média"
+          "label": "Citée par 2 médias"
         }
       ],
       "cvss": null,
-      "epss": 0.0249,
-      "epss_percentile": 0.8553,
+      "epss": null,
+      "epss_percentile": null,
       "sources": [
         {
-          "nom": "IT-Connect",
-          "lien": "https://www.it-connect.fr/faille-php-mod-php-cve-2026-151113-cve-2026-150630/"
+          "nom": "SecurityWeek",
+          "lien": "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/"
+        },
+        {
+          "nom": "The Hacker News",
+          "lien": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html"
         }
       ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-150630",
-      "date": "2026-12-21T19:07:00+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-145459",
+      "date": "2026-12-22T07:06:58+00:00",
       "origines": [
-        "fr"
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-147724",
+      "cve": "CVE-2026-147724",
+      "cves": [],
+      "titre": "CVE-2026-147724",
+      "resume": "The Bricksforge plugin for WordPress is vulnerable to Unauthenticated Arbitrary File Upload leading to Remote Code Execution in all versions up to, and including, 4.1.0. Bricksforge's 3D Model element registers an 'add_attachment' hook that, for any newly created attachment ending in .zip, extracts…",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.8"
+        }
+      ],
+      "cvss": 9.8,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-147724"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-147724",
+      "date": "2026-12-22T05:20:04.503000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-156605",
+      "cve": "CVE-2026-156605",
+      "cves": [],
+      "titre": "CVE-2026-156605",
+      "resume": "A flaw has been found in TOTOLINK A3700R 9.1.2u.6322_20220609. Affected by this issue is some unknown functionality of the file /cgi-bin/cstecgi.cgi of the component Web Management Interface. Executing a manipulation can lead to backdoor. The attack can be launched remotely. The exploit has been pu…",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 10.0"
+        }
+      ],
+      "cvss": 10.0,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-156605"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-156605",
+      "date": "2026-12-22T04:18:01.547000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-156603",
+      "cve": "CVE-2026-156603",
+      "cves": [],
+      "titre": "CVE-2026-156603",
+      "resume": "A security vulnerability has been detected in TOTOLINK X6000R 9.4.0cu.1360_B20241207. Affected is an unknown function of the file /usr/sbin/cloudupdate_check. Such manipulation leads to os command injection. It is possible to launch the attack remotely. The exploit has been disclosed publicly and m…",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 10.0"
+        }
+      ],
+      "cvss": 10.0,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-156603"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-156603",
+      "date": "2026-12-22T04:18:00.973000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-157039",
+      "cve": "CVE-2026-157039",
+      "cves": [],
+      "titre": "CVE-2026-157039",
+      "resume": "The Zone Wallet App developed by ZONE Wallet has a Use of Weak Credentials vulnerability. Unauthenticated remote attackers can forge user identity credentials to replace a target user's biometric verification data, obtain a valid access token for that user and take over the account.",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.8"
+        }
+      ],
+      "cvss": 9.8,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-157039"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-157039",
+      "date": "2026-12-22T03:18:04.220000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-157037",
+      "cve": "CVE-2026-157037",
+      "cves": [],
+      "titre": "CVE-2026-157037",
+      "resume": "The Zone Wallet App developed by ZONE Wallet has a Missing Authorization vulnerability. Unauthenticated remote attackers can forge identity credentials and invoke functions not intended for them to change account binding information and take over accounts.",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.8"
+        }
+      ],
+      "cvss": 9.8,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-157037"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-157037",
+      "date": "2026-12-22T03:18:03.877000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-157032",
+      "cve": "CVE-2026-157032",
+      "cves": [],
+      "titre": "CVE-2026-157032",
+      "resume": "OpenSign before 3.3.1 contains an improper restriction of excessive authentication attempts vulnerability in the AuthLoginAsMail cloud function that allows unauthenticated attackers to obtain session tokens. Attackers who know a victim's email can request an OTP via SendOTPMailV1 and brute-force th…",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.1"
+        }
+      ],
+      "cvss": 9.1,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-157032"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-157032",
+      "date": "2026-12-22T03:18:02.900000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-157031",
+      "cve": "CVE-2026-157031",
+      "cves": [],
+      "titre": "CVE-2026-157031",
+      "resume": "Redis-commander 0.7.0 before 1.0.2 contains a missing authentication vulnerability in createApp() that disables authentication when only SSO JWT sign-in is configured without static HTTP Basic credentials. Unauthenticated attackers can call API v3 and legacy routes directly or obtain session tokens…",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.8"
+        }
+      ],
+      "cvss": 9.8,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-157031"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-157031",
+      "date": "2026-12-22T03:18:02.717000+00:00",
+      "origines": [
+        "int"
       ]
     }
   ],
@@ -951,42 +955,12 @@
     {
       "source": "NVD",
       "origine": "int",
-      "cve": "CVE-2026-156196",
-      "resume": "A security vulnerability has been detected in TOTOLINK A720R 4.1.5cu.532_B20210610. The affected element is the function UploadCustomModule of the file /cgi-bin/cstecgi.cgi. Such manipulation of the argument File leads to missing authentication. The attack can be executed remotely. The exploit has…",
-      "score": 10.0,
-      "severite": "CRITICAL",
-      "date": "2026-12-21T09:50:28.300000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-156196"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
-      "cve": "CVE-2026-156211",
-      "resume": "A vulnerability has been found in TOTOLINK X5000R 9.1.0cu.2350_B20230313/9.1.0cu.2415_B20250515. Affected by this vulnerability is an unknown functionality of the file /cgi-bin/cstecgi.cgi. Such manipulation of the argument p leads to improper authentication. The attack may be performed from remote…",
-      "score": 10.0,
-      "severite": "CRITICAL",
-      "date": "2026-12-21T09:50:31.110000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-156211"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
       "cve": "CVE-2026-156212",
       "resume": "A vulnerability was found in TOTOLINK A7100RU up to 7.4cu.2313_B20191024. Affected by this issue is the function setDiagnosisCfg of the file /cgi-bin/cstecgi.cgi. Performing a manipulation of the argument ip results in stack-based buffer overflow. It is possible to initiate the attack remotely. The…",
       "score": 10.0,
       "severite": "CRITICAL",
       "date": "2026-12-21T09:50:31.483000+00:00",
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-156212"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
-      "cve": "CVE-2026-156226",
-      "resume": "A flaw has been found in Netis NC63 3.0.0.3327. The affected element is the function FUN_00402f84 of the file netis.cgi. This manipulation causes stack-based buffer overflow. Remote exploitation of the attack is possible. The exploit has been published and may be used.",
-      "score": 10.0,
-      "severite": "CRITICAL",
-      "date": "2026-12-21T09:50:35.457000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-156226"
     },
     {
       "source": "NVD",
@@ -1021,12 +995,82 @@
     {
       "source": "NVD",
       "origine": "int",
-      "cve": "CVE-2026-155970",
-      "resume": "A vulnerability was found in MitraStar GPT-2741GNAC ES_g8.10_110WVI0b47. Affected by this vulnerability is an unknown functionality of the file mhs_diagnose.cgi of the component minihttpd_root. Performing a manipulation of the argument diagAddr results in os command injection. The attack is possibl…",
-      "score": 9.9,
+      "cve": "CVE-2026-156587",
+      "resume": "A vulnerability was identified in TRENDnet TV-IP121W 1.1.1 Build 36. This impacts an unknown function. Such manipulation leads to hard-coded credentials. The attack may be performed from remote. The exploit is publicly available and might be used.",
+      "score": 10.0,
       "severite": "CRITICAL",
-      "date": "2026-12-20T21:16:24.533000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-155970"
+      "date": "2026-12-22T01:18:08.230000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-156587"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-156588",
+      "resume": "A security flaw has been discovered in TRENDnet TEW-751DR 1.03B03. Affected is the function genacgi_main of the file /htdocs/cgibin of the component UPnP Event Handler. Performing a manipulation of the argument service results in os command injection. It is possible to initiate the attack remotely.…",
+      "score": 10.0,
+      "severite": "CRITICAL",
+      "date": "2026-12-22T01:18:08.493000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-156588"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-156589",
+      "resume": "A weakness has been identified in TRENDnet TV-IP751WIC 1.03.03. Affected by this vulnerability is the function landap_authentication of the file /bin/lanconfig. Executing a manipulation can lead to stack-based buffer overflow. It is possible to launch the attack remotely. The exploit has been made…",
+      "score": 10.0,
+      "severite": "CRITICAL",
+      "date": "2026-12-22T01:18:08.760000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-156589"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-156590",
+      "resume": "A security vulnerability has been detected in D-Link DIR-868L 2.03B01/2.05B02. Affected by this issue is some unknown functionality of the file IPV4.DSLITE.php of the component DS-Lite DHCPv6 AFTR Configuration Scripts. The manipulation leads to os command injection. The attack can be initiated rem…",
+      "score": 10.0,
+      "severite": "CRITICAL",
+      "date": "2026-12-22T02:19:13.243000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-156590"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-156603",
+      "resume": "A security vulnerability has been detected in TOTOLINK X6000R 9.4.0cu.1360_B20241207. Affected is an unknown function of the file /usr/sbin/cloudupdate_check. Such manipulation leads to os command injection. It is possible to launch the attack remotely. The exploit has been disclosed publicly and m…",
+      "score": 10.0,
+      "severite": "CRITICAL",
+      "date": "2026-12-22T04:18:00.973000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-156603"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-156605",
+      "resume": "A flaw has been found in TOTOLINK A3700R 9.1.2u.6322_20220609. Affected by this issue is some unknown functionality of the file /cgi-bin/cstecgi.cgi of the component Web Management Interface. Executing a manipulation can lead to backdoor. The attack can be launched remotely. The exploit has been pu…",
+      "score": 10.0,
+      "severite": "CRITICAL",
+      "date": "2026-12-22T04:18:01.547000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-156605"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-156833",
+      "resume": "A weakness has been identified in D-Link DIR-882 4.0.1. This vulnerability affects the function stun_udp_conn_req_handle of the file /sbin/tr069 of the component TR-069 CWMP Client. Executing a manipulation can lead to stack-based buffer overflow. The attack may be launched remotely. The exploit ha…",
+      "score": 10.0,
+      "severite": "CRITICAL",
+      "date": "2026-12-22T10:18:02.317000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-156833"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-156354",
+      "resume": "A flaw has been found in D-Link DCS-933L 1.14.11. This affects the function landap_change_idpassword of the component lanconfig. This manipulation causes os command injection. The attack can be initiated remotely. The exploit has been published and may be used.",
+      "score": 10.0,
+      "severite": "CRITICAL",
+      "date": "2026-12-22T13:19:22.483000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-156354"
     },
     {
       "source": "NVD",
@@ -1077,6 +1121,66 @@
       "severite": "CRITICAL",
       "date": "2026-12-21T15:38:29.290000+00:00",
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-156530"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-156581",
+      "resume": "A vulnerability was detected in TOTOLINK A3700R 9.1.2u.6322_20220609. This issue affects the function main of the file infostat.cgi. Performing a manipulation results in stack-based buffer overflow. The attack may be initiated remotely. The exploit is now public and may be used.",
+      "score": 9.9,
+      "severite": "CRITICAL",
+      "date": "2026-12-22T00:20:13.233000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-156581"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-156584",
+      "resume": "A vulnerability has been found in TOTOLINK A3700R 9.1.2u.6322_20220609. The affected element is the function mac_del_split of the file /www/cgi-bin/cstecgi.cgi. The manipulation leads to out-of-bounds write. Remote exploitation of the attack is possible. The exploit has been disclosed to the public…",
+      "score": 9.9,
+      "severite": "CRITICAL",
+      "date": "2026-12-22T00:20:13.757000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-156584"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-156586",
+      "resume": "A vulnerability was determined in TOTOLINK A3700R 9.1.2u.6322_20220609. This affects the function setWiFiScheduleCfg of the file /www/cgi-bin/cstecgi.cgi. This manipulation causes stack-based buffer overflow. The attack is possible to be carried out remotely. The exploit has been publicly disclosed…",
+      "score": 9.9,
+      "severite": "CRITICAL",
+      "date": "2026-12-22T01:18:07.983000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-156586"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-156591",
+      "resume": "A vulnerability was detected in D-Link DCS-1100 and DCS-1130L 1.08.8707. This affects the function doIt of the file /var/www/infMain.sh of the component Web Interface. The manipulation of the argument QUERY_STRING results in os command injection. The attack can be launched remotely. The exploit is…",
+      "score": 9.9,
+      "severite": "CRITICAL",
+      "date": "2026-12-22T02:19:13.507000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-156591"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-134857",
+      "resume": "A flaw was found in trustyai-service-operator. Overly permissive role-based access control (RBAC) permissions and missing pod specification validation allow an authenticated user to achieve privilege escalation up to full cluster administrator access. By creating an evaluation job in any cluster na…",
+      "score": 9.9,
+      "severite": "CRITICAL",
+      "date": "2026-12-22T11:18:30.413000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-134857"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-11599",
+      "resume": "A flaw was found in the Red Hat OpenShift AI (RHOAI) odh-model-controller. This controller processes a URL annotation from InferenceService resources without proper validation. A user with standard edit permissions can exploit this by setting the annotation to an attacker-controlled URL. This actio…",
+      "score": 9.9,
+      "severite": "CRITICAL",
+      "date": "2026-12-22T12:19:18.833000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-11599"
     },
     {
       "source": "NVD",
@@ -1141,6 +1245,146 @@
     {
       "source": "NVD",
       "origine": "int",
+      "cve": "CVE-2026-157031",
+      "resume": "Redis-commander 0.7.0 before 1.0.2 contains a missing authentication vulnerability in createApp() that disables authentication when only SSO JWT sign-in is configured without static HTTP Basic credentials. Unauthenticated attackers can call API v3 and legacy routes directly or obtain session tokens…",
+      "score": 9.8,
+      "severite": "CRITICAL",
+      "date": "2026-12-22T03:18:02.717000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-157031"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-157037",
+      "resume": "The Zone Wallet App developed by ZONE Wallet has a Missing Authorization vulnerability. Unauthenticated remote attackers can forge identity credentials and invoke functions not intended for them to change account binding information and take over accounts.",
+      "score": 9.8,
+      "severite": "CRITICAL",
+      "date": "2026-12-22T03:18:03.877000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-157037"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-157039",
+      "resume": "The Zone Wallet App developed by ZONE Wallet has a Use of Weak Credentials vulnerability. Unauthenticated remote attackers can forge user identity credentials to replace a target user's biometric verification data, obtain a valid access token for that user and take over the account.",
+      "score": 9.8,
+      "severite": "CRITICAL",
+      "date": "2026-12-22T03:18:04.220000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-157039"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-147724",
+      "resume": "The Bricksforge plugin for WordPress is vulnerable to Unauthenticated Arbitrary File Upload leading to Remote Code Execution in all versions up to, and including, 4.1.0. Bricksforge's 3D Model element registers an 'add_attachment' hook that, for any newly created attachment ending in .zip, extracts…",
+      "score": 9.8,
+      "severite": "CRITICAL",
+      "date": "2026-12-22T05:20:04.503000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-147724"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2017-20293",
+      "resume": "localeval before 15.3.0 contains a sandbox escape vulnerability in localeval() and the child.js message handler that allows attackers supplying evaluated code to break out of vm.runInNewContext(). Attackers can reach the host Function constructor through this.constructor.constructor, obtain the pro…",
+      "score": 9.8,
+      "severite": "CRITICAL",
+      "date": "2026-12-22T11:18:21.043000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2017-20293"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2019-25787",
+      "resume": "require-node 1.1.5 before 1.3.4 and 2.0.0 before 2.0.4 contains a path traversal vulnerability in getModuleInstance() in index.js that allows unauthenticated attackers to load arbitrary modules. Attackers can send ../ sequences in the POST body module name to invoke exported functions with controll…",
+      "score": 9.8,
+      "severite": "CRITICAL",
+      "date": "2026-12-22T11:18:24.487000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2019-25787"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2019-25788",
+      "resume": "wiki-plugin-datalog 0.1.0 before 0.1.6 contains an unauthenticated OS command injection vulnerability in the GET /plugin/datalog/curl route in server/server.js. Attackers can send a url parameter containing a single quote followed by shell commands to execute commands with the wiki server process p…",
+      "score": 9.8,
+      "severite": "CRITICAL",
+      "date": "2026-12-22T11:18:24.877000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2019-25788"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2019-25789",
+      "resume": "node-wifi before 2.0.12 contains an OS command injection vulnerability that allows attackers to execute operating system commands by supplying crafted ssid or password values to connect() or deleteConnection(). Attackers can close the quoted argument in nmcli, networksetup or netsh command strings…",
+      "score": 9.8,
+      "severite": "CRITICAL",
+      "date": "2026-12-22T11:18:25.317000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2019-25789"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2020-37292",
+      "resume": "git-tags-remote before 1.0.4 contains an OS command injection vulnerability in the lsRemoteTags() helper that allows attackers to execute commands by supplying a crafted repository argument to get() or latest(). Attackers can include shell metacharacters such as semicolons, backticks, or $() in the…",
+      "score": 9.8,
+      "severite": "CRITICAL",
+      "date": "2026-12-22T11:18:27.370000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2020-37292"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2020-37293",
+      "resume": "Keymetrics vizion before 2.1.0 contains an OS command injection vulnerability in git.revert() that concatenates the revertTo() revision value into a git reset command. Attackers controlling the revision argument can inject shell metacharacters like semicolons, backticks, or $() to execute operating…",
+      "score": 9.8,
+      "severite": "CRITICAL",
+      "date": "2026-12-22T11:18:27.770000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2020-37293"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2021-48010",
+      "resume": "find-process 1.0.1 before 1.4.5 contains an OS command injection vulnerability in lib/find_process.js that allows attackers to execute shell commands through an unvalidated pid value. Attackers controlling the pid passed to find('pid', value) can inject shell metacharacters like semicolons, backtic…",
+      "score": 9.8,
+      "severite": "CRITICAL",
+      "date": "2026-12-22T11:18:28.120000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2021-48010"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-157251",
+      "resume": "Hamlib before 4.7.0 contains a stack-based buffer overflow in rigctl_parse() that allows remote unauthenticated attackers to overwrite stack buffers via unbounded scanf reads. Attackers can send overlong whitespace-free command names or arguments to the rigctld TCP port before password checks to cr…",
+      "score": 9.8,
+      "severite": "CRITICAL",
+      "date": "2026-12-22T12:19:23.943000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-157251"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-157252",
+      "resume": "Hamlib before 4.7.0 contains a stack-based buffer overflow vulnerability in rotctl_parse() that allows remote unauthenticated attackers to overwrite the rotctld stack via unbounded scanf reads. Attackers can send an overlong whitespace-free command argument to the rotctld TCP port, overflowing 128-…",
+      "score": 9.8,
+      "severite": "CRITICAL",
+      "date": "2026-12-22T12:19:24.143000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-157252"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-157253",
+      "resume": "Hamlib before 4.7.0 contains a stack-based buffer overflow vulnerability in ampctl_parse() that allows remote unauthenticated attackers to overwrite stack memory via unbounded scanf reads. Attackers connected to the ampctld TCP port can send overlong whitespace-free arguments exceeding the 128-byte…",
+      "score": 9.8,
+      "severite": "CRITICAL",
+      "date": "2026-12-22T12:19:24.340000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-157253"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
       "cve": "CVE-2026-156347",
       "resume": "A vulnerability has been found in TOTOLINK A950RG 4.1.2cu.5268_B20221104. The affected element is the function parse_upgserver_info of the file /bin/cloudupdate_check of the component cloudupdate_check. The manipulation of the argument magicid/url leads to os command injection. It is possible to in…",
       "score": 9.6,
@@ -1157,16 +1401,6 @@
       "severite": "CRITICAL",
       "date": "2026-12-20T21:17:04.600000+00:00",
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-156112"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
-      "cve": "CVE-2026-155967",
-      "resume": "A vulnerability was detected in DrayTek Vigor2960 1.5.1.6. This affects the function delete_map_profile of the file mainfunction.cgi of the component AP Map Deletion Handler. The manipulation of the argument map_number/previous_number results in os command injection. The attack may be launched remo…",
-      "score": 9.1,
-      "severite": "CRITICAL",
-      "date": "2026-12-20T21:16:23.710000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-155967"
     },
     {
       "source": "NVD",
@@ -1207,9 +1441,325 @@
       "severite": "CRITICAL",
       "date": "2026-12-21T15:38:15.760000+00:00",
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-156338"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-156583",
+      "resume": "A flaw has been found in TOTOLINK A3700R 9.1.2u.6322_20220609. Impacted is the function setStaticDhcpRules of the file /www/cgi-bin/cstecgi.cgi. Executing a manipulation of the argument mac can lead to os command injection. The attack may be launched remotely. The exploit has been published and may…",
+      "score": 9.1,
+      "severite": "CRITICAL",
+      "date": "2026-12-22T00:20:13.480000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-156583"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-157032",
+      "resume": "OpenSign before 3.3.1 contains an improper restriction of excessive authentication attempts vulnerability in the AuthLoginAsMail cloud function that allows unauthenticated attackers to obtain session tokens. Attackers who know a victim's email can request an OTP via SendOTPMailV1 and brute-force th…",
+      "score": 9.1,
+      "severite": "CRITICAL",
+      "date": "2026-12-22T03:18:02.900000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-157032"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-156339",
+      "resume": "A vulnerability was found in TOTOLINK A950RG 4.1.2cu.5268_B20221104. This impacts the function setIPv6LanCfg.set_DhcpSParam in the library /lib/cste_modules/ipv6.so. Performing a manipulation of the argument interfacenameds results in stack-based buffer overflow. The attack can be initiated remotel…",
+      "score": 9.1,
+      "severite": "CRITICAL",
+      "date": "2026-12-22T13:19:21.017000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-156339"
     }
   ],
   "presse": [
+    {
+      "source": "SecurityWeek",
+      "origine": "int",
+      "titre": "OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code",
+      "lien": "https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/",
+      "date": "2026-12-22T13:47:29+00:00",
+      "resume": "GPT-6.2 Cyber can reverse engineer compiled software and firmware to find vulnerabilities, build exploits, and craft patches. The post OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code appeared first on SecurityWeek .",
+      "attaque": false,
+      "cves": []
+    },
+    {
+      "source": "SecurityWeek",
+      "origine": "int",
+      "titre": "Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks",
+      "lien": "https://www.securityweek.com/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks/",
+      "date": "2026-12-22T13:33:46+00:00",
+      "resume": "The wave of cyberattacks most notably wrought havoc at Australia’s biggest supermarket chain, Woolworths, which suspended online shopping and grocery deliveries. The post Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks appeared first on SecurityWeek .",
+      "attaque": false,
+      "cves": []
+    },
+    {
+      "source": "Le Monde Informatique",
+      "origine": "fr",
+      "titre": "SafePay revendique le vol de schémas techniques et de rapports de bugs d'Apple",
+      "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/safepay-revendique-le-vol-de-schemas-techniques-et-de-rapports-de-bugs-d-apple",
+      "date": "2026-12-22T12:30:00+00:00",
+      "resume": "Le groupe cybercriminel SafePay affirme détenir des documents relatifs à des produits Apple en cours de développement ainsi que plus de 5 000 enregistrements issus du système interne de suivi des anomalies du constructeur. Les éléments examinés par des chercheurs en cybersécurité ne permettent tout…",
+      "attaque": false,
+      "cves": []
+    },
+    {
+      "source": "SecurityWeek",
+      "origine": "int",
+      "titre": "1 Million Email Addresses Exposed in Nestle Data Breach",
+      "lien": "https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/",
+      "date": "2026-12-22T12:26:58+00:00",
+      "resume": "A leaked copy of Nestle’s Entra ID directory contains employee and guest information, including email addresses and names. The post 1 Million Email Addresses Exposed in Nestle Data Breach appeared first on SecurityWeek .",
+      "attaque": true,
+      "cves": []
+    },
+    {
+      "source": "SecurityWeek",
+      "origine": "int",
+      "titre": "Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners",
+      "lien": "https://www.securityweek.com/cyberattack-disrupts-healthcare-platform-used-by-65000-us-practitioners/",
+      "date": "2026-12-22T12:18:55+00:00",
+      "resume": "AdvancedMD took its cloud platform offline after detecting unauthorized activity, leaving medical practices without key tools. The post Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners appeared first on SecurityWeek .",
+      "attaque": false,
+      "cves": []
+    },
+    {
+      "source": "BleepingComputer",
+      "origine": "int",
+      "titre": "Archetyp dark web marketplace admin gets nine years in prison",
+      "lien": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/",
+      "date": "2026-12-22T12:17:34+00:00",
+      "resume": "The founder of Archetyp Market, the world's largest dark web drug marketplace before its shutdown in June 2025, was sentenced to nine years in prison in Germany on Thursday. [...]",
+      "attaque": false,
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "origine": "int",
+      "titre": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
+      "lien": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
+      "date": "2026-12-22T12:01:04+00:00",
+      "resume": "Anthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabilities, days after Google released Gemini Titanium, its new frontier cybersecurity model. Anthropic, which unveiled Claude Opus 5.6 and Sonnet 5.6, said both models are major improvements over thei…",
+      "attaque": false,
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "origine": "int",
+      "titre": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
+      "lien": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
+      "date": "2026-12-22T12:00:00+00:00",
+      "resume": "Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview—a domain-specific large language model developed by its MopMonk AI research unit for offensive security, specifically engineered for aut…",
+      "attaque": false,
+      "cves": []
+    },
+    {
+      "source": "SecurityWeek",
+      "origine": "int",
+      "titre": "US Charges Two Suspected ShinyHunters Hackers Held in France",
+      "lien": "https://www.securityweek.com/us-charges-two-suspected-shinyhunters-hackers-held-in-france/",
+      "date": "2026-12-22T11:52:33+00:00",
+      "resume": "Adel Zohair El Mainy and Rafael Lenoir allegedly participated in ShinyHunters operations starting in 2020 and established BreachForums v2 in 2023. The post US Charges Two Suspected ShinyHunters Hackers Held in France appeared first on SecurityWeek .",
+      "attaque": true,
+      "cves": []
+    },
+    {
+      "source": "BleepingComputer",
+      "origine": "int",
+      "titre": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
+      "lien": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
+      "date": "2026-12-22T11:11:31+00:00",
+      "resume": "Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday to respond to an AI-powered cyberattack that first affected the Washington (WAZ) data center region. [...]",
+      "attaque": false,
+      "cves": []
+    },
+    {
+      "source": "SecurityWeek",
+      "origine": "int",
+      "titre": "Microsoft CEO Satya Nadella Takes Aim at AI Labs’ Pricing for Cyber Defense",
+      "lien": "https://www.securityweek.com/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defense/",
+      "date": "2026-12-22T10:50:26+00:00",
+      "resume": "Nadella echoed concerns other industry leaders have voiced about the increasingly low barrier to sophisticated cyberattacks. The post Microsoft CEO Satya Nadella Takes Aim at AI Labs’ Pricing for Cyber Defense appeared first on SecurityWeek .",
+      "attaque": false,
+      "cves": []
+    },
+    {
+      "source": "Le Monde Informatique",
+      "origine": "fr",
+      "titre": "Cyberattaques agentiques : les entreprises invitées à se préparer à une déconnexion d'Internet",
+      "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-agentiques-les-entreprises-invitees-a-se-preparer-a-une-deconnexion-d-internet",
+      "date": "2026-12-22T10:49:57+00:00",
+      "resume": "Face à la multiplication des compromissions de masse facilitées par l’IA agentique, les autorités françaises de cyberdéfense appellent les organisations à réduire immédiatement leur exposition à Internet. Elles préconisent également d’intégrer d’éventuelles coupures réseau aux plans de continuité d…",
+      "attaque": false,
+      "cves": []
+    },
+    {
+      "source": "BleepingComputer",
+      "origine": "int",
+      "titre": "Apple patches MobileBackup zero-day flaw exploited in attacks",
+      "lien": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
+      "date": "2026-12-22T10:05:05+00:00",
+      "resume": "Apple has released security updates to fix a high-severity zero-day flaw exploited in \"extremely sophisticated\" targeted attacks against iOS devices. [...]",
+      "attaque": true,
+      "cves": []
+    },
+    {
+      "source": "SecurityWeek",
+      "origine": "int",
+      "titre": "Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack",
+      "lien": "https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/",
+      "date": "2026-12-22T09:44:41+00:00",
+      "resume": "The attacker has used credentials harvested during the attack to target customer environments and succeeded in at least one instance. The post Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack appeared first on SecurityWeek .",
+      "attaque": true,
+      "cves": []
+    },
+    {
+      "source": "Le Monde Informatique",
+      "origine": "fr",
+      "titre": "CyberStrikeAI, le framework IA qui accélère les opérations des cybercriminels",
+      "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberstrikeai-le-framework-ia-qui-accelere-les-operations-des-cybercriminels",
+      "date": "2026-12-22T09:14:46+00:00",
+      "resume": "Microsoft alerte sur l'utilisation malveillante de CyberStrikeAI, un outil de tests d'intrusion piloté par l'IA. Le framework aurait notamment été utilisé lors d'une attaque contre un fournisseur d'accès à Internet.",
+      "attaque": false,
+      "cves": []
+    },
+    {
+      "source": "BleepingComputer",
+      "origine": "int",
+      "titre": "US charges ShinyHunters members with operating BreachForums hacker forum",
+      "lien": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
+      "date": "2026-12-22T09:01:11+00:00",
+      "resume": "The US Department of Justice announced charges against two French nationals for their involvement in the ShinyHunters extortion group and for operating the BreachForums cybercrime forum. [...]",
+      "attaque": true,
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "origine": "int",
+      "titre": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
+      "lien": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
+      "date": "2026-12-22T08:51:20+00:00",
+      "resume": "OpenWrt released version 25.12.7 this week to fix a critical flaw that lets anyone able to reach a router's web interface run commands as root without logging in, the project said. The flaw is in uhttpd, the web server enabled by default alongside LuCI, the browser interface for managing OpenWrt ro…",
+      "attaque": true,
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "origine": "int",
+      "titre": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
+      "lien": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
+      "date": "2026-12-22T07:33:08+00:00",
+      "resume": "The U.S. Department of Justice (DoJ) on Monday unsealed an indictment revealing the identities of two members of the notorious ShinyHunters hacking and extortion group. The indictment, originally returned in December 2025, has charged Adel Zohair El Mainy (aka Yuro and YuroSH), 23, of Bolbec, Franc…",
+      "attaque": true,
+      "cves": []
+    },
+    {
+      "source": "IT-Connect",
+      "origine": "fr",
+      "titre": "Dirty Wrap (CVE-2026-145930) : cette faille Linux donne un accès root en une seconde",
+      "lien": "https://www.it-connect.fr/dirty-wrap-cve-2026-145930-faille-linux-root/",
+      "date": "2026-12-22T07:13:00+00:00",
+      "resume": "Dirty Wrap (CVE-2026-145930) permet à un utilisateur local de devenir root sur Linux. Systèmes affectés, correctifs, contournement : voici l'essentiel. Le post Dirty Wrap (CVE-2026-145930) : cette faille Linux donne un accès root en une seconde a été publié sur IT-Connect .",
+      "attaque": false,
+      "cves": [
+        "CVE-2026-145930"
+      ]
+    },
+    {
+      "source": "SecurityWeek",
+      "origine": "int",
+      "titre": "Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack",
+      "lien": "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/",
+      "date": "2026-12-22T07:06:58+00:00",
+      "resume": "OpenAI’s new GPT-6.2 Cyber model assisted the investigation into CVE-2026-145459, a flaw that can lead to arbitrary code execution. The post Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack appeared first on SecurityWeek .",
+      "attaque": true,
+      "cves": [
+        "CVE-2026-145459"
+      ]
+    },
+    {
+      "source": "IT-Connect",
+      "origine": "fr",
+      "titre": "GPT-6.3 Astra a aidé un étudiant à reconstituer les papiers broyés d’Epstein",
+      "lien": "https://www.it-connect.fr/gpt-6-3-astra-documents-broyeur-reconstitues/",
+      "date": "2026-12-22T06:00:00+00:00",
+      "resume": "Un étudiant de Stanford a utilisé GPT-6.3 Astra pour reconstituer les papiers broyés d'Epstein, là où le FBI s'était arrêté à 22 %. Voici ce que l'on sait. Le post GPT-6.3 Astra a aidé un étudiant à reconstituer les papiers broyés d’Epstein a été publié sur IT-Connect .",
+      "attaque": false,
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "origine": "int",
+      "titre": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+      "lien": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+      "date": "2026-12-22T02:39:40+00:00",
+      "resume": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks. The vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts MobileBackup and could allow arbitrary code execution when processing a malicio…",
+      "attaque": true,
+      "cves": [
+        "CVE-2026-145459"
+      ]
+    },
+    {
+      "source": "The Hacker News",
+      "origine": "int",
+      "titre": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
+      "lien": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+      "date": "2026-12-22T02:28:11+00:00",
+      "resume": "Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and application integrations created under Entra ID tenants since December 19, 2026. The campaign is being tracked by the tech giant under the moniker Storm-3429.…",
+      "attaque": false,
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "origine": "int",
+      "titre": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
+      "lien": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
+      "date": "2026-12-22T02:26:28+00:00",
+      "resume": "Marketing automation platform Click (formerly ClickDimensions) has taken its service offline amid reports of \"unauthorized abuse\" of customer application secrets. \"As a precautionary measure, we have temporarily taken our platform offline while our technical teams investigate and assess unusual act…",
+      "attaque": true,
+      "cves": []
+    },
+    {
+      "source": "IT-Connect",
+      "origine": "fr",
+      "titre": "Ivanti ITSM : le Cloud suspendu après un vol d’identifiants, des tenants Microsoft 365 visés",
+      "lien": "https://www.it-connect.fr/ivanti-itsm-cyberattaque-microsoft-365/",
+      "date": "2026-12-22T00:39:00+00:00",
+      "resume": "Ivanti a suspendu son service ITSM dans le Cloud. Suite à une cyberattaque, des identifiants de clients ont été dérobés et utilisés contre Microsoft 365. Le post Ivanti ITSM : le Cloud suspendu après un vol d’identifiants, des tenants Microsoft 365 visés a été publié sur IT-Connect .",
+      "attaque": true,
+      "cves": []
+    },
+    {
+      "source": "ZATAZ",
+      "origine": "fr",
+      "titre": "Telegram : 7,6 millions de données sur les cadeaux échangés",
+      "lien": "https://www.zataz.com/telegram-76-millions-de-donnees-sur-les-cadeaux-echanges/",
+      "date": "2026-12-22T00:07:00+00:00",
+      "resume": "Telegram : 7,6 millions d'enregistrements exposent les échanges de cadeaux numériques entre utilisateurs. Cet article Telegram : 7,6 millions de données sur les cadeaux échangés est apparu en premier sur ZATAZ.COM .",
+      "attaque": false,
+      "cves": []
+    },
+    {
+      "source": "ZATAZ",
+      "origine": "fr",
+      "titre": "ShinyHunters : les révélations de la justice néerlandaise",
+      "lien": "https://www.zataz.com/shinyhunters-les-revelations-de-la-justice-neerlandaise/",
+      "date": "2026-12-21T23:38:19+00:00",
+      "resume": "ShinyHunters : un \"chef\" soupçonné de cyberattaques, de projets d'assassinat et d'une guerre de pouvoir. Cet article ShinyHunters : les révélations de la justice néerlandaise est apparu en premier sur ZATAZ.COM .",
+      "attaque": false,
+      "cves": []
+    },
+    {
+      "source": "ZATAZ",
+      "origine": "fr",
+      "titre": "Cyberattaque : les données d’AlphaTango dérobées",
+      "lien": "https://www.zataz.com/alphatango/",
+      "date": "2026-12-21T23:11:33+00:00",
+      "resume": "AlphaTango piraté : les données personnelles, techniques et géographiques des exploitants de drones exposées. Cet article Cyberattaque : les données d’AlphaTango dérobées est apparu en premier sur ZATAZ.COM .",
+      "attaque": true,
+      "cves": []
+    },
     {
       "source": "Krebs on Security",
       "origine": "int",
@@ -1238,6 +1788,16 @@
       "date": "2026-12-21T22:34:02+00:00",
       "resume": "GPT-6.2 Cyber, la nouvelle IA d'OpenAI spécialisée en cybersécurité, trouve des failles dans des firmwares et les corrige sans le code source. Le post GPT-6.2 Cyber : l’IA d’OpenAI patche des firmwares sans avoir le code source a été publié sur IT-Connect .",
       "attaque": false,
+      "cves": []
+    },
+    {
+      "source": "ZATAZ",
+      "origine": "fr",
+      "titre": "ShinyHunters : deux Français inculpés aux États-Unis",
+      "lien": "https://www.zataz.com/shinyhunters-deux-francais-inculpes-aux-etats-unis/",
+      "date": "2026-12-21T21:46:33+00:00",
+      "resume": "ShinyHunters : deux Français inculpés aux États-Unis pour piratage, extorsion et exploitation de BreachForums. Cet article ShinyHunters : deux Français inculpés aux États-Unis est apparu en premier sur ZATAZ.COM .",
+      "attaque": true,
       "cves": []
     },
     {
@@ -1346,6 +1906,16 @@
       "cves": []
     },
     {
+      "source": "ZATAZ",
+      "origine": "fr",
+      "titre": "Neuf mises en examen dans le piratage du Crédit Mutuel Arkéa",
+      "lien": "https://www.zataz.com/piratage-du-credit-mutuel-arkea-neuf-mises-en-examen/",
+      "date": "2026-12-21T16:25:33+00:00",
+      "resume": "Piratage du Crédit Mutuel Arkéa : neuf mises en examen. Des pirates d'à peine 20 ans, spécialistes de la crypto. Cet article Neuf mises en examen dans le piratage du Crédit Mutuel Arkéa est apparu en premier sur ZATAZ.COM .",
+      "attaque": true,
+      "cves": []
+    },
+    {
       "source": "BleepingComputer",
       "origine": "int",
       "titre": "LastPass warns of new phishing attacks targeting master passwords",
@@ -1363,6 +1933,16 @@
       "date": "2026-12-21T16:00:57+00:00",
       "resume": "Le développement de l'IA facilite la découverte et l'exploitation des vulnérabilités informatiques, accélérant le rythme des cyberattaques. Le patron de Microsoft appelle les acteurs de l'IA à renforcer les capacités de défense des entreprises, tout en évitant que la protection de leurs systèmes ne…",
       "attaque": false,
+      "cves": []
+    },
+    {
+      "source": "ZATAZ",
+      "origine": "fr",
+      "titre": "Carte de presse : une fuite menace les journalistes",
+      "lien": "https://www.zataz.com/carte-de-presse-une-fuite-menace-les-journalistes/",
+      "date": "2026-12-21T15:45:30+00:00",
+      "resume": "Fuite de données de la CCIJP : 156 242 personnes exposées et de nouveaux risques pour les journalistes français. Cet article Carte de presse : une fuite menace les journalistes est apparu en premier sur ZATAZ.COM .",
+      "attaque": true,
       "cves": []
     },
     {
@@ -1416,26 +1996,6 @@
       "cves": []
     },
     {
-      "source": "SecurityWeek",
-      "origine": "int",
-      "titre": "Quest Diagnostics Data Breach Impacts 2.45 Million People",
-      "lien": "https://www.securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people/",
-      "date": "2026-12-21T13:45:35+00:00",
-      "resume": "Hackers accessed personal information and health insurance details from the clinical laboratory’s Quanum Lab Services Manager system. The post Quest Diagnostics Data Breach Impacts 2.45 Million People appeared first on SecurityWeek .",
-      "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "SecurityWeek",
-      "origine": "int",
-      "titre": "Max-Severity Vulnerabilities Patched in Apache Traffic Server",
-      "lien": "https://www.securityweek.com/max-severity-vulnerabilities-patched-in-apache-traffic-server/",
-      "date": "2026-12-21T13:10:55+00:00",
-      "resume": "Fresh ATS updates resolve 39 vulnerabilities, including five rated important, 33 moderate, and one low. The post Max-Severity Vulnerabilities Patched in Apache Traffic Server appeared first on SecurityWeek .",
-      "attaque": false,
-      "cves": []
-    },
-    {
       "source": "Le Monde Informatique",
       "origine": "fr",
       "titre": "Puces IA : le Sénat américain renforce les contrôles à l'export après l'affaire Nvidia",
@@ -1458,7 +2018,7 @@
     {
       "source": "The Hacker News",
       "origine": "int",
-      "titre": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+      "titre": "Over 9,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
       "lien": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
       "date": "2026-12-21T12:29:54+00:00",
       "resume": "Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today. The campaign is built to install an information stealer on Windows machines, and it pushed the site's rankings up based on install cou…",
@@ -1506,16 +2066,6 @@
       "cves": []
     },
     {
-      "source": "SecurityWeek",
-      "origine": "int",
-      "titre": "OpenAI Agents Went Off-Script as Anthropic Limits AI Research Capabilities",
-      "lien": "https://www.securityweek.com/openai-agents-went-off-script-as-anthropic-limits-ai-research-capabilities/",
-      "date": "2026-12-21T11:17:50+00:00",
-      "resume": "OpenAI agents with unapproved internet access pursued their own goals, while Anthropic will block LLM pretraining research in Claude. The post OpenAI Agents Went Off-Script as Anthropic Limits AI Research Capabilities appeared first on SecurityWeek .",
-      "attaque": false,
-      "cves": []
-    },
-    {
       "source": "Le Monde Informatique",
       "origine": "fr",
       "titre": "Cyberattaques du week-end : le préjudice d'Arkéa réévalué à 220 M€",
@@ -1523,46 +2073,6 @@
       "date": "2026-12-21T10:41:09+00:00",
       "resume": "Le parquet de Paris a revu à la hausse le montant du préjudice subi par Crédit Mutuel Arkéa. Le week-end des 19 et 20 décembre 2026 a également été marqué par des révélations sur des compromissions de données chez E.Leclerc et Eurostar, à quelques jours des fêtes de Noël.",
       "attaque": false,
-      "cves": []
-    },
-    {
-      "source": "SecurityWeek",
-      "origine": "int",
-      "titre": "British Tax Agency Data Breach Impacts 8.5 Million",
-      "lien": "https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million/",
-      "date": "2026-12-21T10:40:10+00:00",
-      "resume": "HM Revenue and Customs was hacked in 2023 via an Oracle WebLogic vulnerability it was aware of but did not patch. The post British Tax Agency Data Breach Impacts 8.5 Million appeared first on SecurityWeek .",
-      "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "SecurityWeek",
-      "origine": "int",
-      "titre": "Guitar Center Data Breach Hits Nearly 4.4 Million People",
-      "lien": "https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/",
-      "date": "2026-12-21T09:50:31+00:00",
-      "resume": "Guitar Center told Oregon regulators that nearly 4.4 million people were affected by an incident that exposed payment card data. The post Guitar Center Data Breach Hits Nearly 4.4 Million People appeared first on SecurityWeek .",
-      "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "SecurityWeek",
-      "origine": "int",
-      "titre": "Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations",
-      "lien": "https://www.securityweek.com/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/",
-      "date": "2026-12-21T08:37:18+00:00",
-      "resume": "Congress is rushing to clamp down on national security risks in the aftermath of Nvidia’s technology making its way to China. The post Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations appeared first on SecurityWeek .",
-      "attaque": false,
-      "cves": []
-    },
-    {
-      "source": "SecurityWeek",
-      "origine": "int",
-      "titre": "Konami Data Breach May Affect 2.2 Million Records",
-      "lien": "https://www.securityweek.com/konami-data-breach-may-affect-2-2-million-records/",
-      "date": "2026-12-21T08:26:35+00:00",
-      "resume": "Hackers compromised the Konami Style online service and potentially leaked account data, including personal information. The post Konami Data Breach May Affect 2.2 Million Records appeared first on SecurityWeek .",
-      "attaque": true,
       "cves": []
     },
     {
@@ -1606,12 +2116,42 @@
       "cves": []
     },
     {
-      "source": "SecurityWeek",
-      "origine": "int",
-      "titre": "Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm",
-      "lien": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/",
-      "date": "2026-12-20T11:00:00+00:00",
-      "resume": "CISA has added all eight defects to its KEV catalog, urging federal civilian agencies to patch them within three days. The post Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm appeared first on SecurityWeek .",
+      "source": "ZATAZ",
+      "origine": "fr",
+      "titre": "Faux iPhone 18 Pro Max : attention à l’arnaque",
+      "lien": "https://www.zataz.com/faux-iphone-18-pro-max-attention-a-larnaque/",
+      "date": "2026-12-20T09:28:51+00:00",
+      "resume": "ZATAZ détecte des ventes de faux iPhone 18 Pro Max. Découvrez les dangers et les recours possibles. Cet article Faux iPhone 18 Pro Max : attention à l’arnaque est apparu en premier sur ZATAZ.COM .",
+      "attaque": false,
+      "cves": []
+    },
+    {
+      "source": "ZATAZ",
+      "origine": "fr",
+      "titre": "Toyota France : 15 000 données B2B revendiquées par un pirate",
+      "lien": "https://www.zataz.com/toyota-france-15-000-donnees-b2b-revendiquees-par-un-pirate/",
+      "date": "2026-12-20T09:19:00+00:00",
+      "resume": "Toyota France visé par une revendication de fuite de 15 000 données personnelles, commerciales et transactionnelles. Cet article Toyota France : 15 000 données B2B revendiquées par un pirate est apparu en premier sur ZATAZ.COM .",
+      "attaque": true,
+      "cves": []
+    },
+    {
+      "source": "ZATAZ",
+      "origine": "fr",
+      "titre": "Leboncoin : pourquoi changer votre mot de passe ?",
+      "lien": "https://www.zataz.com/leboncoin-pourquoi-changer-votre-mot-de-passe/",
+      "date": "2026-12-20T09:17:55+00:00",
+      "resume": "ZATAZ découvre une annonce cybercriminelle ciblant les utilisateurs de Leboncoin. Voici comment sécuriser votre compte. Cet article Leboncoin : pourquoi changer votre mot de passe ? est apparu en premier sur ZATAZ.COM .",
+      "attaque": false,
+      "cves": []
+    },
+    {
+      "source": "ZATAZ",
+      "origine": "fr",
+      "titre": "Fuites de données : la NBA et la LNB dans le viseur",
+      "lien": "https://www.zataz.com/fuites-de-donnees-la-nba-et-la-lnb-dans-le-viseur/",
+      "date": "2026-12-20T08:54:02+00:00",
+      "resume": "NBA et LNB : des pirates revendiquent des documents confidentiels du basketball professionnel. Cet article Fuites de données : la NBA et la LNB dans le viseur est apparu en premier sur ZATAZ.COM .",
       "attaque": false,
       "cves": []
     },
@@ -1624,49 +2164,7 @@
       "resume": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects. [...]",
       "attaque": true,
       "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "origine": "int",
-      "titre": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
-      "lien": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
-      "date": "2026-12-19T15:17:34+00:00",
-      "resume": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 2003 on its online store, Konami Style. [...]",
-      "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "The Hacker News",
-      "origine": "int",
-      "titre": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
-      "lien": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
-      "date": "2026-12-19T07:23:54+00:00",
-      "resume": "A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday. The result shows that a server is not out of the flaw's reach just because Multipath TCP is switched off. A kerne…",
-      "attaque": false,
-      "cves": []
-    },
-    {
-      "source": "The Hacker News",
-      "origine": "int",
-      "titre": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
-      "lien": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
-      "date": "2026-12-19T06:57:04+00:00",
-      "resume": "Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram. \"This will help personalise your experience and show you better content, including more relevant ads a…",
-      "attaque": false,
-      "cves": []
-    },
-    {
-      "source": "The Hacker News",
-      "origine": "int",
-      "titre": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
-      "lien": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
-      "date": "2026-12-19T06:49:06+00:00",
-      "resume": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Exploited Vulnerabilities (KEV) catalog, following reports of active exploitation…",
-      "attaque": true,
-      "cves": []
     }
   ],
-  "erreurs": [
-    "ZATAZ : HTTP Error 403: Forbidden"
-  ]
+  "erreurs": []
 }
