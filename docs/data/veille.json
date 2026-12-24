@@ -1,13 +1,13 @@
 {
-  "genere_le": "2026-12-23T21:48:56.838741+00:00",
+  "genere_le": "2026-12-24T13:38:40.276753+00:00",
   "fenetre_jours": 3,
   "stats": {
     "urgentes": 0,
     "alertes_certfr": 0,
     "avis_certfr": 0,
     "kev": 6,
-    "cve_critiques": 40,
-    "attaques": 45
+    "cve_critiques": 44,
+    "attaques": 48
   },
   "priorites": [
     {
@@ -92,6 +92,44 @@
       ]
     },
     {
+      "cle": "CVE-2026-156441",
+      "cve": "CVE-2026-156441",
+      "cves": [],
+      "titre": "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
+      "resume": "Quantum CatDV Server contains a missing authentication for critical function vulnerability that allows a remote unauthenticated attacker to create a user account, including an administrator account, and use the account to obtain authenticated access to the application.",
+      "editeur": "Quantum",
+      "produit": "CatDV",
+      "score": 40,
+      "raisons": [
+        {
+          "code": "kev",
+          "label": "Exploitée activement"
+        },
+        {
+          "code": "medias",
+          "label": "Citée par 1 média"
+        }
+      ],
+      "cvss": null,
+      "epss": 0.0082,
+      "epss_percentile": 0.591,
+      "sources": [
+        {
+          "nom": "CISA KEV",
+          "lien": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "nom": "The Hacker News",
+          "lien": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-156441",
+      "date": "2026-12-24T05:48:28+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
       "cle": "CVE-2026-138442",
       "cve": "CVE-2026-138442",
       "cves": [],
@@ -152,36 +190,6 @@
       ]
     },
     {
-      "cle": "CVE-2026-156441",
-      "cve": "CVE-2026-156441",
-      "cves": [],
-      "titre": "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
-      "resume": "Quantum CatDV Server contains a missing authentication for critical function vulnerability that allows a remote unauthenticated attacker to create a user account, including an administrator account, and use the account to obtain authenticated access to the application.",
-      "editeur": "Quantum",
-      "produit": "CatDV",
-      "score": 35,
-      "raisons": [
-        {
-          "code": "kev",
-          "label": "Exploitée activement"
-        }
-      ],
-      "cvss": null,
-      "epss": 0.0082,
-      "epss_percentile": 0.591,
-      "sources": [
-        {
-          "nom": "CISA KEV",
-          "lien": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-156441",
-      "date": "2026-12-23T00:00:00+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
       "cle": "CVE-2026-144980",
       "cve": "CVE-2026-144980",
       "cves": [],
@@ -207,40 +215,6 @@
       ],
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-144980",
       "date": "2026-12-23T00:00:00+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-16995",
-      "cve": "CVE-2026-16995",
-      "cves": [],
-      "titre": "CVE-2026-16995",
-      "resume": "IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 and IBM Verify Identity Access 11.0 through 11.0.3.2 Interim Fix 001 Appliance could allow a remote attacker to execute arbitrary code due to unsafe deserialization of Java objects.",
-      "editeur": null,
-      "produit": null,
-      "score": 30,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 9.0"
-        },
-        {
-          "code": "repandu",
-          "label": "Produit très répandu"
-        }
-      ],
-      "cvss": 9.0,
-      "epss": null,
-      "epss_percentile": null,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-16995"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-16995",
-      "date": "2026-12-23T16:19:51.320000+00:00",
       "origines": [
         "int"
       ]
@@ -456,6 +430,216 @@
       ]
     },
     {
+      "cle": "CVE-2026-159174",
+      "cve": "CVE-2026-159174",
+      "cves": [],
+      "titre": "CVE-2026-159174",
+      "resume": "Tanq16 local-content-share through 37 contains a path traversal vulnerability in the /raw/, /download/, /delete/, /edit/ and /rename/ handlers in main.go. Unauthenticated remote attackers can send encoded ../ sequences that filepath.Join resolves outside data/ to read, overwrite, delete or rename s…",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.8"
+        }
+      ],
+      "cvss": 9.8,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-159174"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-159174",
+      "date": "2026-12-24T00:19:25.260000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-159160",
+      "cve": "CVE-2026-159160",
+      "cves": [],
+      "titre": "CVE-2026-159160",
+      "resume": "Pb33f libopenapi-validator before 0.16.3 contains an authentication bypass vulnerability that allows unauthenticated attackers to evade security requirements by exploiting segment-unaware server base path prefix stripping. Attackers can send requests like /apistatus that compatibilityCandidates() a…",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.1"
+        }
+      ],
+      "cvss": 9.1,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-159160"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-159160",
+      "date": "2026-12-24T00:19:22.547000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-159159",
+      "cve": "CVE-2026-159159",
+      "cves": [],
+      "titre": "CVE-2026-159159",
+      "resume": "libopenapi-validator before 0.16.3 contains an authentication bypass vulnerability in ValidateHttpRequest path matching because the radix tree lookupRecursive() compares escaped path segments without percent-decoding. Unauthenticated attackers can send percent-encoded paths that validate against pu…",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.1"
+        }
+      ],
+      "cvss": 9.1,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-159159"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-159159",
+      "date": "2026-12-24T00:19:22.363000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-159153",
+      "cve": "CVE-2026-159153",
+      "cves": [],
+      "titre": "CVE-2026-159153",
+      "resume": "Platypush before 1.4.2 contains a path traversal vulnerability in the unauthenticated GET /resources/ route that allows attackers to read files by bypassing an unnormalized startswith() check. Attackers can send ..%2f sequences to read config.yaml and main.db, then replay plaintext session tokens o…",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.8"
+        }
+      ],
+      "cvss": 9.8,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-159153"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-159153",
+      "date": "2026-12-24T00:19:21.163000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-159152",
+      "cve": "CVE-2026-159152",
+      "cves": [],
+      "titre": "CVE-2026-159152",
+      "resume": "facileManager before 6.0.11 contains a missing authentication vulnerability in the client-installer branch of admin-servers.php that allows unauthenticated attackers to retrieve stored ssh_* options. Attackers can request ssh=key_priv using the fixed default account key to obtain the SSH private ke…",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 10.0"
+        }
+      ],
+      "cvss": 10.0,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-159152"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-159152",
+      "date": "2026-12-24T00:19:20.973000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-159138",
+      "cve": "CVE-2026-159138",
+      "cves": [],
+      "titre": "CVE-2026-159138",
+      "resume": "Kirschbaum-development eloquent-power-joins before 4.4.0 contains an sql injection vulnerability that allows attackers to inject SQL by supplying a crafted aggregation argument to orderByPowerJoins(). Attackers controlling a forwarded sort aggregation value can inject SQL into the selectRaw() SELEC…",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.1"
+        }
+      ],
+      "cvss": 9.1,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-159138"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-159138",
+      "date": "2026-12-24T00:19:17.540000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-155723",
+      "cve": "CVE-2026-155723",
+      "cves": [],
+      "titre": "CVE-2026-155723",
+      "resume": "IBM Cloud Pak for Data 5.4.0 is vulnerable to code injection and enables an advisory with platform admin privilege to achieve complete compromise of the Cloud Pak for Data platform through multiple attack vectors.",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.1"
+        }
+      ],
+      "cvss": 9.1,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-155723"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-155723",
+      "date": "2026-12-23T22:19:19.203000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
       "cle": "CVE-2026-155832",
       "cve": "CVE-2026-155832",
       "cves": [],
@@ -636,36 +820,6 @@
       ]
     },
     {
-      "cle": "CVE-2026-17205",
-      "cve": "CVE-2026-17205",
-      "cves": [],
-      "titre": "CVE-2026-17205",
-      "resume": "IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 and IBM Verify Identity Access 11.0 through 11.0.3.2 Interim Fix 001 Appliance could allow a remote attacker to bypass authentication due to improper authentication and certificate validation.",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 9.8"
-        }
-      ],
-      "cvss": 9.8,
-      "epss": null,
-      "epss_percentile": null,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-17205"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-17205",
-      "date": "2026-12-23T16:19:51.510000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
       "cle": "CVE-2026-158537",
       "cve": "CVE-2026-158537",
       "cves": [],
@@ -726,36 +880,6 @@
       ]
     },
     {
-      "cle": "CVE-2026-125351",
-      "cve": "CVE-2026-125351",
-      "cves": [],
-      "titre": "CVE-2026-125351",
-      "resume": "IBM Verify Identity Access 11.0 through 11.0.3.2 Interim Fix 001 and IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 could allow a remote unauthenticated attacker to execute arbitrary systems commands due to an improper neutralization of special elements used in a template engine.",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 9.8"
-        }
-      ],
-      "cvss": 9.8,
-      "epss": null,
-      "epss_percentile": null,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-125351"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-125351",
-      "date": "2026-12-23T16:19:38.733000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
       "cle": "CVE-2026-158897",
       "cve": "CVE-2026-158897",
       "cves": [],
@@ -811,126 +935,6 @@
       ],
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-158879",
       "date": "2026-12-23T15:18:54.533000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-158813",
-      "cve": "CVE-2026-158813",
-      "cves": [],
-      "titre": "CVE-2026-158813",
-      "resume": "Milvus 2.6.16 before 2.6.25 and 3.0.0 before 3.0.3 contains a missing authentication vulnerability in HandleAlterConfig() that allows unauthenticated attackers to write arbitrary etcd configuration keys via /management/config/alter. Attackers reaching management port 9091 can disable authorizationE…",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 9.8"
-        }
-      ],
-      "cvss": 9.8,
-      "epss": null,
-      "epss_percentile": null,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-158813"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-158813",
-      "date": "2026-12-23T15:18:49.667000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-158535",
-      "cve": "CVE-2026-158535",
-      "cves": [],
-      "titre": "CVE-2026-158535",
-      "resume": "A weakness has been identified in TOTOLINK N350RT 9.3.5u.6466_B20250825/9.3.5u.6468_84ad6c0_B20250827. Impacted is an unknown function of the file cstecgi.cgi. Executing a manipulation of the argument topicurl can lead to missing authentication. It is possible to launch the attack remotely. The exp…",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 10.0"
-        }
-      ],
-      "cvss": 10.0,
-      "epss": null,
-      "epss_percentile": null,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-158535"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-158535",
-      "date": "2026-12-23T14:19:43.660000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-158534",
-      "cve": "CVE-2026-158534",
-      "cves": [],
-      "titre": "CVE-2026-158534",
-      "resume": "A security flaw has been discovered in TOTOLINK N350RT 9.3.5u.6466_B20250825. This issue affects the function getNtpCfg of the file /cgi-bin/cstecgi.cgi of the component NTP Configuration. Performing a manipulation of the argument server results in out-of-bounds write. It is possible to initiate th…",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 9.9"
-        }
-      ],
-      "cvss": 9.9,
-      "epss": null,
-      "epss_percentile": null,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-158534"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-158534",
-      "date": "2026-12-23T14:19:43.393000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-158779",
-      "cve": "CVE-2026-158779",
-      "cves": [],
-      "titre": "CVE-2026-158779",
-      "resume": "Smart Gateways Smart Meter Gateway firmware through 2026120201 contains a default credentials vulnerability that allows unauthenticated remote attackers to gain administrative access through the web interface. Attackers can log in with the unchanged default admin:smartgateways credentials, which st…",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 9.8"
-        }
-      ],
-      "cvss": 9.8,
-      "epss": null,
-      "epss_percentile": null,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-158779"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-158779",
-      "date": "2026-12-23T13:18:26.270000+00:00",
       "origines": [
         "int"
       ]
@@ -1111,6 +1115,16 @@
     {
       "source": "NVD",
       "origine": "int",
+      "cve": "CVE-2026-159152",
+      "resume": "facileManager before 6.0.11 contains a missing authentication vulnerability in the client-installer branch of admin-servers.php that allows unauthenticated attackers to retrieve stored ssh_* options. Attackers can request ssh=key_priv using the fixed default account key to obtain the SSH private ke…",
+      "score": 10.0,
+      "severite": "CRITICAL",
+      "date": "2026-12-24T00:19:20.973000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-159152"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
       "cve": "CVE-2026-156530",
       "resume": "OpenPanel before 3.38.0 contains a sandbox escape vulnerability in the webhook JavaScript template validator that allows project members with write access to execute host-realm code. Attackers can shadow globalThis and Reflect via callback parameters and rebind built-ins under allowlisted method na…",
       "score": 9.9,
@@ -1211,26 +1225,6 @@
     {
       "source": "NVD",
       "origine": "int",
-      "cve": "CVE-2026-125351",
-      "resume": "IBM Verify Identity Access 11.0 through 11.0.3.2 Interim Fix 001 and IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 could allow a remote unauthenticated attacker to execute arbitrary systems commands due to an improper neutralization of special elements used in a template engine.",
-      "score": 9.8,
-      "severite": "CRITICAL",
-      "date": "2026-12-23T16:19:38.733000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-125351"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
-      "cve": "CVE-2026-17205",
-      "resume": "IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 and IBM Verify Identity Access 11.0 through 11.0.3.2 Interim Fix 001 Appliance could allow a remote attacker to bypass authentication due to improper authentication and certificate validation.",
-      "score": 9.8,
-      "severite": "CRITICAL",
-      "date": "2026-12-23T16:19:51.510000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-17205"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
       "cve": "CVE-2026-158987",
       "resume": "goshs 2.0.0 before 2.1.9 contains a missing authentication vulnerability in the Check() startup guard that allows unauthenticated attackers to reach command execution and catcher modes when basic auth credentials are empty. Attackers can target servers configured with a -b value of ':' or empty con…",
       "score": 9.8,
@@ -1257,6 +1251,26 @@
       "severite": "CRITICAL",
       "date": "2026-12-23T21:18:40.977000+00:00",
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-155832"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-159153",
+      "resume": "Platypush before 1.4.2 contains a path traversal vulnerability in the unauthenticated GET /resources/ route that allows attackers to read files by bypassing an unnormalized startswith() check. Attackers can send ..%2f sequences to read config.yaml and main.db, then replay plaintext session tokens o…",
+      "score": 9.8,
+      "severite": "CRITICAL",
+      "date": "2026-12-24T00:19:21.163000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-159153"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-159174",
+      "resume": "Tanq16 local-content-share through 37 contains a path traversal vulnerability in the /raw/, /download/, /delete/, /edit/ and /rename/ handlers in main.go. Unauthenticated remote attackers can send encoded ../ sequences that filepath.Join resolves outside data/ to read, overwrite, delete or rename s…",
+      "score": 9.8,
+      "severite": "CRITICAL",
+      "date": "2026-12-24T00:19:25.260000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-159174"
     },
     {
       "source": "NVD",
@@ -1411,15 +1425,179 @@
     {
       "source": "NVD",
       "origine": "int",
-      "cve": "CVE-2026-16995",
-      "resume": "IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 and IBM Verify Identity Access 11.0 through 11.0.3.2 Interim Fix 001 Appliance could allow a remote attacker to execute arbitrary code due to unsafe deserialization of Java objects.",
-      "score": 9.0,
+      "cve": "CVE-2026-155723",
+      "resume": "IBM Cloud Pak for Data 5.4.0 is vulnerable to code injection and enables an advisory with platform admin privilege to achieve complete compromise of the Cloud Pak for Data platform through multiple attack vectors.",
+      "score": 9.1,
       "severite": "CRITICAL",
-      "date": "2026-12-23T16:19:51.320000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-16995"
+      "date": "2026-12-23T22:19:19.203000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-155723"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-159138",
+      "resume": "Kirschbaum-development eloquent-power-joins before 4.4.0 contains an sql injection vulnerability that allows attackers to inject SQL by supplying a crafted aggregation argument to orderByPowerJoins(). Attackers controlling a forwarded sort aggregation value can inject SQL into the selectRaw() SELEC…",
+      "score": 9.1,
+      "severite": "CRITICAL",
+      "date": "2026-12-24T00:19:17.540000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-159138"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-159159",
+      "resume": "libopenapi-validator before 0.16.3 contains an authentication bypass vulnerability in ValidateHttpRequest path matching because the radix tree lookupRecursive() compares escaped path segments without percent-decoding. Unauthenticated attackers can send percent-encoded paths that validate against pu…",
+      "score": 9.1,
+      "severite": "CRITICAL",
+      "date": "2026-12-24T00:19:22.363000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-159159"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-159160",
+      "resume": "Pb33f libopenapi-validator before 0.16.3 contains an authentication bypass vulnerability that allows unauthenticated attackers to evade security requirements by exploiting segment-unaware server base path prefix stripping. Attackers can send requests like /apistatus that compatibilityCandidates() a…",
+      "score": 9.1,
+      "severite": "CRITICAL",
+      "date": "2026-12-24T00:19:22.547000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-159160"
     }
   ],
   "presse": [
+    {
+      "source": "BleepingComputer",
+      "origine": "int",
+      "titre": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+      "lien": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+      "date": "2026-12-24T13:02:50+00:00",
+      "resume": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]",
+      "attaque": true,
+      "cves": []
+    },
+    {
+      "source": "SecurityWeek",
+      "origine": "int",
+      "titre": "CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days",
+      "lien": "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/",
+      "date": "2026-12-24T12:34:14+00:00",
+      "resume": "The vulnerabilities could allow attackers to create administrator accounts and use them to access the application. The post CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days appeared first on SecurityWeek .",
+      "attaque": true,
+      "cves": []
+    },
+    {
+      "source": "SecurityWeek",
+      "origine": "int",
+      "titre": "Three Movable Type Vulnerabilities Exploited in Attacks",
+      "lien": "https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/",
+      "date": "2026-12-24T12:25:47+00:00",
+      "resume": "The vulnerabilities allow attackers to execute OS commands and obtain sensitive information. The post Three Movable Type Vulnerabilities Exploited in Attacks appeared first on SecurityWeek .",
+      "attaque": true,
+      "cves": []
+    },
+    {
+      "source": "SecurityWeek",
+      "origine": "int",
+      "titre": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
+      "lien": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/",
+      "date": "2026-12-24T12:19:04+00:00",
+      "resume": "A threat actor exploited a zero-day vulnerability and gained access to ScyllaDB’s development, CI/CD, and production environments. The post ScyllaDB Cloud Breach Exposes Customer Data and Source Code appeared first on SecurityWeek .",
+      "attaque": true,
+      "cves": []
+    },
+    {
+      "source": "BleepingComputer",
+      "origine": "int",
+      "titre": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+      "lien": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+      "date": "2026-12-24T10:50:25+00:00",
+      "resume": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials. [...]",
+      "attaque": true,
+      "cves": []
+    },
+    {
+      "source": "BleepingComputer",
+      "origine": "int",
+      "titre": "MongoDB warns of critical flaw enabling admin password resets",
+      "lien": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
+      "date": "2026-12-24T09:49:51+00:00",
+      "resume": "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges. [...]",
+      "attaque": true,
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "origine": "int",
+      "titre": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+      "lien": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+      "date": "2026-12-24T09:24:19+00:00",
+      "resume": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure. According to JFrog, the campaign involves more than 40 systematically named repositories featuring…",
+      "attaque": true,
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "origine": "int",
+      "titre": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+      "lien": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+      "date": "2026-12-24T09:24:16+00:00",
+      "resume": "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned. The three critical-severity security flaws are listed below - CVE-2026-107101 (CVSS score: 9.2) - An authentication bypass via host header injection vu…",
+      "attaque": true,
+      "cves": [
+        "CVE-2026-107101"
+      ]
+    },
+    {
+      "source": "SecurityWeek",
+      "origine": "int",
+      "titre": "Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal",
+      "lien": "https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/",
+      "date": "2026-12-24T08:59:53+00:00",
+      "resume": "The acquisition will bring Terra’s AI-powered penetration testing and red teaming capabilities to the Cortex platform. The post Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal appeared first on SecurityWeek .",
+      "attaque": false,
+      "cves": []
+    },
+    {
+      "source": "Le Monde Informatique",
+      "origine": "fr",
+      "titre": "Comment les cybercriminels délèguent leurs attaques à des agents IA",
+      "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/comment-les-cybercriminels-deleguent-leurs-attaques-a-des-agents-ia",
+      "date": "2026-12-24T08:00:00+00:00",
+      "resume": "En cinq jours, un attaquant a sollicité plus de 17 000 fois deux modèles de langage pour cibler des établissements financiers. Microsoft estime ses dépenses d'inférence à 30 dollars. Des conversations retrouvées sur des serveurs mal configurés révèlent comment les agents se répartissent les tâches…",
+      "attaque": false,
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "origine": "int",
+      "titre": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+      "lien": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+      "date": "2026-12-24T06:32:03+00:00",
+      "resume": "Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday. An attacker who can intercept a session signed with the AES-GMAC algorithm could forge session traffic and read, c…",
+      "attaque": true,
+      "cves": []
+    },
+    {
+      "source": "SecurityWeek",
+      "origine": "int",
+      "titre": "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner",
+      "lien": "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/",
+      "date": "2026-12-24T06:29:15+00:00",
+      "resume": "Open source maintainers have patched roughly a quarter of the 85,000-plus reports sent by Anthropic’s OSS Scanner since October. The post Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner appeared first on SecurityWeek .",
+      "attaque": false,
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "origine": "int",
+      "titre": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+      "lien": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+      "date": "2026-12-24T05:48:28+00:00",
+      "resume": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below - CVE…",
+      "attaque": true,
+      "cves": [
+        "CVE-2026-156441"
+      ]
+    },
     {
       "source": "BleepingComputer",
       "origine": "int",
@@ -1807,26 +1985,6 @@
       "cves": []
     },
     {
-      "source": "SecurityWeek",
-      "origine": "int",
-      "titre": "Hackers Accessed Data of 26.5 Million Yazio Users",
-      "lien": "https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/",
-      "date": "2026-12-22T16:33:51+00:00",
-      "resume": "Hackers breached the company’s internal systems and accessed names, email addresses, and nutrition and fitness profile information. The post Hackers Accessed Data of 26.5 Million Yazio Users appeared first on SecurityWeek .",
-      "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "origine": "int",
-      "titre": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
-      "lien": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
-      "date": "2026-12-22T16:32:08+00:00",
-      "resume": "Threat actors flooded the top of Vercel's skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam and Roblox sessions. [...]",
-      "attaque": true,
-      "cves": []
-    },
-    {
       "source": "IT-Connect",
       "origine": "fr",
       "titre": "OpenWrt : cette faille vieille de 13 ans permet de prendre le contrôle d’un routeur sans mot de passe",
@@ -1834,16 +1992,6 @@
       "date": "2026-12-22T16:15:00+00:00",
       "resume": "Une faille critique vieille de 13 ans permet de prendre le contrôle d'un routeur OpenWrt sans mot de passe. Versions concernées, correctif : voici l'essentiel. Le post OpenWrt : cette faille vieille de 13 ans permet de prendre le contrôle d’un routeur sans mot de passe a été publié sur IT-Connect .",
       "attaque": false,
-      "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "origine": "int",
-      "titre": "USPS confirms cyberattack after 'The Cabal' claims data theft",
-      "lien": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
-      "date": "2026-12-22T15:36:47+00:00",
-      "resume": "The United States Postal Service (USPS) has confirmed a cybersecurity incident after a data theft extortion group known as The Cabal claimed to have stolen customer, employee, and financial data from the agency. [...]",
-      "attaque": true,
       "cves": []
     },
     {
@@ -1869,16 +2017,6 @@
       "cves": []
     },
     {
-      "source": "SecurityWeek",
-      "origine": "int",
-      "titre": "Game Over: Continue?",
-      "lien": "https://www.securityweek.com/game-over-continue/",
-      "date": "2026-12-22T14:30:00+00:00",
-      "resume": "Vulnerability discovery got cheap. Figuring out which bugs matter is pricier than ever. The post Game Over: Continue? appeared first on SecurityWeek .",
-      "attaque": false,
-      "cves": []
-    },
-    {
       "source": "Le Monde Informatique",
       "origine": "fr",
       "titre": "Android, l'IA s'invite dans les logiciels malveillants, selon Zscaler",
@@ -1889,52 +2027,12 @@
       "cves": []
     },
     {
-      "source": "SecurityWeek",
-      "origine": "int",
-      "titre": "OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code",
-      "lien": "https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/",
-      "date": "2026-12-22T13:47:29+00:00",
-      "resume": "GPT-6.2 Cyber can reverse engineer compiled software and firmware to find vulnerabilities, build exploits, and craft patches. The post OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code appeared first on SecurityWeek .",
-      "attaque": false,
-      "cves": []
-    },
-    {
-      "source": "SecurityWeek",
-      "origine": "int",
-      "titre": "Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks",
-      "lien": "https://www.securityweek.com/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks/",
-      "date": "2026-12-22T13:33:46+00:00",
-      "resume": "The wave of cyberattacks most notably wrought havoc at Australia’s biggest supermarket chain, Woolworths, which suspended online shopping and grocery deliveries. The post Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks appeared first on SecurityWeek .",
-      "attaque": false,
-      "cves": []
-    },
-    {
       "source": "Le Monde Informatique",
       "origine": "fr",
       "titre": "SafePay revendique le vol de schémas techniques et de rapports de bugs d'Apple",
       "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/safepay-revendique-le-vol-de-schemas-techniques-et-de-rapports-de-bugs-d-apple",
       "date": "2026-12-22T12:30:00+00:00",
       "resume": "Le groupe cybercriminel SafePay affirme détenir des documents relatifs à des produits Apple en cours de développement ainsi que plus de 5 000 enregistrements issus du système interne de suivi des anomalies du constructeur. Les éléments examinés par des chercheurs en cybersécurité ne permettent tout…",
-      "attaque": false,
-      "cves": []
-    },
-    {
-      "source": "SecurityWeek",
-      "origine": "int",
-      "titre": "1 Million Email Addresses Exposed in Nestle Data Breach",
-      "lien": "https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/",
-      "date": "2026-12-22T12:26:58+00:00",
-      "resume": "A leaked copy of Nestle’s Entra ID directory contains employee and guest information, including email addresses and names. The post 1 Million Email Addresses Exposed in Nestle Data Breach appeared first on SecurityWeek .",
-      "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "origine": "int",
-      "titre": "Archetyp dark web marketplace admin gets nine years in prison",
-      "lien": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/",
-      "date": "2026-12-22T12:17:34+00:00",
-      "resume": "The founder of Archetyp Market, the world's largest dark web drug marketplace before its shutdown in June 2025, was sentenced to nine years in prison in Germany on Thursday. [...]",
       "attaque": false,
       "cves": []
     },
@@ -2033,26 +2131,6 @@
       ]
     },
     {
-      "source": "The Hacker News",
-      "origine": "int",
-      "titre": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
-      "lien": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
-      "date": "2026-12-22T02:28:11+00:00",
-      "resume": "Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and application integrations created under Entra ID tenants since December 19, 2026. The campaign is being tracked by the tech giant under the moniker Storm-3429.…",
-      "attaque": false,
-      "cves": []
-    },
-    {
-      "source": "The Hacker News",
-      "origine": "int",
-      "titre": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
-      "lien": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
-      "date": "2026-12-22T02:26:28+00:00",
-      "resume": "Marketing automation platform Click (formerly ClickDimensions) has taken its service offline amid reports of \"unauthorized abuse\" of customer application secrets. \"As a precautionary measure, we have temporarily taken our platform offline while our technical teams investigate and assess unusual act…",
-      "attaque": true,
-      "cves": []
-    },
-    {
       "source": "IT-Connect",
       "origine": "fr",
       "titre": "Ivanti ITSM : le Cloud suspendu après un vol d’identifiants, des tenants Microsoft 365 visés",
@@ -2146,26 +2224,6 @@
       ]
     },
     {
-      "source": "The Hacker News",
-      "origine": "int",
-      "titre": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
-      "lien": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
-      "date": "2026-12-21T18:53:31+00:00",
-      "resume": "Ivanti has suspended its cloud-hosted IT Service Management (ITSM) service after attackers accessed a database of credentials that customers shared with the platform, the company said in a customer advisory. Credentials harvested in the attack have been used against a limited number of customer env…",
-      "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "The Hacker News",
-      "origine": "int",
-      "titre": "ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member",
-      "lien": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html",
-      "date": "2026-12-21T18:33:29+00:00",
-      "resume": "A suspected ShinyHunters hacker tried to have two people killed, Dutch prosecutors said in court today: a researcher who investigated the data theft group at Google, and one of the group's own former members. They named the targets for the first time at the suspect's first public hearing in Rotterd…",
-      "attaque": true,
-      "cves": []
-    },
-    {
       "source": "IT-Connect",
       "origine": "fr",
       "titre": "Keycloak : la faille critique CVE-2026-127227 serait exploitée pour pirater des comptes",
@@ -2215,36 +2273,6 @@
       "date": "2026-12-21T15:31:28+00:00",
       "resume": "Le distributeur a confirmé l'extraction de données personnelles à la suite de l'exploitation d'une faille applicative sur l'un de ses serveurs. Les informations concernées comprennent les noms, prénoms, adresses électroniques et postales.",
       "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "Le Monde Informatique",
-      "origine": "fr",
-      "titre": "Puces IA : le Sénat américain renforce les contrôles à l'export après l'affaire Nvidia",
-      "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/puces-ia-le-senat-americain-renforce-les-controles-a-l-export-apres-l-affaire-nvidia",
-      "date": "2026-12-21T12:59:07+00:00",
-      "resume": "Le texte prévoit notamment une meilleure traçabilité des puces IA et davantage de restrictions sur les équipements de fabrication. Les fournisseurs européens, dont le néerlandais ASML, pourraient également être concernés.",
-      "attaque": false,
-      "cves": []
-    },
-    {
-      "source": "Le Monde Informatique",
-      "origine": "fr",
-      "titre": "Cyberattaques du week-end : le préjudice d'Arkéa réévalué à 220 M€",
-      "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-du-week-end-le-prejudice-d-arkea-reevalue-a-220-m",
-      "date": "2026-12-21T10:41:09+00:00",
-      "resume": "Le parquet de Paris a revu à la hausse le montant du préjudice subi par Crédit Mutuel Arkéa. Le week-end des 19 et 20 décembre 2026 a également été marqué par des révélations sur des compromissions de données chez E.Leclerc et Eurostar, à quelques jours des fêtes de Noël.",
-      "attaque": false,
-      "cves": []
-    },
-    {
-      "source": "Le Monde Informatique",
-      "origine": "fr",
-      "titre": "Microsoft avance de deux ans son calendrier post-quantique",
-      "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-avance-de-deux-ans-son-calendrier-post-quantique",
-      "date": "2026-12-21T08:05:01+00:00",
-      "resume": "Les progrès de l'IA dans la recherche de faiblesses cryptographiques poussent Microsoft à revoir ses priorités de sécurité. L'éditeur vise désormais fin 2027 pour équiper ses produits et services critiques de mécanismes hybrides associant cryptographie classique et post-quantique.",
-      "attaque": false,
       "cves": []
     }
   ],
