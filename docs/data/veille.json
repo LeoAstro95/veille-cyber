@@ -1,12 +1,12 @@
 {
-  "genere_le": "2026-12-24T17:29:32.442785+00:00",
+  "genere_le": "2026-12-24T21:49:36.380350+00:00",
   "fenetre_jours": 3,
   "stats": {
     "urgentes": 0,
     "alertes_certfr": 0,
     "avis_certfr": 0,
     "kev": 6,
-    "cve_critiques": 43,
+    "cve_critiques": 38,
     "attaques": 49
   },
   "priorites": [
@@ -306,36 +306,6 @@
       ]
     },
     {
-      "cle": "CVE-2026-158298",
-      "cve": "CVE-2026-158298",
-      "cves": [],
-      "titre": "CVE-2026-158298",
-      "resume": "ovos-tts-plugin-cotovia before 0.5.1a1 contains an OS command injection vulnerability in CotoviaTTSPlugin.get_tts() that interpolates the text to synthesize into a shell command run with subprocess.call(shell=True). Attackers who control spoken text, such as unauthenticated ovos-tts-server clients,…",
-      "editeur": null,
-      "produit": null,
-      "score": 21,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 9.8"
-        }
-      ],
-      "cvss": 9.8,
-      "epss": 0.0304,
-      "epss_percentile": 0.8829,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-158298"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-158298",
-      "date": "2026-12-22T23:18:41.493000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
       "cle": "CVE-2026-158251",
       "cve": "CVE-2026-158251",
       "cves": [],
@@ -361,36 +331,6 @@
       ],
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-158251",
       "date": "2026-12-22T23:18:32.437000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-157914",
-      "cve": "CVE-2026-157914",
-      "cves": [],
-      "titre": "CVE-2026-157914",
-      "resume": "Lucee before 5.4.4.22 and 6.0 before 6.0.1.1 contains a missing authentication vulnerability in the Admin.cfc invoke() method that lets unauthenticated attackers reach the cfadmin schedule action before password checks. Attackers can call Admin.cfc invoke with any password to create a scheduled tas…",
-      "editeur": null,
-      "produit": null,
-      "score": 21,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 9.8"
-        }
-      ],
-      "cvss": 9.8,
-      "epss": 0.035,
-      "epss_percentile": 0.8984,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-157914"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-157914",
-      "date": "2026-12-22T16:24:17.410000+00:00",
       "origines": [
         "int"
       ]
@@ -451,6 +391,66 @@
       ],
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-156354",
       "date": "2026-12-22T13:19:22.483000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-159564",
+      "cve": "CVE-2026-159564",
+      "cves": [],
+      "titre": "CVE-2026-159564",
+      "resume": "Argo CD from 2.1.0 before 3.4.19, 3.5.13, and 3.6.7 contains an argument injection vulnerability that allows authenticated users with applications,get permission to execute commands in repo-server via a Kustomize helmCharts releaseName. Attackers can upload a Kustomization through GetManifestsWithF…",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.9"
+        }
+      ],
+      "cvss": 9.9,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-159564"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-159564",
+      "date": "2026-12-24T21:18:05.987000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-159562",
+      "cve": "CVE-2026-159562",
+      "cves": [],
+      "titre": "CVE-2026-159562",
+      "resume": "Argo CD 1.8.0 before 3.4.19, 3.5.0 before 3.5.13, and 3.6.0 before 3.6.7 lets the repo-server, and the commit-server when the Source Hydrator is enabled, follow committed symbolic links into their clone's .git directory because the symlink check does not reject links into .git. An attacker who can…",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.9"
+        }
+      ],
+      "cvss": 9.9,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-159562"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-159562",
+      "date": "2026-12-24T21:18:05.800000+00:00",
       "origines": [
         "int"
       ]
@@ -726,36 +726,6 @@
       ]
     },
     {
-      "cle": "CVE-2026-155723",
-      "cve": "CVE-2026-155723",
-      "cves": [],
-      "titre": "CVE-2026-155723",
-      "resume": "IBM Cloud Pak for Data 5.4.0 is vulnerable to code injection and enables an advisory with platform admin privilege to achieve complete compromise of the Cloud Pak for Data platform through multiple attack vectors.",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 9.1"
-        }
-      ],
-      "cvss": 9.1,
-      "epss": 0.0054,
-      "epss_percentile": 0.4705,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-155723"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-155723",
-      "date": "2026-12-23T22:19:19.203000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
       "cle": "CVE-2026-155832",
       "cve": "CVE-2026-155832",
       "cves": [],
@@ -876,36 +846,6 @@
       ]
     },
     {
-      "cle": "CVE-2026-158537",
-      "cve": "CVE-2026-158537",
-      "cves": [],
-      "titre": "CVE-2026-158537",
-      "resume": "A vulnerability was detected in Tenda FH1201 1.2.0.19(946). The impacted element is the function getwebuserpwd of the file /bin/httpd of the component Web Server. The manipulation of the argument mitPASSWORD results in improper authentication. The attack can be launched remotely. The exploit is now…",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 10.0"
-        }
-      ],
-      "cvss": 10.0,
-      "epss": 0.0141,
-      "epss_percentile": 0.7436,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-158537"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-158537",
-      "date": "2026-12-23T16:19:49.053000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
       "cle": "CVE-2026-13261",
       "cve": "CVE-2026-13261",
       "cves": [],
@@ -931,6 +871,66 @@
       ],
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-13261",
       "date": "2026-12-23T16:19:45.103000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-158879",
+      "cve": "CVE-2026-158879",
+      "cves": [],
+      "titre": "CVE-2026-158879",
+      "resume": "InsForge through 2.3.5 contains an authentication bypass vulnerability in findOrCreateThirdPartyUser() that links OAuth identities to existing accounts by unverified provider email. Unauthenticated attackers can register a victim's email on Discord or GitHub without verification, sign in, and obtai…",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.1"
+        }
+      ],
+      "cvss": 9.1,
+      "epss": 0.0066,
+      "epss_percentile": 0.534,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-158879"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-158879",
+      "date": "2026-12-23T15:18:54.533000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-158813",
+      "cve": "CVE-2026-158813",
+      "cves": [],
+      "titre": "CVE-2026-158813",
+      "resume": "Milvus 2.6.16 before 2.6.25 and 3.0.0 before 3.0.3 contains a missing authentication vulnerability in HandleAlterConfig() that allows unauthenticated attackers to write arbitrary etcd configuration keys via /management/config/alter. Attackers reaching management port 9091 can disable authorizationE…",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.8"
+        }
+      ],
+      "cvss": 9.8,
+      "epss": 0.0087,
+      "epss_percentile": 0.6079,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-158813"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-158813",
+      "date": "2026-12-23T15:18:49.667000+00:00",
       "origines": [
         "int"
       ]
@@ -1061,16 +1061,6 @@
     {
       "source": "NVD",
       "origine": "int",
-      "cve": "CVE-2026-158537",
-      "resume": "A vulnerability was detected in Tenda FH1201 1.2.0.19(946). The impacted element is the function getwebuserpwd of the file /bin/httpd of the component Web Server. The manipulation of the argument mitPASSWORD results in improper authentication. The attack can be launched remotely. The exploit is now…",
-      "score": 10.0,
-      "severite": "CRITICAL",
-      "date": "2026-12-23T16:19:49.053000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-158537"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
       "cve": "CVE-2026-158539",
       "resume": "A vulnerability has been found in D-Link DIR-823X 250416. This impacts an unknown function of the file /usr/sbin/goahead. Such manipulation of the argument sessionid leads to missing authentication. The attack may be launched remotely. The exploit has been disclosed to the public and may be used.",
       "score": 10.0,
@@ -1151,32 +1141,22 @@
     {
       "source": "NVD",
       "origine": "int",
-      "cve": "CVE-2026-158534",
-      "resume": "A security flaw has been discovered in TOTOLINK N350RT 9.3.5u.6466_B20250825. This issue affects the function getNtpCfg of the file /cgi-bin/cstecgi.cgi of the component NTP Configuration. Performing a manipulation of the argument server results in out-of-bounds write. It is possible to initiate th…",
+      "cve": "CVE-2026-159562",
+      "resume": "Argo CD 1.8.0 before 3.4.19, 3.5.0 before 3.5.13, and 3.6.0 before 3.6.7 lets the repo-server, and the commit-server when the Source Hydrator is enabled, follow committed symbolic links into their clone's .git directory because the symlink check does not reject links into .git. An attacker who can…",
       "score": 9.9,
       "severite": "CRITICAL",
-      "date": "2026-12-23T14:19:43.393000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-158534"
+      "date": "2026-12-24T21:18:05.800000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-159562"
     },
     {
       "source": "NVD",
       "origine": "int",
-      "cve": "CVE-2026-157914",
-      "resume": "Lucee before 5.4.4.22 and 6.0 before 6.0.1.1 contains a missing authentication vulnerability in the Admin.cfc invoke() method that lets unauthenticated attackers reach the cfadmin schedule action before password checks. Attackers can call Admin.cfc invoke with any password to create a scheduled tas…",
-      "score": 9.8,
+      "cve": "CVE-2026-159564",
+      "resume": "Argo CD from 2.1.0 before 3.4.19, 3.5.13, and 3.6.7 contains an argument injection vulnerability that allows authenticated users with applications,get permission to execute commands in repo-server via a Kustomize helmCharts releaseName. Attackers can upload a Kustomization through GetManifestsWithF…",
+      "score": 9.9,
       "severite": "CRITICAL",
-      "date": "2026-12-22T16:24:17.410000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-157914"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
-      "cve": "CVE-2026-158298",
-      "resume": "ovos-tts-plugin-cotovia before 0.5.1a1 contains an OS command injection vulnerability in CotoviaTTSPlugin.get_tts() that interpolates the text to synthesize into a shell command run with subprocess.call(shell=True). Attackers who control spoken text, such as unauthenticated ovos-tts-server clients,…",
-      "score": 9.8,
-      "severite": "CRITICAL",
-      "date": "2026-12-22T23:18:41.493000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-158298"
+      "date": "2026-12-24T21:18:05.987000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-159564"
     },
     {
       "source": "NVD",
@@ -1197,16 +1177,6 @@
       "severite": "CRITICAL",
       "date": "2026-12-23T15:18:49.667000+00:00",
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-158813"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
-      "cve": "CVE-2026-158897",
-      "resume": "tick-stock-panel before 0.1.86 contains a code injection vulnerability that allows unauthenticated attackers to bypass strategy code safety checks by sending a client-controlled strict flag set to false. Attackers can save Python strategies through POST /api/strategies/code/save, or use dunder attr…",
-      "score": 9.8,
-      "severite": "CRITICAL",
-      "date": "2026-12-23T15:18:57.410000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-158897"
     },
     {
       "source": "NVD",
@@ -1277,16 +1247,6 @@
       "severite": "CRITICAL",
       "date": "2026-12-23T18:19:24.157000+00:00",
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-158545"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
-      "cve": "CVE-2026-158271",
-      "resume": "rConfig Core 8.0.0 before 8.3.10 and rConfig Pro 8.0.0 before 8.5.1 contain a cross-site scripting vulnerability via client-side Vue template injection on sign-in pages, allowing attackers to execute script in victims' browsers. Authenticated users can store Vue expressions in the login banner via…",
-      "score": 9.3,
-      "severite": "CRITICAL",
-      "date": "2026-12-22T23:18:36.217000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-158271"
     },
     {
       "source": "NVD",
@@ -1401,16 +1361,6 @@
     {
       "source": "NVD",
       "origine": "int",
-      "cve": "CVE-2026-155723",
-      "resume": "IBM Cloud Pak for Data 5.4.0 is vulnerable to code injection and enables an advisory with platform admin privilege to achieve complete compromise of the Cloud Pak for Data platform through multiple attack vectors.",
-      "score": 9.1,
-      "severite": "CRITICAL",
-      "date": "2026-12-23T22:19:19.203000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-155723"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
       "cve": "CVE-2026-159138",
       "resume": "Kirschbaum-development eloquent-power-joins before 4.4.0 contains an sql injection vulnerability that allows attackers to inject SQL by supplying a crafted aggregation argument to orderByPowerJoins(). Attackers controlling a forwarded sort aggregation value can inject SQL into the selectRaw() SELEC…",
       "score": 9.1,
@@ -1451,6 +1401,26 @@
   ],
   "presse": [
     {
+      "source": "BleepingComputer",
+      "origine": "int",
+      "titre": "Singapore healthcare data breach impacts 1.1 million people",
+      "lien": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+      "date": "2026-12-24T20:35:45+00:00",
+      "resume": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]",
+      "attaque": true,
+      "cves": []
+    },
+    {
+      "source": "Le Monde Informatique",
+      "origine": "fr",
+      "titre": "Amendes.gouv.fr : un pirate revendique la fuite de 2,7 millions d'amendes et de données bancaires",
+      "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/amendes-gouv-fr-un-pirate-revendique-la-fuite-de-2-7-millions-d-amendes-et-de-donnees-bancaires",
+      "date": "2026-12-24T18:19:58+00:00",
+      "resume": "Plus de 21 ans de contraventions et des données de cartes bancaires, partiellement masquées, circuleraient sur un forum cybercriminel. Un pirate affirme les avoir extraites du portail de paiement des amendes de l'État. Ni la DGFiP ni l'ANTAI n'ont confirmé la fuite.",
+      "attaque": true,
+      "cves": []
+    },
+    {
       "source": "ZATAZ",
       "origine": "fr",
       "titre": "MaQuestionMedicale : une fuite de données revendiquée",
@@ -1473,10 +1443,10 @@
     {
       "source": "The Hacker News",
       "origine": "int",
-      "titre": "PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers",
+      "titre": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
       "lien": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
       "date": "2026-12-24T16:02:30+00:00",
-      "resume": "PaperCut has issued an advance warning that threat actors are using artificial intelligence (AI) tools to devise sophisticated attacks against internet-exposed PaperCut NG/MF servers. The software company said it has been made aware of \"complex AI-generated multi-step attacks\" that are being develo…",
+      "resume": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-step attacks. The software company said it has received con…",
       "attaque": true,
       "cves": []
     },
@@ -2001,16 +1971,6 @@
       "cves": []
     },
     {
-      "source": "BleepingComputer",
-      "origine": "int",
-      "titre": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
-      "lien": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
-      "date": "2026-12-22T21:25:12+00:00",
-      "resume": "Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed several tenancies. [...]",
-      "attaque": true,
-      "cves": []
-    },
-    {
       "source": "IT-Connect",
       "origine": "fr",
       "titre": "WhatsApp : Meta commence à déployer le chiffrement post-quantique pour vos messages",
@@ -2213,51 +2173,6 @@
       "resume": "GPT-6.2 Cyber, la nouvelle IA d'OpenAI spécialisée en cybersécurité, trouve des failles dans des firmwares et les corrige sans le code source. Le post GPT-6.2 Cyber : l’IA d’OpenAI patche des firmwares sans avoir le code source a été publié sur IT-Connect .",
       "attaque": false,
       "cves": []
-    },
-    {
-      "source": "ZATAZ",
-      "origine": "fr",
-      "titre": "ShinyHunters : deux Français inculpés aux États-Unis",
-      "lien": "https://www.zataz.com/shinyhunters-deux-francais-inculpes-aux-etats-unis/",
-      "date": "2026-12-21T21:46:33+00:00",
-      "resume": "ShinyHunters : deux Français inculpés aux États-Unis pour piratage, extorsion et exploitation de BreachForums. Cet article ShinyHunters : deux Français inculpés aux États-Unis est apparu en premier sur ZATAZ.COM .",
-      "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "IT-Connect",
-      "origine": "fr",
-      "titre": "NetBird protège ses tunnels WireGuard avec un échange de clés post-quantique (ML-KEM)",
-      "lien": "https://www.it-connect.fr/netbird-ml-kem-post-quantique-wireguard/",
-      "date": "2026-12-21T20:28:07+00:00",
-      "resume": "NetBird 0.85 ajoute un échange de clés post-quantique ML-KEM à ses tunnels WireGuard. Voici comment activer cette option et ses limites actuelles. Le post NetBird protège ses tunnels WireGuard avec un échange de clés post-quantique (ML-KEM) a été publié sur IT-Connect .",
-      "attaque": false,
-      "cves": []
-    },
-    {
-      "source": "IT-Connect",
-      "origine": "fr",
-      "titre": "Apache et mod_php : deux failles critiques vieilles de plus de 20 ans corrigées dans PHP",
-      "lien": "https://www.it-connect.fr/faille-php-mod-php-cve-2026-151113-cve-2026-150630/",
-      "date": "2026-12-21T19:07:00+00:00",
-      "resume": "Deux failles critiques de mod_php (CVE-2026-151113 et CVE-2026-150630) sont corrigées dans PHP. Voici comment savoir si votre serveur Apache est concerné. Le post Apache et mod_php : deux failles critiques vieilles de plus de 20 ans corrigées dans PHP a été publié sur IT-Connect .",
-      "attaque": false,
-      "cves": [
-        "CVE-2026-150630",
-        "CVE-2026-151113"
-      ]
-    },
-    {
-      "source": "IT-Connect",
-      "origine": "fr",
-      "titre": "Keycloak : la faille critique CVE-2026-127227 serait exploitée pour pirater des comptes",
-      "lien": "https://www.it-connect.fr/keycloak-cve-2026-127227-faille-exploitee/",
-      "date": "2026-12-21T17:30:53+00:00",
-      "resume": "La faille critique CVE-2026-127227 permet de prendre le contrôle de comptes Keycloak, admins compris, sans mot de passe ni MFA. Voici l'essentiel à savoir. Le post Keycloak : la faille critique CVE-2026-127227 serait exploitée pour pirater des comptes a été publié sur IT-Connect .",
-      "attaque": false,
-      "cves": [
-        "CVE-2026-127227"
-      ]
     }
   ],
   "erreurs": []
