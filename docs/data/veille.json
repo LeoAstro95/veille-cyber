@@ -1,15 +1,49 @@
 {
-  "genere_le": "2026-12-24T13:38:40.276753+00:00",
+  "genere_le": "2026-12-24T17:29:32.442785+00:00",
   "fenetre_jours": 3,
   "stats": {
     "urgentes": 0,
     "alertes_certfr": 0,
     "avis_certfr": 0,
     "kev": 6,
-    "cve_critiques": 44,
-    "attaques": 48
+    "cve_critiques": 43,
+    "attaques": 49
   },
   "priorites": [
+    {
+      "cle": "CVE-2026-125615",
+      "cve": "CVE-2026-125615",
+      "cves": [],
+      "titre": "Six Apart Movable Type OS Command Injection Vulnerability",
+      "resume": "Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi that allows an unauthenticated remote attacker to execute arbitrary operating system commands by sending a specially crafted request.",
+      "editeur": "Six Apart",
+      "produit": "Movable Type",
+      "score": 54,
+      "raisons": [
+        {
+          "code": "kev",
+          "label": "Exploitée activement"
+        },
+        {
+          "code": "epss",
+          "label": "EPSS 75 %"
+        }
+      ],
+      "cvss": null,
+      "epss": 0.7463,
+      "epss_percentile": 0.9952,
+      "sources": [
+        {
+          "nom": "CISA KEV",
+          "lien": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-125615",
+      "date": "2026-12-23T00:00:00+00:00",
+      "origines": [
+        "int"
+      ]
+    },
     {
       "cle": "CVE-2026-145459",
       "cve": "CVE-2026-145459",
@@ -18,7 +52,7 @@
       "resume": "Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup in which processing a maliciously crafted SQLite database during backup may lead to arbitrary code execution.",
       "editeur": "Apple",
       "produit": "iOS and iPadOS",
-      "score": 55,
+      "score": 50,
       "raisons": [
         {
           "code": "kev",
@@ -30,12 +64,12 @@
         },
         {
           "code": "medias",
-          "label": "Citée par 2 médias"
+          "label": "Citée par 1 média"
         }
       ],
       "cvss": null,
       "epss": 0.0057,
-      "epss_percentile": 0.4899,
+      "epss_percentile": 0.4902,
       "sources": [
         {
           "nom": "CISA KEV",
@@ -44,50 +78,12 @@
         {
           "nom": "IT-Connect",
           "lien": "https://www.it-connect.fr/ios-27-3-1-faille-zero-day-cve-2026-145459/"
-        },
-        {
-          "nom": "The Hacker News",
-          "lien": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html"
         }
       ],
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-145459",
       "date": "2026-12-22T15:30:27+00:00",
       "origines": [
         "fr",
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-125615",
-      "cve": "CVE-2026-125615",
-      "cves": [],
-      "titre": "Six Apart Movable Type OS Command Injection Vulnerability",
-      "resume": "Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi that allows an unauthenticated remote attacker to execute arbitrary operating system commands by sending a specially crafted request.",
-      "editeur": "Six Apart",
-      "produit": "Movable Type",
-      "score": 42,
-      "raisons": [
-        {
-          "code": "kev",
-          "label": "Exploitée activement"
-        },
-        {
-          "code": "epss",
-          "label": "EPSS 26 %"
-        }
-      ],
-      "cvss": null,
-      "epss": 0.2641,
-      "epss_percentile": 0.9811,
-      "sources": [
-        {
-          "nom": "CISA KEV",
-          "lien": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-125615",
-      "date": "2026-12-23T00:00:00+00:00",
-      "origines": [
         "int"
       ]
     },
@@ -111,8 +107,8 @@
         }
       ],
       "cvss": null,
-      "epss": 0.0082,
-      "epss_percentile": 0.591,
+      "epss": 0.014,
+      "epss_percentile": 0.7418,
       "sources": [
         {
           "nom": "CISA KEV",
@@ -146,7 +142,7 @@
       ],
       "cvss": null,
       "epss": 0.0284,
-      "epss_percentile": 0.8744,
+      "epss_percentile": 0.8746,
       "sources": [
         {
           "nom": "CISA KEV",
@@ -175,8 +171,8 @@
         }
       ],
       "cvss": null,
-      "epss": 0.0046,
-      "epss_percentile": 0.4126,
+      "epss": 0.0087,
+      "epss_percentile": 0.6073,
       "sources": [
         {
           "nom": "CISA KEV",
@@ -205,8 +201,8 @@
         }
       ],
       "cvss": null,
-      "epss": 0.0076,
-      "epss_percentile": 0.5719,
+      "epss": 0.0117,
+      "epss_percentile": 0.6928,
       "sources": [
         {
           "nom": "CISA KEV",
@@ -215,6 +211,66 @@
       ],
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-144980",
       "date": "2026-12-23T00:00:00+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-155818",
+      "cve": "CVE-2026-155818",
+      "cves": [],
+      "titre": "CVE-2026-155818",
+      "resume": "Zbtlink WG3526 firmware 26.08.08 and Zbtlink Z8103AX firmware 26.08.06 contain an unauthenticated OS command injection in the set_wifi_client operation of the /cgi-bin/webapi CGI interface. The handler inserts the request's macaddr parameter into an awk program without sanitization while handling a…",
+      "editeur": null,
+      "produit": null,
+      "score": 21,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.8"
+        }
+      ],
+      "cvss": 9.8,
+      "epss": 0.0327,
+      "epss_percentile": 0.8914,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-155818"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-155818",
+      "date": "2026-12-23T19:18:10.250000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-158545",
+      "cve": "CVE-2026-158545",
+      "cves": [],
+      "titre": "CVE-2026-158545",
+      "resume": "A vulnerability was identified in TOTOLINK A950RG up to 4.1.2cu.5268_B20221104. This affects the function parse_upgserver_info of the file /bin/cloudupdate_check of the component Cloud Updater. The manipulation of the argument magicid/url leads to os command injection. Remote exploitation of the at…",
+      "editeur": null,
+      "produit": null,
+      "score": 21,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.6"
+        }
+      ],
+      "cvss": 9.6,
+      "epss": 0.0245,
+      "epss_percentile": 0.8532,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-158545"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-158545",
+      "date": "2026-12-23T18:19:24.157000+00:00",
       "origines": [
         "int"
       ]
@@ -236,7 +292,7 @@
       ],
       "cvss": 9.9,
       "epss": 0.0321,
-      "epss_percentile": 0.889,
+      "epss_percentile": 0.8891,
       "sources": [
         {
           "nom": "NVD",
@@ -266,7 +322,7 @@
       ],
       "cvss": 9.8,
       "epss": 0.0304,
-      "epss_percentile": 0.8827,
+      "epss_percentile": 0.8829,
       "sources": [
         {
           "nom": "NVD",
@@ -296,7 +352,7 @@
       ],
       "cvss": 9.1,
       "epss": 0.0238,
-      "epss_percentile": 0.8483,
+      "epss_percentile": 0.8485,
       "sources": [
         {
           "nom": "NVD",
@@ -305,6 +361,36 @@
       ],
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-158251",
       "date": "2026-12-22T23:18:32.437000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-157914",
+      "cve": "CVE-2026-157914",
+      "cves": [],
+      "titre": "CVE-2026-157914",
+      "resume": "Lucee before 5.4.4.22 and 6.0 before 6.0.1.1 contains a missing authentication vulnerability in the Admin.cfc invoke() method that lets unauthenticated attackers reach the cfadmin schedule action before password checks. Attackers can call Admin.cfc invoke with any password to create a scheduled tas…",
+      "editeur": null,
+      "produit": null,
+      "score": 21,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.8"
+        }
+      ],
+      "cvss": 9.8,
+      "epss": 0.035,
+      "epss_percentile": 0.8984,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-157914"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-157914",
+      "date": "2026-12-22T16:24:17.410000+00:00",
       "origines": [
         "int"
       ]
@@ -326,7 +412,7 @@
       ],
       "cvss": 9.1,
       "epss": 0.0427,
-      "epss_percentile": 0.9162,
+      "epss_percentile": 0.9163,
       "sources": [
         {
           "nom": "NVD",
@@ -356,7 +442,7 @@
       ],
       "cvss": 10.0,
       "epss": 0.042,
-      "epss_percentile": 0.9148,
+      "epss_percentile": 0.9149,
       "sources": [
         {
           "nom": "NVD",
@@ -370,44 +456,14 @@
       ]
     },
     {
-      "cle": "CVE-2026-156347",
-      "cve": "CVE-2026-156347",
+      "cle": "CVE-2026-159443",
+      "cve": "CVE-2026-159443",
       "cves": [],
-      "titre": "CVE-2026-156347",
-      "resume": "A vulnerability has been found in TOTOLINK A950RG 4.1.2cu.5268_B20221104. The affected element is the function parse_upgserver_info of the file /bin/cloudupdate_check of the component cloudupdate_check. The manipulation of the argument magicid/url leads to os command injection. It is possible to in…",
+      "titre": "CVE-2026-159443",
+      "resume": "facileManager before 6.0.11 contains an sql injection vulnerability that allows unauthenticated attackers to inject SQL through POST parameter names in admin-servers.php client registration. Attackers can use the default account key with addserial and update_from_client to read password hashes and…",
       "editeur": null,
       "produit": null,
-      "score": 21,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 9.6"
-        }
-      ],
-      "cvss": 9.6,
-      "epss": 0.0207,
-      "epss_percentile": 0.8254,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-156347"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-156347",
-      "date": "2026-12-21T15:38:22.393000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-156256",
-      "cve": "CVE-2026-156256",
-      "cves": [],
-      "titre": "CVE-2026-156256",
-      "resume": "A vulnerability was detected in Linksys Velop LN1100 1.0.9.216616/1.0.1.213146/1.0.8.216033. Affected is the function sub_13778 of the file /usr/bin/btsetup of the component BLE btsetup Provisioning GATT Service. Performing a manipulation of the argument X-JNAP-Authorization results in os command i…",
-      "editeur": null,
-      "produit": null,
-      "score": 21,
+      "score": 20,
       "raisons": [
         {
           "code": "cvss",
@@ -415,16 +471,76 @@
         }
       ],
       "cvss": 10.0,
-      "epss": 0.032,
-      "epss_percentile": 0.8887,
+      "epss": null,
+      "epss_percentile": null,
       "sources": [
         {
           "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-156256"
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-159443"
         }
       ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-156256",
-      "date": "2026-12-21T15:38:01.850000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-159443",
+      "date": "2026-12-24T14:19:41.143000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-159417",
+      "cve": "CVE-2026-159417",
+      "cves": [],
+      "titre": "CVE-2026-159417",
+      "resume": "Convex Auth before 0.0.99 contains an improper authentication vulnerability in createVerificationCodeImpl() that lets unauthenticated attackers take over accounts by supplying an email parameter to phone providers. Attackers can submit a victim's email alongside their own phone number to sign in as…",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.1"
+        }
+      ],
+      "cvss": 9.1,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-159417"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-159417",
+      "date": "2026-12-24T14:19:36.070000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2020-37295",
+      "cve": "CVE-2020-37295",
+      "cves": [],
+      "titre": "CVE-2020-37295",
+      "resume": "node-git-lib through 1.6.0 contains an OS command injection vulnerability in the add() function in git.js that concatenates the files argument into a git add command. Attackers who control the value passed to add() can inject shell metacharacters such as semicolons to execute operating system comma…",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.8"
+        }
+      ],
+      "cvss": 9.8,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2020-37295"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2020-37295",
+      "date": "2026-12-24T14:19:32.363000+00:00",
       "origines": [
         "int"
       ]
@@ -445,8 +561,8 @@
         }
       ],
       "cvss": 9.8,
-      "epss": null,
-      "epss_percentile": null,
+      "epss": 0.0088,
+      "epss_percentile": 0.6107,
       "sources": [
         {
           "nom": "NVD",
@@ -475,8 +591,8 @@
         }
       ],
       "cvss": 9.1,
-      "epss": null,
-      "epss_percentile": null,
+      "epss": 0.007,
+      "epss_percentile": 0.5512,
       "sources": [
         {
           "nom": "NVD",
@@ -505,8 +621,8 @@
         }
       ],
       "cvss": 9.1,
-      "epss": null,
-      "epss_percentile": null,
+      "epss": 0.0065,
+      "epss_percentile": 0.5312,
       "sources": [
         {
           "nom": "NVD",
@@ -535,8 +651,8 @@
         }
       ],
       "cvss": 9.8,
-      "epss": null,
-      "epss_percentile": null,
+      "epss": 0.0077,
+      "epss_percentile": 0.5774,
       "sources": [
         {
           "nom": "NVD",
@@ -565,8 +681,8 @@
         }
       ],
       "cvss": 10.0,
-      "epss": null,
-      "epss_percentile": null,
+      "epss": 0.0087,
+      "epss_percentile": 0.6079,
       "sources": [
         {
           "nom": "NVD",
@@ -595,8 +711,8 @@
         }
       ],
       "cvss": 9.1,
-      "epss": null,
-      "epss_percentile": null,
+      "epss": 0.0052,
+      "epss_percentile": 0.4568,
       "sources": [
         {
           "nom": "NVD",
@@ -625,8 +741,8 @@
         }
       ],
       "cvss": 9.1,
-      "epss": null,
-      "epss_percentile": null,
+      "epss": 0.0054,
+      "epss_percentile": 0.4705,
       "sources": [
         {
           "nom": "NVD",
@@ -655,8 +771,8 @@
         }
       ],
       "cvss": 9.8,
-      "epss": null,
-      "epss_percentile": null,
+      "epss": 0.0067,
+      "epss_percentile": 0.5385,
       "sources": [
         {
           "nom": "NVD",
@@ -665,36 +781,6 @@
       ],
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-155832",
       "date": "2026-12-23T21:18:40.977000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-155818",
-      "cve": "CVE-2026-155818",
-      "cves": [],
-      "titre": "CVE-2026-155818",
-      "resume": "Zbtlink WG3526 firmware 26.08.08 and Zbtlink Z8103AX firmware 26.08.06 contain an unauthenticated OS command injection in the set_wifi_client operation of the /cgi-bin/webapi CGI interface. The handler inserts the request's macaddr parameter into an awk program without sanitization while handling a…",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 9.8"
-        }
-      ],
-      "cvss": 9.8,
-      "epss": null,
-      "epss_percentile": null,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-155818"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-155818",
-      "date": "2026-12-23T19:18:10.250000+00:00",
       "origines": [
         "int"
       ]
@@ -715,8 +801,8 @@
         }
       ],
       "cvss": 9.8,
-      "epss": null,
-      "epss_percentile": null,
+      "epss": 0.0126,
+      "epss_percentile": 0.7137,
       "sources": [
         {
           "nom": "NVD",
@@ -725,36 +811,6 @@
       ],
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-158987",
       "date": "2026-12-23T18:19:26.753000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-158545",
-      "cve": "CVE-2026-158545",
-      "cves": [],
-      "titre": "CVE-2026-158545",
-      "resume": "A vulnerability was identified in TOTOLINK A950RG up to 4.1.2cu.5268_B20221104. This affects the function parse_upgserver_info of the file /bin/cloudupdate_check of the component Cloud Updater. The manipulation of the argument magicid/url leads to os command injection. Remote exploitation of the at…",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 9.6"
-        }
-      ],
-      "cvss": 9.6,
-      "epss": null,
-      "epss_percentile": null,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-158545"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-158545",
-      "date": "2026-12-23T18:19:24.157000+00:00",
       "origines": [
         "int"
       ]
@@ -775,8 +831,8 @@
         }
       ],
       "cvss": 10.0,
-      "epss": null,
-      "epss_percentile": null,
+      "epss": 0.011,
+      "epss_percentile": 0.6743,
       "sources": [
         {
           "nom": "NVD",
@@ -805,8 +861,8 @@
         }
       ],
       "cvss": 10.0,
-      "epss": null,
-      "epss_percentile": null,
+      "epss": 0.0179,
+      "epss_percentile": 0.7968,
       "sources": [
         {
           "nom": "NVD",
@@ -835,8 +891,8 @@
         }
       ],
       "cvss": 10.0,
-      "epss": null,
-      "epss_percentile": null,
+      "epss": 0.0141,
+      "epss_percentile": 0.7436,
       "sources": [
         {
           "nom": "NVD",
@@ -865,8 +921,8 @@
         }
       ],
       "cvss": 9.1,
-      "epss": null,
-      "epss_percentile": null,
+      "epss": 0.004,
+      "epss_percentile": 0.3661,
       "sources": [
         {
           "nom": "NVD",
@@ -875,66 +931,6 @@
       ],
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-13261",
       "date": "2026-12-23T16:19:45.103000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-158897",
-      "cve": "CVE-2026-158897",
-      "cves": [],
-      "titre": "CVE-2026-158897",
-      "resume": "tick-stock-panel before 0.1.86 contains a code injection vulnerability that allows unauthenticated attackers to bypass strategy code safety checks by sending a client-controlled strict flag set to false. Attackers can save Python strategies through POST /api/strategies/code/save, or use dunder attr…",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 9.8"
-        }
-      ],
-      "cvss": 9.8,
-      "epss": null,
-      "epss_percentile": null,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-158897"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-158897",
-      "date": "2026-12-23T15:18:57.410000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-158879",
-      "cve": "CVE-2026-158879",
-      "cves": [],
-      "titre": "CVE-2026-158879",
-      "resume": "InsForge through 2.3.5 contains an authentication bypass vulnerability in findOrCreateThirdPartyUser() that links OAuth identities to existing accounts by unverified provider email. Unauthenticated attackers can register a victim's email on Discord or GitHub without verification, sign in, and obtai…",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 9.1"
-        }
-      ],
-      "cvss": 9.1,
-      "epss": null,
-      "epss_percentile": null,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-158879"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-158879",
-      "date": "2026-12-23T15:18:54.533000+00:00",
       "origines": [
         "int"
       ]
@@ -1025,26 +1021,6 @@
     {
       "source": "NVD",
       "origine": "int",
-      "cve": "CVE-2026-156256",
-      "resume": "A vulnerability was detected in Linksys Velop LN1100 1.0.9.216616/1.0.1.213146/1.0.8.216033. Affected is the function sub_13778 of the file /usr/bin/btsetup of the component BLE btsetup Provisioning GATT Service. Performing a manipulation of the argument X-JNAP-Authorization results in os command i…",
-      "score": 10.0,
-      "severite": "CRITICAL",
-      "date": "2026-12-21T15:38:01.850000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-156256"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
-      "cve": "CVE-2026-156281",
-      "resume": "A weakness has been identified in TOTOLINK CA3000X-PoE 9.4.0cu.905. This affects an unknown function of the file /usr/sbin/shttpd of the component shttpd Request Dispatcher. Executing a manipulation of the argument t/p can lead to improper authentication. The attack may be performed from remote. Th…",
-      "score": 10.0,
-      "severite": "CRITICAL",
-      "date": "2026-12-21T15:38:02.987000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-156281"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
       "cve": "CVE-2026-156354",
       "resume": "A flaw has been found in D-Link DCS-933L 1.14.11. This affects the function landap_change_idpassword of the component lanconfig. This manipulation causes os command injection. The attack can be initiated remotely. The exploit has been published and may be used.",
       "score": 10.0,
@@ -1125,12 +1101,22 @@
     {
       "source": "NVD",
       "origine": "int",
-      "cve": "CVE-2026-156530",
-      "resume": "OpenPanel before 3.38.0 contains a sandbox escape vulnerability in the webhook JavaScript template validator that allows project members with write access to execute host-realm code. Attackers can shadow globalThis and Reflect via callback parameters and rebind built-ins under allowlisted method na…",
+      "cve": "CVE-2026-159443",
+      "resume": "facileManager before 6.0.11 contains an sql injection vulnerability that allows unauthenticated attackers to inject SQL through POST parameter names in admin-servers.php client registration. Attackers can use the default account key with addserial and update_from_client to read password hashes and…",
+      "score": 10.0,
+      "severite": "CRITICAL",
+      "date": "2026-12-24T14:19:41.143000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-159443"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-157897",
+      "resume": "SeaDoc sdoc-server through 3.0.11 contains a prototype pollution vulnerability in applyOperations() that allows authenticated users or edit-enabled share link holders to write Object.prototype keys via crafted slate operations. Attackers can send set_node and insert_node operations with __proto__ p…",
       "score": 9.9,
       "severite": "CRITICAL",
-      "date": "2026-12-21T15:38:29.290000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-156530"
+      "date": "2026-12-22T16:24:08.600000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-157897"
     },
     {
       "source": "NVD",
@@ -1275,12 +1261,12 @@
     {
       "source": "NVD",
       "origine": "int",
-      "cve": "CVE-2026-156347",
-      "resume": "A vulnerability has been found in TOTOLINK A950RG 4.1.2cu.5268_B20221104. The affected element is the function parse_upgserver_info of the file /bin/cloudupdate_check of the component cloudupdate_check. The manipulation of the argument magicid/url leads to os command injection. It is possible to in…",
-      "score": 9.6,
+      "cve": "CVE-2020-37295",
+      "resume": "node-git-lib through 1.6.0 contains an OS command injection vulnerability in the add() function in git.js that concatenates the files argument into a git add command. Attackers who control the value passed to add() can inject shell metacharacters such as semicolons to execute operating system comma…",
+      "score": 9.8,
       "severite": "CRITICAL",
-      "date": "2026-12-21T15:38:22.393000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-156347"
+      "date": "2026-12-24T14:19:32.363000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2020-37295"
     },
     {
       "source": "NVD",
@@ -1311,16 +1297,6 @@
       "severite": "CRITICAL",
       "date": "2026-12-22T23:18:37.670000+00:00",
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-158278"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
-      "cve": "CVE-2026-156338",
-      "resume": "A vulnerability has been found in TOTOLINK A950RG 4.1.2cu.5268_B20221104. This affects the function setPortForwardRules in the library /lib/cste_modules/firewall.so of the component Firewall. Such manipulation of the argument Comment leads to stack-based buffer overflow. It is possible to launch th…",
-      "score": 9.1,
-      "severite": "CRITICAL",
-      "date": "2026-12-21T15:38:15.760000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-156338"
     },
     {
       "source": "NVD",
@@ -1461,9 +1437,99 @@
       "severite": "CRITICAL",
       "date": "2026-12-24T00:19:22.547000+00:00",
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-159160"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-159417",
+      "resume": "Convex Auth before 0.0.99 contains an improper authentication vulnerability in createVerificationCodeImpl() that lets unauthenticated attackers take over accounts by supplying an email parameter to phone providers. Attackers can submit a victim's email alongside their own phone number to sign in as…",
+      "score": 9.1,
+      "severite": "CRITICAL",
+      "date": "2026-12-24T14:19:36.070000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-159417"
     }
   ],
   "presse": [
+    {
+      "source": "ZATAZ",
+      "origine": "fr",
+      "titre": "MaQuestionMedicale : une fuite de données revendiquée",
+      "lien": "https://www.zataz.com/maquestionmedicale-une-fuite-de-donnees-revendiquee/",
+      "date": "2026-12-24T16:33:58+00:00",
+      "resume": "MaQuestionMedicale : un pirate revendique une fuite concernant 158 463 personnes et des pharmacies. Cet article MaQuestionMedicale : une fuite de données revendiquée est apparu en premier sur ZATAZ.COM .",
+      "attaque": true,
+      "cves": []
+    },
+    {
+      "source": "ZATAZ",
+      "origine": "fr",
+      "titre": "Maty : près de deux millions de personnes ciblées par une fuite présumée",
+      "lien": "https://www.zataz.com/maty-pres-de-deux-millions-de-personnes-ciblees-par-une-fuite-presumee/",
+      "date": "2026-12-24T16:12:01+00:00",
+      "resume": "Un pirate revendique la vente de près de deux millions de fiches personnelles attribuées au bijoutier Maty. Cet article Maty : près de deux millions de personnes ciblées par une fuite présumée est apparu en premier sur ZATAZ.COM .",
+      "attaque": true,
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "origine": "int",
+      "titre": "PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers",
+      "lien": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+      "date": "2026-12-24T16:02:30+00:00",
+      "resume": "PaperCut has issued an advance warning that threat actors are using artificial intelligence (AI) tools to devise sophisticated attacks against internet-exposed PaperCut NG/MF servers. The software company said it has been made aware of \"complex AI-generated multi-step attacks\" that are being develo…",
+      "attaque": true,
+      "cves": []
+    },
+    {
+      "source": "ZATAZ",
+      "origine": "fr",
+      "titre": "Amendes.gouv.fr : 2,7 millions d’amendes dans la nature ?",
+      "lien": "https://www.zataz.com/amendes-gouv-fr-27-millions-damendes-dans-la-nature/",
+      "date": "2026-12-24T15:46:14+00:00",
+      "resume": "Angel_Batista revendique la fuite de 2,7 millions d’amendes françaises et la divulgation d’informations bancaires. Cet article Amendes.gouv.fr : 2,7 millions d’amendes dans la nature ? est apparu en premier sur ZATAZ.COM .",
+      "attaque": true,
+      "cves": []
+    },
+    {
+      "source": "Le Monde Informatique",
+      "origine": "fr",
+      "titre": "BNP Paribas Factor suspend son portail après la détection d'opérations inhabituelles",
+      "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/bnp-paribas-factor-suspend-son-portail-apres-la-detection-d-operations-inhabituelles",
+      "date": "2026-12-24T15:21:41+00:00",
+      "resume": "La filiale de BNP Paribas spécialisée dans l'affacturage a suspendu l'accès à son portail de gestion des opérations par mesure de précaution. En décembre, deux autres entités du groupe, BGL BNP Paribas au Luxembourg et Floa en France, ont également été touchées par des incidents.",
+      "attaque": false,
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "origine": "int",
+      "titre": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
+      "lien": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
+      "date": "2026-12-24T14:09:37+00:00",
+      "resume": "The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans more than 300 payment pages in eight countries. Guardio Labs, which shared its findings with The Hacker News ahead…",
+      "attaque": true,
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "origine": "int",
+      "titre": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
+      "lien": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
+      "date": "2026-12-24T14:06:20+00:00",
+      "resume": "A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work. The people suspected of hijacking a newsroom's confidential tip line seem to have kept regular office hours, too. For several weeks, researchers were able to get a pretty good idea o…",
+      "attaque": true,
+      "cves": []
+    },
+    {
+      "source": "BleepingComputer",
+      "origine": "int",
+      "titre": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+      "lien": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+      "date": "2026-12-24T14:00:43+00:00",
+      "resume": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]",
+      "attaque": true,
+      "cves": []
+    },
     {
       "source": "BleepingComputer",
       "origine": "int",
@@ -1955,16 +2021,6 @@
       "cves": []
     },
     {
-      "source": "BleepingComputer",
-      "origine": "int",
-      "titre": "German police investigate teen behind AI-built Prime Market drug platform",
-      "lien": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
-      "date": "2026-12-22T18:50:58+00:00",
-      "resume": "German authorities have identified a teenager suspected of operating the Prime Market darkweb platform for selling drugs that was developed using AI agents. [...]",
-      "attaque": false,
-      "cves": []
-    },
-    {
       "source": "The Hacker News",
       "origine": "int",
       "titre": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
@@ -2077,26 +2133,6 @@
       "cves": []
     },
     {
-      "source": "The Hacker News",
-      "origine": "int",
-      "titre": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
-      "lien": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
-      "date": "2026-12-22T08:51:20+00:00",
-      "resume": "OpenWrt released version 25.12.7 this week to fix a critical flaw that lets anyone able to reach a router's web interface run commands as root without logging in, the project said. The flaw is in uhttpd, the web server enabled by default alongside LuCI, the browser interface for managing OpenWrt ro…",
-      "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "The Hacker News",
-      "origine": "int",
-      "titre": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
-      "lien": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
-      "date": "2026-12-22T07:33:08+00:00",
-      "resume": "The U.S. Department of Justice (DoJ) on Monday unsealed an indictment revealing the identities of two members of the notorious ShinyHunters hacking and extortion group. The indictment, originally returned in December 2025, has charged Adel Zohair El Mainy (aka Yuro and YuroSH), 23, of Bolbec, Franc…",
-      "attaque": true,
-      "cves": []
-    },
-    {
       "source": "IT-Connect",
       "origine": "fr",
       "titre": "Dirty Wrap (CVE-2026-145930) : cette faille Linux donne un accès root en une seconde",
@@ -2117,18 +2153,6 @@
       "resume": "Un étudiant de Stanford a utilisé GPT-6.3 Astra pour reconstituer les papiers broyés d'Epstein, là où le FBI s'était arrêté à 22 %. Voici ce que l'on sait. Le post GPT-6.3 Astra a aidé un étudiant à reconstituer les papiers broyés d’Epstein a été publié sur IT-Connect .",
       "attaque": false,
       "cves": []
-    },
-    {
-      "source": "The Hacker News",
-      "origine": "int",
-      "titre": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
-      "lien": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
-      "date": "2026-12-22T02:39:40+00:00",
-      "resume": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks. The vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts MobileBackup and could allow arbitrary code execution when processing a malicio…",
-      "attaque": true,
-      "cves": [
-        "CVE-2026-145459"
-      ]
     },
     {
       "source": "IT-Connect",
@@ -2234,46 +2258,6 @@
       "cves": [
         "CVE-2026-127227"
       ]
-    },
-    {
-      "source": "ZATAZ",
-      "origine": "fr",
-      "titre": "Neuf mises en examen dans le piratage du Crédit Mutuel Arkéa",
-      "lien": "https://www.zataz.com/piratage-du-credit-mutuel-arkea-neuf-mises-en-examen/",
-      "date": "2026-12-21T16:25:33+00:00",
-      "resume": "Piratage du Crédit Mutuel Arkéa : neuf mises en examen. Des pirates d'à peine 20 ans, spécialistes de la crypto. Cet article Neuf mises en examen dans le piratage du Crédit Mutuel Arkéa est apparu en premier sur ZATAZ.COM .",
-      "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "Le Monde Informatique",
-      "origine": "fr",
-      "titre": "Le PDG de Microsoft alerte sur le coût croissant de la cybersécurité face à l'IA",
-      "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/le-pdg-de-microsoft-alerte-sur-le-cout-croissant-de-la-cybersecurite-face-a-l-ia",
-      "date": "2026-12-21T16:00:57+00:00",
-      "resume": "Le développement de l'IA facilite la découverte et l'exploitation des vulnérabilités informatiques, accélérant le rythme des cyberattaques. Le patron de Microsoft appelle les acteurs de l'IA à renforcer les capacités de défense des entreprises, tout en évitant que la protection de leurs systèmes ne…",
-      "attaque": false,
-      "cves": []
-    },
-    {
-      "source": "ZATAZ",
-      "origine": "fr",
-      "titre": "Carte de presse : une fuite menace les journalistes",
-      "lien": "https://www.zataz.com/carte-de-presse-une-fuite-menace-les-journalistes/",
-      "date": "2026-12-21T15:45:30+00:00",
-      "resume": "Fuite de données de la CCIJP : 156 242 personnes exposées et de nouveaux risques pour les journalistes français. Cet article Carte de presse : une fuite menace les journalistes est apparu en premier sur ZATAZ.COM .",
-      "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "Le Monde Informatique",
-      "origine": "fr",
-      "titre": "Fnac Darty victime d'une cyberattaque : les données personnelles de clients dérobées",
-      "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/fnac-darty-victime-d-une-cyberattaque-les-donnees-personnelles-de-clients-derobees",
-      "date": "2026-12-21T15:31:28+00:00",
-      "resume": "Le distributeur a confirmé l'extraction de données personnelles à la suite de l'exploitation d'une faille applicative sur l'un de ses serveurs. Les informations concernées comprennent les noms, prénoms, adresses électroniques et postales.",
-      "attaque": true,
-      "cves": []
     }
   ],
   "erreurs": []
