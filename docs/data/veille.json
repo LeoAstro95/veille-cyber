@@ -1,13 +1,13 @@
 {
-  "genere_le": "2026-12-25T17:26:26.915620+00:00",
+  "genere_le": "2026-12-25T21:48:52.306493+00:00",
   "fenetre_jours": 3,
   "stats": {
     "urgentes": 0,
     "alertes_certfr": 0,
     "avis_certfr": 0,
     "kev": 4,
-    "cve_critiques": 33,
-    "attaques": 48
+    "cve_critiques": 29,
+    "attaques": 49
   },
   "priorites": [
     {
@@ -982,16 +982,6 @@
     {
       "source": "NVD",
       "origine": "int",
-      "cve": "CVE-2026-157089",
-      "resume": "A vulnerability was identified in Four-Faith F-NR100 2.0. This issue affects some unknown processing. Such manipulation leads to hard-coded credentials. The attack can be executed remotely. The exploit is publicly available and might be used. The vendor was contacted early about this disclosure but…",
-      "score": 10.0,
-      "severite": "CRITICAL",
-      "date": "2026-12-22T20:19:25.900000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-157089"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
       "cve": "CVE-2026-158535",
       "resume": "A weakness has been identified in TOTOLINK N350RT 9.3.5u.6466_B20250825/9.3.5u.6468_84ad6c0_B20250827. Impacted is an unknown function of the file cstecgi.cgi. Executing a manipulation of the argument topicurl can lead to missing authentication. It is possible to launch the attack remotely. The exp…",
       "score": 10.0,
@@ -1038,16 +1028,6 @@
       "severite": "CRITICAL",
       "date": "2026-12-24T14:19:41.143000+00:00",
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-159443"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
-      "cve": "CVE-2026-156255",
-      "resume": "A security vulnerability has been detected in Linksys Velop LN1100 1.0.9.216616. This impacts an unknown function of the file /cgi-bin/container.cgi?CMD=install of the component Web Interface CGI Handler. Such manipulation of the argument c_name leads to path traversal. It is possible to launch the…",
-      "score": 9.9,
-      "severite": "CRITICAL",
-      "date": "2026-12-22T19:18:38.630000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-156255"
     },
     {
       "source": "NVD",
@@ -1192,26 +1172,6 @@
     {
       "source": "NVD",
       "origine": "int",
-      "cve": "CVE-2026-156337",
-      "resume": "A flaw has been found in TOTOLINK A950RG 4.1.2cu.5268_B20221104. The impacted element is the function setWiFiRepeaterConfig in the library /lib/cste_modules/wireless.so. This manipulation of the argument apcliKey causes stack-based buffer overflow. It is possible to initiate the attack remotely. Th…",
-      "score": 9.1,
-      "severite": "CRITICAL",
-      "date": "2026-12-22T19:18:39.697000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-156337"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
-      "cve": "CVE-2026-156340",
-      "resume": "A vulnerability was determined in TOTOLINK A950RG up to 4.1.2cu.5268_B20221104. Affected is the function setWiFiWdsAddConfig of the file wireless.so. Executing a manipulation of the argument wdsList can lead to stack-based buffer overflow. The attack can be launched remotely. The exploit has been p…",
-      "score": 9.1,
-      "severite": "CRITICAL",
-      "date": "2026-12-22T19:18:39.960000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-156340"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
       "cve": "CVE-2026-158251",
       "resume": "Proxmox VE libpve-network-api-perl before 1.6.16 contains an OS command injection vulnerability that allows SDN administrators to execute root commands by abusing inconsistent subnet identifier parsing. Attackers holding the PVESDNAdmin role can create a subnet with shell metacharacters interpolate…",
       "score": 9.1,
@@ -1311,6 +1271,26 @@
     }
   ],
   "presse": [
+    {
+      "source": "The Hacker News",
+      "origine": "int",
+      "titre": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+      "lien": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+      "date": "2026-12-25T18:28:52+00:00",
+      "resume": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites. \"The addresses 103.69.197[.]43 and 103.69.197[.]44 belong to an Indonesian univer…",
+      "attaque": true,
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "origine": "int",
+      "titre": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+      "lien": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+      "date": "2026-12-25T17:19:21+00:00",
+      "resume": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said. It called the loss \"a small amount\" of corporate cash and said the bug has been patched, that there was no access to its systems or accounts, and that customer funds…",
+      "attaque": true,
+      "cves": []
+    },
     {
       "source": "The Hacker News",
       "origine": "int",
@@ -1842,16 +1822,6 @@
       "cves": []
     },
     {
-      "source": "The Hacker News",
-      "origine": "int",
-      "titre": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
-      "lien": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
-      "date": "2026-12-23T10:00:46+00:00",
-      "resume": "The attacker who broke into Scylla Cloud last week got back in on Saturday, using stolen credentials that ScyllaDB had already deleted from its Jenkins build server, according to NebuSec, the incident response firm the database company hired to investigate. The services that had issued those creden…",
-      "attaque": true,
-      "cves": []
-    },
-    {
       "source": "BleepingComputer",
       "origine": "int",
       "titre": "ServiceNow warns of AI Platform zero-day exploited in attacks",
@@ -1889,16 +1859,6 @@
       "date": "2026-12-23T08:30:49+00:00",
       "resume": "A dual Israeli-Russian citizen has pleaded guilty to laundering nearly $3 million he stole in August 2022 in the Nomad Bridge cryptocurrency heist, one of the largest hacks in DeFi (decentralized finance) history. [...]",
       "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "The Hacker News",
-      "origine": "int",
-      "titre": "WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats",
-      "lien": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
-      "date": "2026-12-23T08:21:46+00:00",
-      "resume": "WhatsApp has begun rolling out hybrid post-quantum protection for the end-to-end encryption of one-on-one chats on mobile and the web, parent company Meta said on Monday. The upgrade pairs the existing encryption with newer methods designed to withstand future quantum computers. The risk it address…",
-      "attaque": false,
       "cves": []
     },
     {
@@ -1941,16 +1901,6 @@
       "date": "2026-12-22T21:59:00+00:00",
       "resume": "La CCIJP confirme une cyberattaque : adresses, photos et pseudonymes de journalistes ont été volés. 156 839 comptes sont touchés, voici ce que l'on sait. Le post CCIJP : les adresses, photos et pseudos de journalistes dérobés lors d’une cyberattaque a été publié sur IT-Connect .",
       "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "IT-Connect",
-      "origine": "fr",
-      "titre": "WhatsApp : Meta commence à déployer le chiffrement post-quantique pour vos messages",
-      "lien": "https://www.it-connect.fr/whatsapp-chiffrement-post-quantique/",
-      "date": "2026-12-22T19:32:00+00:00",
-      "resume": "Meta commence à intégrer le chiffrement post-quantique aux messages WhatsApp. Messages concernés, calendrier et raisons : voici ce qu'il faut savoir. Le post WhatsApp : Meta commence à déployer le chiffrement post-quantique pour vos messages a été publié sur IT-Connect .",
-      "attaque": false,
       "cves": []
     }
   ],
