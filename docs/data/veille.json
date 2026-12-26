@@ -1,57 +1,23 @@
 {
-  "genere_le": "2026-12-25T21:48:52.306493+00:00",
+  "genere_le": "2026-12-26T12:47:55.809787+00:00",
   "fenetre_jours": 3,
   "stats": {
     "urgentes": 0,
     "alertes_certfr": 0,
     "avis_certfr": 0,
-    "kev": 4,
-    "cve_critiques": 29,
-    "attaques": 49
+    "kev": 0,
+    "cve_critiques": 31,
+    "attaques": 42
   },
   "priorites": [
-    {
-      "cle": "CVE-2026-125615",
-      "cve": "CVE-2026-125615",
-      "cves": [],
-      "titre": "Six Apart Movable Type OS Command Injection Vulnerability",
-      "resume": "Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi that allows an unauthenticated remote attacker to execute arbitrary operating system commands by sending a specially crafted request.",
-      "editeur": "Six Apart",
-      "produit": "Movable Type",
-      "score": 56,
-      "raisons": [
-        {
-          "code": "kev",
-          "label": "Exploitée activement"
-        },
-        {
-          "code": "epss",
-          "label": "EPSS 82 %"
-        }
-      ],
-      "cvss": null,
-      "epss": 0.8246,
-      "epss_percentile": 0.9968,
-      "sources": [
-        {
-          "nom": "CISA KEV",
-          "lien": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-125615",
-      "date": "2026-12-23T00:00:00+00:00",
-      "origines": [
-        "int"
-      ]
-    },
     {
       "cle": "CVE-2026-156441",
       "cve": "CVE-2026-156441",
       "cves": [],
-      "titre": "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
-      "resume": "Quantum CatDV Server contains a missing authentication for critical function vulnerability that allows a remote unauthenticated attacker to create a user account, including an administrator account, and use the account to obtain authenticated access to the application.",
-      "editeur": "Quantum",
-      "produit": "CatDV",
+      "titre": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+      "resume": "",
+      "editeur": null,
+      "produit": null,
       "score": 40,
       "raisons": [
         {
@@ -68,10 +34,6 @@
       "epss_percentile": 0.776,
       "sources": [
         {
-          "nom": "CISA KEV",
-          "lien": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
-        },
-        {
           "nom": "The Hacker News",
           "lien": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html"
         }
@@ -83,61 +45,35 @@
       ]
     },
     {
-      "cle": "CVE-2026-156442",
-      "cve": "CVE-2026-156442",
+      "cle": "CVE-2026-160086",
+      "cve": "CVE-2026-160086",
       "cves": [],
-      "titre": "Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
-      "resume": "Quantum CatDV Server contains an improper neutralization of special elements used in an SQL command vulnerability that allows a highly privileged authenticated user to impact application confidentiality and integrity over the network.",
-      "editeur": "Quantum",
-      "produit": "CatDV",
-      "score": 35,
+      "titre": "CVE-2026-160086",
+      "resume": "authentik before 2026.5.9 and 2026.8.0 before 2026.8.7 contains an authentication bypass vulnerability in the proxy outpost's nginx forward-auth handler that lets requests skip session checks. Unauthenticated attackers can send crafted paths beginning with /outpost.goauthentik.io containing encoded…",
+      "editeur": null,
+      "produit": null,
+      "score": 30,
       "raisons": [
         {
-          "code": "kev",
-          "label": "Exploitée activement"
+          "code": "cvss",
+          "label": "CVSS 9.1"
+        },
+        {
+          "code": "repandu",
+          "label": "Produit très répandu"
         }
       ],
-      "cvss": null,
-      "epss": 0.0114,
-      "epss_percentile": 0.6855,
+      "cvss": 9.1,
+      "epss": null,
+      "epss_percentile": null,
       "sources": [
         {
-          "nom": "CISA KEV",
-          "lien": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-160086"
         }
       ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-156442",
-      "date": "2026-12-23T00:00:00+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-144980",
-      "cve": "CVE-2026-144980",
-      "cves": [],
-      "titre": "Six Apart Movable Type Observable Discrepancy Vulnerability",
-      "resume": "Six Apart Movable Type contains an observable discrepancy vulnerability in its Data API that allows a remote, unauthenticated attacker to obtain sensitive information through list endpoints.",
-      "editeur": "Six Apart",
-      "produit": "Movable Type",
-      "score": 35,
-      "raisons": [
-        {
-          "code": "kev",
-          "label": "Exploitée activement"
-        }
-      ],
-      "cvss": null,
-      "epss": 0.013,
-      "epss_percentile": 0.7212,
-      "sources": [
-        {
-          "nom": "CISA KEV",
-          "lien": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-144980",
-      "date": "2026-12-23T00:00:00+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-160086",
+      "date": "2026-12-26T02:18:54.173000+00:00",
       "origines": [
         "int"
       ]
@@ -293,44 +229,74 @@
       ]
     },
     {
-      "cle": "CVE-2026-158145",
-      "cve": "CVE-2026-158145",
+      "cle": "CVE-2026-160191",
+      "cve": "CVE-2026-160191",
       "cves": [],
-      "titre": "CVE-2026-158145",
-      "resume": "A vulnerability was identified in Panabit Smart Application Gateway TANGr7p10. Affected by this vulnerability is an unknown functionality of the file admin/cgi-bin/system/ajax_terminal. The manipulation of the argument cmd leads to os command injection. Remote exploitation of the attack is possible…",
+      "titre": "CVE-2026-160191",
+      "resume": "Use of hard-coded cryptographic key vulnerability in PruvaSoft Apinizer API GW allows Authentication Bypass. This issue affects Apinizer API GW: before 2027.01.02.",
       "editeur": null,
       "produit": null,
-      "score": 21,
+      "score": 20,
       "raisons": [
         {
           "code": "cvss",
-          "label": "CVSS 9.9"
+          "label": "CVSS 9.8"
         }
       ],
-      "cvss": 9.9,
-      "epss": 0.0233,
-      "epss_percentile": 0.8458,
+      "cvss": 9.8,
+      "epss": null,
+      "epss_percentile": null,
       "sources": [
         {
           "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-158145"
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-160191"
         }
       ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-158145",
-      "date": "2026-12-23T05:19:59.060000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-160191",
+      "date": "2026-12-26T12:18:31.300000+00:00",
       "origines": [
         "int"
       ]
     },
     {
-      "cle": "CVE-2026-158251",
-      "cve": "CVE-2026-158251",
+      "cle": "CVE-2026-160190",
+      "cve": "CVE-2026-160190",
       "cves": [],
-      "titre": "CVE-2026-158251",
-      "resume": "Proxmox VE libpve-network-api-perl before 1.6.16 contains an OS command injection vulnerability that allows SDN administrators to execute root commands by abusing inconsistent subnet identifier parsing. Attackers holding the PVESDNAdmin role can create a subnet with shell metacharacters interpolate…",
+      "titre": "CVE-2026-160190",
+      "resume": "Missing authentication for critical function vulnerability in PruvaSoft Apinizer API GW allows Authentication Bypass. This issue affects Apinizer API GW: before 2027.01.02.",
       "editeur": null,
       "produit": null,
-      "score": 21,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.4"
+        }
+      ],
+      "cvss": 9.4,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-160190"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-160190",
+      "date": "2026-12-26T12:18:31.133000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-160189",
+      "cve": "CVE-2026-160189",
+      "cves": [],
+      "titre": "CVE-2026-160189",
+      "resume": "Improper verification of cryptographic signature vulnerability in PruvaSoft Apinizer API GW allows Authentication Bypass. This issue affects Apinizer API GW: before 2027.01.02.",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
       "raisons": [
         {
           "code": "cvss",
@@ -338,16 +304,106 @@
         }
       ],
       "cvss": 9.1,
-      "epss": 0.0266,
-      "epss_percentile": 0.8659,
+      "epss": null,
+      "epss_percentile": null,
       "sources": [
         {
           "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-158251"
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-160189"
         }
       ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-158251",
-      "date": "2026-12-22T23:18:32.437000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-160189",
+      "date": "2026-12-26T12:18:30.337000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-160131",
+      "cve": "CVE-2026-160131",
+      "cves": [],
+      "titre": "CVE-2026-160131",
+      "resume": "@smenikdov/libreoffice-convert before 1.0.6 contains an OS command injection vulnerability in convertWordFiles() that allows attackers to execute commands via unquoted outputDir and weakly validated extOutput arguments. Attackers who influence the output directory or format can inject shell metacha…",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.8"
+        }
+      ],
+      "cvss": 9.8,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-160131"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-160131",
+      "date": "2026-12-26T04:18:14.210000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-160093",
+      "cve": "CVE-2026-160093",
+      "cves": [],
+      "titre": "CVE-2026-160093",
+      "resume": "OpenSign before 3.3.1 contains a missing authorization vulnerability in the Parse class defaultdata_Otp that allows unauthenticated attackers to forge email login codes for any account. Attackers holding the public Parse application ID can write a chosen code via the Parse REST API, then call AuthL…",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.1"
+        }
+      ],
+      "cvss": 9.1,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-160093"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-160093",
+      "date": "2026-12-26T02:18:55.650000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-160090",
+      "cve": "CVE-2026-160090",
+      "cves": [],
+      "titre": "CVE-2026-160090",
+      "resume": "OCO-Server before 1.3.0 contains an incorrect authorization vulnerability in CoreLogic::createDeploymentRule() and editDeploymentRule() that checks only group write permission, not per-computer deploy permission. Authenticated users with group write rights can create deployment rules installing pac…",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.1"
+        }
+      ],
+      "cvss": 9.1,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-160090"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-160090",
+      "date": "2026-12-26T02:18:55.083000+00:00",
       "origines": [
         "int"
       ]
@@ -861,123 +917,10 @@
       "origines": [
         "int"
       ]
-    },
-    {
-      "cle": "CVE-2026-158779",
-      "cve": "CVE-2026-158779",
-      "cves": [],
-      "titre": "CVE-2026-158779",
-      "resume": "Smart Gateways Smart Meter Gateway firmware through 2026120201 contains a default credentials vulnerability that allows unauthenticated remote attackers to gain administrative access through the web interface. Attackers can log in with the unchanged default admin:smartgateways credentials, which st…",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 9.8"
-        }
-      ],
-      "cvss": 9.8,
-      "epss": 0.011,
-      "epss_percentile": 0.6763,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-158779"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-158779",
-      "date": "2026-12-23T13:18:26.270000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-158533",
-      "cve": "CVE-2026-158533",
-      "cves": [],
-      "titre": "CVE-2026-158533",
-      "resume": "A vulnerability was identified in TOTOLINK N350RT 9.3.5u.6466_B20250825. This vulnerability affects the function setPasswordCfg of the file cstecgi.cgi. Such manipulation of the argument admpass leads to stack-based buffer overflow. The attack may be performed from remote. The exploit is publicly a…",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 9.9"
-        }
-      ],
-      "cvss": 9.9,
-      "epss": 0.0086,
-      "epss_percentile": 0.6042,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-158533"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-158533",
-      "date": "2026-12-23T13:18:23.120000+00:00",
-      "origines": [
-        "int"
-      ]
     }
   ],
   "certfr": [],
-  "kev": [
-    {
-      "source": "CISA KEV",
-      "origine": "int",
-      "cve": "CVE-2026-156442",
-      "titre": "Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
-      "editeur": "Quantum",
-      "produit": "CatDV",
-      "resume": "Quantum CatDV Server contains an improper neutralization of special elements used in an SQL command vulnerability that allows a highly privileged authenticated user to impact application confidentiality and integrity over the network.",
-      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triag…",
-      "date": "2026-12-23T00:00:00+00:00",
-      "ransomware": false,
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-156442"
-    },
-    {
-      "source": "CISA KEV",
-      "origine": "int",
-      "cve": "CVE-2026-156441",
-      "titre": "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
-      "editeur": "Quantum",
-      "produit": "CatDV",
-      "resume": "Quantum CatDV Server contains a missing authentication for critical function vulnerability that allows a remote unauthenticated attacker to create a user account, including an administrator account, and use the account to obtain authenticated access to the application.",
-      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triag…",
-      "date": "2026-12-23T00:00:00+00:00",
-      "ransomware": false,
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-156441"
-    },
-    {
-      "source": "CISA KEV",
-      "origine": "int",
-      "cve": "CVE-2026-125615",
-      "titre": "Six Apart Movable Type OS Command Injection Vulnerability",
-      "editeur": "Six Apart",
-      "produit": "Movable Type",
-      "resume": "Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi that allows an unauthenticated remote attacker to execute arbitrary operating system commands by sending a specially crafted request.",
-      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triag…",
-      "date": "2026-12-23T00:00:00+00:00",
-      "ransomware": false,
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-125615"
-    },
-    {
-      "source": "CISA KEV",
-      "origine": "int",
-      "cve": "CVE-2026-144980",
-      "titre": "Six Apart Movable Type Observable Discrepancy Vulnerability",
-      "editeur": "Six Apart",
-      "produit": "Movable Type",
-      "resume": "Six Apart Movable Type contains an observable discrepancy vulnerability in its Data API that allows a remote, unauthenticated attacker to obtain sensitive information through list endpoints.",
-      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triag…",
-      "date": "2026-12-23T00:00:00+00:00",
-      "ransomware": false,
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-144980"
-    }
-  ],
+  "kev": [],
   "nvd": [
     {
       "source": "NVD",
@@ -1028,16 +971,6 @@
       "severite": "CRITICAL",
       "date": "2026-12-24T14:19:41.143000+00:00",
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-159443"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
-      "cve": "CVE-2026-158145",
-      "resume": "A vulnerability was identified in Panabit Smart Application Gateway TANGr7p10. Affected by this vulnerability is an unknown functionality of the file admin/cgi-bin/system/ajax_terminal. The manipulation of the argument cmd leads to os command injection. Remote exploitation of the attack is possible…",
-      "score": 9.9,
-      "severite": "CRITICAL",
-      "date": "2026-12-23T05:19:59.060000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-158145"
     },
     {
       "source": "NVD",
@@ -1152,6 +1085,26 @@
     {
       "source": "NVD",
       "origine": "int",
+      "cve": "CVE-2026-160131",
+      "resume": "@smenikdov/libreoffice-convert before 1.0.6 contains an OS command injection vulnerability in convertWordFiles() that allows attackers to execute commands via unquoted outputDir and weakly validated extOutput arguments. Attackers who influence the output directory or format can inject shell metacha…",
+      "score": 9.8,
+      "severite": "CRITICAL",
+      "date": "2026-12-26T04:18:14.210000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-160131"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-160191",
+      "resume": "Use of hard-coded cryptographic key vulnerability in PruvaSoft Apinizer API GW allows Authentication Bypass. This issue affects Apinizer API GW: before 2027.01.02.",
+      "score": 9.8,
+      "severite": "CRITICAL",
+      "date": "2026-12-26T12:18:31.300000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-160191"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
       "cve": "CVE-2026-158545",
       "resume": "A vulnerability was identified in TOTOLINK A950RG up to 4.1.2cu.5268_B20221104. This affects the function parse_upgserver_info of the file /bin/cloudupdate_check of the component Cloud Updater. The manipulation of the argument magicid/url leads to os command injection. Remote exploitation of the at…",
       "score": 9.6,
@@ -1162,42 +1115,12 @@
     {
       "source": "NVD",
       "origine": "int",
-      "cve": "CVE-2026-158278",
-      "resume": "Outstatic 1.5.0-canary.0 before 2.2.6 contains a cross-site scripting vulnerability in the /api/outstatic/media/* route that serves fetched GitHub files without Content-Type or CSP headers. Attackers can send signed-in editors a media link to attacker-hosted HTML or SVG files, executing script that…",
-      "score": 9.3,
+      "cve": "CVE-2026-160190",
+      "resume": "Missing authentication for critical function vulnerability in PruvaSoft Apinizer API GW allows Authentication Bypass. This issue affects Apinizer API GW: before 2027.01.02.",
+      "score": 9.4,
       "severite": "CRITICAL",
-      "date": "2026-12-22T23:18:37.670000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-158278"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
-      "cve": "CVE-2026-158251",
-      "resume": "Proxmox VE libpve-network-api-perl before 1.6.16 contains an OS command injection vulnerability that allows SDN administrators to execute root commands by abusing inconsistent subnet identifier parsing. Attackers holding the PVESDNAdmin role can create a subnet with shell metacharacters interpolate…",
-      "score": 9.1,
-      "severite": "CRITICAL",
-      "date": "2026-12-22T23:18:32.437000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-158251"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
-      "cve": "CVE-2026-158339",
-      "resume": "NASA F Prime 4.3.0 through 4.4.2 contains a path traversal vulnerability in the Svc::Ccsds::CfdpManager receive path that allows attackers to write files outside intended directories by supplying crafted destination filenames. Attackers able to send CFDP PDUs on the uplink can include '../' sequenc…",
-      "score": 9.1,
-      "severite": "CRITICAL",
-      "date": "2026-12-23T00:19:04.230000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-158339"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
-      "cve": "CVE-2026-144413",
-      "resume": "The WooCommerce Multiple Email Recipients plugin for WordPress is vulnerable to Privilege Escalation via Account Takeover in all versions up to, and including, 1.2.16 This is due to the `add_multiple_email_recipients()` function falling back to reading the `_wmep_email_2` parameter directly from `$…",
-      "score": 9.1,
-      "severite": "CRITICAL",
-      "date": "2026-12-23T07:18:06.143000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-144413"
+      "date": "2026-12-26T12:18:31.133000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-160190"
     },
     {
       "source": "NVD",
@@ -1268,9 +1191,89 @@
       "severite": "CRITICAL",
       "date": "2026-12-25T03:18:12.523000+00:00",
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-159629"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-160086",
+      "resume": "authentik before 2026.5.9 and 2026.8.0 before 2026.8.7 contains an authentication bypass vulnerability in the proxy outpost's nginx forward-auth handler that lets requests skip session checks. Unauthenticated attackers can send crafted paths beginning with /outpost.goauthentik.io containing encoded…",
+      "score": 9.1,
+      "severite": "CRITICAL",
+      "date": "2026-12-26T02:18:54.173000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-160086"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-160090",
+      "resume": "OCO-Server before 1.3.0 contains an incorrect authorization vulnerability in CoreLogic::createDeploymentRule() and editDeploymentRule() that checks only group write permission, not per-computer deploy permission. Authenticated users with group write rights can create deployment rules installing pac…",
+      "score": 9.1,
+      "severite": "CRITICAL",
+      "date": "2026-12-26T02:18:55.083000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-160090"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-160093",
+      "resume": "OpenSign before 3.3.1 contains a missing authorization vulnerability in the Parse class defaultdata_Otp that allows unauthenticated attackers to forge email login codes for any account. Attackers holding the public Parse application ID can write a chosen code via the Parse REST API, then call AuthL…",
+      "score": 9.1,
+      "severite": "CRITICAL",
+      "date": "2026-12-26T02:18:55.650000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-160093"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-160189",
+      "resume": "Improper verification of cryptographic signature vulnerability in PruvaSoft Apinizer API GW allows Authentication Bypass. This issue affects Apinizer API GW: before 2027.01.02.",
+      "score": 9.1,
+      "severite": "CRITICAL",
+      "date": "2026-12-26T12:18:30.337000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-160189"
     }
   ],
   "presse": [
+    {
+      "source": "The Hacker News",
+      "origine": "int",
+      "titre": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+      "lien": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+      "date": "2026-12-26T08:47:44+00:00",
+      "resume": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers. The incident, which it detected on December 10, 2026, allowed unknown attackers to steal certain…",
+      "attaque": true,
+      "cves": []
+    },
+    {
+      "source": "IT-Connect",
+      "origine": "fr",
+      "titre": "Microsoft Patch Tuesday : retour sur 2026, une année exceptionnelle avec 6 498 failles corrigées",
+      "lien": "https://www.it-connect.fr/patch-tuesday-bilan-2026/",
+      "date": "2026-12-26T07:00:00+00:00",
+      "resume": "En 2026, Microsoft a corrigé 6 498 failles lors de ses Patch Tuesday, près de six fois plus qu'en 2025. Bilan chiffré, graphiques et prévisions pour 2027. Le post Microsoft Patch Tuesday : retour sur 2026, une année exceptionnelle avec 6 498 failles corrigées a été publié sur IT-Connect .",
+      "attaque": false,
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "origine": "int",
+      "titre": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+      "lien": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+      "date": "2026-12-26T06:46:11+00:00",
+      "resume": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light. According to ABC News, the skimmer was present on the retailer's checkout page from November 1…",
+      "attaque": true,
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "origine": "int",
+      "titre": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+      "lien": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+      "date": "2026-12-25T22:10:54+00:00",
+      "resume": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime. The five-month-long effort, dubbed Operation HAECHI-VII, took place between July and November 2026 a…",
+      "attaque": true,
+      "cves": []
+    },
     {
       "source": "The Hacker News",
       "origine": "int",
@@ -1758,148 +1761,6 @@
       "lien": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
       "date": "2026-12-23T12:56:04+00:00",
       "resume": "A flaw in DNSSEC validation allowed three widely used DNS resolvers, BIND, Knot Resolver, and PowerDNS Recursor, to return forged addresses for nonexistent names and mark the answers as authenticated. An attacker needed only a DNSSEC-signed domain of their own to make a vulnerable resolver serve fo…",
-      "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "The Hacker News",
-      "origine": "int",
-      "titre": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
-      "lien": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
-      "date": "2026-12-23T12:16:48+00:00",
-      "resume": "The Linux kernel project announced 548 CVEs in a single day yesterday, 71% more than in the previous two weeks combined. Among them is a 14-year-old flaw in the TUN network driver that allows an unprivileged local user to read kernel memory on systems that allow that user to create the namespaces a…",
-      "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "The Hacker News",
-      "origine": "int",
-      "titre": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
-      "lien": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
-      "date": "2026-12-23T12:09:21+00:00",
-      "resume": "Credentials exposed in last week's breach of Redis's development systems have been used to gain unauthorized access, the company said yesterday. It has restricted the access it found, is still seeing attempts to use the exposed credentials, and has identified no additional affected customers. Which…",
-      "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "SecurityWeek",
-      "origine": "int",
-      "titre": "Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk",
-      "lien": "https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/",
-      "date": "2026-12-23T11:49:58+00:00",
-      "resume": "Hackers breached i-entry, a customer survey system operated by third-party service provider Scala Communications. The post Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk appeared first on SecurityWeek .",
-      "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "The Hacker News",
-      "origine": "int",
-      "titre": "Why Helpdesk Verification Has to Work Both Ways",
-      "lien": "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html",
-      "date": "2026-12-23T11:43:04+00:00",
-      "resume": "A Teams message arrives from \"IT Service Desk.\" Teams marks the sender as external, but the request sounds routine. There's a problem with the employee's mailbox, and IT needs a quick remote session to fix it. Could they open Quick Assist and enter the code IT is about to send? Add the time pressur…",
-      "attaque": false,
-      "cves": []
-    },
-    {
-      "source": "The Hacker News",
-      "origine": "int",
-      "titre": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
-      "lien": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
-      "date": "2026-12-23T11:41:17+00:00",
-      "resume": "A cluster of nine news sites in the U.A.E., Turkey, Argentina, Venezuela, Nigeria, and Georgia has been observed serving the Coruna and DarkSword exploit chains. This includes the website of Khaleej Times (\"khaleejtimes[.]com\"), one of the Gulf's largest English-language newspapers and digital news…",
-      "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "origine": "int",
-      "titre": "Financial services giant Voya discloses data breach affecting advisors",
-      "lien": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
-      "date": "2026-12-23T10:40:05+00:00",
-      "resume": "American financial services company Voya Financial disclosed a data breach after attackers breached its online portals and stole the personal information of thousands of financial advisors. [...]",
-      "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "origine": "int",
-      "titre": "ServiceNow warns of AI Platform zero-day exploited in attacks",
-      "lien": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
-      "date": "2026-12-23T09:34:17+00:00",
-      "resume": "ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild. [...]",
-      "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "SecurityWeek",
-      "origine": "int",
-      "titre": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
-      "lien": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/",
-      "date": "2026-12-23T09:22:29+00:00",
-      "resume": "The sandbox escape could allow remote, unauthenticated attackers to execute arbitrary code on affected instances. The post CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day appeared first on SecurityWeek .",
-      "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "SecurityWeek",
-      "origine": "int",
-      "titre": "Voya Financial Discloses Data Breach Impacting Thousands",
-      "lien": "https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/",
-      "date": "2026-12-23T09:15:10+00:00",
-      "resume": "Hackers accessed two Voya portals in October and stole financial advisors’ personal data, including Social Security numbers. The post Voya Financial Discloses Data Breach Impacting Thousands appeared first on SecurityWeek .",
-      "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "origine": "int",
-      "titre": "Man pleads guilty to laundering crypto stolen in $190 million heist",
-      "lien": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
-      "date": "2026-12-23T08:30:49+00:00",
-      "resume": "A dual Israeli-Russian citizen has pleaded guilty to laundering nearly $3 million he stole in August 2022 in the Nomad Bridge cryptocurrency heist, one of the largest hacks in DeFi (decentralized finance) history. [...]",
-      "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "IT-Connect",
-      "origine": "fr",
-      "titre": "RCS2Shell : des messages RCS piégés permettaient de pirater Google Messages, sans aucun clic",
-      "lien": "https://www.it-connect.fr/rcs2shell-faille-google-messages-rcs/",
-      "date": "2026-12-23T05:00:00+00:00",
-      "resume": "RCS2Shell permettait d'exécuter du code dans Google Messages avec de simples messages RCS, sans aucun clic. Voici comment vous protéger de cette faille. Le post RCS2Shell : des messages RCS piégés permettaient de pirater Google Messages, sans aucun clic a été publié sur IT-Connect .",
-      "attaque": false,
-      "cves": []
-    },
-    {
-      "source": "IT-Connect",
-      "origine": "fr",
-      "titre": "DigiCert : un script voleur de cartes bancaires découvert sur la page de paiement du site officiel",
-      "lien": "https://www.it-connect.fr/digicert-skimmer-cartes-bancaires-quickfetch/",
-      "date": "2026-12-23T04:25:00+00:00",
-      "resume": "Un script voleur de cartes bancaires a été découvert dans le panier d'achat de DigiCert, via un service de traduction piégé. Voici ce que l'on sait. Le post DigiCert : un script voleur de cartes bancaires découvert sur la page de paiement du site officiel a été publié sur IT-Connect .",
-      "attaque": false,
-      "cves": []
-    },
-    {
-      "source": "IT-Connect",
-      "origine": "fr",
-      "titre": "Proxmox VE : un simple accès à la console suffit pour prendre le contrôle de l’hyperviseur (CVE-2026-157312)",
-      "lien": "https://www.it-connect.fr/proxmox-ve-cve-2026-157312-console-acces-root/",
-      "date": "2026-12-22T23:15:02+00:00",
-      "resume": "Des failles critiques dans Proxmox VE permettent de devenir root sur l'hyperviseur à partir d'une simple console, dont la CVE-2026-157312. Les patchs sont là. Le post Proxmox VE : un simple accès à la console suffit pour prendre le contrôle de l’hyperviseur (CVE-2026-157312) a été publié sur IT-Con…",
-      "attaque": false,
-      "cves": [
-        "CVE-2026-157312"
-      ]
-    },
-    {
-      "source": "IT-Connect",
-      "origine": "fr",
-      "titre": "CCIJP : les adresses, photos et pseudos de journalistes dérobés lors d’une cyberattaque",
-      "lien": "https://www.it-connect.fr/ccijp-cyberattaque-fuite-donnees-journalistes/",
-      "date": "2026-12-22T21:59:00+00:00",
-      "resume": "La CCIJP confirme une cyberattaque : adresses, photos et pseudonymes de journalistes ont été volés. 156 839 comptes sont touchés, voici ce que l'on sait. Le post CCIJP : les adresses, photos et pseudos de journalistes dérobés lors d’une cyberattaque a été publié sur IT-Connect .",
       "attaque": true,
       "cves": []
     }
