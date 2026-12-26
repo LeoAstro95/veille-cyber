@@ -1,13 +1,13 @@
 {
-  "genere_le": "2026-12-26T16:43:24.964776+00:00",
+  "genere_le": "2026-12-26T20:38:08.760933+00:00",
   "fenetre_jours": 3,
   "stats": {
     "urgentes": 0,
     "alertes_certfr": 0,
     "avis_certfr": 0,
     "kev": 0,
-    "cve_critiques": 27,
-    "attaques": 37
+    "cve_critiques": 22,
+    "attaques": 34
   },
   "priorites": [
     {
@@ -134,96 +134,6 @@
       ],
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2020-37295",
       "date": "2026-12-24T14:19:32.363000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-155818",
-      "cve": "CVE-2026-155818",
-      "cves": [],
-      "titre": "CVE-2026-155818",
-      "resume": "Zbtlink WG3526 firmware 26.08.08 and Zbtlink Z8103AX firmware 26.08.06 contain an unauthenticated OS command injection in the set_wifi_client operation of the /cgi-bin/webapi CGI interface. The handler inserts the request's macaddr parameter into an awk program without sanitization while handling a…",
-      "editeur": null,
-      "produit": null,
-      "score": 21,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 9.8"
-        }
-      ],
-      "cvss": 9.8,
-      "epss": 0.0349,
-      "epss_percentile": 0.8978,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-155818"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-155818",
-      "date": "2026-12-23T19:18:10.250000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-158987",
-      "cve": "CVE-2026-158987",
-      "cves": [],
-      "titre": "CVE-2026-158987",
-      "resume": "goshs 2.0.0 before 2.1.9 contains a missing authentication vulnerability in the Check() startup guard that allows unauthenticated attackers to reach command execution and catcher modes when basic auth credentials are empty. Attackers can target servers configured with a -b value of ':' or empty con…",
-      "editeur": null,
-      "produit": null,
-      "score": 21,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 9.8"
-        }
-      ],
-      "cvss": 9.8,
-      "epss": 0.022,
-      "epss_percentile": 0.8356,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-158987"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-158987",
-      "date": "2026-12-23T18:19:26.753000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-158539",
-      "cve": "CVE-2026-158539",
-      "cves": [],
-      "titre": "CVE-2026-158539",
-      "resume": "A vulnerability has been found in D-Link DIR-823X 250416. This impacts an unknown function of the file /usr/sbin/goahead. Such manipulation of the argument sessionid leads to missing authentication. The attack may be launched remotely. The exploit has been disclosed to the public and may be used.",
-      "editeur": null,
-      "produit": null,
-      "score": 21,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 10.0"
-        }
-      ],
-      "cvss": 10.0,
-      "epss": 0.0244,
-      "epss_percentile": 0.8524,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-158539"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-158539",
-      "date": "2026-12-23T17:18:15.987000+00:00",
       "origines": [
         "int"
       ]
@@ -799,66 +709,6 @@
       ]
     },
     {
-      "cle": "CVE-2026-158545",
-      "cve": "CVE-2026-158545",
-      "cves": [],
-      "titre": "CVE-2026-158545",
-      "resume": "A vulnerability was identified in TOTOLINK A950RG up to 4.1.2cu.5268_B20221104. This affects the function parse_upgserver_info of the file /bin/cloudupdate_check of the component Cloud Updater. The manipulation of the argument magicid/url leads to os command injection. Remote exploitation of the at…",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 9.6"
-        }
-      ],
-      "cvss": 9.6,
-      "epss": 0.0186,
-      "epss_percentile": 0.8043,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-158545"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-158545",
-      "date": "2026-12-23T18:19:24.157000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-158540",
-      "cve": "CVE-2026-158540",
-      "cves": [],
-      "titre": "CVE-2026-158540",
-      "resume": "A vulnerability was found in Tenda AC8 02.03.01.90_multi. Affected is an unknown function of the file /goform/setWizard. Performing a manipulation of the argument wifiSSID/wifiPwd results in stack-based buffer overflow. Remote exploitation of the attack is possible. The exploit has been made public…",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 10.0"
-        }
-      ],
-      "cvss": 10.0,
-      "epss": 0.0112,
-      "epss_percentile": 0.6804,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-158540"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-158540",
-      "date": "2026-12-23T17:18:16.250000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
       "cle": "CVE-2026-114015",
       "cve": "CVE-2026-114015",
       "cves": [],
@@ -893,63 +743,39 @@
       ]
     },
     {
-      "cle": "CVE-2026-146388",
-      "cve": "CVE-2026-146388",
+      "cle": "CVE-2026-107101",
+      "cve": "CVE-2026-107101",
       "cves": [],
-      "titre": "Noyau Linux : 548 CVE publiées en une journée, dont une faille vieille de 14 ans",
+      "titre": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
       "resume": "",
       "editeur": null,
       "produit": null,
-      "score": 15,
+      "score": 5,
       "raisons": [
-        {
-          "code": "repandu",
-          "label": "Produit très répandu"
-        },
         {
           "code": "medias",
           "label": "Citée par 1 média"
         }
       ],
       "cvss": null,
-      "epss": 0.0027,
-      "epss_percentile": 0.1975,
+      "epss": 0.0081,
+      "epss_percentile": 0.5863,
       "sources": [
         {
-          "nom": "IT-Connect",
-          "lien": "https://www.it-connect.fr/noyau-linux-548-cve-faille-tun-cve-2026-146388/"
+          "nom": "The Hacker News",
+          "lien": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html"
         }
       ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-146388",
-      "date": "2026-12-23T18:20:00+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-107101",
+      "date": "2026-12-24T09:24:16+00:00",
       "origines": [
-        "fr"
+        "int"
       ]
     }
   ],
   "certfr": [],
   "kev": [],
   "nvd": [
-    {
-      "source": "NVD",
-      "origine": "int",
-      "cve": "CVE-2026-158539",
-      "resume": "A vulnerability has been found in D-Link DIR-823X 250416. This impacts an unknown function of the file /usr/sbin/goahead. Such manipulation of the argument sessionid leads to missing authentication. The attack may be launched remotely. The exploit has been disclosed to the public and may be used.",
-      "score": 10.0,
-      "severite": "CRITICAL",
-      "date": "2026-12-23T17:18:15.987000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-158539"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
-      "cve": "CVE-2026-158540",
-      "resume": "A vulnerability was found in Tenda AC8 02.03.01.90_multi. Affected is an unknown function of the file /goform/setWizard. Performing a manipulation of the argument wifiSSID/wifiPwd results in stack-based buffer overflow. Remote exploitation of the attack is possible. The exploit has been made public…",
-      "score": 10.0,
-      "severite": "CRITICAL",
-      "date": "2026-12-23T17:18:16.250000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-158540"
-    },
     {
       "source": "NVD",
       "origine": "int",
@@ -979,26 +805,6 @@
       "severite": "CRITICAL",
       "date": "2026-12-24T21:18:05.800000+00:00",
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-159562"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
-      "cve": "CVE-2026-158987",
-      "resume": "goshs 2.0.0 before 2.1.9 contains a missing authentication vulnerability in the Check() startup guard that allows unauthenticated attackers to reach command execution and catcher modes when basic auth credentials are empty. Attackers can target servers configured with a -b value of ':' or empty con…",
-      "score": 9.8,
-      "severite": "CRITICAL",
-      "date": "2026-12-23T18:19:26.753000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-158987"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
-      "cve": "CVE-2026-155818",
-      "resume": "Zbtlink WG3526 firmware 26.08.08 and Zbtlink Z8103AX firmware 26.08.06 contain an unauthenticated OS command injection in the set_wifi_client operation of the /cgi-bin/webapi CGI interface. The handler inserts the request's macaddr parameter into an awk program without sanitization while handling a…",
-      "score": 9.8,
-      "severite": "CRITICAL",
-      "date": "2026-12-23T19:18:10.250000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-155818"
     },
     {
       "source": "NVD",
@@ -1103,16 +909,6 @@
     {
       "source": "NVD",
       "origine": "int",
-      "cve": "CVE-2026-158545",
-      "resume": "A vulnerability was identified in TOTOLINK A950RG up to 4.1.2cu.5268_B20221104. This affects the function parse_upgserver_info of the file /bin/cloudupdate_check of the component Cloud Updater. The manipulation of the argument magicid/url leads to os command injection. Remote exploitation of the at…",
-      "score": 9.6,
-      "severite": "CRITICAL",
-      "date": "2026-12-23T18:19:24.157000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-158545"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
       "cve": "CVE-2026-160190",
       "resume": "Missing authentication for critical function vulnerability in PruvaSoft Apinizer API GW allows Authentication Bypass. This issue affects Apinizer API GW: before 2027.01.02.",
       "score": 9.4,
@@ -1202,6 +998,26 @@
     }
   ],
   "presse": [
+    {
+      "source": "IT-Connect",
+      "origine": "fr",
+      "titre": "ZeroTier piraté : pourquoi il faut recréer vos réseaux VPN ?",
+      "lien": "https://www.it-connect.fr/zerotier-piratage-cles-controleur/",
+      "date": "2026-12-26T20:08:49+00:00",
+      "resume": "ZeroTier a subi une intrusion : les clés qui servent à gérer vos réseaux virtuels ont pu être exposées. Voici pourquoi il est conseillé de les recréer. Le post ZeroTier piraté : pourquoi il faut recréer vos réseaux VPN ? a été publié sur IT-Connect .",
+      "attaque": true,
+      "cves": []
+    },
+    {
+      "source": "BleepingComputer",
+      "origine": "int",
+      "titre": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+      "lien": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+      "date": "2026-12-26T16:49:38+00:00",
+      "resume": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]",
+      "attaque": false,
+      "cves": []
+    },
     {
       "source": "BleepingComputer",
       "origine": "int",
@@ -1615,68 +1431,6 @@
       "lien": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
       "date": "2026-12-23T20:56:29+00:00",
       "resume": "Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers. [...]",
-      "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "origine": "int",
-      "titre": "Australian agencies pause online services over holidays to thwart hackers",
-      "lien": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
-      "date": "2026-12-23T20:19:22+00:00",
-      "resume": "Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution. [...]",
-      "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "The Hacker News",
-      "origine": "int",
-      "titre": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
-      "lien": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
-      "date": "2026-12-23T19:36:16+00:00",
-      "resume": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026. In total, OSS Scanner is estimated to have sent 85,077 vulnerability reports…",
-      "attaque": false,
-      "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "origine": "int",
-      "titre": "W3C resets all account passwords after hackers breach its systems",
-      "lien": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
-      "date": "2026-12-23T18:33:14+00:00",
-      "resume": "The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code. [...]",
-      "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "IT-Connect",
-      "origine": "fr",
-      "titre": "Noyau Linux : 548 CVE publiées en une journée, dont une faille vieille de 14 ans",
-      "lien": "https://www.it-connect.fr/noyau-linux-548-cve-faille-tun-cve-2026-146388/",
-      "date": "2026-12-23T18:20:00+00:00",
-      "resume": "548 CVE pour le noyau Linux en une seule journée, dont une faille vieille de 14 ans dans TUN et un bug iSCSI. Voici les versions à installer. Le post Noyau Linux : 548 CVE publiées en une journée, dont une faille vieille de 14 ans a été publié sur IT-Connect .",
-      "attaque": false,
-      "cves": [
-        "CVE-2026-146388"
-      ]
-    },
-    {
-      "source": "BleepingComputer",
-      "origine": "int",
-      "titre": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
-      "lien": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
-      "date": "2026-12-23T17:40:49+00:00",
-      "resume": "Hackers compromised third-party scripts used by companies including DigiCert and Barnes & Noble, planting malicious code that stole payment card data from DigiCert's checkout page. [...]",
-      "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "The Hacker News",
-      "origine": "int",
-      "titre": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
-      "lien": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
-      "date": "2026-12-23T16:50:51+00:00",
-      "resume": "Cybersecurity researchers have disclosed details of a large WhatsApp account-theft operation targeting small and medium businesses in the Asia-Pacific region, particularly in Southeast Asia. \"Via a single corrupted agent, a single or small group of threat actors are taking over corporate WhatsApp a…",
       "attaque": true,
       "cves": []
     }
