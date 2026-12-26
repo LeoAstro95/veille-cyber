@@ -1,13 +1,13 @@
 {
-  "genere_le": "2026-12-26T12:47:55.809787+00:00",
+  "genere_le": "2026-12-26T16:43:24.964776+00:00",
   "fenetre_jours": 3,
   "stats": {
     "urgentes": 0,
     "alertes_certfr": 0,
     "avis_certfr": 0,
     "kev": 0,
-    "cve_critiques": 31,
-    "attaques": 42
+    "cve_critiques": 27,
+    "attaques": 37
   },
   "priorites": [
     {
@@ -31,7 +31,7 @@
       ],
       "cvss": null,
       "epss": 0.0162,
-      "epss_percentile": 0.776,
+      "epss_percentile": 0.7757,
       "sources": [
         {
           "nom": "The Hacker News",
@@ -64,8 +64,8 @@
         }
       ],
       "cvss": 9.1,
-      "epss": null,
-      "epss_percentile": null,
+      "epss": 0.0081,
+      "epss_percentile": 0.5866,
       "sources": [
         {
           "nom": "NVD",
@@ -79,31 +79,31 @@
       ]
     },
     {
-      "cle": "CVE-2026-159640",
-      "cve": "CVE-2026-159640",
+      "cle": "CVE-2026-160131",
+      "cve": "CVE-2026-160131",
       "cves": [],
-      "titre": "CVE-2026-159640",
-      "resume": "Dokploy 0.28.0 before 0.31.0 contains an OS command injection and path traversal vulnerability in generateApplyPatchesCommand() that allows authenticated users to inject shell commands via an unsanitized patch filePath. Attackers with service create permission can store a patch via patch.create or…",
+      "titre": "CVE-2026-160131",
+      "resume": "@smenikdov/libreoffice-convert before 1.0.6 contains an OS command injection vulnerability in convertWordFiles() that allows attackers to execute commands via unquoted outputDir and weakly validated extOutput arguments. Attackers who influence the output directory or format can inject shell metacha…",
       "editeur": null,
       "produit": null,
       "score": 21,
       "raisons": [
         {
           "code": "cvss",
-          "label": "CVSS 9.9"
+          "label": "CVSS 9.8"
         }
       ],
-      "cvss": 9.9,
-      "epss": 0.0306,
-      "epss_percentile": 0.8837,
+      "cvss": 9.8,
+      "epss": 0.0231,
+      "epss_percentile": 0.8439,
       "sources": [
         {
           "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-159640"
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-160131"
         }
       ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-159640",
-      "date": "2026-12-25T03:18:14.733000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-160131",
+      "date": "2026-12-26T04:18:14.210000+00:00",
       "origines": [
         "int"
       ]
@@ -124,8 +124,8 @@
         }
       ],
       "cvss": 9.8,
-      "epss": 0.0206,
-      "epss_percentile": 0.8249,
+      "epss": 0.0209,
+      "epss_percentile": 0.8268,
       "sources": [
         {
           "nom": "NVD",
@@ -155,7 +155,7 @@
       ],
       "cvss": 9.8,
       "epss": 0.0349,
-      "epss_percentile": 0.8981,
+      "epss_percentile": 0.8978,
       "sources": [
         {
           "nom": "NVD",
@@ -185,7 +185,7 @@
       ],
       "cvss": 9.8,
       "epss": 0.022,
-      "epss_percentile": 0.8358,
+      "epss_percentile": 0.8356,
       "sources": [
         {
           "nom": "NVD",
@@ -215,7 +215,7 @@
       ],
       "cvss": 10.0,
       "epss": 0.0244,
-      "epss_percentile": 0.8526,
+      "epss_percentile": 0.8524,
       "sources": [
         {
           "nom": "NVD",
@@ -224,6 +224,126 @@
       ],
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-158539",
       "date": "2026-12-23T17:18:15.987000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-160235",
+      "cve": "CVE-2026-160235",
+      "cves": [],
+      "titre": "CVE-2026-160235",
+      "resume": "Ycode 1.8.0 before 1.43.0 contains an authentication bypass vulnerability in verifyApiAuth() in proxy.ts that fails open when getSupabaseEnvConfig() returns null. Unauthenticated attackers can call protected /ycode/api/* routes on direct-connection configured instances to mint API keys, publish con…",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.8"
+        }
+      ],
+      "cvss": 9.8,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-160235"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-160235",
+      "date": "2026-12-26T14:19:12.953000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-160227",
+      "cve": "CVE-2026-160227",
+      "cves": [],
+      "titre": "CVE-2026-160227",
+      "resume": "PGYER CodeFever before commit 21078db contains an improper restriction of excessive authentication attempts vulnerability in the resetPassword() action of application/controllers/user.php. Unauthenticated attackers knowing an account email can brute-force weak TOTP reset codes, which are multiples…",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.8"
+        }
+      ],
+      "cvss": 9.8,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-160227"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-160227",
+      "date": "2026-12-26T14:19:11.210000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-160222",
+      "cve": "CVE-2026-160222",
+      "cves": [],
+      "titre": "CVE-2026-160222",
+      "resume": "Kotori through 0.29.1 contains an eval injection vulnerability in get_timedelta() that allows unauthenticated attackers to execute Python by supplying non-date from or to query parameters. Attackers can send crafted values to the HTTP export data endpoint, or the PNG plot theme parameter, to run ar…",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.8"
+        }
+      ],
+      "cvss": 9.8,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-160222"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-160222",
+      "date": "2026-12-26T14:19:10.240000+00:00",
+      "origines": [
+        "int"
+      ]
+    },
+    {
+      "cle": "CVE-2026-160205",
+      "cve": "CVE-2026-160205",
+      "cves": [],
+      "titre": "CVE-2026-160205",
+      "resume": "dots.ocr through commit 36d7248 contains a code injection vulnerability in demo/demo_gradio_batch.py that allows unauthenticated attackers to run Python via the advanced script panel passed to exec(). Attackers reaching the 0.0.0.0-bound Gradio demo can abuse the exposed Path class and object intro…",
+      "editeur": null,
+      "produit": null,
+      "score": 20,
+      "raisons": [
+        {
+          "code": "cvss",
+          "label": "CVSS 9.8"
+        }
+      ],
+      "cvss": 9.8,
+      "epss": null,
+      "epss_percentile": null,
+      "sources": [
+        {
+          "nom": "NVD",
+          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-160205"
+        }
+      ],
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-160205",
+      "date": "2026-12-26T13:18:02.250000+00:00",
       "origines": [
         "int"
       ]
@@ -319,66 +439,6 @@
       ]
     },
     {
-      "cle": "CVE-2026-160131",
-      "cve": "CVE-2026-160131",
-      "cves": [],
-      "titre": "CVE-2026-160131",
-      "resume": "@smenikdov/libreoffice-convert before 1.0.6 contains an OS command injection vulnerability in convertWordFiles() that allows attackers to execute commands via unquoted outputDir and weakly validated extOutput arguments. Attackers who influence the output directory or format can inject shell metacha…",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 9.8"
-        }
-      ],
-      "cvss": 9.8,
-      "epss": null,
-      "epss_percentile": null,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-160131"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-160131",
-      "date": "2026-12-26T04:18:14.210000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-160093",
-      "cve": "CVE-2026-160093",
-      "cves": [],
-      "titre": "CVE-2026-160093",
-      "resume": "OpenSign before 3.3.1 contains a missing authorization vulnerability in the Parse class defaultdata_Otp that allows unauthenticated attackers to forge email login codes for any account. Attackers holding the public Parse application ID can write a chosen code via the Parse REST API, then call AuthL…",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 9.1"
-        }
-      ],
-      "cvss": 9.1,
-      "epss": null,
-      "epss_percentile": null,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-160093"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-160093",
-      "date": "2026-12-26T02:18:55.650000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
       "cle": "CVE-2026-160090",
       "cve": "CVE-2026-160090",
       "cves": [],
@@ -394,8 +454,8 @@
         }
       ],
       "cvss": 9.1,
-      "epss": null,
-      "epss_percentile": null,
+      "epss": 0.007,
+      "epss_percentile": 0.5485,
       "sources": [
         {
           "nom": "NVD",
@@ -424,8 +484,8 @@
         }
       ],
       "cvss": 9.1,
-      "epss": 0.0066,
-      "epss_percentile": 0.5339,
+      "epss": 0.0043,
+      "epss_percentile": 0.3826,
       "sources": [
         {
           "nom": "NVD",
@@ -454,8 +514,8 @@
         }
       ],
       "cvss": 9.9,
-      "epss": 0.0058,
-      "epss_percentile": 0.4928,
+      "epss": 0.0066,
+      "epss_percentile": 0.5288,
       "sources": [
         {
           "nom": "NVD",
@@ -485,7 +545,7 @@
       ],
       "cvss": 10.0,
       "epss": 0.0084,
-      "epss_percentile": 0.5975,
+      "epss_percentile": 0.5961,
       "sources": [
         {
           "nom": "NVD",
@@ -515,7 +575,7 @@
       ],
       "cvss": 9.1,
       "epss": 0.0061,
-      "epss_percentile": 0.5086,
+      "epss_percentile": 0.5061,
       "sources": [
         {
           "nom": "NVD",
@@ -545,7 +605,7 @@
       ],
       "cvss": 9.8,
       "epss": 0.0099,
-      "epss_percentile": 0.6454,
+      "epss_percentile": 0.6445,
       "sources": [
         {
           "nom": "NVD",
@@ -575,7 +635,7 @@
       ],
       "cvss": 9.1,
       "epss": 0.0067,
-      "epss_percentile": 0.5384,
+      "epss_percentile": 0.5366,
       "sources": [
         {
           "nom": "NVD",
@@ -605,7 +665,7 @@
       ],
       "cvss": 9.1,
       "epss": 0.0077,
-      "epss_percentile": 0.5747,
+      "epss_percentile": 0.573,
       "sources": [
         {
           "nom": "NVD",
@@ -635,7 +695,7 @@
       ],
       "cvss": 9.8,
       "epss": 0.0086,
-      "epss_percentile": 0.6057,
+      "epss_percentile": 0.6044,
       "sources": [
         {
           "nom": "NVD",
@@ -665,7 +725,7 @@
       ],
       "cvss": 10.0,
       "epss": 0.0103,
-      "epss_percentile": 0.6573,
+      "epss_percentile": 0.6566,
       "sources": [
         {
           "nom": "NVD",
@@ -695,7 +755,7 @@
       ],
       "cvss": 9.1,
       "epss": 0.0053,
-      "epss_percentile": 0.4627,
+      "epss_percentile": 0.4602,
       "sources": [
         {
           "nom": "NVD",
@@ -725,7 +785,7 @@
       ],
       "cvss": 9.8,
       "epss": 0.0118,
-      "epss_percentile": 0.694,
+      "epss_percentile": 0.6934,
       "sources": [
         {
           "nom": "NVD",
@@ -755,7 +815,7 @@
       ],
       "cvss": 9.6,
       "epss": 0.0186,
-      "epss_percentile": 0.8046,
+      "epss_percentile": 0.8043,
       "sources": [
         {
           "nom": "NVD",
@@ -785,7 +845,7 @@
       ],
       "cvss": 10.0,
       "epss": 0.0112,
-      "epss_percentile": 0.6812,
+      "epss_percentile": 0.6804,
       "sources": [
         {
           "nom": "NVD",
@@ -799,139 +859,77 @@
       ]
     },
     {
-      "cle": "CVE-2026-13261",
-      "cve": "CVE-2026-13261",
+      "cle": "CVE-2026-114015",
+      "cve": "CVE-2026-114015",
       "cves": [],
-      "titre": "CVE-2026-13261",
-      "resume": "IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 and IBM Verify Identity Access 11.0 through 11.0.3.2 Interim Fix 001 in certain configurations may provide weaker than expected cryptographic validation of user supplied data.",
+      "titre": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+      "resume": "",
       "editeur": null,
       "produit": null,
-      "score": 20,
+      "score": 15,
       "raisons": [
         {
-          "code": "cvss",
-          "label": "CVSS 9.1"
+          "code": "repandu",
+          "label": "Produit très répandu"
+        },
+        {
+          "code": "medias",
+          "label": "Citée par 1 média"
         }
       ],
-      "cvss": 9.1,
-      "epss": 0.0079,
-      "epss_percentile": 0.5825,
+      "cvss": null,
+      "epss": 0.0153,
+      "epss_percentile": 0.762,
       "sources": [
         {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-13261"
+          "nom": "The Hacker News",
+          "lien": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html"
         }
       ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-13261",
-      "date": "2026-12-23T16:19:45.103000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-114015",
+      "date": "2026-12-25T06:53:34+00:00",
       "origines": [
         "int"
       ]
     },
     {
-      "cle": "CVE-2026-158879",
-      "cve": "CVE-2026-158879",
+      "cle": "CVE-2026-146388",
+      "cve": "CVE-2026-146388",
       "cves": [],
-      "titre": "CVE-2026-158879",
-      "resume": "InsForge through 2.3.5 contains an authentication bypass vulnerability in findOrCreateThirdPartyUser() that links OAuth identities to existing accounts by unverified provider email. Unauthenticated attackers can register a victim's email on Discord or GitHub without verification, sign in, and obtai…",
+      "titre": "Noyau Linux : 548 CVE publiées en une journée, dont une faille vieille de 14 ans",
+      "resume": "",
       "editeur": null,
       "produit": null,
-      "score": 20,
+      "score": 15,
       "raisons": [
         {
-          "code": "cvss",
-          "label": "CVSS 9.1"
+          "code": "repandu",
+          "label": "Produit très répandu"
+        },
+        {
+          "code": "medias",
+          "label": "Citée par 1 média"
         }
       ],
-      "cvss": 9.1,
-      "epss": 0.0108,
-      "epss_percentile": 0.671,
+      "cvss": null,
+      "epss": 0.0027,
+      "epss_percentile": 0.1975,
       "sources": [
         {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-158879"
+          "nom": "IT-Connect",
+          "lien": "https://www.it-connect.fr/noyau-linux-548-cve-faille-tun-cve-2026-146388/"
         }
       ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-158879",
-      "date": "2026-12-23T15:18:54.533000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-146388",
+      "date": "2026-12-23T18:20:00+00:00",
       "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-158813",
-      "cve": "CVE-2026-158813",
-      "cves": [],
-      "titre": "CVE-2026-158813",
-      "resume": "Milvus 2.6.16 before 2.6.25 and 3.0.0 before 3.0.3 contains a missing authentication vulnerability in HandleAlterConfig() that allows unauthenticated attackers to write arbitrary etcd configuration keys via /management/config/alter. Attackers reaching management port 9091 can disable authorizationE…",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 9.8"
-        }
-      ],
-      "cvss": 9.8,
-      "epss": 0.014,
-      "epss_percentile": 0.7411,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-158813"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-158813",
-      "date": "2026-12-23T15:18:49.667000+00:00",
-      "origines": [
-        "int"
-      ]
-    },
-    {
-      "cle": "CVE-2026-158535",
-      "cve": "CVE-2026-158535",
-      "cves": [],
-      "titre": "CVE-2026-158535",
-      "resume": "A weakness has been identified in TOTOLINK N350RT 9.3.5u.6466_B20250825/9.3.5u.6468_84ad6c0_B20250827. Impacted is an unknown function of the file cstecgi.cgi. Executing a manipulation of the argument topicurl can lead to missing authentication. It is possible to launch the attack remotely. The exp…",
-      "editeur": null,
-      "produit": null,
-      "score": 20,
-      "raisons": [
-        {
-          "code": "cvss",
-          "label": "CVSS 10.0"
-        }
-      ],
-      "cvss": 10.0,
-      "epss": 0.0152,
-      "epss_percentile": 0.7609,
-      "sources": [
-        {
-          "nom": "NVD",
-          "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-158535"
-        }
-      ],
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-158535",
-      "date": "2026-12-23T14:19:43.660000+00:00",
-      "origines": [
-        "int"
+        "fr"
       ]
     }
   ],
   "certfr": [],
   "kev": [],
   "nvd": [
-    {
-      "source": "NVD",
-      "origine": "int",
-      "cve": "CVE-2026-158535",
-      "resume": "A weakness has been identified in TOTOLINK N350RT 9.3.5u.6466_B20250825/9.3.5u.6468_84ad6c0_B20250827. Impacted is an unknown function of the file cstecgi.cgi. Executing a manipulation of the argument topicurl can lead to missing authentication. It is possible to launch the attack remotely. The exp…",
-      "score": 10.0,
-      "severite": "CRITICAL",
-      "date": "2026-12-23T14:19:43.660000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-158535"
-    },
     {
       "source": "NVD",
       "origine": "int",
@@ -975,52 +973,12 @@
     {
       "source": "NVD",
       "origine": "int",
-      "cve": "CVE-2026-158533",
-      "resume": "A vulnerability was identified in TOTOLINK N350RT 9.3.5u.6466_B20250825. This vulnerability affects the function setPasswordCfg of the file cstecgi.cgi. Such manipulation of the argument admpass leads to stack-based buffer overflow. The attack may be performed from remote. The exploit is publicly a…",
-      "score": 9.9,
-      "severite": "CRITICAL",
-      "date": "2026-12-23T13:18:23.120000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-158533"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
       "cve": "CVE-2026-159562",
       "resume": "Argo CD 1.8.0 before 3.4.19, 3.5.0 before 3.5.13, and 3.6.0 before 3.6.7 lets the repo-server, and the commit-server when the Source Hydrator is enabled, follow committed symbolic links into their clone's .git directory because the symlink check does not reject links into .git. An attacker who can…",
       "score": 9.9,
       "severite": "CRITICAL",
       "date": "2026-12-24T21:18:05.800000+00:00",
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-159562"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
-      "cve": "CVE-2026-159640",
-      "resume": "Dokploy 0.28.0 before 0.31.0 contains an OS command injection and path traversal vulnerability in generateApplyPatchesCommand() that allows authenticated users to inject shell commands via an unsanitized patch filePath. Attackers with service create permission can store a patch via patch.create or…",
-      "score": 9.9,
-      "severite": "CRITICAL",
-      "date": "2026-12-25T03:18:14.733000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-159640"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
-      "cve": "CVE-2026-158779",
-      "resume": "Smart Gateways Smart Meter Gateway firmware through 2026120201 contains a default credentials vulnerability that allows unauthenticated remote attackers to gain administrative access through the web interface. Attackers can log in with the unchanged default admin:smartgateways credentials, which st…",
-      "score": 9.8,
-      "severite": "CRITICAL",
-      "date": "2026-12-23T13:18:26.270000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-158779"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
-      "cve": "CVE-2026-158813",
-      "resume": "Milvus 2.6.16 before 2.6.25 and 3.0.0 before 3.0.3 contains a missing authentication vulnerability in HandleAlterConfig() that allows unauthenticated attackers to write arbitrary etcd configuration keys via /management/config/alter. Attackers reaching management port 9091 can disable authorizationE…",
-      "score": 9.8,
-      "severite": "CRITICAL",
-      "date": "2026-12-23T15:18:49.667000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-158813"
     },
     {
       "source": "NVD",
@@ -1105,6 +1063,46 @@
     {
       "source": "NVD",
       "origine": "int",
+      "cve": "CVE-2026-160205",
+      "resume": "dots.ocr through commit 36d7248 contains a code injection vulnerability in demo/demo_gradio_batch.py that allows unauthenticated attackers to run Python via the advanced script panel passed to exec(). Attackers reaching the 0.0.0.0-bound Gradio demo can abuse the exposed Path class and object intro…",
+      "score": 9.8,
+      "severite": "CRITICAL",
+      "date": "2026-12-26T13:18:02.250000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-160205"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-160222",
+      "resume": "Kotori through 0.29.1 contains an eval injection vulnerability in get_timedelta() that allows unauthenticated attackers to execute Python by supplying non-date from or to query parameters. Attackers can send crafted values to the HTTP export data endpoint, or the PNG plot theme parameter, to run ar…",
+      "score": 9.8,
+      "severite": "CRITICAL",
+      "date": "2026-12-26T14:19:10.240000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-160222"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-160227",
+      "resume": "PGYER CodeFever before commit 21078db contains an improper restriction of excessive authentication attempts vulnerability in the resetPassword() action of application/controllers/user.php. Unauthenticated attackers knowing an account email can brute-force weak TOTP reset codes, which are multiples…",
+      "score": 9.8,
+      "severite": "CRITICAL",
+      "date": "2026-12-26T14:19:11.210000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-160227"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
+      "cve": "CVE-2026-160235",
+      "resume": "Ycode 1.8.0 before 1.43.0 contains an authentication bypass vulnerability in verifyApiAuth() in proxy.ts that fails open when getSupabaseEnvConfig() returns null. Unauthenticated attackers can call protected /ycode/api/* routes on direct-connection configured instances to mint API keys, publish con…",
+      "score": 9.8,
+      "severite": "CRITICAL",
+      "date": "2026-12-26T14:19:12.953000+00:00",
+      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-160235"
+    },
+    {
+      "source": "NVD",
+      "origine": "int",
       "cve": "CVE-2026-158545",
       "resume": "A vulnerability was identified in TOTOLINK A950RG up to 4.1.2cu.5268_B20221104. This affects the function parse_upgserver_info of the file /bin/cloudupdate_check of the component Cloud Updater. The manipulation of the argument magicid/url leads to os command injection. Remote exploitation of the at…",
       "score": 9.6,
@@ -1121,26 +1119,6 @@
       "severite": "CRITICAL",
       "date": "2026-12-26T12:18:31.133000+00:00",
       "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-160190"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
-      "cve": "CVE-2026-158879",
-      "resume": "InsForge through 2.3.5 contains an authentication bypass vulnerability in findOrCreateThirdPartyUser() that links OAuth identities to existing accounts by unverified provider email. Unauthenticated attackers can register a victim's email on Discord or GitHub without verification, sign in, and obtai…",
-      "score": 9.1,
-      "severite": "CRITICAL",
-      "date": "2026-12-23T15:18:54.533000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-158879"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
-      "cve": "CVE-2026-13261",
-      "resume": "IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 and IBM Verify Identity Access 11.0 through 11.0.3.2 Interim Fix 001 in certain configurations may provide weaker than expected cryptographic validation of user supplied data.",
-      "score": 9.1,
-      "severite": "CRITICAL",
-      "date": "2026-12-23T16:19:45.103000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-13261"
     },
     {
       "source": "NVD",
@@ -1215,16 +1193,6 @@
     {
       "source": "NVD",
       "origine": "int",
-      "cve": "CVE-2026-160093",
-      "resume": "OpenSign before 3.3.1 contains a missing authorization vulnerability in the Parse class defaultdata_Otp that allows unauthenticated attackers to forge email login codes for any account. Attackers holding the public Parse application ID can write a chosen code via the Parse REST API, then call AuthL…",
-      "score": 9.1,
-      "severite": "CRITICAL",
-      "date": "2026-12-26T02:18:55.650000+00:00",
-      "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-160093"
-    },
-    {
-      "source": "NVD",
-      "origine": "int",
       "cve": "CVE-2026-160189",
       "resume": "Improper verification of cryptographic signature vulnerability in PruvaSoft Apinizer API GW allows Authentication Bypass. This issue affects Apinizer API GW: before 2027.01.02.",
       "score": 9.1,
@@ -1234,6 +1202,26 @@
     }
   ],
   "presse": [
+    {
+      "source": "BleepingComputer",
+      "origine": "int",
+      "titre": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+      "lien": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+      "date": "2026-12-26T15:32:34+00:00",
+      "resume": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals. [...]",
+      "attaque": false,
+      "cves": []
+    },
+    {
+      "source": "BleepingComputer",
+      "origine": "int",
+      "titre": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+      "lien": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+      "date": "2026-12-26T14:31:40+00:00",
+      "resume": "Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches. [...]",
+      "attaque": true,
+      "cves": []
+    },
     {
       "source": "The Hacker News",
       "origine": "int",
@@ -1689,78 +1677,6 @@
       "lien": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
       "date": "2026-12-23T16:50:51+00:00",
       "resume": "Cybersecurity researchers have disclosed details of a large WhatsApp account-theft operation targeting small and medium businesses in the Asia-Pacific region, particularly in Southeast Asia. \"Via a single corrupted agent, a single or small group of threat actors are taking over corporate WhatsApp a…",
-      "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "The Hacker News",
-      "origine": "int",
-      "titre": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
-      "lien": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
-      "date": "2026-12-23T16:09:00+00:00",
-      "resume": "A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global Owner, the management console's most privileged account. MongoDB disclosed the flaw, tracked as CVE-2026-155101, yesterday and says it affects installations t…",
-      "attaque": true,
-      "cves": [
-        "CVE-2026-155101"
-      ]
-    },
-    {
-      "source": "The Hacker News",
-      "origine": "int",
-      "titre": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
-      "lien": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
-      "date": "2026-12-23T15:43:25+00:00",
-      "resume": "Grafana Labs has patched a critical vulnerability in Grafana, its monitoring and dashboard software, that could crash a server and \"could be used to execute arbitrary code as the Grafana process,\" the company said in an advisory yesterday. The flaw is reachable by any user with the Viewer role, whi…",
-      "attaque": false,
-      "cves": []
-    },
-    {
-      "source": "The Hacker News",
-      "origine": "int",
-      "titre": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
-      "lien": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
-      "date": "2026-12-23T15:29:06+00:00",
-      "resume": "Cybersecurity researchers have disclosed details of a campaign in which a Russian-language operator used an artificial intelligence (AI)-powered penetration testing tool to compromise five gaming and software download websites and replace legitimate downloads with malware that grants the attacker r…",
-      "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "origine": "int",
-      "titre": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
-      "lien": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
-      "date": "2026-12-23T15:00:10+00:00",
-      "resume": "Eclypsium's December InfraTrust report warns of attacks targeting network appliances from Fortinet, F5, Cisco, and Palo Alto Networks, as threat actors increasingly use AI agents to exploit vulnerabilities. [...]",
-      "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "origine": "int",
-      "titre": "Game marketplace itch.io discloses data breach affecting early users",
-      "lien": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
-      "date": "2026-12-23T13:54:39+00:00",
-      "resume": "Indie game marketplace itch.io disclosed a data breach after hackers stole information on accounts registered before April 2015 and website source code from an older server. [...]",
-      "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "SecurityWeek",
-      "origine": "int",
-      "titre": "AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe",
-      "lien": "https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/",
-      "date": "2026-12-23T13:49:52+00:00",
-      "resume": "The attackers targeted more than 130 organizations, including component suppliers, weapons manufacturers, and policy institutions. The post AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe appeared first on SecurityWeek .",
-      "attaque": true,
-      "cves": []
-    },
-    {
-      "source": "The Hacker News",
-      "origine": "int",
-      "titre": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
-      "lien": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
-      "date": "2026-12-23T12:56:04+00:00",
-      "resume": "A flaw in DNSSEC validation allowed three widely used DNS resolvers, BIND, Knot Resolver, and PowerDNS Recursor, to return forged addresses for nonexistent names and mark the answers as authenticated. An attacker needed only a DNSSEC-signed domain of their own to make a vulnerable resolver serve fo…",
       "attaque": true,
       "cves": []
     }
